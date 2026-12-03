@@ -21,11 +21,16 @@ Questa è una copia fedele di tutti i file (verificata con sha256 al momento del
 - Spagnolo → slug `cd26476e-dc7f-425c-ba4c-22d8666d8072`
 - Russo → slug `f9c3dda2-a2b9-410e-9d36-4531503e816e`
 
-## Come ripristinare / riusare
+## Come usarli
 
-Il modo più semplice è chiedere a **Galiberto** di **ri-pubblicare** questi file come
-nuovi artifact (ricrea due link funzionanti con audio). Aprire `index.html` con un
-doppio clic potrebbe non far partire gli audio per via delle restrizioni dei browser
-sui file locali, quindi la ri-pubblicazione è il metodo consigliato.
+**Basta un doppio clic su `index.html`** dentro la cartella della lingua: il corso si
+apre nel browser, offline, **con le lezioni e gli audio** — non serve internet.
 
-Salvato il 2026-12-03.
+(La pagina è stata resa "autosufficiente": le lezioni sono incorporate dentro
+`index.html`, così non deve più andare a prendere file esterni, cosa che i browser
+bloccano quando si apre un file dal disco. Il file `data.json` resta nella cartella
+come copia del contenuto.)
+
+In alternativa, Galiberto può **ri-pubblicarli come artifact online** (due link web).
+
+Salvato il 2026-12-03 · pagina resa autosufficiente lo stesso giorno.

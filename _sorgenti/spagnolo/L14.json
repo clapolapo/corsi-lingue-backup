@@ -1,0 +1,623 @@
+{
+ "n": 14,
+ "title": "Il lavoro",
+ "intro": "Impari il vocabolario del lavoro: professioni, colleghi, contratti e colloqui. Impari anche i verbi irregolari della prima persona in «-go», come «hago» e «tengo». Ti serve per parlare del tuo lavoro e dei tuoi dipendenti.",
+ "words": [
+  {
+   "w": "el trabajo",
+   "it": "lavoro",
+   "pos": "n",
+   "note": "",
+   "ex": "Mi trabajo empieza a las ocho.",
+   "ex_it": "Il mio lavoro inizia alle otto."
+  },
+  {
+   "w": "el jefe",
+   "it": "capo",
+   "pos": "n",
+   "note": "femminile: la jefa",
+   "ex": "Mi jefe es muy amable.",
+   "ex_it": "Il mio capo è molto gentile."
+  },
+  {
+   "w": "la oportunidad",
+   "it": "opportunità",
+   "pos": "n",
+   "note": "",
+   "ex": "Es una buena oportunidad para ti.",
+   "ex_it": "È una buona opportunità per te."
+  },
+  {
+   "w": "el plan",
+   "it": "piano",
+   "pos": "n",
+   "note": "",
+   "ex": "Tenemos un plan para el verano.",
+   "ex_it": "Abbiamo un piano per l'estate."
+  },
+  {
+   "w": "el orden",
+   "it": "ordine",
+   "pos": "n",
+   "note": "\"la orden\" = comando",
+   "ex": "Pon todo en orden, por favor.",
+   "ex_it": "Metti tutto in ordine, per favore."
+  },
+  {
+   "w": "la lista",
+   "it": "lista, elenco",
+   "pos": "n",
+   "note": "",
+   "ex": "Hago una lista de clientes.",
+   "ex_it": "Faccio una lista di clienti."
+  },
+  {
+   "w": "el recuerdo",
+   "it": "ricordo",
+   "pos": "n",
+   "note": "anche \"souvenir\"",
+   "ex": "Guardo un buen recuerdo de ese viaje.",
+   "ex_it": "Conservo un bel ricordo di quel viaggio."
+  },
+  {
+   "w": "el modo",
+   "it": "modo",
+   "pos": "n",
+   "note": "",
+   "ex": "Es un buen modo de empezar.",
+   "ex_it": "È un buon modo per cominciare."
+  },
+  {
+   "w": "el compañero",
+   "it": "collega, compagno",
+   "pos": "n",
+   "note": "femminile: la compañera",
+   "ex": "Mi compañero llega siempre tarde.",
+   "ex_it": "Il mio collega arriva sempre tardi."
+  },
+  {
+   "w": "el abogado",
+   "it": "avvocato",
+   "pos": "n",
+   "note": "femminile: la abogada",
+   "ex": "Mi abogada es muy buena.",
+   "ex_it": "La mia avvocata è molto brava."
+  },
+  {
+   "w": "la cita",
+   "it": "appuntamento",
+   "pos": "n",
+   "note": "",
+   "ex": "Tengo una cita con el médico.",
+   "ex_it": "Ho un appuntamento con il medico."
+  },
+  {
+   "w": "el maestro",
+   "it": "maestro, insegnante",
+   "pos": "n",
+   "note": "femminile: la maestra",
+   "ex": "La maestra enseña a los niños.",
+   "ex_it": "La maestra insegna ai bambini."
+  },
+  {
+   "w": "la reunión",
+   "it": "riunione",
+   "pos": "n",
+   "note": "",
+   "ex": "La reunión es a las diez.",
+   "ex_it": "La riunione è alle dieci."
+  },
+  {
+   "w": "el cargo",
+   "it": "incarico, carica",
+   "pos": "n",
+   "note": "",
+   "ex": "Tiene un cargo importante en la empresa.",
+   "ex_it": "Ha un incarico importante in azienda."
+  },
+  {
+   "w": "el programa",
+   "it": "programma",
+   "pos": "n",
+   "note": "",
+   "ex": "Hay un programa nuevo de entrenamiento.",
+   "ex_it": "C'è un nuovo programma di allenamento."
+  },
+  {
+   "w": "el director",
+   "it": "direttore",
+   "pos": "n",
+   "note": "femminile: la directora",
+   "ex": "La directora está en su despacho.",
+   "ex_it": "La direttrice è nel suo ufficio."
+  },
+  {
+   "w": "despedir",
+   "it": "licenziare",
+   "pos": "v",
+   "note": "irregolare: despido, despides; anche \"salutare\" (despedirse)",
+   "ex": "No quiero despedir a nadie.",
+   "ex_it": "Non voglio licenziare nessuno."
+  },
+  {
+   "w": "la experiencia",
+   "it": "esperienza",
+   "pos": "n",
+   "note": "",
+   "ex": "Tengo cinco años de experiencia.",
+   "ex_it": "Ho cinque anni di esperienza."
+  },
+  {
+   "w": "el colega",
+   "it": "collega",
+   "pos": "n",
+   "note": "maschile e femminile: el, la colega",
+   "ex": "Mi colega trabaja en otro turno.",
+   "ex_it": "Il mio collega lavora in un altro turno."
+  },
+  {
+   "w": "el estudiante",
+   "it": "studente",
+   "pos": "n",
+   "note": "femminile: la estudiante",
+   "ex": "Soy estudiante de medicina.",
+   "ex_it": "Sono studente di medicina."
+  },
+  {
+   "w": "contratar",
+   "it": "assumere",
+   "pos": "v",
+   "note": "",
+   "ex": "Vamos a contratar a dos entrenadores.",
+   "ex_it": "Assumiamo due allenatori."
+  },
+  {
+   "w": "el pedido",
+   "it": "ordine (di merce)",
+   "pos": "n",
+   "note": "",
+   "ex": "El pedido llega mañana.",
+   "ex_it": "L'ordine arriva domani."
+  },
+  {
+   "w": "el turno",
+   "it": "turno",
+   "pos": "n",
+   "note": "",
+   "ex": "Hoy tengo el turno de tarde.",
+   "ex_it": "Oggi ho il turno del pomeriggio."
+  },
+  {
+   "w": "el proyecto",
+   "it": "progetto",
+   "pos": "n",
+   "note": "",
+   "ex": "Es un proyecto muy bonito.",
+   "ex_it": "È un progetto molto bello."
+  },
+  {
+   "w": "profesional",
+   "it": "professionale",
+   "pos": "adj",
+   "note": "vale per maschile e femminile",
+   "ex": "Es un trabajo muy profesional.",
+   "ex_it": "È un lavoro molto professionale."
+  },
+  {
+   "w": "el contrato",
+   "it": "contratto",
+   "pos": "n",
+   "note": "",
+   "ex": "Firmo el contrato el lunes.",
+   "ex_it": "Firmo il contratto lunedì."
+  },
+  {
+   "w": "renunciar",
+   "it": "dimettersi, rinunciare",
+   "pos": "v",
+   "note": "",
+   "ex": "Quiero renunciar a mi trabajo.",
+   "ex_it": "Voglio dimettermi dal mio lavoro."
+  },
+  {
+   "w": "el artista",
+   "it": "artista",
+   "pos": "n",
+   "note": "femminile: la artista",
+   "ex": "Mi tío es un artista famoso.",
+   "ex_it": "Mio zio è un artista famoso."
+  },
+  {
+   "w": "la tarea",
+   "it": "compito, incarico",
+   "pos": "n",
+   "note": "",
+   "ex": "Tengo muchas tareas hoy.",
+   "ex_it": "Oggi ho molti compiti."
+  },
+  {
+   "w": "organizar",
+   "it": "organizzare",
+   "pos": "v",
+   "note": "",
+   "ex": "Voy a organizar una reunión.",
+   "ex_it": "Organizzerò una riunione."
+  },
+  {
+   "w": "el empleado",
+   "it": "dipendente",
+   "pos": "n",
+   "note": "femminile: la empleada",
+   "ex": "Tengo diez empleados en el gimnasio.",
+   "ex_it": "Ho dieci dipendenti in palestra."
+  },
+  {
+   "w": "la habilidad",
+   "it": "abilità",
+   "pos": "n",
+   "note": "",
+   "ex": "Tiene mucha habilidad con las manos.",
+   "ex_it": "Ha molta abilità con le mani."
+  },
+  {
+   "w": "el talento",
+   "it": "talento",
+   "pos": "n",
+   "note": "",
+   "ex": "Ella tiene mucho talento.",
+   "ex_it": "Lei ha molto talento."
+  },
+  {
+   "w": "la entrevista",
+   "it": "colloquio, intervista",
+   "pos": "n",
+   "note": "",
+   "ex": "Mañana tengo una entrevista de trabajo.",
+   "ex_it": "Domani ho un colloquio di lavoro."
+  },
+  {
+   "w": "el actor",
+   "it": "attore",
+   "pos": "n",
+   "note": "",
+   "ex": "Mi actor favorito es español.",
+   "ex_it": "Il mio attore preferito è spagnolo."
+  },
+  {
+   "w": "el secretario",
+   "it": "segretario",
+   "pos": "n",
+   "note": "femminile: la secretaria",
+   "ex": "La secretaria contesta el teléfono.",
+   "ex_it": "La segretaria risponde al telefono."
+  },
+  {
+   "w": "el experto",
+   "it": "esperto",
+   "pos": "n",
+   "note": "femminile: la experta",
+   "ex": "Es un experto en nutrición.",
+   "ex_it": "È un esperto di nutrizione."
+  },
+  {
+   "w": "el trabajador",
+   "it": "lavoratore",
+   "pos": "n",
+   "note": "femminile: la trabajadora",
+   "ex": "Es un trabajador muy serio.",
+   "ex_it": "È un lavoratore molto serio."
+  },
+  {
+   "w": "el empleo",
+   "it": "impiego, lavoro",
+   "pos": "n",
+   "note": "",
+   "ex": "Busco un empleo nuevo.",
+   "ex_it": "Cerco un nuovo lavoro."
+  },
+  {
+   "w": "el asistente",
+   "it": "assistente",
+   "pos": "n",
+   "note": "femminile: la asistente",
+   "ex": "El asistente ayuda al director.",
+   "ex_it": "L'assistente aiuta il direttore."
+  },
+  {
+   "w": "la fábrica",
+   "it": "fabbrica",
+   "pos": "n",
+   "note": "",
+   "ex": "Mi padre trabaja en una fábrica.",
+   "ex_it": "Mio padre lavora in una fabbrica."
+  },
+  {
+   "w": "el patrón",
+   "it": "padrone, datore di lavoro",
+   "pos": "n",
+   "note": "",
+   "ex": "El patrón llega a las nueve.",
+   "ex_it": "Il padrone arriva alle nove."
+  },
+  {
+   "w": "el periodista",
+   "it": "giornalista",
+   "pos": "n",
+   "note": "femminile: la periodista",
+   "ex": "El periodista hace una entrevista.",
+   "ex_it": "Il giornalista fa un'intervista."
+  },
+  {
+   "w": "el escritor",
+   "it": "scrittore",
+   "pos": "n",
+   "note": "femminile: la escritora",
+   "ex": "Mi escritor favorito es español.",
+   "ex_it": "Il mio scrittore preferito è spagnolo."
+  },
+  {
+   "w": "el ayudante",
+   "it": "aiutante, assistente",
+   "pos": "n",
+   "note": "femminile: la ayudante",
+   "ex": "Busco un ayudante para el gimnasio.",
+   "ex_it": "Cerco un aiutante per la palestra."
+  },
+  {
+   "w": "la capacidad",
+   "it": "capacità",
+   "pos": "n",
+   "note": "",
+   "ex": "Tiene mucha capacidad de trabajo.",
+   "ex_it": "Ha molta capacità di lavoro."
+  },
+  {
+   "w": "la herramienta",
+   "it": "strumento, attrezzo",
+   "pos": "n",
+   "note": "",
+   "ex": "Necesito una herramienta nueva.",
+   "ex_it": "Mi serve un attrezzo nuovo."
+  },
+  {
+   "w": "la industria",
+   "it": "industria",
+   "pos": "n",
+   "note": "",
+   "ex": "La industria del turismo crece.",
+   "ex_it": "L'industria del turismo cresce."
+  },
+  {
+   "w": "la actriz",
+   "it": "attrice",
+   "pos": "n",
+   "note": "",
+   "ex": "La actriz es muy famosa.",
+   "ex_it": "L'attrice è molto famosa."
+  },
+  {
+   "w": "el cantante",
+   "it": "cantante",
+   "pos": "n",
+   "note": "femminile: la cantante",
+   "ex": "Mi cantante favorita es Rosalía.",
+   "ex_it": "La mia cantante preferita è Rosalía."
+  }
+ ],
+ "grammar": {
+  "title": "Verbi irregolari in -go",
+  "text": [
+   "Alcuni verbi molto usati hanno una forma irregolare solo con «yo»: finisce in -go. Le altre persone sono regolari. Esempi: hacer → hago, poner → pongo, salir → salgo.",
+   "Alcuni verbi hanno anche un cambio di vocale: tener → tengo, tienes, tiene; venir → vengo, vienes, viene; decir → digo, dices, dice.",
+   "Si usano moltissimo per parlare di lavoro e abitudini: «Tengo una reunión», «Salgo a las seis», «Hago ejercicio»."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "hacer",
+    "tener",
+    "salir",
+    "venir",
+    "decir"
+   ],
+   "rows": [
+    [
+     "yo",
+     "hago",
+     "tengo",
+     "salgo",
+     "vengo",
+     "digo"
+    ],
+    [
+     "tú",
+     "haces",
+     "tienes",
+     "sales",
+     "vienes",
+     "dices"
+    ],
+    [
+     "él, ella, usted",
+     "hace",
+     "tiene",
+     "sale",
+     "viene",
+     "dice"
+    ],
+    [
+     "nosotros",
+     "hacemos",
+     "tenemos",
+     "salimos",
+     "venimos",
+     "decimos"
+    ],
+    [
+     "vosotros",
+     "hacéis",
+     "tenéis",
+     "salís",
+     "venís",
+     "decís"
+    ],
+    [
+     "ellos, ustedes",
+     "hacen",
+     "tienen",
+     "salen",
+     "vienen",
+     "dicen"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Tengo una reunión a las diez.",
+    "it": "Ho una riunione alle dieci."
+   },
+   {
+    "t": "Salgo del trabajo a las seis.",
+    "it": "Esco dal lavoro alle sei."
+   },
+   {
+    "t": "¿Qué haces los fines de semana?",
+    "it": "Che cosa fai nei fine settimana?"
+   },
+   {
+    "t": "Mi jefe viene tarde hoy.",
+    "it": "Il mio capo viene tardi oggi."
+   },
+   {
+    "t": "Te digo la verdad.",
+    "it": "Ti dico la verità."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Un colloquio di lavoro",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Buenos días, Carlos. Gracias por venir a la entrevista.",
+    "it": "Buongiorno, Carlos. Grazie di essere venuto al colloquio."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Buenos días. Gracias a usted por esta oportunidad.",
+    "it": "Buongiorno. Grazie a Lei per questa opportunità."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿Tiene experiencia como entrenador?",
+    "it": "Ha esperienza come allenatore?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Sí, tengo cinco años de experiencia en un gimnasio grande.",
+    "it": "Sì, ho cinque anni di esperienza in una palestra grande."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿Qué turno prefiere, mañana o tarde?",
+    "it": "Che turno preferisce, mattina o pomeriggio?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Prefiero el turno de tarde, pero puedo hacer los dos.",
+    "it": "Preferisco il turno del pomeriggio, ma posso fare entrambi."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Muy bien. ¿Cuándo puede empezar?",
+    "it": "Molto bene. Quando può iniziare?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Puedo empezar el lunes que viene.",
+    "it": "Posso iniziare lunedì prossimo."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Perfecto. Mañana le mando el contrato por correo.",
+    "it": "Perfetto. Domani le mando il contratto per posta elettronica."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Muchas gracias. Voy a leerlo con atención.",
+    "it": "Grazie mille. Lo leggerò con attenzione."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Trabajo en un gimnasio.",
+   "it": "Lavoro in una palestra."
+  },
+  {
+   "t": "Tengo una reunión a las diez.",
+   "it": "Ho una riunione alle dieci."
+  },
+  {
+   "t": "¿A qué hora salgo hoy?",
+   "it": "A che ora esco oggi?"
+  },
+  {
+   "t": "Busco un empleo nuevo.",
+   "it": "Cerco un nuovo lavoro."
+  },
+  {
+   "t": "Quiero contratar a un entrenador.",
+   "it": "Voglio assumere un allenatore."
+  },
+  {
+   "t": "¿Puedo hacer una pregunta?",
+   "it": "Posso fare una domanda?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Ho una riunione alle dieci.»",
+   "a": "Tengo una reunión a las diez."
+  },
+  {
+   "q": "Completa: «Yo ___ del trabajo a las seis.» (salir)",
+   "a": "Yo salgo del trabajo a las seis."
+  },
+  {
+   "q": "Scegli: «Ella (hago / hace) ejercicio.»",
+   "a": "Ella hace ejercicio."
+  },
+  {
+   "q": "Traduci: «Che cosa fai tu?»",
+   "a": "¿Qué haces tú?"
+  },
+  {
+   "q": "Completa: «Mi jefe ___ tarde hoy.» (venir)",
+   "a": "Mi jefe viene tarde hoy."
+  },
+  {
+   "q": "Traduci: «Cerco un impiego.»",
+   "a": "Busco un empleo."
+  },
+  {
+   "q": "Traduci: «Voglio assumere due dipendenti.»",
+   "a": "Quiero contratar a dos empleados."
+  },
+  {
+   "q": "Completa: «Te ___ la verdad.» (io, decir)",
+   "a": "Te digo la verdad."
+  }
+ ],
+ "tip": "In Spagna si dà del «tú» anche ai colleghi e spesso al capo, ma nei colloqui e con i clienti nuovi si usa «usted». Un colloquio di lavoro si chiama «entrevista» e di solito si chiude con una stretta di mano."
+}

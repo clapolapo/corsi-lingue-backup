@@ -1,0 +1,644 @@
+{
+ "n": 29,
+ "title": "Comunicare",
+ "intro": "In questa lezione impari le parole per comunicare: telefonare, mandare messaggi, spiegare, chiedere scusa. Vedi anche come dire i giorni, i mesi e le settimane per fissare un appuntamento.",
+ "words": [
+  {
+   "w": "эй",
+   "tr": "iei",
+   "it": "ehi",
+   "pos": "inter",
+   "note": "informale",
+   "ex": "Эй, подожди́ меня́!",
+   "ex_it": "Ehi, aspettami!"
+  },
+  {
+   "w": "прости́ть",
+   "tr": "prastìt'",
+   "it": "perdonare",
+   "pos": "v",
+   "note": "pf. (impf. проща́ть); я прощу́, ты прости́шь",
+   "ex": "Прости́те меня́, пожа́луйста.",
+   "ex_it": "Mi perdoni, per favore."
+  },
+  {
+   "w": "рассказа́ть",
+   "tr": "raskazàt'",
+   "it": "raccontare",
+   "pos": "v",
+   "note": "pf. (impf. расска́зывать); я расскажу́, ты расска́жешь",
+   "ex": "Расскажи́ мне о свое́й рабо́те.",
+   "ex_it": "Raccontami del tuo lavoro."
+  },
+  {
+   "w": "извини́те",
+   "tr": "izvinìte",
+   "it": "scusi",
+   "pos": "phrase",
+   "note": "forma di cortesia; a un amico: извини́",
+   "ex": "Извини́те, где зал?",
+   "ex_it": "Scusi, dov'è la sala?"
+  },
+  {
+   "w": "сло́во",
+   "tr": "slòva",
+   "it": "parola",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Как э́то сло́во по-ру́сски?",
+   "ex_it": "Come si dice questa parola in russo?"
+  },
+  {
+   "w": "вопро́с",
+   "tr": "vapròs",
+   "it": "domanda",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У меня́ есть вопро́с.",
+   "ex_it": "Ho una domanda."
+  },
+  {
+   "w": "позво́лить",
+   "tr": "pazvòlit'",
+   "it": "permettere",
+   "pos": "v",
+   "note": "pf. (impf. позволя́ть); я позво́лю, ты позво́лишь",
+   "ex": "Позво́льте пройти́.",
+   "ex_it": "Mi permetta di passare."
+  },
+  {
+   "w": "посла́ть",
+   "tr": "paslàt'",
+   "it": "mandare",
+   "pos": "v",
+   "note": "pf. (impf. посыла́ть); я пошлю́, ты пошлёшь",
+   "ex": "Я пошлю́ вам письмо́.",
+   "ex_it": "Le mando una lettera."
+  },
+  {
+   "w": "позвони́ть",
+   "tr": "pazvanìt'",
+   "it": "telefonare",
+   "pos": "v",
+   "note": "pf. (impf. звони́ть); я позвоню́, ты позвони́шь",
+   "ex": "Позвони́ мне ве́чером.",
+   "ex_it": "Chiamami stasera."
+  },
+  {
+   "w": "исто́рия",
+   "tr": "istòria",
+   "it": "storia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то интере́сная исто́рия.",
+   "ex_it": "È una storia interessante."
+  },
+  {
+   "w": "звони́ть",
+   "tr": "zvanìt'",
+   "it": "telefonare",
+   "pos": "v",
+   "note": "impf. (pf. позвони́ть); я звоню́, ты звони́шь",
+   "ex": "Он звони́т мне ка́ждый день.",
+   "ex_it": "Mi telefona ogni giorno."
+  },
+  {
+   "w": "уве́рить",
+   "tr": "uvèrit'",
+   "it": "assicurare",
+   "pos": "v",
+   "note": "pf. (impf. уверя́ть); я уве́рю, ты уве́ришь",
+   "ex": "Я вас уве́рю, всё бу́дет хорошо́.",
+   "ex_it": "Le assicuro che andrà tutto bene."
+  },
+  {
+   "w": "телефо́н",
+   "tr": "tilifòn",
+   "it": "telefono",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Где мой телефо́н?",
+   "ex_it": "Dov'è il mio telefono?"
+  },
+  {
+   "w": "обеща́ть",
+   "tr": "abiscàt'",
+   "it": "promettere",
+   "pos": "v",
+   "note": "impf. e pf.; я обеща́ю, ты обеща́ешь",
+   "ex": "Я обеща́ю прийти́.",
+   "ex_it": "Prometto di venire."
+  },
+  {
+   "w": "присла́ть",
+   "tr": "prislàt'",
+   "it": "inviare",
+   "pos": "v",
+   "note": "pf. (impf. присыла́ть); я пришлю́, ты пришлёшь",
+   "ex": "Присла́ть вам фо́то?",
+   "ex_it": "Le mando una foto?"
+  },
+  {
+   "w": "но́вость",
+   "tr": "nòvast'",
+   "it": "notizia",
+   "pos": "n",
+   "note": "f.; pl. но́вости",
+   "ex": "У меня́ хоро́шая но́вость!",
+   "ex_it": "Ho una bella notizia!"
+  },
+  {
+   "w": "разгова́ривать",
+   "tr": "razgavàrivat'",
+   "it": "conversare, parlare",
+   "pos": "v",
+   "note": "impf.; я разгова́риваю, ты разгова́риваешь",
+   "ex": "Мы до́лго разгова́ривали.",
+   "ex_it": "Abbiamo parlato a lungo."
+  },
+  {
+   "w": "связь",
+   "tr": "sviaz'",
+   "it": "collegamento, connessione",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Здесь плоха́я связь.",
+   "ex_it": "Qui la linea è scarsa."
+  },
+  {
+   "w": "здра́вствуйте",
+   "tr": "zdràstvuite",
+   "it": "buongiorno, salve",
+   "pos": "phrase",
+   "note": "forma di cortesia, a ogni ora del giorno",
+   "ex": "Здра́вствуйте, я но́вый клие́нт.",
+   "ex_it": "Buongiorno, sono un nuovo cliente."
+  },
+  {
+   "w": "отпра́вить",
+   "tr": "atpràvit'",
+   "it": "inviare",
+   "pos": "v",
+   "note": "pf. (impf. отправля́ть); я отпра́влю, ты отпра́вишь",
+   "ex": "Я отпра́влю письмо́ сего́дня.",
+   "ex_it": "Invio la lettera oggi."
+  },
+  {
+   "w": "отве́т",
+   "tr": "atvèt",
+   "it": "risposta",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Жду ваш отве́т.",
+   "ex_it": "Aspetto la sua risposta."
+  },
+  {
+   "w": "информа́ция",
+   "tr": "infarmàtsia",
+   "it": "informazione",
+   "pos": "n",
+   "note": "f.; solo singolare",
+   "ex": "Где мо́жно узна́ть информа́цию?",
+   "ex_it": "Dove si possono avere informazioni?"
+  },
+  {
+   "w": "объясни́ть",
+   "tr": "abiasnìt'",
+   "it": "spiegare",
+   "pos": "v",
+   "note": "pf. (impf. объясня́ть); я объясню́, ты объясни́шь",
+   "ex": "Объясни́те, пожа́луйста, ещё́ раз.",
+   "ex_it": "Spieghi ancora una volta, per favore."
+  },
+  {
+   "w": "переда́ть",
+   "tr": "piridàt'",
+   "it": "passare, trasmettere",
+   "pos": "v",
+   "note": "pf. (impf. передава́ть); я переда́м, ты переда́шь",
+   "ex": "Переда́й мне, пожа́луйста, соль.",
+   "ex_it": "Passami il sale, per favore."
+  },
+  {
+   "w": "расска́зывать",
+   "tr": "raskàzyvat'",
+   "it": "raccontare",
+   "pos": "v",
+   "note": "impf. (pf. рассказа́ть); я расска́зываю",
+   "ex": "Он лю́бит расска́зывать исто́рии.",
+   "ex_it": "Gli piace raccontare storie."
+  },
+  {
+   "w": "алло́",
+   "tr": "allò",
+   "it": "pronto",
+   "pos": "inter",
+   "note": "al telefono",
+   "ex": "Алло́, э́то Анто́н?",
+   "ex_it": "Pronto, è Anton?"
+  },
+  {
+   "w": "сообще́ние",
+   "tr": "saabscènie",
+   "it": "messaggio",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Я получи́л ва́ше сообще́ние.",
+   "ex_it": "Ho ricevuto il suo messaggio."
+  },
+  {
+   "w": "звуча́ть",
+   "tr": "zvucàt'",
+   "it": "suonare",
+   "pos": "v",
+   "note": "impf.; я звучу́, ты звучи́шь",
+   "ex": "Э́то звучи́т хорошо́.",
+   "ex_it": "Suona bene."
+  },
+  {
+   "w": "письмо́",
+   "tr": "pis'mò",
+   "it": "lettera, mail",
+   "pos": "n",
+   "note": "n.; pl. пи́сьма",
+   "ex": "Я жду письмо́.",
+   "ex_it": "Aspetto una lettera."
+  },
+  {
+   "w": "го́лос",
+   "tr": "gòlas",
+   "it": "voce",
+   "pos": "n",
+   "note": "m.; pl. голоса́",
+   "ex": "У неё краси́вый го́лос.",
+   "ex_it": "Ha una bella voce."
+  },
+  {
+   "w": "перево́д",
+   "tr": "pirivòt",
+   "it": "traduzione",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мне ну́жен перево́д.",
+   "ex_it": "Mi serve una traduzione."
+  },
+  {
+   "w": "разгово́р",
+   "tr": "razgavòr",
+   "it": "conversazione",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то ва́жный разгово́р.",
+   "ex_it": "È una conversazione importante."
+  },
+  {
+   "w": "шути́ть",
+   "tr": "shutìt'",
+   "it": "scherzare",
+   "pos": "v",
+   "note": "impf.; я шучу́, ты шу́тишь",
+   "ex": "Он всегда́ шу́тит.",
+   "ex_it": "Scherza sempre."
+  },
+  {
+   "w": "звоно́к",
+   "tr": "zvanòk",
+   "it": "telefonata, squillo",
+   "pos": "n",
+   "note": "m.; gen. звонка́",
+   "ex": "Спаси́бо за звоно́к.",
+   "ex_it": "Grazie della telefonata."
+  },
+  {
+   "w": "проще́ние",
+   "tr": "prascènie",
+   "it": "perdono",
+   "pos": "n",
+   "note": "n.; solo singolare",
+   "ex": "Прошу́ проще́ния.",
+   "ex_it": "Chiedo perdono."
+  },
+  {
+   "w": "сове́т",
+   "tr": "savèt",
+   "it": "consiglio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Спаси́бо за сове́т.",
+   "ex_it": "Grazie del consiglio."
+  },
+  {
+   "w": "сообщи́ть",
+   "tr": "saabscìt'",
+   "it": "comunicare",
+   "pos": "v",
+   "note": "pf. (impf. сообща́ть); я сообщу́, ты сообщи́шь",
+   "ex": "Сообщи́те мне о результа́те.",
+   "ex_it": "Mi comunichi il risultato."
+  },
+  {
+   "w": "предложи́ть",
+   "tr": "pridlazhìt'",
+   "it": "proporre",
+   "pos": "v",
+   "note": "pf. (impf. предлага́ть); я предложу́, ты предло́жишь",
+   "ex": "Я предложу́ друго́й вариа́нт.",
+   "ex_it": "Propongo un'altra opzione."
+  },
+  {
+   "w": "связа́ть",
+   "tr": "sviazàt'",
+   "it": "legare, collegare",
+   "pos": "v",
+   "note": "pf. (impf. свя́зывать); я свяжу́, ты свя́жешь",
+   "ex": "Я свяжу́ вас с ме́неджером.",
+   "ex_it": "La metto in contatto con il manager."
+  },
+  {
+   "w": "речь",
+   "tr": "riec",
+   "it": "discorso",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Он произнёс кра́ткую речь.",
+   "ex_it": "Ha fatto un breve discorso."
+  },
+  {
+   "w": "врать",
+   "tr": "vrat'",
+   "it": "mentire",
+   "pos": "v",
+   "note": "impf.; я вру, ты врёшь; colloquiale",
+   "ex": "Он всегда́ врёт.",
+   "ex_it": "Mente sempre."
+  },
+  {
+   "w": "предложе́ние",
+   "tr": "pridlazhènie",
+   "it": "proposta, frase",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то интере́сное предложе́ние.",
+   "ex_it": "È una proposta interessante."
+  },
+  {
+   "w": "предлага́ть",
+   "tr": "pridlagàt'",
+   "it": "proporre",
+   "pos": "v",
+   "note": "impf. (pf. предложи́ть); я предлага́ю, ты предлага́ешь",
+   "ex": "Мы предлага́ем но́вую програ́мму.",
+   "ex_it": "Proponiamo un nuovo programma."
+  },
+  {
+   "w": "позволя́ть",
+   "tr": "pazvaliàt'",
+   "it": "permettere",
+   "pos": "v",
+   "note": "impf. (pf. позво́лить); я позволя́ю",
+   "ex": "Врач не позволя́ет мне бе́гать.",
+   "ex_it": "Il medico non mi permette di correre."
+  },
+  {
+   "w": "проща́ть",
+   "tr": "prasciàt'",
+   "it": "perdonare",
+   "pos": "v",
+   "note": "impf. (pf. прости́ть); я проща́ю",
+   "ex": "Я тебя́ проща́ю.",
+   "ex_it": "Ti perdono."
+  },
+  {
+   "w": "объясня́ть",
+   "tr": "abiasniàt'",
+   "it": "spiegare",
+   "pos": "v",
+   "note": "impf. (pf. объясни́ть); я объясня́ю",
+   "ex": "Я объясня́ю пра́вила клие́нтам.",
+   "ex_it": "Spiego le regole ai clienti."
+  },
+  {
+   "w": "передава́ть",
+   "tr": "piridavàt'",
+   "it": "trasmettere, passare",
+   "pos": "v",
+   "note": "impf. (pf. переда́ть); я передаю́, ты передаёшь",
+   "ex": "Передава́йте приве́т ма́ме.",
+   "ex_it": "Saluti la mamma da parte mia."
+  },
+  {
+   "w": "посыла́ть",
+   "tr": "pasylàt'",
+   "it": "mandare",
+   "pos": "v",
+   "note": "impf. (pf. посла́ть); я посыла́ю",
+   "ex": "Я посыла́ю ему́ фо́то.",
+   "ex_it": "Gli mando una foto."
+  },
+  {
+   "w": "отправля́ть",
+   "tr": "atpravliàt'",
+   "it": "inviare",
+   "pos": "v",
+   "note": "impf. (pf. отпра́вить); я отправля́ю",
+   "ex": "Мы отправля́ем посы́лки.",
+   "ex_it": "Spediamo pacchi."
+  },
+  {
+   "w": "до свида́ния",
+   "tr": "da svidània",
+   "it": "arrivederci",
+   "pos": "phrase",
+   "note": "formula di saluto",
+   "ex": "До свида́ния, до за́втра!",
+   "ex_it": "Arrivederci, a domani!"
+  }
+ ],
+ "grammar": {
+  "title": "Espressioni di tempo (в понеде́льник, в январе́, на про́шлой неде́ле)",
+  "text": [
+   "Per i giorni della settimana si usa в + accusativo: в понеде́льник, в сре́ду, в пя́тницу. Nota che i nomi femminili in -а cambiano in -у: среда́ → в сре́ду, суббо́та → в суббо́ту.",
+   "Per i mesi si usa в + prepositivo: в январе́, в ма́рте, в ию́ле. Per la settimana si usa на + prepositivo: на э́той неде́ле, на про́шлой неде́ле.",
+   "Per l'ora si usa в + accusativo: в семь часо́в. Impara queste espressioni come blocchi pronti: sono utili per fissare appuntamenti."
+  ],
+  "table": {
+   "head": [
+    "Quando",
+    "Costruzione",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "giorno",
+     "в + accusativo",
+     "в понеде́льник, в пя́тницу"
+    ],
+    [
+     "mese",
+     "в + prepositivo",
+     "в январе́, в ию́ле"
+    ],
+    [
+     "settimana",
+     "на + prepositivo",
+     "на э́той неде́ле, на про́шлой неде́ле"
+    ],
+    [
+     "ora",
+     "в + accusativo",
+     "в семь часо́в"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Я хожу́ в зал в понеде́льник и в пя́тницу.",
+    "it": "Vado in palestra il lunedì e il venerdì."
+   },
+   {
+    "t": "В январе́ у нас а́кция.",
+    "it": "A gennaio abbiamo una promozione."
+   },
+   {
+    "t": "На про́шлой неде́ле я был в Ри́ме.",
+    "it": "La settimana scorsa sono stato a Roma."
+   },
+   {
+    "t": "В суббо́ту мы закрыва́емся ра́но.",
+    "it": "Il sabato chiudiamo presto."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Una telefonata alla palestra",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Ири́на",
+    "t": "Алло́?",
+    "it": "Pronto?"
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Здра́вствуйте, э́то спортза́л?",
+    "it": "Buongiorno, è la palestra?"
+   },
+   {
+    "s": "A",
+    "name": "Ири́на",
+    "t": "Да, слу́шаю вас.",
+    "it": "Sì, la ascolto."
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Я хочу́ записа́ться на трениро́вку.",
+    "it": "Vorrei iscrivermi a un allenamento."
+   },
+   {
+    "s": "A",
+    "name": "Ири́на",
+    "t": "Хорошо́. Как вас зову́т?",
+    "it": "Bene. Come si chiama?"
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Дми́трий. Мо́жно в пя́тницу?",
+    "it": "Dmitrij. Si può venerdì?"
+   },
+   {
+    "s": "A",
+    "name": "Ири́на",
+    "t": "Да, в пя́тницу в шесть часо́в. Вам подхо́дит?",
+    "it": "Sì, venerdì alle sei. Le va bene?"
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Да, отли́чно. Связь плоха́я, вы меня́ слы́шите?",
+    "it": "Sì, benissimo. La linea è scarsa, mi sente?"
+   },
+   {
+    "s": "A",
+    "name": "Ири́на",
+    "t": "Да, слы́шу. Я пришлю́ вам сообще́ние.",
+    "it": "Sì, la sento. Le mando un messaggio."
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Спаси́бо! До свида́ния!",
+    "it": "Grazie! Arrivederci!"
+   },
+   {
+    "s": "A",
+    "name": "Ири́на",
+    "t": "До свида́ния!",
+    "it": "Arrivederci!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Алло́, э́то Анто́н?",
+   "it": "Pronto, è Anton?"
+  },
+  {
+   "t": "Говори́те ме́дленнее, пожа́луйста.",
+   "it": "Parli più lentamente, per favore."
+  },
+  {
+   "t": "Повтори́те, пожа́луйста.",
+   "it": "Ripeta, per favore."
+  },
+  {
+   "t": "Я вам позвоню́.",
+   "it": "La chiamo io."
+  },
+  {
+   "t": "Мо́жно оста́вить сообще́ние?",
+   "it": "Posso lasciare un messaggio?"
+  },
+  {
+   "t": "Как э́то по-ру́сски?",
+   "it": "Come si dice in russo?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Ho una domanda.»",
+   "a": "У меня́ есть вопро́с."
+  },
+  {
+   "q": "Completa con в: Я прихожу́ ___ понеде́льник.",
+   "a": "в"
+  },
+  {
+   "q": "Traduci: «Ti chiamo domani.»",
+   "a": "Я позвоню́ тебе́ за́втра."
+  },
+  {
+   "q": "Scegli la forma giusta (mercoledì): Мы закрыва́емся ___. (в среда́ / в сре́ду)",
+   "a": "в сре́ду"
+  },
+  {
+   "q": "Traduci: «Grazie del consiglio.»",
+   "a": "Спаси́бо за сове́т."
+  },
+  {
+   "q": "Completa con la preposizione: ___ про́шлой неде́ле я был до́ма. (в / на)",
+   "a": "На про́шлой неде́ле я был до́ма."
+  },
+  {
+   "q": "Traduci: «Pronto, buongiorno!»",
+   "a": "Алло́, здра́вствуйте!"
+  },
+  {
+   "q": "Completa: Объясни́те, пожа́луйста, ещё́ ___. (раз / разы́)",
+   "a": "раз"
+  }
+ ],
+ "tip": "Здра́вствуйте significa «buongiorno» a qualsiasi ora, ed è la formula normale con persone che non conosci o con cui sei formale. Con gli amici si dice приве́т. Al telefono, per rispondere, si dice алло́ o да, слу́шаю."
+}

@@ -1,0 +1,609 @@
+{
+ "n": 30,
+ "title": "Verbi utili 3",
+ "intro": "In questa lezione impari 50 verbi utili per il lavoro e la vita di tutti i giorni: promettere, preparare, evitare, accompagnare. Impari anche il condizionale, per chiedere con gentilezza e per dare consigli. Ti serve per parlare in modo educato con clienti e amici.",
+ "words": [
+  {
+   "w": "prometer",
+   "it": "promettere",
+   "pos": "v",
+   "note": "—",
+   "ex": "Te prometo que llegaré pronto.",
+   "ex_it": "Ti prometto che arriverò presto."
+  },
+  {
+   "w": "equivocarse",
+   "it": "sbagliarsi",
+   "pos": "v",
+   "note": "Si usa con «se»: me equivoco",
+   "ex": "Perdón, me equivoqué de número.",
+   "ex_it": "Scusa, ho sbagliato numero."
+  },
+  {
+   "w": "crear",
+   "it": "creare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Quiero crear un gimnasio nuevo.",
+   "ex_it": "Voglio creare una palestra nuova."
+  },
+  {
+   "w": "arreglar",
+   "it": "sistemare, riparare",
+   "pos": "v",
+   "note": "arreglarse = prepararsi",
+   "ex": "Voy a arreglar la puerta.",
+   "ex_it": "Sistemerò la porta."
+  },
+  {
+   "w": "mostrar",
+   "it": "mostrare",
+   "pos": "v",
+   "note": "irregolare: muestro, muestras",
+   "ex": "Te muestro mi casa nueva.",
+   "ex_it": "Ti mostro la mia casa nuova."
+  },
+  {
+   "w": "asegurar",
+   "it": "assicurare",
+   "pos": "v",
+   "note": "asegurarse = accertarsi",
+   "ex": "Te aseguro que es verdad.",
+   "ex_it": "Ti assicuro che è vero."
+  },
+  {
+   "w": "atrapar",
+   "it": "afferrare, acchiappare",
+   "pos": "v",
+   "note": "—",
+   "ex": "El gato atrapó un pájaro.",
+   "ex_it": "Il gatto ha preso un uccello."
+  },
+  {
+   "w": "bastar",
+   "it": "bastare",
+   "pos": "v",
+   "note": "«¡Basta!» = basta!",
+   "ex": "Con un poco de agua basta.",
+   "ex_it": "Basta un po' d'acqua."
+  },
+  {
+   "w": "cuidar",
+   "it": "curare, aver cura di",
+   "pos": "v",
+   "note": "cuidarse = prendersi cura di sé. «¡Cuídate!» = stai bene!",
+   "ex": "Cuido de mi madre enferma.",
+   "ex_it": "Mi occupo di mia madre malata."
+  },
+  {
+   "w": "preparar",
+   "it": "preparare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Voy a preparar la cena.",
+   "ex_it": "Preparerò la cena."
+  },
+  {
+   "w": "referirse",
+   "it": "riferirsi",
+   "pos": "v",
+   "note": "irregolare: me refiero, te refieres",
+   "ex": "Me refiero a lo de ayer.",
+   "ex_it": "Mi riferisco a quello di ieri."
+  },
+  {
+   "w": "esconder",
+   "it": "nascondere",
+   "pos": "v",
+   "note": "esconderse = nascondersi",
+   "ex": "El niño esconde los juguetes.",
+   "ex_it": "Il bambino nasconde i giocattoli."
+  },
+  {
+   "w": "existir",
+   "it": "esistere",
+   "pos": "v",
+   "note": "—",
+   "ex": "Esa palabra no existe.",
+   "ex_it": "Questa parola non esiste."
+  },
+  {
+   "w": "continuar",
+   "it": "continuare",
+   "pos": "v",
+   "note": "irregolare: continúo, continúas",
+   "ex": "Vamos a continuar mañana.",
+   "ex_it": "Continueremo domani."
+  },
+  {
+   "w": "lograr",
+   "it": "riuscire, ottenere",
+   "pos": "v",
+   "note": "«Lograr + infinito» = riuscire a",
+   "ex": "Logré terminar el trabajo.",
+   "ex_it": "Sono riuscito a finire il lavoro."
+  },
+  {
+   "w": "agradecer",
+   "it": "ringraziare, essere grato",
+   "pos": "v",
+   "note": "irregolare: agradezco, agradeces",
+   "ex": "Te agradezco tu ayuda.",
+   "ex_it": "Ti ringrazio del tuo aiuto."
+  },
+  {
+   "w": "aparecer",
+   "it": "apparire, comparire",
+   "pos": "v",
+   "note": "irregolare: aparezco, apareces",
+   "ex": "Mi perro apareció en el jardín.",
+   "ex_it": "Il mio cane è comparso in giardino."
+  },
+  {
+   "w": "soler",
+   "it": "essere solito, solere",
+   "pos": "v",
+   "note": "irregolare: suelo, sueles. Non ha futuro",
+   "ex": "Suelo entrenar por la mañana.",
+   "ex_it": "Di solito mi alleno la mattina."
+  },
+  {
+   "w": "devolver",
+   "it": "restituire, ridare",
+   "pos": "v",
+   "note": "irregolare: devuelvo, devuelves. Participio: devuelto",
+   "ex": "Devuélveme el libro, por favor.",
+   "ex_it": "Restituiscimi il libro, per favore."
+  },
+  {
+   "w": "ofrecer",
+   "it": "offrire",
+   "pos": "v",
+   "note": "irregolare: ofrezco, ofreces",
+   "ex": "Te ofrezco un café.",
+   "ex_it": "Ti offro un caffè."
+  },
+  {
+   "w": "actuar",
+   "it": "agire, recitare",
+   "pos": "v",
+   "note": "irregolare: actúo, actúas",
+   "ex": "Hay que actuar rápido.",
+   "ex_it": "Bisogna agire in fretta."
+  },
+  {
+   "w": "desaparecer",
+   "it": "sparire, scomparire",
+   "pos": "v",
+   "note": "irregolare: desaparezco",
+   "ex": "Mis llaves desaparecieron.",
+   "ex_it": "Le mie chiavi sono sparite."
+  },
+  {
+   "w": "obtener",
+   "it": "ottenere",
+   "pos": "v",
+   "note": "irregolare come tener: obtengo, obtienes",
+   "ex": "Quiero obtener un buen resultado.",
+   "ex_it": "Voglio ottenere un buon risultato."
+  },
+  {
+   "w": "abandonar",
+   "it": "abbandonare",
+   "pos": "v",
+   "note": "—",
+   "ex": "No abandones tus sueños.",
+   "ex_it": "Non abbandonare i tuoi sogni."
+  },
+  {
+   "w": "cortar",
+   "it": "tagliare",
+   "pos": "v",
+   "note": "cortarse = tagliarsi",
+   "ex": "Corto el pan con un cuchillo.",
+   "ex_it": "Taglio il pane con un coltello."
+  },
+  {
+   "w": "merecer",
+   "it": "meritare",
+   "pos": "v",
+   "note": "irregolare: merezco, mereces",
+   "ex": "Te mereces unas vacaciones.",
+   "ex_it": "Ti meriti una vacanza."
+  },
+  {
+   "w": "recuperar",
+   "it": "recuperare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Quiero recuperar mi cartera.",
+   "ex_it": "Voglio recuperare il mio portafoglio."
+  },
+  {
+   "w": "jurar",
+   "it": "giurare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Te lo juro, es verdad.",
+   "ex_it": "Te lo giuro, è vero."
+  },
+  {
+   "w": "evitar",
+   "it": "evitare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Intento evitar el azúcar.",
+   "ex_it": "Cerco di evitare lo zucchero."
+  },
+  {
+   "w": "invitar",
+   "it": "invitare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Te invito a mi fiesta.",
+   "ex_it": "Ti invito alla mia festa."
+  },
+  {
+   "w": "dirigir",
+   "it": "dirigere, guidare",
+   "pos": "v",
+   "note": "irregolare: dirijo (g → j davanti a o)",
+   "ex": "Mi hermano dirige una empresa.",
+   "ex_it": "Mio fratello dirige un'azienda."
+  },
+  {
+   "w": "reconocer",
+   "it": "riconoscere",
+   "pos": "v",
+   "note": "irregolare: reconozco, reconoces",
+   "ex": "No te reconocí con barba.",
+   "ex_it": "Non ti ho riconosciuto con la barba."
+  },
+  {
+   "w": "resultar",
+   "it": "risultare, rivelarsi",
+   "pos": "v",
+   "note": "—",
+   "ex": "El plan resultó muy bien.",
+   "ex_it": "Il piano è riuscito molto bene."
+  },
+  {
+   "w": "arruinar",
+   "it": "rovinare",
+   "pos": "v",
+   "note": "—",
+   "ex": "La lluvia arruinó la fiesta.",
+   "ex_it": "La pioggia ha rovinato la festa."
+  },
+  {
+   "w": "construir",
+   "it": "costruire",
+   "pos": "v",
+   "note": "irregolare: construyo, construyes",
+   "ex": "Van a construir un puente.",
+   "ex_it": "Costruiranno un ponte."
+  },
+  {
+   "w": "disfrutar",
+   "it": "godersi, divertirsi",
+   "pos": "v",
+   "note": "—",
+   "ex": "Disfruto mucho del deporte.",
+   "ex_it": "Mi godo molto lo sport."
+  },
+  {
+   "w": "enfrentar",
+   "it": "affrontare",
+   "pos": "v",
+   "note": "enfrentarse a = affrontare",
+   "ex": "Tenemos que enfrentar el problema.",
+   "ex_it": "Dobbiamo affrontare il problema."
+  },
+  {
+   "w": "durar",
+   "it": "durare",
+   "pos": "v",
+   "note": "—",
+   "ex": "La película dura dos horas.",
+   "ex_it": "Il film dura due ore."
+  },
+  {
+   "w": "guardar",
+   "it": "conservare, custodire, mettere via",
+   "pos": "v",
+   "note": "Anche «salvare» un file",
+   "ex": "Guardo la llave en el bolso.",
+   "ex_it": "Tengo la chiave nella borsa."
+  },
+  {
+   "w": "utilizar",
+   "it": "utilizzare, usare",
+   "pos": "v",
+   "note": "irregolare: utilizo, utilizas (z → c davanti a e)",
+   "ex": "Utilizo esta máquina cada día.",
+   "ex_it": "Uso questa macchina ogni giorno."
+  },
+  {
+   "w": "encargar",
+   "it": "incaricare, ordinare",
+   "pos": "v",
+   "note": "encargarse de = occuparsi di",
+   "ex": "Me encargo de la limpieza.",
+   "ex_it": "Mi occupo delle pulizie."
+  },
+  {
+   "w": "sobrevivir",
+   "it": "sopravvivere",
+   "pos": "v",
+   "note": "—",
+   "ex": "Es difícil sobrevivir sin agua.",
+   "ex_it": "È difficile sopravvivere senza acqua."
+  },
+  {
+   "w": "marcharse",
+   "it": "andarsene, partire",
+   "pos": "v",
+   "note": "Si usa con «se»: me marcho, te marchas. In Spagna molto frequente",
+   "ex": "Me marcho a casa ahora.",
+   "ex_it": "Me ne vado a casa adesso."
+  },
+  {
+   "w": "demostrar",
+   "it": "dimostrare",
+   "pos": "v",
+   "note": "irregolare: demuestro, demuestras",
+   "ex": "Quiero demostrar mi valor.",
+   "ex_it": "Voglio dimostrare il mio valore."
+  },
+  {
+   "w": "planear",
+   "it": "pianificare, progettare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Planeamos un viaje a Italia.",
+   "ex_it": "Progettiamo un viaggio in Italia."
+  },
+  {
+   "w": "agarrar",
+   "it": "afferrare, prendere",
+   "pos": "v",
+   "note": "In America Latina si usa al posto di «coger», che lì è volgare",
+   "ex": "Agarra bien la barra.",
+   "ex_it": "Afferra bene il bilanciere."
+  },
+  {
+   "w": "separar",
+   "it": "separare",
+   "pos": "v",
+   "note": "separarse = separarsi",
+   "ex": "Hay que separar el plástico del papel.",
+   "ex_it": "Bisogna separare la plastica dalla carta."
+  },
+  {
+   "w": "cometer",
+   "it": "commettere",
+   "pos": "v",
+   "note": "—",
+   "ex": "Todos cometemos errores.",
+   "ex_it": "Tutti commettiamo errori."
+  },
+  {
+   "w": "acompañar",
+   "it": "accompagnare",
+   "pos": "v",
+   "note": "—",
+   "ex": "¿Me acompañas al gimnasio?",
+   "ex_it": "Mi accompagni in palestra?"
+  },
+  {
+   "w": "ordenar",
+   "it": "ordinare, mettere in ordine",
+   "pos": "v",
+   "note": "—",
+   "ex": "Voy a ordenar mi habitación.",
+   "ex_it": "Metterò in ordine la mia stanza."
+  }
+ ],
+ "grammar": {
+  "title": "Il condizionale",
+  "text": [
+   "Il condizionale serve per dire cosa faresti, per chiedere con gentilezza e per dare un consiglio: «Me gustaría un café» (vorrei un caffè), «¿Podrías ayudarme?» (potresti aiutarmi?). In italiano è «-rei, -resti», in spagnolo è molto simile.",
+   "Si forma come il futuro: infinito intero + desinenze dell'imperfetto di -er/-ir: -ía, -ías, -ía, -íamos, -íais, -ían. Hablaría, comerías, viviría. Le desinenze sono uguali per tutti i verbi.",
+   "I verbi irregolari sono gli stessi del futuro: tener → tendría, poder → podría, venir → vendría, salir → saldría, hacer → haría, decir → diría, querer → querría, saber → sabría, poner → pondría. Usa «podría» e «querría / me gustaría» per essere educato."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "hablar",
+    "poder",
+    "hacer"
+   ],
+   "rows": [
+    [
+     "yo",
+     "hablaría",
+     "podría",
+     "haría"
+    ],
+    [
+     "tú",
+     "hablarías",
+     "podrías",
+     "harías"
+    ],
+    [
+     "él / ella",
+     "hablaría",
+     "podría",
+     "haría"
+    ],
+    [
+     "nosotros",
+     "hablaríamos",
+     "podríamos",
+     "haríamos"
+    ],
+    [
+     "vosotros",
+     "hablaríais",
+     "podríais",
+     "haríais"
+    ],
+    [
+     "ellos",
+     "hablarían",
+     "podrían",
+     "harían"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Me gustaría reservar una mesa.",
+    "it": "Vorrei prenotare un tavolo."
+   },
+   {
+    "t": "¿Podrías ayudarme con esto?",
+    "it": "Potresti aiutarmi con questo?"
+   },
+   {
+    "t": "Yo no haría eso.",
+    "it": "Io non lo farei."
+   },
+   {
+    "t": "Deberías descansar un poco.",
+    "it": "Dovresti riposare un po'."
+   },
+   {
+    "t": "Si tuviera tiempo, viajaría más.",
+    "it": "Se avessi tempo, viaggerei di più."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Chiedere un favore con gentilezza",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Laura",
+    "t": "Ismael, ¿podrías ayudarme con una cosa?",
+    "it": "Ismael, potresti aiutarmi con una cosa?"
+   },
+   {
+    "s": "B",
+    "name": "Ismael",
+    "t": "Claro, Laura. ¿Qué necesitas?",
+    "it": "Certo, Laura. Che cosa ti serve?"
+   },
+   {
+    "s": "A",
+    "name": "Laura",
+    "t": "Me gustaría preparar una fiesta para el equipo del gimnasio.",
+    "it": "Vorrei organizzare una festa per la squadra della palestra."
+   },
+   {
+    "s": "B",
+    "name": "Ismael",
+    "t": "¡Qué buena idea! Yo podría encargarme de la música.",
+    "it": "Che bella idea! Io potrei occuparmi della musica."
+   },
+   {
+    "s": "A",
+    "name": "Laura",
+    "t": "Genial. ¿Y tú crees que deberíamos invitar a los clientes?",
+    "it": "Perfetto. E secondo te dovremmo invitare i clienti?"
+   },
+   {
+    "s": "B",
+    "name": "Ismael",
+    "t": "Yo los invitaría. Seguro que disfrutarían mucho.",
+    "it": "Io li inviterei. Sicuramente si divertirebbero molto."
+   },
+   {
+    "s": "A",
+    "name": "Laura",
+    "t": "Entonces yo prepararía la comida y tú traerías las bebidas.",
+    "it": "Allora io preparerei il cibo e tu porteresti le bevande."
+   },
+   {
+    "s": "B",
+    "name": "Ismael",
+    "t": "De acuerdo. ¿Cuánto crees que duraría la fiesta?",
+    "it": "D'accordo. Quanto pensi che durerebbe la festa?"
+   },
+   {
+    "s": "A",
+    "name": "Laura",
+    "t": "Unas tres horas. No querría cansar a nadie.",
+    "it": "Circa tre ore. Non vorrei stancare nessuno."
+   },
+   {
+    "s": "B",
+    "name": "Ismael",
+    "t": "Perfecto. Te agradezco la invitación, Laura.",
+    "it": "Perfetto. Ti ringrazio dell'invito, Laura."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Me gustaría un café, por favor.",
+   "it": "Vorrei un caffè, per favore."
+  },
+  {
+   "t": "¿Podría ayudarme, por favor?",
+   "it": "Potrebbe aiutarmi, per favore?"
+  },
+  {
+   "t": "¿Te importaría esperar un momento?",
+   "it": "Ti dispiacerebbe aspettare un momento?"
+  },
+  {
+   "t": "Yo en tu lugar, descansaría.",
+   "it": "Al tuo posto, io riposerei."
+  },
+  {
+   "t": "Te lo agradecería mucho.",
+   "it": "Te ne sarei molto grato."
+  },
+  {
+   "t": "Perdona, me equivoqué.",
+   "it": "Scusa, mi sono sbagliato."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Vorrei un caffè.»",
+   "a": "Me gustaría un café."
+  },
+  {
+   "q": "Completa con il condizionale di «poder»: ¿Tú ___ ayudarme?",
+   "a": "podrías"
+  },
+  {
+   "q": "Completa con il condizionale di «hacer»: Yo no ___ eso.",
+   "a": "haría"
+  },
+  {
+   "q": "Traduci: «Dovresti riposare un po'.»",
+   "a": "Deberías descansar un poco."
+  },
+  {
+   "q": "Completa con il condizionale di «hablar» (nosotros): Nosotros ___ con él.",
+   "a": "hablaríamos"
+  },
+  {
+   "q": "Traduci: «Ti ringrazio del tuo aiuto.»",
+   "a": "Te agradezco tu ayuda."
+  },
+  {
+   "q": "Scegli: Yo (invitaría / invitaré) a todos, se avessi tempo.",
+   "a": "invitaría"
+  },
+  {
+   "q": "Traduci: «Mi accompagni in palestra?»",
+   "a": "¿Me acompañas al gimnasio?"
+  }
+ ],
+ "tip": "In Spagna chiedere con il condizionale è sempre più educato: «¿Podría...?» è molto più cortese di «¿Puede...?». Per ricordare le desinenze, pensa a «-ía» come a quelle dell'imperfetto: sono identiche, ma si aggiungono all'infinito intero."
+}

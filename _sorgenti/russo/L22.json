@@ -1,0 +1,643 @@
+{
+ "n": 22,
+ "title": "Avverbi utili 1",
+ "intro": "In questa lezione impari gli avverbi più usati: spesso, di solito, finalmente, probabilmente, subito, per esempio. Rendono il tuo russo molto più naturale quando racconti e rispondi. Vedi anche lo strumentale, il caso per dire «con» e «fare sport».",
+ "words": [
+  {
+   "w": "у́тром",
+   "tr": "ùtram",
+   "it": "di mattina",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Я бе́гаю у́тром.",
+   "ex_it": "Corro la mattina."
+  },
+  {
+   "w": "пре́жде",
+   "tr": "prièzhdie",
+   "it": "prima, in precedenza",
+   "pos": "adv",
+   "note": "avv.; пре́жде всего́ = prima di tutto",
+   "ex": "Пре́жде всего́, на́до разогре́ться.",
+   "ex_it": "Prima di tutto, bisogna scaldarsi."
+  },
+  {
+   "w": "зате́м",
+   "tr": "zatièm",
+   "it": "poi, dopo",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Снача́ла разми́нка, зате́м трениро́вка.",
+   "ex_it": "Prima il riscaldamento, poi l'allenamento."
+  },
+  {
+   "w": "ой",
+   "tr": "oi",
+   "it": "oh, ahi",
+   "pos": "inter",
+   "note": "inter.",
+   "ex": "Ой, я забы́л ключи́!",
+   "ex_it": "Oh, ho dimenticato le chiavi!"
+  },
+  {
+   "w": "одна́жды",
+   "tr": "adnàzhdy",
+   "it": "una volta, un giorno",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Одна́жды я встре́тил его́ в па́рке.",
+   "ex_it": "Un giorno l'ho incontrato al parco."
+  },
+  {
+   "w": "обы́чно",
+   "tr": "abýcna",
+   "it": "di solito",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Обы́чно я встаю́ в семь.",
+   "ex_it": "Di solito mi alzo alle sette."
+  },
+  {
+   "w": "ина́че",
+   "tr": "inàce",
+   "it": "altrimenti",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Беги́ быстре́е, ина́че опозда́ешь.",
+   "ex_it": "Corri più veloce, altrimenti farai tardi."
+  },
+  {
+   "w": "прия́тно",
+   "tr": "priàtna",
+   "it": "piacevole, piacere",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Прия́тно познако́миться!",
+   "ex_it": "Piacere di conoscerti!"
+  },
+  {
+   "w": "по́здно",
+   "tr": "pòzdna",
+   "it": "tardi",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Уже́ по́здно.",
+   "ex_it": "Ormai è tardi."
+  },
+  {
+   "w": "кста́ти",
+   "tr": "kstàti",
+   "it": "a proposito",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Кста́ти, ско́лько сто́ит абонеме́нт?",
+   "ex_it": "A proposito, quanto costa l'abbonamento?"
+  },
+  {
+   "w": "когда́-нибудь",
+   "tr": "kagdà-nibut'",
+   "it": "una volta, mai, prima o poi",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Ты когда́-нибудь пла́вал в мо́ре?",
+   "ex_it": "Hai mai nuotato in mare?"
+  },
+  {
+   "w": "ужа́сно",
+   "tr": "uzhàsna",
+   "it": "terribilmente",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Сего́дня ужа́сно хо́лодно.",
+   "ex_it": "Oggi fa un freddo terribile."
+  },
+  {
+   "w": "соверше́нно",
+   "tr": "savirshènna",
+   "it": "completamente",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Я соверше́нно согла́сен.",
+   "ex_it": "Sono completamente d'accordo."
+  },
+  {
+   "w": "че́стно",
+   "tr": "cèsna",
+   "it": "onestamente",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Че́стно, я не зна́ю.",
+   "ex_it": "Onestamente, non lo so."
+  },
+  {
+   "w": "как-то",
+   "tr": "kàk-ta",
+   "it": "in qualche modo, una volta",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Как-то я игра́л в хокке́й.",
+   "ex_it": "Una volta ho giocato a hockey."
+  },
+  {
+   "w": "кру́то",
+   "tr": "krùta",
+   "it": "figo, alla grande",
+   "pos": "adv",
+   "note": "avv.; colloquiale",
+   "ex": "Э́то про́сто кру́то!",
+   "ex_it": "È semplicemente fantastico!"
+  },
+  {
+   "w": "вдруг",
+   "tr": "vdruk",
+   "it": "all'improvviso",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Вдруг зазвони́л телефо́н.",
+   "ex_it": "All'improvviso il telefono ha squillato."
+  },
+  {
+   "w": "тру́дно",
+   "tr": "trùdna",
+   "it": "difficile",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Тру́дно сказа́ть.",
+   "ex_it": "È difficile da dire."
+  },
+  {
+   "w": "постоя́нно",
+   "tr": "pastaiànna",
+   "it": "costantemente",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Он постоя́нно опа́здывает.",
+   "ex_it": "Fa sempre tardi."
+  },
+  {
+   "w": "наприме́р",
+   "tr": "naprimièr",
+   "it": "per esempio",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Я люблю́ спорт, наприме́р, футбо́л.",
+   "ex_it": "Amo lo sport, per esempio il calcio."
+  },
+  {
+   "w": "ча́сто",
+   "tr": "ciàsta",
+   "it": "spesso",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Я ча́сто хожу́ в спортза́л.",
+   "ex_it": "Vado spesso in palestra."
+  },
+  {
+   "w": "ми́ло",
+   "tr": "mìla",
+   "it": "carino, gentilmente",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Э́то о́чень ми́ло с ва́шей стороны́.",
+   "ex_it": "È molto carino da parte sua."
+  },
+  {
+   "w": "по́лностью",
+   "tr": "pòlnastiu",
+   "it": "completamente",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Я по́лностью гото́в.",
+   "ex_it": "Sono completamente pronto."
+  },
+  {
+   "w": "непло́хо",
+   "tr": "niplakhò",
+   "it": "non male",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Непло́хо для нача́ла!",
+   "ex_it": "Non male per cominciare!"
+  },
+  {
+   "w": "чуть",
+   "tr": "ciut'",
+   "it": "appena, un po'",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Я чуть не опозда́л.",
+   "ex_it": "Per poco non ho fatto tardi."
+  },
+  {
+   "w": "невозмо́жно",
+   "tr": "nivazmòzhna",
+   "it": "impossibile",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Э́то невозмо́жно!",
+   "ex_it": "È impossibile!"
+  },
+  {
+   "w": "насто́лько",
+   "tr": "nastòl'ka",
+   "it": "a tal punto, così",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Я не насто́лько уста́л.",
+   "ex_it": "Non sono così stanco."
+  },
+  {
+   "w": "добро́ пожа́ловать",
+   "tr": "dabrò pazhàlavat'",
+   "it": "benvenuto",
+   "pos": "phrase",
+   "note": "espr.",
+   "ex": "Добро́ пожа́ловать в наш клуб!",
+   "ex_it": "Benvenuti nel nostro club!"
+  },
+  {
+   "w": "осо́бенно",
+   "tr": "asòbinna",
+   "it": "soprattutto, particolarmente",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Мне осо́бенно нра́вится бассе́йн.",
+   "ex_it": "Mi piace soprattutto la piscina."
+  },
+  {
+   "w": "обяза́тельно",
+   "tr": "abiazàtil'na",
+   "it": "di sicuro, senz'altro",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Я обяза́тельно приду́.",
+   "ex_it": "Verrò senz'altro."
+  },
+  {
+   "w": "неме́дленно",
+   "tr": "nimièdlinna",
+   "it": "immediatamente",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Позвони́ мне неме́дленно!",
+   "ex_it": "Chiamami subito!"
+  },
+  {
+   "w": "наконе́ц",
+   "tr": "nakanièts",
+   "it": "finalmente",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Наконе́ц я в о́тпуске!",
+   "ex_it": "Finalmente sono in ferie!"
+  },
+  {
+   "w": "смешно́",
+   "tr": "smishnò",
+   "it": "divertente, buffo",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Э́то о́чень смешно́.",
+   "ex_it": "È molto divertente."
+  },
+  {
+   "w": "абсолю́тно",
+   "tr": "apsalùtna",
+   "it": "assolutamente",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Э́то абсолю́тно норма́льно.",
+   "ex_it": "È assolutamente normale."
+  },
+  {
+   "w": "изве́стно",
+   "tr": "izvièsna",
+   "it": "è noto, si sa",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Всем изве́стно, что спорт поле́зен.",
+   "ex_it": "Si sa che lo sport fa bene."
+  },
+  {
+   "w": "оке́й",
+   "tr": "akièi",
+   "it": "ok",
+   "pos": "inter",
+   "note": "inter.",
+   "ex": "Оке́й, начнём!",
+   "ex_it": "Ok, cominciamo!"
+  },
+  {
+   "w": "ти́хо",
+   "tr": "tìkha",
+   "it": "piano, in silenzio",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Говори́те ти́хо, пожа́луйста.",
+   "ex_it": "Parli piano, per favore."
+  },
+  {
+   "w": "сло́жно",
+   "tr": "slòzhna",
+   "it": "complicato",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Э́то сло́жно объясни́ть.",
+   "ex_it": "È complicato da spiegare."
+  },
+  {
+   "w": "ра́но",
+   "tr": "ràna",
+   "it": "presto",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Я встаю́ ра́но.",
+   "ex_it": "Mi alzo presto."
+  },
+  {
+   "w": "споко́йно",
+   "tr": "spakòina",
+   "it": "con calma, tranquillamente",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Споко́йно, всё хорошо́!",
+   "ex_it": "Calma, va tutto bene!"
+  },
+  {
+   "w": "намно́го",
+   "tr": "namnògha",
+   "it": "molto più",
+   "pos": "adv",
+   "note": "avv.; con il comparativo",
+   "ex": "Он бе́гает намно́го быстре́е.",
+   "ex_it": "Corre molto più veloce."
+  },
+  {
+   "w": "вероя́тно",
+   "tr": "viraiàtna",
+   "it": "probabilmente",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Вероя́тно, за́втра бу́дет дождь.",
+   "ex_it": "Probabilmente domani pioverà."
+  },
+  {
+   "w": "наконе́ц-то",
+   "tr": "nakanièts-ta",
+   "it": "finalmente (con sollievo)",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Наконе́ц-то пя́тница!",
+   "ex_it": "Finalmente è venerdì!"
+  },
+  {
+   "w": "нева́жно",
+   "tr": "nivàzhna",
+   "it": "non importa",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Нева́жно, ско́лько сто́ит.",
+   "ex_it": "Non importa quanto costa."
+  },
+  {
+   "w": "наверняка́",
+   "tr": "navirniakà",
+   "it": "di sicuro",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Он наверняка́ придёт.",
+   "ex_it": "Verrà di sicuro."
+  },
+  {
+   "w": "гора́здо",
+   "tr": "garàzda",
+   "it": "molto più",
+   "pos": "adv",
+   "note": "avv.; con il comparativo",
+   "ex": "Сего́дня гора́здо лу́чше.",
+   "ex_it": "Oggi va molto meglio."
+  },
+  {
+   "w": "впервы́е",
+   "tr": "fpirvýe",
+   "it": "per la prima volta",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Я здесь впервы́е.",
+   "ex_it": "Sono qui per la prima volta."
+  },
+  {
+   "w": "ника́к",
+   "tr": "nikàk",
+   "it": "in nessun modo",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Я ника́к не могу́ вспо́мнить.",
+   "ex_it": "Non riesco proprio a ricordare."
+  },
+  {
+   "w": "неда́вно",
+   "tr": "nidàvna",
+   "it": "di recente",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Я неда́вно купи́л абонеме́нт.",
+   "ex_it": "Ho comprato l'abbonamento di recente."
+  },
+  {
+   "w": "невероя́тно",
+   "tr": "nivirayàtna",
+   "it": "incredibilmente",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Э́то невероя́тно!",
+   "ex_it": "È incredibile!"
+  }
+ ],
+ "grammar": {
+  "title": "Lo strumentale: с + strumentale, занима́ться спо́ртом",
+  "text": [
+   "Lo strumentale risponde a «con chi? con che cosa?» (кем? чем?). Si usa dopo с (con): Я иду́ в зал с дру́гом (vado in palestra con un amico). Si usa anche senza preposizione per lo strumento e per la professione: Я пишу́ ру́чкой (scrivo con la penna), Он рабо́тает тре́нером (lavora come allenatore).",
+   "Alcuni verbi vogliono lo strumentale: занима́ться (praticare, occuparsi di), интересова́ться (interessarsi). Si dice занима́ться спо́ртом (non занима́ться спорт). Anche быть (essere) al passato e al futuro: Он был тре́нером (era allenatore).",
+   "Desinenze: maschile e neutro -ом (спорт - спо́ртом), femminile -ой (рабо́та - рабо́той), nomi in -ь: -ью (ночь - но́чью). Con -ь/-й maschile: -ем (учи́тель - учи́телем)."
+  ],
+  "table": {
+   "head": [
+    "Genere",
+    "Nominativo",
+    "Strumentale"
+   ],
+   "rows": [
+    [
+     "maschile",
+     "спорт",
+     "спо́ртом"
+    ],
+    [
+     "maschile in -ь",
+     "учи́тель",
+     "учи́телем"
+    ],
+    [
+     "femminile",
+     "рабо́та",
+     "рабо́той"
+    ],
+    [
+     "neutro",
+     "окно́",
+     "окно́м"
+    ],
+    [
+     "plurale",
+     "друзья́",
+     "друзья́ми"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Я занима́юсь спо́ртом.",
+    "it": "Faccio sport."
+   },
+   {
+    "t": "Я иду́ в зал с дру́гом.",
+    "it": "Vado in palestra con un amico."
+   },
+   {
+    "t": "Она́ рабо́тает тре́нером.",
+    "it": "Lei lavora come allenatrice."
+   },
+   {
+    "t": "Мы пьём чай с лимо́ном.",
+    "it": "Beviamo il tè con il limone."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Un incontro in palestra",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Ка́тя",
+    "t": "Приве́т, Па́вел! Ты ча́сто сюда́ хо́дишь?",
+    "it": "Ciao Pavel! Vieni spesso qui?"
+   },
+   {
+    "s": "B",
+    "name": "Па́вел",
+    "t": "Обы́чно у́тром. А ты?",
+    "it": "Di solito la mattina. E tu?"
+   },
+   {
+    "s": "A",
+    "name": "Ка́тя",
+    "t": "Я прихожу́ по́здно, по́сле рабо́ты.",
+    "it": "Io vengo tardi, dopo il lavoro."
+   },
+   {
+    "s": "B",
+    "name": "Па́вел",
+    "t": "Ой, э́то по́здно! Я встаю́ ра́но.",
+    "it": "Oh, è tardi! Io mi alzo presto."
+   },
+   {
+    "s": "A",
+    "name": "Ка́тя",
+    "t": "Кста́ти, ты уже́ пла́вал в бассе́йне?",
+    "it": "A proposito, hai già nuotato in piscina?"
+   },
+   {
+    "s": "B",
+    "name": "Па́вел",
+    "t": "Да, неда́вно. Вода́ там неплоха́я.",
+    "it": "Sì, di recente. L'acqua lì non è male."
+   },
+   {
+    "s": "A",
+    "name": "Ка́тя",
+    "t": "Прия́тно слы́шать! Наконе́ц-то я начну́ пла́вать.",
+    "it": "Che bello sentirlo! Finalmente comincerò a nuotare."
+   },
+   {
+    "s": "B",
+    "name": "Па́вел",
+    "t": "Ты наверняка́ бу́дешь пла́вать хорошо́.",
+    "it": "Nuoterai di sicuro bene."
+   },
+   {
+    "s": "A",
+    "name": "Ка́тя",
+    "t": "Спаси́бо! Я обяза́тельно приду́ за́втра.",
+    "it": "Grazie! Verrò senz'altro domani."
+   },
+   {
+    "s": "B",
+    "name": "Па́вел",
+    "t": "Оке́й, до за́втра!",
+    "it": "Ok, a domani!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Прия́тно познако́миться!",
+   "it": "Piacere di conoscerti!"
+  },
+  {
+   "t": "Я ча́сто хожу́ в спортза́л.",
+   "it": "Vado spesso in palestra."
+  },
+  {
+   "t": "Кста́ти, ско́лько э́то сто́ит?",
+   "it": "A proposito, quanto costa?"
+  },
+  {
+   "t": "Я обяза́тельно приду́.",
+   "it": "Verrò senz'altro."
+  },
+  {
+   "t": "Говори́те ти́хо, пожа́луйста.",
+   "it": "Parli piano, per favore."
+  },
+  {
+   "t": "Я здесь впервы́е.",
+   "it": "Sono qui per la prima volta."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Di solito mi alzo alle sette.»",
+   "a": "Обы́чно я встаю́ в семь."
+  },
+  {
+   "q": "Traduci: «Faccio sport.» (занима́ться + strumentale)",
+   "a": "Я занима́юсь спо́ртом."
+  },
+  {
+   "q": "Completa con lo strumentale: Я иду́ в зал с ___ (друг).",
+   "a": "Я иду́ в зал с дру́гом."
+  },
+  {
+   "q": "Traduci: «Vado spesso in palestra.»",
+   "a": "Я ча́сто хожу́ в спортза́л."
+  },
+  {
+   "q": "Traduci: «Lei lavora come allenatrice.»",
+   "a": "Она́ рабо́тает тре́нером."
+  },
+  {
+   "q": "Traduci: «Piacere di conoscerti!»",
+   "a": "Прия́тно познако́миться!"
+  },
+  {
+   "q": "Traduci: «Sono qui per la prima volta.»",
+   "a": "Я здесь впервы́е."
+  },
+  {
+   "q": "Completa: Наконе́ц-то ___! (venerdì)",
+   "a": "Наконе́ц-то пя́тница!"
+  }
+ ],
+ "tip": "Gli avverbi come обы́чно, ча́сто, неда́вно si mettono all'inizio della frase o prima del verbo: l'ordine russo è libero. Prova a rispondere ad alta voce a «Как ча́сто ты хо́дишь в спортза́л?» con una frase intera."
+}

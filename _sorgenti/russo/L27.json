@@ -1,0 +1,674 @@
+{
+ "n": 27,
+ "title": "Colori e vestiti",
+ "intro": "In questa lezione impari i colori e i vestiti: perfetto per fare shopping o descrivere cosa porti in palestra. Impari anche a fare confronti, come «più veloce» o «migliore».",
+ "words": [
+  {
+   "w": "но́вый",
+   "tr": "nòvyi",
+   "it": "nuovo",
+   "pos": "adj",
+   "note": "",
+   "ex": "У меня́ но́вые кроссо́вки.",
+   "ex_it": "Ho delle scarpe da ginnastica nuove."
+  },
+  {
+   "w": "па́ра",
+   "tr": "pàra",
+   "it": "paio, coppia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Мне нужна́ па́ра носко́в.",
+   "ex_it": "Mi serve un paio di calzini."
+  },
+  {
+   "w": "ста́рый",
+   "tr": "stàryi",
+   "it": "vecchio",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то мой ста́рый друг.",
+   "ex_it": "È un mio vecchio amico."
+  },
+  {
+   "w": "краси́вый",
+   "tr": "krasìvyi",
+   "it": "bello",
+   "pos": "adj",
+   "note": "",
+   "ex": "Како́е краси́вое пла́тье!",
+   "ex_it": "Che bel vestito!"
+  },
+  {
+   "w": "чёрный",
+   "tr": "ciòrnyi",
+   "it": "nero",
+   "pos": "adj",
+   "note": "",
+   "ex": "У меня́ чёрная су́мка.",
+   "ex_it": "Ho una borsa nera."
+  },
+  {
+   "w": "бе́лый",
+   "tr": "bèlyi",
+   "it": "bianco",
+   "pos": "adj",
+   "note": "",
+   "ex": "Мне нра́вится бе́лая руба́шка.",
+   "ex_it": "Mi piace la camicia bianca."
+  },
+  {
+   "w": "лёгкий",
+   "tr": "liòkhkii",
+   "it": "leggero, facile",
+   "pos": "adj",
+   "note": "comparativo: ле́гче",
+   "ex": "Э́то лёгкая ку́ртка.",
+   "ex_it": "È una giacca leggera."
+  },
+  {
+   "w": "носи́ть",
+   "tr": "nasìt'",
+   "it": "portare, indossare",
+   "pos": "v",
+   "note": "impf.; я ношу́, ты но́сишь",
+   "ex": "Он но́сит чёрный костю́м.",
+   "ex_it": "Porta un abito nero."
+  },
+  {
+   "w": "кра́сный",
+   "tr": "kràsnyi",
+   "it": "rosso",
+   "pos": "adj",
+   "note": "",
+   "ex": "У неё кра́сное пла́тье.",
+   "ex_it": "Ha un vestito rosso."
+  },
+  {
+   "w": "оде́жда",
+   "tr": "adèzhda",
+   "it": "vestiti",
+   "pos": "n",
+   "note": "f.; solo singolare",
+   "ex": "Спорти́вная оде́жда в шкафу́.",
+   "ex_it": "I vestiti sportivi sono nell'armadio."
+  },
+  {
+   "w": "чи́стый",
+   "tr": "cìstyi",
+   "it": "pulito",
+   "pos": "adj",
+   "note": "",
+   "ex": "Полоте́нце чи́стое.",
+   "ex_it": "L'asciugamano è pulito."
+  },
+  {
+   "w": "костю́м",
+   "tr": "kastiùm",
+   "it": "abito, completo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У него́ но́вый костю́м.",
+   "ex_it": "Ha un abito nuovo."
+  },
+  {
+   "w": "тяжёлый",
+   "tr": "tizhiòlyi",
+   "it": "pesante",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́та су́мка о́чень тяжёлая.",
+   "ex_it": "Questa borsa è molto pesante."
+  },
+  {
+   "w": "наде́ть",
+   "tr": "nadièt'",
+   "it": "indossare",
+   "pos": "v",
+   "note": "pf. (impf. надева́ть); я надену́, ты наде́нешь",
+   "ex": "Наде́нь ку́ртку, на у́лице хо́лодно.",
+   "ex_it": "Mettiti la giacca, fuori fa freddo."
+  },
+  {
+   "w": "пла́тье",
+   "tr": "plàt'ie",
+   "it": "vestito da donna",
+   "pos": "n",
+   "note": "n.; plurale: пла́тья",
+   "ex": "Э́то её люби́мое пла́тье.",
+   "ex_it": "È il suo vestito preferito."
+  },
+  {
+   "w": "цвет",
+   "tr": "tsvet",
+   "it": "colore",
+   "pos": "n",
+   "note": "m.; pl. цвета́",
+   "ex": "Како́й твой люби́мый цвет?",
+   "ex_it": "Qual è il tuo colore preferito?"
+  },
+  {
+   "w": "кольцо́",
+   "tr": "kal'tsò",
+   "it": "anello",
+   "pos": "n",
+   "note": "n.; pl. ко́льца",
+   "ex": "Она́ но́сит золото́е кольцо́.",
+   "ex_it": "Porta un anello d'oro."
+  },
+  {
+   "w": "гря́зный",
+   "tr": "griàznyi",
+   "it": "sporco",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то гря́зная оде́жда.",
+   "ex_it": "Questi sono vestiti sporchi."
+  },
+  {
+   "w": "су́мка",
+   "tr": "sùmka",
+   "it": "borsa",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Где моя́ су́мка?",
+   "ex_it": "Dov'è la mia borsa?"
+  },
+  {
+   "w": "часы́",
+   "tr": "casý",
+   "it": "orologio",
+   "pos": "n",
+   "note": "m. pl.; solo plurale",
+   "ex": "Мои́ часы́ бы́стрые.",
+   "ex_it": "Il mio orologio va avanti."
+  },
+  {
+   "w": "тёмный",
+   "tr": "tiòmnyi",
+   "it": "scuro",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то тёмный цвет.",
+   "ex_it": "Questo è un colore scuro."
+  },
+  {
+   "w": "разме́р",
+   "tr": "razmèr",
+   "it": "taglia, misura",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Како́й у вас разме́р?",
+   "ex_it": "Che taglia ha?"
+  },
+  {
+   "w": "дли́нный",
+   "tr": "dlìnnyi",
+   "it": "lungo",
+   "pos": "adj",
+   "note": "per oggetti e capelli",
+   "ex": "У неё дли́нные во́лосы.",
+   "ex_it": "Ha i capelli lunghi."
+  },
+  {
+   "w": "кру́пный",
+   "tr": "krùpnyi",
+   "it": "grande, grosso",
+   "pos": "adj",
+   "note": "",
+   "ex": "У него́ кру́пные ру́ки.",
+   "ex_it": "Ha le mani grosse."
+  },
+  {
+   "w": "карма́н",
+   "tr": "karmàn",
+   "it": "tasca",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мой телефо́н в карма́не.",
+   "ex_it": "Il mio telefono è in tasca."
+  },
+  {
+   "w": "зелёный",
+   "tr": "ziliònyi",
+   "it": "verde",
+   "pos": "adj",
+   "note": "",
+   "ex": "Я люблю́ зелёный чай.",
+   "ex_it": "Mi piace il tè verde."
+  },
+  {
+   "w": "золото́й",
+   "tr": "zalatòi",
+   "it": "dorato, d'oro",
+   "pos": "adj",
+   "note": "",
+   "ex": "У неё золота́я цепо́чка.",
+   "ex_it": "Ha una catenina d'oro."
+  },
+  {
+   "w": "моде́ль",
+   "tr": "madèl'",
+   "it": "modello",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то но́вая моде́ль.",
+   "ex_it": "È un modello nuovo."
+  },
+  {
+   "w": "стиль",
+   "tr": "stil'",
+   "it": "stile",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У неё хоро́ший стиль.",
+   "ex_it": "Ha un buono stile."
+  },
+  {
+   "w": "зо́лото",
+   "tr": "zòlata",
+   "it": "oro",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то настоя́щее зо́лото.",
+   "ex_it": "È oro vero."
+  },
+  {
+   "w": "ме́лкий",
+   "tr": "mèlkii",
+   "it": "piccolo, minuto",
+   "pos": "adj",
+   "note": "",
+   "ex": "У меня́ нет ме́лких де́нег.",
+   "ex_it": "Non ho spiccioli."
+  },
+  {
+   "w": "руба́шка",
+   "tr": "rubàshka",
+   "it": "camicia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Он в бе́лой руба́шке.",
+   "ex_it": "Indossa una camicia bianca."
+  },
+  {
+   "w": "коро́ткий",
+   "tr": "karòtkii",
+   "it": "corto",
+   "pos": "adj",
+   "note": "",
+   "ex": "Мне нужны́ коро́ткие шо́рты.",
+   "ex_it": "Mi servono dei pantaloncini corti."
+  },
+  {
+   "w": "голубо́й",
+   "tr": "galubòi",
+   "it": "azzurro",
+   "pos": "adj",
+   "note": "",
+   "ex": "Не́бо сего́дня голубо́е.",
+   "ex_it": "Oggi il cielo è azzurro."
+  },
+  {
+   "w": "материа́л",
+   "tr": "matiriàl",
+   "it": "materiale",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Како́й э́то материа́л?",
+   "ex_it": "Che materiale è?"
+  },
+  {
+   "w": "симпати́чный",
+   "tr": "simpatìcnyi",
+   "it": "simpatico",
+   "pos": "adj",
+   "note": "per una persona gradevole",
+   "ex": "Она́ о́чень симпати́чная.",
+   "ex_it": "È molto simpatica."
+  },
+  {
+   "w": "очки́",
+   "tr": "achkì",
+   "it": "occhiali",
+   "pos": "n",
+   "note": "m. pl.; solo plurale",
+   "ex": "Где мои́ очки́?",
+   "ex_it": "Dove sono i miei occhiali?"
+  },
+  {
+   "w": "си́ний",
+   "tr": "sìnii",
+   "it": "blu",
+   "pos": "adj",
+   "note": "",
+   "ex": "Мне нра́вится си́няя руба́шка.",
+   "ex_it": "Mi piace la camicia blu."
+  },
+  {
+   "w": "шля́па",
+   "tr": "shliàpa",
+   "it": "cappello",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Её шля́па о́чень краси́вая.",
+   "ex_it": "Il suo cappello è molto bello."
+  },
+  {
+   "w": "мешо́к",
+   "tr": "mishòk",
+   "it": "sacco",
+   "pos": "n",
+   "note": "m.; gen. мешка́",
+   "ex": "Э́то мешо́к карто́шки.",
+   "ex_it": "È un sacco di patate."
+  },
+  {
+   "w": "зе́ркало",
+   "tr": "zèrkala",
+   "it": "specchio",
+   "pos": "n",
+   "note": "n.",
+   "ex": "В за́ле большо́е зе́ркало.",
+   "ex_it": "In palestra c'è un grande specchio."
+  },
+  {
+   "w": "бельё",
+   "tr": "bil'iò",
+   "it": "biancheria",
+   "pos": "n",
+   "note": "n.; solo singolare",
+   "ex": "Чи́стое бельё лежи́т на крова́ти.",
+   "ex_it": "La biancheria pulita è sul letto."
+  },
+  {
+   "w": "жёлтый",
+   "tr": "zhiòltyi",
+   "it": "giallo",
+   "pos": "adj",
+   "note": "",
+   "ex": "Я люблю́ жёлтые цветы́.",
+   "ex_it": "Mi piacciono i fiori gialli."
+  },
+  {
+   "w": "се́рый",
+   "tr": "sèryi",
+   "it": "grigio",
+   "pos": "adj",
+   "note": "",
+   "ex": "Сего́дня се́рое не́бо.",
+   "ex_it": "Oggi il cielo è grigio."
+  },
+  {
+   "w": "кори́чневый",
+   "tr": "karìcnivyi",
+   "it": "marrone",
+   "pos": "adj",
+   "note": "",
+   "ex": "У меня́ кори́чневые боти́нки.",
+   "ex_it": "Ho degli stivaletti marroni."
+  },
+  {
+   "w": "ро́зовый",
+   "tr": "ròzavyi",
+   "it": "rosa",
+   "pos": "adj",
+   "note": "",
+   "ex": "Она́ лю́бит ро́зовый цвет.",
+   "ex_it": "Le piace il colore rosa."
+  },
+  {
+   "w": "ора́нжевый",
+   "tr": "aràn'zhivyi",
+   "it": "arancione",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то ора́нжевая футбо́лка.",
+   "ex_it": "È una maglietta arancione."
+  },
+  {
+   "w": "о́бувь",
+   "tr": "òbuf'",
+   "it": "scarpe",
+   "pos": "n",
+   "note": "f.; solo singolare",
+   "ex": "Мне нужна́ но́вая о́бувь.",
+   "ex_it": "Mi servono scarpe nuove."
+  },
+  {
+   "w": "ку́ртка",
+   "tr": "kùrtka",
+   "it": "giacca",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Мне нужна́ тёплая ку́ртка.",
+   "ex_it": "Mi serve una giacca calda."
+  },
+  {
+   "w": "брю́ки",
+   "tr": "briùki",
+   "it": "pantaloni",
+   "pos": "n",
+   "note": "solo plurale",
+   "ex": "Э́ти брю́ки мне вели́ки.",
+   "ex_it": "Questi pantaloni mi stanno grandi."
+  }
+ ],
+ "grammar": {
+  "title": "Il comparativo (бо́льше, лу́чше, быстре́е)",
+  "text": [
+   "Per dire «più» + aggettivo, in russo la maggior parte degli aggettivi prende la fine -ее: бы́стрый → быстре́е (più veloce). Non cambia mai in base al genere, è una sola forma per tutti.",
+   "Per dire «di», «che», si usa чем (come in «più alto di me»): Он бе́гает быстре́е, чем я. Dopo чем il nome resta nel caso base.",
+   "Alcuni comparativi sono irregolari e vanno imparati a memoria: бо́льше, ме́ньше, лу́чше, ху́же, ле́гче."
+  ],
+  "table": {
+   "head": [
+    "Aggettivo",
+    "Comparativo",
+    "Italiano"
+   ],
+   "rows": [
+    [
+     "бы́стрый",
+     "быстре́е",
+     "più veloce"
+    ],
+    [
+     "дли́нный",
+     "длинне́е",
+     "più lungo"
+    ],
+    [
+     "тяжёлый",
+     "тяжеле́е",
+     "più pesante"
+    ],
+    [
+     "большо́й",
+     "бо́льше",
+     "più grande"
+    ],
+    [
+     "ма́ленький",
+     "ме́ньше",
+     "più piccolo"
+    ],
+    [
+     "хоро́ший",
+     "лу́чше",
+     "migliore"
+    ],
+    [
+     "плохо́й",
+     "ху́же",
+     "peggiore"
+    ],
+    [
+     "лёгкий",
+     "ле́гче",
+     "più leggero"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Э́та су́мка тяжеле́е, чем та.",
+    "it": "Questa borsa è più pesante di quella."
+   },
+   {
+    "t": "Он бе́гает быстре́е, чем я.",
+    "it": "Corre più veloce di me."
+   },
+   {
+    "t": "У тебя́ ку́ртка ле́гче, чем у меня́.",
+    "it": "La tua giacca è più leggera della mia."
+   },
+   {
+    "t": "Мне ну́жен разме́р бо́льше.",
+    "it": "Mi serve una taglia più grande."
+   },
+   {
+    "t": "Э́то пла́тье лу́чше.",
+    "it": "Questo vestito è meglio."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "In un negozio di abbigliamento",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Светла́на",
+    "t": "Здра́вствуйте! Что вы и́щете?",
+    "it": "Buongiorno! Cosa cerca?"
+   },
+   {
+    "s": "B",
+    "name": "И́горь",
+    "t": "Мне нужна́ но́вая ку́ртка.",
+    "it": "Mi serve una giacca nuova."
+   },
+   {
+    "s": "A",
+    "name": "Светла́на",
+    "t": "Како́й цвет вам нра́вится?",
+    "it": "Che colore le piace?"
+   },
+   {
+    "s": "B",
+    "name": "И́горь",
+    "t": "Чёрный и́ли си́ний.",
+    "it": "Nero o blu."
+   },
+   {
+    "s": "A",
+    "name": "Светла́на",
+    "t": "Вот чёрная, а вот си́няя. Како́й у вас разме́р?",
+    "it": "Ecco la nera e ecco la blu. Che taglia ha?"
+   },
+   {
+    "s": "B",
+    "name": "И́горь",
+    "t": "Обы́чно я ношу́ большо́й разме́р.",
+    "it": "Di solito porto una taglia grande."
+   },
+   {
+    "s": "A",
+    "name": "Светла́на",
+    "t": "Вот э́та. Она́ лёгкая и тёплая.",
+    "it": "Ecco questa. È leggera e calda."
+   },
+   {
+    "s": "B",
+    "name": "И́горь",
+    "t": "Мо́жно приме́рить?",
+    "it": "Posso provarla?"
+   },
+   {
+    "s": "A",
+    "name": "Светла́на",
+    "t": "Коне́чно! Зе́ркало ря́дом.",
+    "it": "Certo! Lo specchio è qui accanto."
+   },
+   {
+    "s": "B",
+    "name": "И́горь",
+    "t": "Она́ лу́чше, чем моя́ ста́рая ку́ртка!",
+    "it": "È meglio della mia vecchia giacca!"
+   },
+   {
+    "s": "A",
+    "name": "Светла́на",
+    "t": "Берёте?",
+    "it": "La prende?"
+   },
+   {
+    "s": "B",
+    "name": "И́горь",
+    "t": "Да, беру́.",
+    "it": "Sì, la prendo."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Како́й у вас разме́р?",
+   "it": "Che taglia ha?"
+  },
+  {
+   "t": "Мо́жно приме́рить?",
+   "it": "Posso provare?"
+  },
+  {
+   "t": "У вас есть друго́й цвет?",
+   "it": "Ha un altro colore?"
+  },
+  {
+   "t": "Э́то мне велико́.",
+   "it": "Mi sta grande."
+  },
+  {
+   "t": "Ско́лько сто́ит э́та ку́ртка?",
+   "it": "Quanto costa questa giacca?"
+  },
+  {
+   "t": "Мне нра́вится э́тот цвет.",
+   "it": "Mi piace questo colore."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Ho una borsa nera.»",
+   "a": "У меня́ чёрная су́мка."
+  },
+  {
+   "q": "Completa con il colore (bianco): Э́то ___ руба́шка. (бе́лый)",
+   "a": "бе́лая"
+  },
+  {
+   "q": "Traduci: «Che taglia ha?»",
+   "a": "Како́й у вас разме́р?"
+  },
+  {
+   "q": "Completa con il comparativo di бы́стрый: Он бе́гает ___, чем я.",
+   "a": "быстре́е"
+  },
+  {
+   "q": "Scegli: Э́та ку́ртка ___, чем та. (лу́чше / лу́чший)",
+   "a": "лу́чше"
+  },
+  {
+   "q": "Traduci: «Posso provare?»",
+   "a": "Мо́жно приме́рить?"
+  },
+  {
+   "q": "Completa: Мои́ ___ бы́стрые. (часы́ / час)",
+   "a": "часы́"
+  },
+  {
+   "q": "Traduci: «Mi servono scarpe nuove.»",
+   "a": "Мне нужна́ но́вая о́бувь."
+  }
+ ],
+ "tip": "In russo ci sono due blu: си́ний (blu scuro) e голубо́й (azzurro, come il cielo). Attenzione: часы́, очки́ e брю́ки sono solo plurali, come «occhiali» e «pantaloni» in italiano."
+}

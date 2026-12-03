@@ -1,0 +1,608 @@
+{
+ "n": 5,
+ "title": "I verbi indispensabili 1",
+ "intro": "In questa lezione impari i cinquanta verbi più usati dello spagnolo: essere, avere, andare, potere, volere, fare. Sono quelli che userai in quasi ogni conversazione, quindi merita impararli bene.",
+ "words": [
+  {
+   "w": "ser",
+   "it": "essere",
+   "pos": "v",
+   "note": "irregolare: soy, eres, es, somos, sois, son; per identità e caratteristiche",
+   "ex": "Soy italiano y trabajo aquí.",
+   "ex_it": "Sono italiano e lavoro qui."
+  },
+  {
+   "w": "estar",
+   "it": "stare, essere",
+   "pos": "v",
+   "note": "irregolare: estoy, estás, está, estamos, estáis, están; per luogo e stato",
+   "ex": "Estoy en el gimnasio ahora.",
+   "ex_it": "Sono in palestra adesso."
+  },
+  {
+   "w": "haber",
+   "it": "avere (ausiliare), esserci",
+   "pos": "v",
+   "note": "\"hay\" = c'è, ci sono; ausiliare: he, has, ha",
+   "ex": "Hay mucha gente hoy.",
+   "ex_it": "Oggi c'è molta gente."
+  },
+  {
+   "w": "tener",
+   "it": "avere",
+   "pos": "v",
+   "note": "irregolare: tengo, tienes, tiene, tenemos, tenéis, tienen",
+   "ex": "Tengo dos hermanos.",
+   "ex_it": "Ho due fratelli."
+  },
+  {
+   "w": "ir",
+   "it": "andare",
+   "pos": "v",
+   "note": "irregolare: voy, vas, va, vamos, vais, van",
+   "ex": "Voy al gimnasio cada día.",
+   "ex_it": "Vado in palestra ogni giorno."
+  },
+  {
+   "w": "poder",
+   "it": "potere",
+   "pos": "v",
+   "note": "irregolare: puedo, puedes, puede, podemos, podéis, pueden",
+   "ex": "¿Puedes venir mañana?",
+   "ex_it": "Puoi venire domani?"
+  },
+  {
+   "w": "hacer",
+   "it": "fare",
+   "pos": "v",
+   "note": "irregolare: hago, haces, hace, hacemos, hacéis, hacen",
+   "ex": "¿Qué haces los domingos?",
+   "ex_it": "Che cosa fai la domenica?"
+  },
+  {
+   "w": "saber",
+   "it": "sapere",
+   "pos": "v",
+   "note": "irregolare: sé, sabes, sabe, sabemos, sabéis, saben",
+   "ex": "No sé la respuesta.",
+   "ex_it": "Non so la risposta."
+  },
+  {
+   "w": "decir",
+   "it": "dire",
+   "pos": "v",
+   "note": "irregolare: digo, dices, dice, decimos, decís, dicen",
+   "ex": "¿Qué dices? No te oigo.",
+   "ex_it": "Che dici? Non ti sento."
+  },
+  {
+   "w": "querer",
+   "it": "volere, amare",
+   "pos": "v",
+   "note": "irregolare: quiero, quieres, quiere, queremos, queréis, quieren",
+   "ex": "Quiero un café, por favor.",
+   "ex_it": "Voglio un caffè, per favore."
+  },
+  {
+   "w": "ver",
+   "it": "vedere",
+   "pos": "v",
+   "note": "irregolare: veo, ves, ve, vemos, veis, ven",
+   "ex": "Veo a mi madre los domingos.",
+   "ex_it": "Vedo mia madre la domenica."
+  },
+  {
+   "w": "creer",
+   "it": "credere, pensare",
+   "pos": "v",
+   "note": "regolare in -er",
+   "ex": "Creo que tienes razón.",
+   "ex_it": "Credo che tu abbia ragione."
+  },
+  {
+   "w": "deber",
+   "it": "dovere",
+   "pos": "v",
+   "note": "regolare; \"debo hacer\" = devo fare",
+   "ex": "Debo llamar a mi madre.",
+   "ex_it": "Devo telefonare a mia madre."
+  },
+  {
+   "w": "dejar",
+   "it": "lasciare, smettere",
+   "pos": "v",
+   "note": "regolare in -ar; \"dejar de + infinito\" = smettere di",
+   "ex": "Deja la bolsa aquí.",
+   "ex_it": "Lascia la borsa qui."
+  },
+  {
+   "w": "pasar",
+   "it": "passare, succedere",
+   "pos": "v",
+   "note": "regolare; \"¿qué pasa?\" = che succede?",
+   "ex": "¿Qué pasa? ¿Estás bien?",
+   "ex_it": "Che succede? Stai bene?"
+  },
+  {
+   "w": "pensar",
+   "it": "pensare",
+   "pos": "v",
+   "note": "irregolare: pienso, piensas, piensa, pensamos, pensáis, piensan",
+   "ex": "Pienso en mi familia.",
+   "ex_it": "Penso alla mia famiglia."
+  },
+  {
+   "w": "hablar",
+   "it": "parlare",
+   "pos": "v",
+   "note": "regolare in -ar",
+   "ex": "Hablo español un poco.",
+   "ex_it": "Parlo un po' di spagnolo."
+  },
+  {
+   "w": "sentir",
+   "it": "sentire, provare",
+   "pos": "v",
+   "note": "irregolare: siento, sientes, siente; \"sentirse\" = sentirsi",
+   "ex": "Siento mucho el retraso.",
+   "ex_it": "Mi dispiace molto per il ritardo."
+  },
+  {
+   "w": "dar",
+   "it": "dare",
+   "pos": "v",
+   "note": "irregolare: doy, das, da, damos, dais, dan",
+   "ex": "Te doy mi número.",
+   "ex_it": "Ti do il mio numero."
+  },
+  {
+   "w": "necesitar",
+   "it": "avere bisogno di",
+   "pos": "v",
+   "note": "regolare in -ar",
+   "ex": "Necesito un poco de ayuda.",
+   "ex_it": "Ho bisogno di un po' di aiuto."
+  },
+  {
+   "w": "volver",
+   "it": "tornare",
+   "pos": "v",
+   "note": "irregolare: vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven",
+   "ex": "Vuelvo a casa a las seis.",
+   "ex_it": "Torno a casa alle sei."
+  },
+  {
+   "w": "venir",
+   "it": "venire",
+   "pos": "v",
+   "note": "irregolare: vengo, vienes, viene, venimos, venís, vienen",
+   "ex": "¿Vienes al gimnasio hoy?",
+   "ex_it": "Vieni in palestra oggi?"
+  },
+  {
+   "w": "encontrar",
+   "it": "trovare, incontrare",
+   "pos": "v",
+   "note": "irregolare: encuentro, encuentras, encuentra",
+   "ex": "No encuentro mis llaves.",
+   "ex_it": "Non trovo le mie chiavi."
+  },
+  {
+   "w": "llevar",
+   "it": "portare, indossare",
+   "pos": "v",
+   "note": "regolare in -ar; non vuol dire \"andare con\"",
+   "ex": "Llevo la bolsa al gimnasio.",
+   "ex_it": "Porto la borsa in palestra."
+  },
+  {
+   "w": "parecer",
+   "it": "sembrare",
+   "pos": "v",
+   "note": "irregolare: parezco, pareces, parece",
+   "ex": "Parece una buena idea.",
+   "ex_it": "Sembra una buona idea."
+  },
+  {
+   "w": "esperar",
+   "it": "aspettare, sperare",
+   "pos": "v",
+   "note": "regolare in -ar",
+   "ex": "Espero a mi amigo aquí.",
+   "ex_it": "Aspetto qui il mio amico."
+  },
+  {
+   "w": "llegar",
+   "it": "arrivare",
+   "pos": "v",
+   "note": "regolare in -ar",
+   "ex": "Llego al trabajo a las nueve.",
+   "ex_it": "Arrivo al lavoro alle nove."
+  },
+  {
+   "w": "seguir",
+   "it": "seguire, continuare",
+   "pos": "v",
+   "note": "irregolare: sigo, sigues, sigue, seguimos, seguís, siguen",
+   "ex": "Sigue todo recto.",
+   "ex_it": "Vai sempre dritto."
+  },
+  {
+   "w": "conocer",
+   "it": "conoscere",
+   "pos": "v",
+   "note": "irregolare: conozco, conoces, conoce; per persone e luoghi",
+   "ex": "Conozco bien esta ciudad.",
+   "ex_it": "Conosco bene questa città."
+  },
+  {
+   "w": "poner",
+   "it": "mettere",
+   "pos": "v",
+   "note": "irregolare: pongo, pones, pone, ponemos, ponéis, ponen",
+   "ex": "Pongo la bolsa en el suelo.",
+   "ex_it": "Metto la borsa per terra."
+  },
+  {
+   "w": "oír",
+   "it": "sentire, udire",
+   "pos": "v",
+   "note": "irregolare: oigo, oyes, oye, oímos, oís, oyen",
+   "ex": "No te oigo bien.",
+   "ex_it": "Non ti sento bene."
+  },
+  {
+   "w": "tomar",
+   "it": "prendere, bere",
+   "pos": "v",
+   "note": "regolare in -ar; si usa anche per \"bere\" qualcosa",
+   "ex": "Tomo un café por la mañana.",
+   "ex_it": "Prendo un caffè la mattina."
+  },
+  {
+   "w": "salir",
+   "it": "uscire, partire",
+   "pos": "v",
+   "note": "irregolare: salgo, sales, sale, salimos, salís, salen",
+   "ex": "Salgo de casa a las ocho.",
+   "ex_it": "Esco di casa alle otto."
+  },
+  {
+   "w": "ayudar",
+   "it": "aiutare",
+   "pos": "v",
+   "note": "regolare in -ar",
+   "ex": "¿Puedes ayudarme, por favor?",
+   "ex_it": "Puoi aiutarmi, per favore?"
+  },
+  {
+   "w": "valer",
+   "it": "valere, costare",
+   "pos": "v",
+   "note": "irregolare: valgo, vales, vale",
+   "ex": "¿Cuánto vale esto?",
+   "ex_it": "Quanto costa questo?"
+  },
+  {
+   "w": "trabajar",
+   "it": "lavorare",
+   "pos": "v",
+   "note": "regolare in -ar",
+   "ex": "Trabajo en un gimnasio.",
+   "ex_it": "Lavoro in una palestra."
+  },
+  {
+   "w": "quedar",
+   "it": "restare, darsi appuntamento",
+   "pos": "v",
+   "note": "\"quedar con alguien\" = darsi appuntamento; \"quedarse\" = restare",
+   "ex": "He quedado con mi hermano.",
+   "ex_it": "Mi sono dato appuntamento con mio fratello."
+  },
+  {
+   "w": "acabar",
+   "it": "finire",
+   "pos": "v",
+   "note": "regolare; \"acabar de + infinito\" = aver appena fatto",
+   "ex": "Acabo de llegar.",
+   "ex_it": "Sono appena arrivato."
+  },
+  {
+   "w": "morir",
+   "it": "morire",
+   "pos": "v",
+   "note": "irregolare: muero, mueres, muere, morimos, morís, mueren",
+   "ex": "Muero de sed.",
+   "ex_it": "Muoio di sete."
+  },
+  {
+   "w": "vestir",
+   "it": "vestire",
+   "pos": "v",
+   "note": "irregolare: visto, vistes, viste; \"vestirse\" = vestirsi",
+   "ex": "Me visto en el vestuario.",
+   "ex_it": "Mi vesto nello spogliatoio."
+  },
+  {
+   "w": "buscar",
+   "it": "cercare",
+   "pos": "v",
+   "note": "regolare in -ar; senza preposizione: busco las llaves",
+   "ex": "Busco un gimnasio cerca de casa.",
+   "ex_it": "Cerco una palestra vicino a casa."
+  },
+  {
+   "w": "tratar",
+   "it": "trattare, provare",
+   "pos": "v",
+   "note": "\"tratar de\" = cercare di; \"se trata de\" = si tratta di",
+   "ex": "Trato de llegar pronto.",
+   "ex_it": "Cerco di arrivare presto."
+  },
+  {
+   "w": "mirar",
+   "it": "guardare",
+   "pos": "v",
+   "note": "regolare in -ar; \"ver\" è vedere, \"mirar\" è guardare con attenzione",
+   "ex": "Miro el reloj: son las tres.",
+   "ex_it": "Guardo l'orologio: sono le tre."
+  },
+  {
+   "w": "importar",
+   "it": "importare",
+   "pos": "v",
+   "note": "come \"gustar\": me importa, me importan; \"¿te importa?\" = ti dispiace?",
+   "ex": "¿Te importa si abro la ventana?",
+   "ex_it": "Ti dispiace se apro la finestra?"
+  },
+  {
+   "w": "traer",
+   "it": "portare",
+   "pos": "v",
+   "note": "irregolare: traigo, traes, trae; si porta verso chi parla",
+   "ex": "Traigo la comida de casa.",
+   "ex_it": "Porto il cibo da casa."
+  },
+  {
+   "w": "intentar",
+   "it": "tentare, provare",
+   "pos": "v",
+   "note": "regolare in -ar",
+   "ex": "Intento ir todos los días.",
+   "ex_it": "Cerco di andare tutti i giorni."
+  },
+  {
+   "w": "perder",
+   "it": "perdere",
+   "pos": "v",
+   "note": "irregolare: pierdo, pierdes, pierde, perdemos, perdéis, pierden",
+   "ex": "Pierdo siempre las llaves.",
+   "ex_it": "Perdo sempre le chiavi."
+  },
+  {
+   "w": "entrar",
+   "it": "entrare",
+   "pos": "v",
+   "note": "regolare in -ar; con \"en\": entrar en",
+   "ex": "Entro en el gimnasio a las ocho.",
+   "ex_it": "Entro in palestra alle otto."
+  },
+  {
+   "w": "vivir",
+   "it": "vivere, abitare",
+   "pos": "v",
+   "note": "regolare in -ir",
+   "ex": "Vivo en una ciudad pequeña.",
+   "ex_it": "Vivo in una piccola città."
+  },
+  {
+   "w": "escuchar",
+   "it": "ascoltare",
+   "pos": "v",
+   "note": "regolare in -ar; \"oír\" è sentire, \"escuchar\" è ascoltare",
+   "ex": "Escucho música mientras entreno.",
+   "ex_it": "Ascolto musica mentre mi alleno."
+  }
+ ],
+ "grammar": {
+  "title": "Estar al presente; ser o estar? (le basi)",
+  "text": [
+   "Estar è il secondo verbo \"essere\". Serve per dire dove si trova qualcuno o qualcosa e come sta: \"Estoy en casa\", \"El baño está arriba\", \"Estoy cansado\", \"¿Cómo estás?\". È irregolare nella prima persona (estoy) e ha l'accento in estás, está, están.",
+   "Come scegliere tra ser e estar? Regola pratica: ser per identità, origine, professione, carattere, ora; estar per luogo e stato del momento. Confronta: \"Es aburrido\" (di carattere: è noioso) e \"Está aburrido\" (adesso si annoia). \"Soy de Roma\" e \"Estoy en Roma\".",
+   "Se hai dubbi, chiediti: \"È una caratteristica stabile o una condizione di adesso?\". Stabile = ser, di adesso = estar. Con \"hay\" (c'è, ci sono) non si usa estar: si dice \"Hay un problema\", ma \"El problema está aquí\"."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "ser",
+    "estar"
+   ],
+   "rows": [
+    [
+     "yo",
+     "soy",
+     "estoy"
+    ],
+    [
+     "tú",
+     "eres",
+     "estás"
+    ],
+    [
+     "él / ella / usted",
+     "es",
+     "está"
+    ],
+    [
+     "nosotros",
+     "somos",
+     "estamos"
+    ],
+    [
+     "vosotros",
+     "sois",
+     "estáis"
+    ],
+    [
+     "ellos / ellas / ustedes",
+     "son",
+     "están"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Estoy en el gimnasio ahora.",
+    "it": "Sono in palestra adesso."
+   },
+   {
+    "t": "¿Cómo estás? Estoy muy bien.",
+    "it": "Come stai? Sto molto bene."
+   },
+   {
+    "t": "Mi hermano es entrenador y está en la sala.",
+    "it": "Mio fratello è allenatore ed è in sala."
+   },
+   {
+    "t": "Los clientes están cansados hoy.",
+    "it": "I clienti sono stanchi oggi."
+   },
+   {
+    "t": "Soy de Italia, pero estoy en España.",
+    "it": "Sono dell'Italia, ma sono in Spagna."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Un messaggio prima dell'allenamento",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Elena",
+    "t": "¡Hola, Sergio! ¿Dónde estás?",
+    "it": "Ciao, Sergio! Dove sei?"
+   },
+   {
+    "s": "B",
+    "name": "Sergio",
+    "t": "Estoy en el gimnasio. ¿Vienes tú también?",
+    "it": "Sono in palestra. Vieni anche tu?"
+   },
+   {
+    "s": "A",
+    "name": "Elena",
+    "t": "No puedo ahora. Tengo que trabajar hasta las seis.",
+    "it": "Non posso adesso. Devo lavorare fino alle sei."
+   },
+   {
+    "s": "B",
+    "name": "Sergio",
+    "t": "Vale. ¿Quieres venir luego conmigo?",
+    "it": "Va bene. Vuoi venire dopo con me?"
+   },
+   {
+    "s": "A",
+    "name": "Elena",
+    "t": "Sí, salgo del trabajo y voy directamente.",
+    "it": "Sì, esco dal lavoro e vado direttamente."
+   },
+   {
+    "s": "B",
+    "name": "Sergio",
+    "t": "Perfecto. ¿Sabes dónde está la nueva sala?",
+    "it": "Perfetto. Sai dov'è la nuova sala?"
+   },
+   {
+    "s": "A",
+    "name": "Elena",
+    "t": "No, no la conozco. ¿Está lejos?",
+    "it": "No, non la conosco. È lontana?"
+   },
+   {
+    "s": "B",
+    "name": "Sergio",
+    "t": "Está arriba. Yo hago spinning a esa hora.",
+    "it": "È di sopra. Io faccio spinning a quell'ora."
+   },
+   {
+    "s": "A",
+    "name": "Elena",
+    "t": "Genial. Llevo mi toalla y mi botella de agua.",
+    "it": "Ottimo. Porto il mio asciugamano e la mia bottiglia d'acqua."
+   },
+   {
+    "s": "B",
+    "name": "Sergio",
+    "t": "Muy bien. Te espero en la entrada.",
+    "it": "Molto bene. Ti aspetto all'ingresso."
+   },
+   {
+    "s": "A",
+    "name": "Elena",
+    "t": "Gracias. Dime si pasa algo.",
+    "it": "Grazie. Dimmi se succede qualcosa."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "¿Qué haces?",
+   "it": "Che cosa fai?"
+  },
+  {
+   "t": "No sé, no puedo.",
+   "it": "Non so, non posso."
+  },
+  {
+   "t": "Voy a casa ahora.",
+   "it": "Vado a casa adesso."
+  },
+  {
+   "t": "Quiero un café, por favor.",
+   "it": "Voglio un caffè, per favore."
+  },
+  {
+   "t": "¿Puedes ayudarme?",
+   "it": "Puoi aiutarmi?"
+  },
+  {
+   "t": "Te espero aquí.",
+   "it": "Ti aspetto qui."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Sono in palestra.»",
+   "a": "Estoy en el gimnasio."
+  },
+  {
+   "q": "Completa: «Hoy ___ cansado.» (sono, stato)",
+   "a": "Hoy estoy cansado."
+  },
+  {
+   "q": "Traduci: «Ho due fratelli.»",
+   "a": "Tengo dos hermanos."
+  },
+  {
+   "q": "Completa: «¿Cuándo ___ tú?» (venire)",
+   "a": "¿Cuándo vienes tú?"
+  },
+  {
+   "q": "Scegli: «Mi hermano ___ entrenador.» (es / está)",
+   "a": "Mi hermano es entrenador."
+  },
+  {
+   "q": "Scegli: «Mi hermano ___ en casa.» (es / está)",
+   "a": "Mi hermano está en casa."
+  },
+  {
+   "q": "Traduci: «Non posso venire.»",
+   "a": "No puedo venir."
+  },
+  {
+   "q": "Traduci: «Che cosa vuoi?» (tu)",
+   "a": "¿Qué quieres?"
+  }
+ ],
+ "tip": "Prova a imparare un verbo al giorno con la sua prima persona: yo tengo, yo voy, yo hago. Ripeterli ad alta voce mentre ti alleni funziona benissimo."
+}

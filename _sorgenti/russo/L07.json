@@ -1,0 +1,652 @@
+{
+ "n": 7,
+ "title": "I numeri",
+ "intro": "In questa lezione impari a contare: i numeri da zero a cento, più parole come molto, poco, metà, mille. Servono per prezzi, orari, età e numeri di telefono, cioè per tutte le trattative del lavoro in palestra.",
+ "words": [
+  {
+   "w": "оди́н",
+   "tr": "adìn",
+   "it": "uno",
+   "pos": "num",
+   "note": "f. одна́, n. одно́, pl. одни́",
+   "ex": "Мне ну́жен оди́н биле́т.",
+   "ex_it": "Mi serve un biglietto."
+  },
+  {
+   "w": "два",
+   "tr": "dva",
+   "it": "due",
+   "pos": "num",
+   "note": "Per il femminile: две; con i nomi: два зала́",
+   "ex": "У меня́ два ключа́.",
+   "ex_it": "Ho due chiavi."
+  },
+  {
+   "w": "пе́рвый",
+   "tr": "pièrvyi",
+   "it": "primo",
+   "pos": "num",
+   "note": "f. пе́рвая, n. пе́рвое",
+   "ex": "Э́то мой пе́рвый день.",
+   "ex_it": "Questo è il mio primo giorno."
+  },
+  {
+   "w": "мно́го",
+   "tr": "mnòga",
+   "it": "molto, tanto",
+   "pos": "adv",
+   "note": "Con il genitivo: мно́го люде́й",
+   "ex": "В за́ле мно́го люде́й.",
+   "ex_it": "In palestra c'è molta gente."
+  },
+  {
+   "w": "немно́го",
+   "tr": "nimnòga",
+   "it": "un po'",
+   "pos": "adv",
+   "note": "",
+   "ex": "Я немно́го уста́л.",
+   "ex_it": "Sono un po' stanco."
+  },
+  {
+   "w": "три",
+   "tr": "tri",
+   "it": "tre",
+   "pos": "num",
+   "note": "",
+   "ex": "Я бе́гаю три ра́за в неде́лю.",
+   "ex_it": "Corro tre volte a settimana."
+  },
+  {
+   "w": "не́сколько",
+   "tr": "nièskal'ka",
+   "it": "alcuni, parecchi",
+   "pos": "pron",
+   "note": "Con il genitivo plurale",
+   "ex": "У меня́ не́сколько вопро́сов.",
+   "ex_it": "Ho alcune domande."
+  },
+  {
+   "w": "но́мер",
+   "tr": "nòmir",
+   "it": "numero",
+   "pos": "n",
+   "note": "m.; pl. номера́",
+   "ex": "Како́й у вас но́мер телефо́на?",
+   "ex_it": "Qual è il vostro numero di telefono?"
+  },
+  {
+   "w": "пять",
+   "tr": "piat'",
+   "it": "cinque",
+   "pos": "num",
+   "note": "",
+   "ex": "В клу́бе пять за́лов.",
+   "ex_it": "Nel club ci sono cinque sale."
+  },
+  {
+   "w": "второ́й",
+   "tr": "ftaròi",
+   "it": "secondo",
+   "pos": "num",
+   "note": "f. втора́я, n. второ́е",
+   "ex": "Э́то мой второ́й день.",
+   "ex_it": "Questo è il mio secondo giorno."
+  },
+  {
+   "w": "ты́сяча",
+   "tr": "týsiacia",
+   "it": "mille",
+   "pos": "num",
+   "note": "f.; con il genitivo: две ты́сячи",
+   "ex": "Абонеме́нт сто́ит ты́сяча рубле́й.",
+   "ex_it": "L'abbonamento costa mille rubli."
+  },
+  {
+   "w": "сто́лько",
+   "tr": "stòl'ka",
+   "it": "tanto, così tanto",
+   "pos": "adv",
+   "note": "",
+   "ex": "Я не ем сто́лько.",
+   "ex_it": "Non mangio così tanto."
+  },
+  {
+   "w": "четы́ре",
+   "tr": "citýrie",
+   "it": "quattro",
+   "pos": "num",
+   "note": "",
+   "ex": "У меня́ четы́ре су́мки.",
+   "ex_it": "Ho quattro borse."
+  },
+  {
+   "w": "миллио́н",
+   "tr": "milliòn",
+   "it": "milione",
+   "pos": "num",
+   "note": "m.",
+   "ex": "В го́роде миллио́н жи́телей.",
+   "ex_it": "In città vivono un milione di abitanti."
+  },
+  {
+   "w": "шесть",
+   "tr": "shest'",
+   "it": "sei",
+   "pos": "num",
+   "note": "",
+   "ex": "Зал открыва́ется в шесть.",
+   "ex_it": "La palestra apre alle sei."
+  },
+  {
+   "w": "тре́тий",
+   "tr": "triètii",
+   "it": "terzo",
+   "pos": "num",
+   "note": "f. тре́тья, n. тре́тье",
+   "ex": "Э́то тре́тий зал.",
+   "ex_it": "Questa è la terza sala."
+  },
+  {
+   "w": "де́сять",
+   "tr": "dièsiat'",
+   "it": "dieci",
+   "pos": "num",
+   "note": "",
+   "ex": "Я бегу́ де́сять мину́т.",
+   "ex_it": "Corro dieci minuti."
+  },
+  {
+   "w": "ма́ло",
+   "tr": "màla",
+   "it": "poco",
+   "pos": "adv",
+   "note": "",
+   "ex": "У меня́ ма́ло вре́мени.",
+   "ex_it": "Ho poco tempo."
+  },
+  {
+   "w": "ку́ча",
+   "tr": "kùcia",
+   "it": "mucchio, un sacco",
+   "pos": "n",
+   "note": "Informale",
+   "ex": "У меня́ ку́ча дел.",
+   "ex_it": "Ho un sacco di cose da fare."
+  },
+  {
+   "w": "полови́на",
+   "tr": "palavìna",
+   "it": "metà",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Я съел полови́ну пи́ццы.",
+   "ex_it": "Ho mangiato metà pizza."
+  },
+  {
+   "w": "семь",
+   "tr": "siem'",
+   "it": "sette",
+   "pos": "num",
+   "note": "",
+   "ex": "Я встаю́ в семь.",
+   "ex_it": "Mi alzo alle sette."
+  },
+  {
+   "w": "мно́гие",
+   "tr": "mnòghiie",
+   "it": "molti",
+   "pos": "pron",
+   "note": "Solo plurale",
+   "ex": "Мно́гие хотя́т бе́гать.",
+   "ex_it": "Molti vogliono correre."
+  },
+  {
+   "w": "большинство́",
+   "tr": "balshinstvò",
+   "it": "maggioranza",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Большинство́ люде́й спит но́чью.",
+   "ex_it": "La maggioranza delle persone dorme di notte."
+  },
+  {
+   "w": "во́семь",
+   "tr": "vòsiem'",
+   "it": "otto",
+   "pos": "num",
+   "note": "",
+   "ex": "Мы начина́ем в во́семь.",
+   "ex_it": "Iniziamo alle otto."
+  },
+  {
+   "w": "число́",
+   "tr": "cislò",
+   "it": "numero, data",
+   "pos": "n",
+   "note": "n.; pl. чи́сла",
+   "ex": "Како́е сего́дня число́?",
+   "ex_it": "Che data è oggi?"
+  },
+  {
+   "w": "тро́е",
+   "tr": "tròie",
+   "it": "in tre",
+   "pos": "num",
+   "note": "Per gruppi di persone: тро́е дру́зей",
+   "ex": "Нас тро́е в за́ле.",
+   "ex_it": "Siamo in tre in palestra."
+  },
+  {
+   "w": "де́вять",
+   "tr": "dièviat'",
+   "it": "nove",
+   "pos": "num",
+   "note": "",
+   "ex": "Мне де́вять лет.",
+   "ex_it": "Ho nove anni."
+  },
+  {
+   "w": "плюс",
+   "tr": "pliùs",
+   "it": "più, vantaggio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то большо́й плюс.",
+   "ex_it": "È un grande vantaggio."
+  },
+  {
+   "w": "два́дцать",
+   "tr": "dvàtsat'",
+   "it": "venti",
+   "pos": "num",
+   "note": "",
+   "ex": "Мне два́дцать лет.",
+   "ex_it": "Ho vent'anni."
+  },
+  {
+   "w": "метр",
+   "tr": "mietr",
+   "it": "metro",
+   "pos": "n",
+   "note": "m.; dopo 2-4: два ме́тра, dopo 5: пять ме́тров",
+   "ex": "Зал дли́нный: пятьдеся́т ме́тров.",
+   "ex_it": "La sala è lunga cinquanta metri."
+  },
+  {
+   "w": "два́жды",
+   "tr": "dvàzhdy",
+   "it": "due volte",
+   "pos": "adv",
+   "note": "",
+   "ex": "Я бе́гаю два́жды в день.",
+   "ex_it": "Corro due volte al giorno."
+  },
+  {
+   "w": "ноль",
+   "tr": "nol'",
+   "it": "zero",
+   "pos": "num",
+   "note": "m.; anche нуль",
+   "ex": "У меня́ ноль эне́ргии.",
+   "ex_it": "Ho zero energia."
+  },
+  {
+   "w": "оди́ннадцать",
+   "tr": "adìnatsat'",
+   "it": "undici",
+   "pos": "num",
+   "note": "",
+   "ex": "Я прихожу́ в оди́ннадцать.",
+   "ex_it": "Arrivo alle undici."
+  },
+  {
+   "w": "двена́дцать",
+   "tr": "dvinàtsat'",
+   "it": "dodici",
+   "pos": "num",
+   "note": "",
+   "ex": "Обе́д в двена́дцать.",
+   "ex_it": "Il pranzo è alle dodici."
+  },
+  {
+   "w": "трина́дцать",
+   "tr": "trinàtsat'",
+   "it": "tredici",
+   "pos": "num",
+   "note": "",
+   "ex": "У меня́ трина́дцать ученико́в.",
+   "ex_it": "Ho tredici allievi."
+  },
+  {
+   "w": "четы́рнадцать",
+   "tr": "citýrnatsat'",
+   "it": "quattordici",
+   "pos": "num",
+   "note": "",
+   "ex": "В за́ле четы́рнадцать тренажёров.",
+   "ex_it": "In palestra ci sono quattordici macchinari."
+  },
+  {
+   "w": "пятна́дцать",
+   "tr": "pitnàtsat'",
+   "it": "quindici",
+   "pos": "num",
+   "note": "",
+   "ex": "Разми́нка — пятна́дцать мину́т.",
+   "ex_it": "Il riscaldamento dura quindici minuti."
+  },
+  {
+   "w": "шестна́дцать",
+   "tr": "shisnàtsat'",
+   "it": "sedici",
+   "pos": "num",
+   "note": "",
+   "ex": "Ему́ шестна́дцать лет.",
+   "ex_it": "Ha sedici anni."
+  },
+  {
+   "w": "семна́дцать",
+   "tr": "simnàtsat'",
+   "it": "diciassette",
+   "pos": "num",
+   "note": "",
+   "ex": "Сестре́ семна́дцать лет.",
+   "ex_it": "Mia sorella ha diciassette anni."
+  },
+  {
+   "w": "восемна́дцать",
+   "tr": "vasimnàtsat'",
+   "it": "diciotto",
+   "pos": "num",
+   "note": "",
+   "ex": "Бра́ту восемна́дцать лет.",
+   "ex_it": "Mio fratello ha diciotto anni."
+  },
+  {
+   "w": "девятна́дцать",
+   "tr": "divitnàtsat'",
+   "it": "diciannove",
+   "pos": "num",
+   "note": "",
+   "ex": "В гру́ппе девятна́дцать челове́к.",
+   "ex_it": "Nel gruppo ci sono diciannove persone."
+  },
+  {
+   "w": "три́дцать",
+   "tr": "trìtsat'",
+   "it": "trenta",
+   "pos": "num",
+   "note": "",
+   "ex": "Трениро́вка — три́дцать мину́т.",
+   "ex_it": "L'allenamento dura trenta minuti."
+  },
+  {
+   "w": "со́рок",
+   "tr": "sòrak",
+   "it": "quaranta",
+   "pos": "num",
+   "note": "Eccezione: non finisce in -дцать",
+   "ex": "Сто́ит со́рок рубле́й.",
+   "ex_it": "Costa quaranta rubli."
+  },
+  {
+   "w": "пятьдеся́т",
+   "tr": "pitdisiàt",
+   "it": "cinquanta",
+   "pos": "num",
+   "note": "",
+   "ex": "Э́то сто́ит пятьдеся́т рубле́й.",
+   "ex_it": "Costa cinquanta rubli."
+  },
+  {
+   "w": "шестьдеся́т",
+   "tr": "shizdisiàt",
+   "it": "sessanta",
+   "pos": "num",
+   "note": "",
+   "ex": "В ча́се шестьдеся́т мину́т.",
+   "ex_it": "In un'ora ci sono sessanta minuti."
+  },
+  {
+   "w": "се́мьдесят",
+   "tr": "sièmdisiat",
+   "it": "settanta",
+   "pos": "num",
+   "note": "",
+   "ex": "Ему́ се́мьдесят лет.",
+   "ex_it": "Ha settant'anni."
+  },
+  {
+   "w": "во́семьдесят",
+   "tr": "vòsiemdisiat",
+   "it": "ottanta",
+   "pos": "num",
+   "note": "",
+   "ex": "Здесь во́семьдесят челове́к.",
+   "ex_it": "Qui ci sono ottanta persone."
+  },
+  {
+   "w": "девяно́сто",
+   "tr": "divianòsta",
+   "it": "novanta",
+   "pos": "num",
+   "note": "",
+   "ex": "Девяно́сто проце́нтов — э́то мно́го.",
+   "ex_it": "Novanta per cento è tanto."
+  },
+  {
+   "w": "сто",
+   "tr": "sto",
+   "it": "cento",
+   "pos": "num",
+   "note": "",
+   "ex": "Мне ну́жно сто рубле́й.",
+   "ex_it": "Mi servono cento rubli."
+  },
+  {
+   "w": "две́сти",
+   "tr": "dvièsti",
+   "it": "duecento",
+   "pos": "num",
+   "note": "",
+   "ex": "Э́то сто́ит две́сти рубле́й.",
+   "ex_it": "Costa duecento rubli."
+  }
+ ],
+ "grammar": {
+  "title": "I numeri e la forma del nome",
+  "text": [
+   "Dopo il numero il nome cambia forma. Dopo «uno» resta al singolare (оди́н рубль). Dopo 2, 3 e 4 prende la forma del genitivo singolare (два рубля́, три неде́ли). Dopo 5 e oltre prende il genitivo plurale (пять рубле́й, пять неде́ль).",
+   "Lo stesso vale per i numeri composti: conta solo l'ultima cifra. Per esempio два́дцать оди́н рубль, два́дцать два рубля́, два́дцать пять рубле́й. Fanno eccezione i numeri da 11 a 14, che vogliono sempre il plurale: оди́ннадцать рубле́й.",
+   "Attenzione: «uno» e «due» cambiano col genere: оди́н ключ, одна́ су́мка, одно́ окно́; два ключа́, две су́мки."
+  ],
+  "table": {
+   "head": [
+    "Numero",
+    "Forma del nome",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "1",
+     "singolare",
+     "оди́н рубль"
+    ],
+    [
+     "2, 3, 4",
+     "genitivo singolare",
+     "два рубля́, три неде́ли"
+    ],
+    [
+     "5-20",
+     "genitivo plurale",
+     "пять рубле́й, пять неде́ль"
+    ],
+    [
+     "21",
+     "singolare",
+     "два́дцать оди́н рубль"
+    ],
+    [
+     "22-24",
+     "genitivo singolare",
+     "два́дцать два рубля́"
+    ],
+    [
+     "25-30",
+     "genitivo plurale",
+     "два́дцать пять рубле́й"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "У меня́ оди́н ключ.",
+    "it": "Ho una chiave."
+   },
+   {
+    "t": "Здесь два за́ла.",
+    "it": "Qui ci sono due sale."
+   },
+   {
+    "t": "У меня́ три су́мки.",
+    "it": "Ho tre borse."
+   },
+   {
+    "t": "Э́то сто́ит пять рубле́й.",
+    "it": "Costa cinque rubli."
+   },
+   {
+    "t": "В неде́ле семь дней.",
+    "it": "In una settimana ci sono sette giorni."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "L'abbonamento",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Ли́за",
+    "t": "Здра́вствуйте! Ско́лько сто́ит абонеме́нт?",
+    "it": "Buongiorno! Quanto costa l'abbonamento?"
+   },
+   {
+    "s": "B",
+    "name": "Ви́ктор",
+    "t": "Здра́вствуйте! Оди́н ме́сяц — две ты́сячи рубле́й.",
+    "it": "Buongiorno! Un mese costa duemila rubli."
+   },
+   {
+    "s": "A",
+    "name": "Ли́за",
+    "t": "Э́то мно́го. А три ме́сяца?",
+    "it": "È tanto. E tre mesi?"
+   },
+   {
+    "s": "B",
+    "name": "Ви́ктор",
+    "t": "Три ме́сяца — пять ты́сяч рубле́й.",
+    "it": "Tre mesi costano cinquemila rubli."
+   },
+   {
+    "s": "A",
+    "name": "Ли́за",
+    "t": "Хорошо́. А ско́лько раз в неде́лю мо́жно приходи́ть?",
+    "it": "Bene. Quante volte a settimana si può venire?"
+   },
+   {
+    "s": "B",
+    "name": "Ви́ктор",
+    "t": "Ско́лько хоти́те: хоть семь раз.",
+    "it": "Quante volte volete: anche sette."
+   },
+   {
+    "s": "A",
+    "name": "Ли́за",
+    "t": "Отли́чно! Я бу́ду приходи́ть три ра́за.",
+    "it": "Benissimo! Verrò tre volte."
+   },
+   {
+    "s": "B",
+    "name": "Ви́ктор",
+    "t": "Дава́йте ваш но́мер телефо́на.",
+    "it": "Mi dia il Suo numero di telefono."
+   },
+   {
+    "s": "A",
+    "name": "Ли́за",
+    "t": "Мой но́мер: во́семь, де́вять, пять, ноль, оди́н, два.",
+    "it": "Il mio numero: otto, nove, cinque, zero, uno, due."
+   },
+   {
+    "s": "B",
+    "name": "Ви́ктор",
+    "t": "Спаси́бо! Ждём вас в понеде́льник.",
+    "it": "Grazie! Vi aspettiamo lunedì."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Ско́лько э́то сто́ит?",
+   "it": "Quanto costa?"
+  },
+  {
+   "t": "Ско́лько вам лет?",
+   "it": "Quanti anni ha?"
+  },
+  {
+   "t": "Мне три́дцать лет.",
+   "it": "Ho trent'anni."
+  },
+  {
+   "t": "Како́й у вас но́мер телефо́на?",
+   "it": "Qual è il Suo numero di telefono?"
+  },
+  {
+   "t": "Мне два, пожа́луйста.",
+   "it": "Ne vorrei due, per favore."
+  },
+  {
+   "t": "Оди́н, два, три!",
+   "it": "Uno, due, tre!"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Ho due chiavi.»",
+   "a": "У меня́ два ключа́."
+  },
+  {
+   "q": "Traduci: «Costa cinquanta rubli.»",
+   "a": "Э́то сто́ит пятьдеся́т рубле́й."
+  },
+  {
+   "q": "Completa: У меня́ ___ су́мки. (3)",
+   "a": "У меня́ три су́мки."
+  },
+  {
+   "q": "Completa con la forma giusta: оди́н рубль, два ___, пять ___.",
+   "a": "Два рубля́, пять рубле́й."
+  },
+  {
+   "q": "Scrivi in russo il numero 20.",
+   "a": "Два́дцать."
+  },
+  {
+   "q": "Traduci: «Ho trenta euro.»",
+   "a": "У меня́ три́дцать е́вро."
+  },
+  {
+   "q": "Traduci: «Il riscaldamento dura quindici minuti.»",
+   "a": "Разми́нка — пятна́дцать мину́т."
+  },
+  {
+   "q": "Completa: В неде́ле ___ дней. (7)",
+   "a": "В неде́ле семь дней."
+  }
+ ],
+ "tip": "I numeri si imparano meglio a gruppi: prima da 1 a 10, poi da 11 a 19 (finiscono tutti in -надцать), poi le decine. Ripetili ad alta voce mentre conti le ripetizioni in palestra: è l'allenamento perfetto."
+}

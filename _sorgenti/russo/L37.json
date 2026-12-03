@@ -1,0 +1,644 @@
+{
+ "n": 37,
+ "title": "Avverbi utili 2",
+ "intro": "In questa lezione impari 50 avverbi e piccole parole che rendono il russo più naturale: «naturalmente», «probabilmente», «in compenso», «nonostante». Impari anche il possessivo riflessivo свой. Ti serve per esprimere opinioni, sfumature e commenti nella conversazione.",
+ "words": [
+  {
+   "w": "навсегда́",
+   "tr": "nafsigdà",
+   "it": "per sempre",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Он уе́хал навсегда́.",
+   "ex_it": "È partito per sempre."
+  },
+  {
+   "w": "вполне́",
+   "tr": "fpalnè",
+   "it": "del tutto, abbastanza",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Э́то вполне́ норма́льно.",
+   "ex_it": "È del tutto normale."
+  },
+  {
+   "w": "определённо",
+   "tr": "apridiliònna",
+   "it": "decisamente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Э́то определённо хоро́шая иде́я.",
+   "ex_it": "È decisamente una buona idea."
+  },
+  {
+   "w": "всё-та́ки",
+   "tr": "fsio-tàki",
+   "it": "comunque, tuttavia",
+   "pos": "part",
+   "note": "part.",
+   "ex": "Я всё-та́ки куплю́ э́ту су́мку.",
+   "ex_it": "Comunque comprerò questa borsa."
+  },
+  {
+   "w": "ли́чно",
+   "tr": "lìcna",
+   "it": "personalmente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Ли́чно я не согла́сен.",
+   "ex_it": "Personalmente non sono d'accordo."
+  },
+  {
+   "w": "разуме́ется",
+   "tr": "razumèitsa",
+   "it": "naturalmente",
+   "pos": "part",
+   "note": "part.",
+   "ex": "Разуме́ется, я помогу́.",
+   "ex_it": "Naturalmente, aiuterò."
+  },
+  {
+   "w": "ви́димо",
+   "tr": "vìdima",
+   "it": "evidentemente, a quanto pare",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Ви́димо, он заболе́л.",
+   "ex_it": "A quanto pare si è ammalato."
+  },
+  {
+   "w": "ме́нее",
+   "tr": "mènii",
+   "it": "meno",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Э́то ме́нее ва́жно.",
+   "ex_it": "Questo è meno importante."
+  },
+  {
+   "w": "необходи́мо",
+   "tr": "niapkhadìma",
+   "it": "è necessario",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Необходи́мо ра́но ложи́ться спать.",
+   "ex_it": "È necessario andare a letto presto."
+  },
+  {
+   "w": "случа́йно",
+   "tr": "sluciàina",
+   "it": "per caso",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Я случа́йно встре́тил дру́га.",
+   "ex_it": "Ho incontrato per caso un amico."
+  },
+  {
+   "w": "вы́ше",
+   "tr": "výshi",
+   "it": "più in alto, sopra",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Подними́ ру́ку вы́ше!",
+   "ex_it": "Alza il braccio più in alto!"
+  },
+  {
+   "w": "во́все",
+   "tr": "vòfsi",
+   "it": "affatto",
+   "pos": "adv",
+   "note": "adv.; di solito con не",
+   "ex": "Он во́все не уста́л.",
+   "ex_it": "Non è affatto stanco."
+  },
+  {
+   "w": "ва́у",
+   "tr": "vàu",
+   "it": "wow",
+   "pos": "inter",
+   "note": "inter.",
+   "ex": "Ва́у, как краси́во!",
+   "ex_it": "Wow, che bello!"
+  },
+  {
+   "w": "наве́рно",
+   "tr": "navèrna",
+   "it": "probabilmente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Он, наве́рно, до́ма.",
+   "ex_it": "Sarà probabilmente a casa."
+  },
+  {
+   "w": "ве́чно",
+   "tr": "vècna",
+   "it": "sempre, eternamente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Ты ве́чно опа́здываешь!",
+   "ex_it": "Arrivi sempre in ritardo!"
+  },
+  {
+   "w": "поско́льку",
+   "tr": "paskòl'ku",
+   "it": "dato che, poiché",
+   "pos": "conj",
+   "note": "conj.",
+   "ex": "Поско́льку ты здесь, помоги́ мне.",
+   "ex_it": "Dato che sei qui, aiutami."
+  },
+  {
+   "w": "весьма́",
+   "tr": "vis'mà",
+   "it": "assai, molto",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Э́то весьма́ интере́сно.",
+   "ex_it": "È assai interessante."
+  },
+  {
+   "w": "глу́по",
+   "tr": "glùpa",
+   "it": "stupido, stupidamente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Э́то бы́ло глу́по.",
+   "ex_it": "Era stupido."
+  },
+  {
+   "w": "приме́рно",
+   "tr": "primèrna",
+   "it": "circa",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Э́то сто́ит приме́рно сто рубле́й.",
+   "ex_it": "Costa circa cento rubli."
+  },
+  {
+   "w": "ви́дно",
+   "tr": "vìdna",
+   "it": "si vede",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Отсю́да ви́дно мо́ре.",
+   "ex_it": "Da qui si vede il mare."
+  },
+  {
+   "w": "заба́вно",
+   "tr": "zabàvna",
+   "it": "divertente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Э́то о́чень заба́вно.",
+   "ex_it": "È molto divertente."
+  },
+  {
+   "w": "вряд",
+   "tr": "vriat",
+   "it": "difficilmente",
+   "pos": "part",
+   "note": "part.; si usa sempre con ли: вряд ли",
+   "ex": "Вряд ли он придёт.",
+   "ex_it": "È improbabile che venga."
+  },
+  {
+   "w": "несмотря́",
+   "tr": "nismatrià",
+   "it": "nonostante",
+   "pos": "prep",
+   "note": "prep.; несмотря́ на + accusativo",
+   "ex": "Несмотря́ на дождь, мы гуля́ем.",
+   "ex_it": "Nonostante la pioggia, facciamo una passeggiata."
+  },
+  {
+   "w": "кое-кто́",
+   "tr": "kai-kto",
+   "it": "qualcuno",
+   "pos": "pron",
+   "note": "pron.",
+   "ex": "Кое-кто́ хо́чет с тобо́й поговори́ть.",
+   "ex_it": "Qualcuno vuole parlare con te."
+  },
+  {
+   "w": "пожа́луй",
+   "tr": "pazhàlui",
+   "it": "forse",
+   "pos": "part",
+   "note": "part.",
+   "ex": "Пожа́луй, ты прав.",
+   "ex_it": "Forse hai ragione."
+  },
+  {
+   "w": "недоста́точно",
+   "tr": "nidastàtacna",
+   "it": "non abbastanza",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Э́того недоста́точно.",
+   "ex_it": "Questo non basta."
+  },
+  {
+   "w": "когда́-то",
+   "tr": "kagdà-to",
+   "it": "una volta, un tempo",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Когда́-то я игра́л в футбо́л.",
+   "ex_it": "Una volta giocavo a calcio."
+  },
+  {
+   "w": "едва́",
+   "tr": "idvà",
+   "it": "appena",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Я едва́ успе́л на по́езд.",
+   "ex_it": "Ho fatto appena in tempo a prendere il treno."
+  },
+  {
+   "w": "спустя́",
+   "tr": "spustià",
+   "it": "dopo, trascorso",
+   "pos": "prep",
+   "note": "prep.",
+   "ex": "Спустя́ год мы верну́лись домо́й.",
+   "ex_it": "Dopo un anno siamo tornati a casa."
+  },
+  {
+   "w": "потряса́юще",
+   "tr": "patrissàiusci",
+   "it": "fantastico, in modo sbalorditivo",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Ты вы́глядишь потряса́юще!",
+   "ex_it": "Stai benissimo!"
+  },
+  {
+   "w": "по́лно",
+   "tr": "pòlna",
+   "it": "pieno, in abbondanza",
+   "pos": "adv",
+   "note": "adv.; anche «basta!»",
+   "ex": "В за́ле по́лно люде́й.",
+   "ex_it": "In sala c'è pieno di gente."
+  },
+  {
+   "w": "великоле́пно",
+   "tr": "vilikalèpna",
+   "it": "magnificamente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Он великоле́пно игра́ет.",
+   "ex_it": "Gioca magnificamente."
+  },
+  {
+   "w": "по-пре́жнему",
+   "tr": "po-prèzhnimu",
+   "it": "come prima, ancora",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Он по-пре́жнему живёт здесь.",
+   "ex_it": "Vive ancora qui."
+  },
+  {
+   "w": "во́время",
+   "tr": "vòvrimia",
+   "it": "in tempo",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Мы пришли́ во́время.",
+   "ex_it": "Siamo arrivati in tempo."
+  },
+  {
+   "w": "зато́",
+   "tr": "zatò",
+   "it": "in compenso, però",
+   "pos": "conj",
+   "note": "conj.",
+   "ex": "До́рого, зато́ вку́сно.",
+   "ex_it": "Costa tanto, ma in compenso è buono."
+  },
+  {
+   "w": "согла́сно",
+   "tr": "saglàsna",
+   "it": "secondo, conformemente a",
+   "pos": "prep",
+   "note": "prep. + dativo",
+   "ex": "Согла́сно расписа́нию, по́езд придёт в пять.",
+   "ex_it": "Secondo l'orario, il treno arriva alle cinque."
+  },
+  {
+   "w": "чи́сто",
+   "tr": "cìsta",
+   "it": "pulito, puro",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "В спортза́ле чи́сто и свежо́.",
+   "ex_it": "In palestra è pulito e fresco."
+  },
+  {
+   "w": "вне",
+   "tr": "vne",
+   "it": "fuori da",
+   "pos": "prep",
+   "note": "prep. + genitivo",
+   "ex": "Он живёт вне го́рода.",
+   "ex_it": "Vive fuori città."
+  },
+  {
+   "w": "су́пер",
+   "tr": "sùpir",
+   "it": "super",
+   "pos": "adv",
+   "note": "adv.; indeclinabile",
+   "ex": "Всё су́пер!",
+   "ex_it": "Va tutto benissimo!"
+  },
+  {
+   "w": "слегка́",
+   "tr": "slikkà",
+   "it": "leggermente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Я слегка́ уста́л.",
+   "ex_it": "Sono un po' stanco."
+  },
+  {
+   "w": "краси́во",
+   "tr": "krassìva",
+   "it": "bello, in modo bello",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Здесь о́чень краси́во.",
+   "ex_it": "Qui è molto bello."
+  },
+  {
+   "w": "практи́чески",
+   "tr": "praktìciski",
+   "it": "praticamente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Я практи́чески гото́в.",
+   "ex_it": "Sono praticamente pronto."
+  },
+  {
+   "w": "ми́мо",
+   "tr": "mìma",
+   "it": "accanto, oltre",
+   "pos": "prep",
+   "note": "prep. + genitivo",
+   "ex": "Мы прошли́ ми́мо по́чты.",
+   "ex_it": "Siamo passati davanti alla posta."
+  },
+  {
+   "w": "осо́бо",
+   "tr": "assòba",
+   "it": "particolarmente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Я осо́бо не уста́л.",
+   "ex_it": "Non sono particolarmente stanco."
+  },
+  {
+   "w": "во́зле",
+   "tr": "vòzli",
+   "it": "accanto a",
+   "pos": "prep",
+   "note": "prep. + genitivo",
+   "ex": "Мой дом во́зле па́рка.",
+   "ex_it": "Casa mia è vicino al parco."
+  },
+  {
+   "w": "удиви́тельно",
+   "tr": "udivìtil'na",
+   "it": "sorprendentemente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Удиви́тельно, но э́то пра́вда.",
+   "ex_it": "Sorprendentemente, è la verità."
+  },
+  {
+   "w": "сты́дно",
+   "tr": "stýdna",
+   "it": "(ho) vergogna",
+   "pos": "adv",
+   "note": "adv.; si usa con il dativo: мне сты́дно",
+   "ex": "Мне сты́дно за свою́ оши́бку.",
+   "ex_it": "Mi vergogno del mio errore."
+  },
+  {
+   "w": "я́вно",
+   "tr": "iàvna",
+   "it": "chiaramente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Он я́вно уста́л.",
+   "ex_it": "È chiaramente stanco."
+  },
+  {
+   "w": "столь",
+   "tr": "stol'",
+   "it": "così, tanto",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Не будь столь строг!",
+   "ex_it": "Non essere così severo!"
+  },
+  {
+   "w": "по-настоя́щему",
+   "tr": "po-nastaiàscimu",
+   "it": "davvero",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Я по-настоя́щему рад вас ви́деть.",
+   "ex_it": "Sono davvero felice di vederla."
+  }
+ ],
+ "grammar": {
+  "title": "Il possessivo riflessivo свой",
+  "text": [
+   "Свой significa «proprio» e si riferisce al soggetto della frase. Si usa quando il possessore è lo stesso che compie l'azione: «Я люблю́ свою́ рабо́ту» (amo il mio lavoro).",
+   "Con la terza persona fa la differenza: «Он лю́бит свою́ семью́» = ama la propria famiglia; «Он лю́бит её семью́» = ama la famiglia di lei.",
+   "Свой cambia come мой: свой (m.), своя́ (f.), своё (n.), свои́ (pl.). Con я, ты, мы, вы puoi usare anche мой, твой, наш, ваш, ma свой è molto naturale."
+  ],
+  "table": {
+   "head": [
+    "Soggetto",
+    "Frase con свой",
+    "Significato"
+   ],
+   "rows": [
+    [
+     "Я",
+     "Я беру́ свой рюкза́к.",
+     "Prendo il mio zaino."
+    ],
+    [
+     "Ты",
+     "Ты берёшь свой рюкза́к.",
+     "Prendi il tuo zaino."
+    ],
+    [
+     "Он",
+     "Он берёт свой рюкза́к.",
+     "Prende il suo zaino."
+    ],
+    [
+     "Мы",
+     "Мы берём свои́ ве́щи.",
+     "Prendiamo le nostre cose."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Я люблю́ свою́ рабо́ту.",
+    "it": "Amo il mio lavoro."
+   },
+   {
+    "t": "Он лю́бит свою́ семью́.",
+    "it": "Lui ama la propria famiglia."
+   },
+   {
+    "t": "Ты взял свой телефо́н?",
+    "it": "Hai preso il tuo telefono?"
+   },
+   {
+    "t": "Они́ лю́бят свой го́род.",
+    "it": "Amano la propria città."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Un fine settimana in montagna",
+  "lines": [
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Ива́н, как ты провёл выходны́е?",
+    "it": "Ivan, come hai passato il fine settimana?"
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Великоле́пно! Мы ходи́ли в го́ры.",
+    "it": "Magnificamente! Siamo andati in montagna."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Ва́у! Там, наве́рно, о́чень краси́во?",
+    "it": "Wow! Lassù sarà molto bello?"
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Да, удиви́тельно краси́во. Я практи́чески не хоте́л возвраща́ться.",
+    "it": "Sì, incredibilmente bello. Non volevo praticamente tornare."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "А пого́да?",
+    "it": "E il tempo?"
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Снача́ла шёл дождь, зато́ пото́м бы́ло со́лнце.",
+    "it": "Prima pioveva, ma in compenso poi c'era il sole."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Вы вы́шли во́время?",
+    "it": "Siete usciti in tempo?"
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Да, мы вы́шли ра́но, едва́ ста́ло светло́.",
+    "it": "Sì, siamo usciti presto, appena si è fatto chiaro."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Я ли́чно люблю́ мо́ре, но го́ры — э́то то́же су́пер.",
+    "it": "Personalmente amo il mare, ma anche la montagna è super."
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Пое́дем вме́сте в сле́дующий раз!",
+    "it": "Andiamo insieme la prossima volta!"
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Обяза́тельно! Я по-настоя́щему хочу́.",
+    "it": "Certamente! Lo voglio davvero."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Я ли́чно так ду́маю.",
+   "it": "Personalmente la penso così."
+  },
+  {
+   "t": "Разуме́ется!",
+   "it": "Naturalmente!"
+  },
+  {
+   "t": "Э́то весьма́ ва́жно.",
+   "it": "È assai importante."
+  },
+  {
+   "t": "Мы пришли́ во́время.",
+   "it": "Siamo arrivati in tempo."
+  },
+  {
+   "t": "Ви́дно, что ты уста́л.",
+   "it": "Si vede che sei stanco."
+  },
+  {
+   "t": "Вряд ли э́то полу́чится.",
+   "it": "È improbabile che funzioni."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Naturalmente, aiuterò.»",
+   "a": "Разуме́ется, я помогу́."
+  },
+  {
+   "q": "Traduci: «Qui è molto bello.»",
+   "a": "Здесь о́чень краси́во."
+  },
+  {
+   "q": "Completa con свой/своя/своё/свои: «Я люблю́ ___ рабо́ту.»",
+   "a": "Я люблю́ свою́ рабо́ту."
+  },
+  {
+   "q": "Traduci: «Siamo arrivati in tempo.»",
+   "a": "Мы пришли́ во́время."
+  },
+  {
+   "q": "Traduci: «Costa tanto, ma in compenso è buono.»",
+   "a": "До́рого, зато́ вку́сно."
+  },
+  {
+   "q": "Completa: «Он живёт ___ го́рода.» (fuori da)",
+   "a": "Он живёт вне го́рода."
+  },
+  {
+   "q": "Traduci: «È improbabile che venga.»",
+   "a": "Вряд ли он придёт."
+  },
+  {
+   "q": "Completa con свой: «Он лю́бит ___ семью́.» (la propria famiglia)",
+   "a": "Он лю́бит свою́ семью́."
+  }
+ ],
+ "tip": "Le parole di questa lezione sono piccole ma fanno suonare il russo naturale: зато́, вряд ли, наве́рно. Prova a inserirne una al giorno quando parli da solo in russo. Nota: «Ва́у» è un'esclamazione moderna, presa dall'inglese."
+}

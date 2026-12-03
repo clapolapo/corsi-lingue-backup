@@ -1,0 +1,592 @@
+{
+ "n": 34,
+ "title": "Parole utili 2",
+ "intro": "In questa lezione impari 50 nomi utili per descrivere oggetti, luoghi e situazioni. Impari anche a usare il congiuntivo dopo querer que, esperar que e ojalá, per esprimere desideri e speranze. Ti serve per chiedere cose agli altri in modo naturale.",
+ "words": [
+  {
+   "w": "el rato",
+   "it": "momento, un po' di tempo",
+   "pos": "n",
+   "note": "un rato = un po'; hasta luego = a dopo",
+   "ex": "Espera un rato, ya vengo.",
+   "ex_it": "Aspetta un momento, arrivo subito."
+  },
+  {
+   "w": "la base",
+   "it": "base",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La base del ejercicio es la postura.",
+   "ex_it": "La base dell'esercizio è la postura."
+  },
+  {
+   "w": "la posición",
+   "it": "posizione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Cambia la posición de los pies.",
+   "ex_it": "Cambia la posizione dei piedi."
+  },
+  {
+   "w": "el honor",
+   "it": "onore",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Es un honor trabajar contigo.",
+   "ex_it": "È un onore lavorare con te."
+  },
+  {
+   "w": "la obra",
+   "it": "opera, lavoro",
+   "pos": "n",
+   "note": "obras = lavori in corso",
+   "ex": "Hay obras en la calle del gimnasio.",
+   "ex_it": "Ci sono lavori nella strada della palestra."
+  },
+  {
+   "w": "el nivel",
+   "it": "livello",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Mi nivel de inglés es bajo.",
+   "ex_it": "Il mio livello di inglese è basso."
+  },
+  {
+   "w": "la especie",
+   "it": "specie",
+   "pos": "n",
+   "note": "femminile; è invariabile al plurale: las especies",
+   "ex": "Es una especie de pan dulce.",
+   "ex_it": "È una specie di pane dolce."
+  },
+  {
+   "w": "la reina",
+   "it": "regina",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La reina vive en un palacio.",
+   "ex_it": "La regina vive in un palazzo."
+  },
+  {
+   "w": "el invitado",
+   "it": "ospite, invitato",
+   "pos": "n",
+   "note": "femminile: la invitada; FALSO AMICO: ospite = anche huésped",
+   "ex": "Cada invitado trae un regalo.",
+   "ex_it": "Ogni invitato porta un regalo."
+  },
+  {
+   "w": "la operación",
+   "it": "operazione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La operación sale bien, no te preocupes.",
+   "ex_it": "L'operazione va bene, non ti preoccupare."
+  },
+  {
+   "w": "el movimiento",
+   "it": "movimento",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Haz el movimiento muy despacio.",
+   "ex_it": "Fai il movimento molto piano."
+  },
+  {
+   "w": "el toque",
+   "it": "tocco",
+   "pos": "n",
+   "note": "dar un toque = dare un tocco",
+   "ex": "Dale un toque de limón al agua.",
+   "ex_it": "Dai un tocco di limone all'acqua."
+  },
+  {
+   "w": "la cuestión",
+   "it": "questione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Es una cuestión de tiempo.",
+   "ex_it": "È una questione di tempo."
+  },
+  {
+   "w": "el respecto",
+   "it": "rispetto, riguardo",
+   "pos": "n",
+   "note": "si usa quasi solo in al respecto, con respecto a",
+   "ex": "¿Qué opinas al respecto?",
+   "ex_it": "Cosa ne pensi a riguardo?"
+  },
+  {
+   "w": "el regreso",
+   "it": "ritorno",
+   "pos": "n",
+   "note": "maschile; volver = tornare",
+   "ex": "El regreso a casa es largo.",
+   "ex_it": "Il ritorno a casa è lungo."
+  },
+  {
+   "w": "el héroe",
+   "it": "eroe",
+   "pos": "n",
+   "note": "femminile: la heroína; h muta",
+   "ex": "Mi padre es mi héroe.",
+   "ex_it": "Mio padre è il mio eroe."
+  },
+  {
+   "w": "el espíritu",
+   "it": "spirito",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Tienes un buen espíritu deportivo.",
+   "ex_it": "Hai un buono spirito sportivo."
+  },
+  {
+   "w": "la unidad",
+   "it": "unità",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Estudiamos la unidad cinco hoy.",
+   "ex_it": "Oggi studiamo l'unità cinque."
+  },
+  {
+   "w": "la copa",
+   "it": "calice, coppa",
+   "pos": "n",
+   "note": "femminile; copa = bicchiere con il piede, anche trofeo",
+   "ex": "Una copa de vino tinto, por favor.",
+   "ex_it": "Un calice di vino rosso, per favore."
+  },
+  {
+   "w": "el detalle",
+   "it": "dettaglio",
+   "pos": "n",
+   "note": "maschile; tener un detalle = fare un pensiero gentile",
+   "ex": "Cuidamos cada detalle del servicio.",
+   "ex_it": "Curiamo ogni dettaglio del servizio."
+  },
+  {
+   "w": "el vistazo",
+   "it": "occhiata",
+   "pos": "n",
+   "note": "echar un vistazo = dare un'occhiata",
+   "ex": "Echa un vistazo a este horario.",
+   "ex_it": "Dai un'occhiata a questo orario."
+  },
+  {
+   "w": "el interior",
+   "it": "interno",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El interior del coche está limpio.",
+   "ex_it": "L'interno dell'auto è pulito."
+  },
+  {
+   "w": "la marcha",
+   "it": "marcia",
+   "pos": "n",
+   "note": "femminile; también = vita notturna: ir de marcha",
+   "ex": "Prefiero la tercera marcha en subida.",
+   "ex_it": "Preferisco la terza marcia in salita."
+  },
+  {
+   "w": "la marca",
+   "it": "marca",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Esta marca de zapatillas es buena.",
+   "ex_it": "Questa marca di scarpe è buona."
+  },
+  {
+   "w": "el asiento",
+   "it": "sedile, posto a sedere",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Este asiento está libre.",
+   "ex_it": "Questo posto è libero."
+  },
+  {
+   "w": "el trago",
+   "it": "sorso, bicchierino",
+   "pos": "n",
+   "note": "maschile; in America Latina anche \"drink\"",
+   "ex": "Dame un trago de agua.",
+   "ex_it": "Dammi un sorso d'acqua."
+  },
+  {
+   "w": "el estado",
+   "it": "stato",
+   "pos": "n",
+   "note": "maschile; estar = stato fisico",
+   "ex": "Mi estado de ánimo es bueno hoy.",
+   "ex_it": "Il mio umore oggi è buono."
+  },
+  {
+   "w": "el repente",
+   "it": "di colpo",
+   "pos": "n",
+   "note": "esiste quasi solo in de repente",
+   "ex": "De repente empezó a llover.",
+   "ex_it": "Di colpo ha cominciato a piovere."
+  },
+  {
+   "w": "la botella",
+   "it": "bottiglia",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Lleva una botella de agua.",
+   "ex_it": "Porta una bottiglia d'acqua."
+  },
+  {
+   "w": "el sonido",
+   "it": "suono",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El sonido de esta sala es malo.",
+   "ex_it": "L'audio di questa sala è scarso."
+  },
+  {
+   "w": "la red",
+   "it": "rete",
+   "pos": "n",
+   "note": "femminile; la red = anche internet",
+   "ex": "La red del gimnasio es lenta.",
+   "ex_it": "La rete della palestra è lenta."
+  },
+  {
+   "w": "el ruido",
+   "it": "rumore",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "No soporto el ruido por la noche.",
+   "ex_it": "Non sopporto il rumore di notte."
+  },
+  {
+   "w": "la condición",
+   "it": "condizione",
+   "pos": "n",
+   "note": "femminile; a condición de que = a condizione che",
+   "ex": "Mi condición física mejora poco a poco.",
+   "ex_it": "La mia condizione fisica migliora a poco a poco."
+  },
+  {
+   "w": "el pedazo",
+   "it": "pezzo",
+   "pos": "n",
+   "note": "maschile; sinonimo di trozo",
+   "ex": "Quiero un pedazo de tarta.",
+   "ex_it": "Voglio un pezzo di torta."
+  },
+  {
+   "w": "el reloj",
+   "it": "orologio",
+   "pos": "n",
+   "note": "maschile; plurale: los relojes",
+   "ex": "Mi reloj marca las ocho.",
+   "ex_it": "Il mio orologio segna le otto."
+  },
+  {
+   "w": "la intención",
+   "it": "intenzione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "No tengo intención de pagar más.",
+   "ex_it": "Non ho intenzione di pagare di più."
+  },
+  {
+   "w": "la política",
+   "it": "politica",
+   "pos": "n",
+   "note": "femminile; il politico = el político",
+   "ex": "No hablamos de política en el gimnasio.",
+   "ex_it": "Non parliamo di politica in palestra."
+  },
+  {
+   "w": "el propósito",
+   "it": "scopo, proposito",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Mi propósito es correr diez kilómetros.",
+   "ex_it": "Il mio proposito è correre dieci chilometri."
+  },
+  {
+   "w": "la paga",
+   "it": "paga, mancia",
+   "pos": "n",
+   "note": "femminile; paga extra = tredicesima",
+   "ex": "Recibo la paga el día treinta.",
+   "ex_it": "Ricevo la paga il giorno trenta."
+  },
+  {
+   "w": "el presente",
+   "it": "presente",
+   "pos": "n",
+   "note": "maschile; también = regalo (formale)",
+   "ex": "Vivo en el presente, no en el pasado.",
+   "ex_it": "Vivo nel presente, non nel passato."
+  },
+  {
+   "w": "el líder",
+   "it": "capo, leader",
+   "pos": "n",
+   "note": "maschile e femminile: el / la líder",
+   "ex": "Ella es la líder del equipo.",
+   "ex_it": "Lei è la leader della squadra."
+  },
+  {
+   "w": "la necesidad",
+   "it": "bisogno, necessità",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "No hay necesidad de correr.",
+   "ex_it": "Non c'è bisogno di correre."
+  },
+  {
+   "w": "el plato",
+   "it": "piatto",
+   "pos": "n",
+   "note": "maschile; plato combinado = piatto unico",
+   "ex": "Este plato lleva mucho arroz.",
+   "ex_it": "Questo piatto contiene molto riso."
+  },
+  {
+   "w": "la pieza",
+   "it": "pezzo",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Falta una pieza de la máquina.",
+   "ex_it": "Manca un pezzo della macchina."
+  },
+  {
+   "w": "el área",
+   "it": "zona, area",
+   "pos": "n",
+   "note": "femminile ma con el: el área; las áreas",
+   "ex": "Esta área es solo para socios.",
+   "ex_it": "Quest'area è solo per i soci."
+  },
+  {
+   "w": "el acto",
+   "it": "atto, cerimonia",
+   "pos": "n",
+   "note": "maschile; en el acto = subito",
+   "ex": "El acto empieza a las seis.",
+   "ex_it": "La cerimonia inizia alle sei."
+  },
+  {
+   "w": "el agujero",
+   "it": "buco",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Hay un agujero en mi calcetín.",
+   "ex_it": "C'è un buco nel mio calzino."
+  },
+  {
+   "w": "la fuente",
+   "it": "fonte, fontanella, vassoio",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Hay una fuente en el parque.",
+   "ex_it": "C'è una fontana nel parco."
+  },
+  {
+   "w": "la bebida",
+   "it": "bevanda",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La bebida está incluida en el menú.",
+   "ex_it": "La bevanda è inclusa nel menù."
+  },
+  {
+   "w": "el truco",
+   "it": "trucco",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Te enseño un truco para correr mejor.",
+   "ex_it": "Ti insegno un trucco per correre meglio."
+  }
+ ],
+ "grammar": {
+  "title": "Il congiuntivo dopo querer que, esperar que, ojalá",
+  "text": [
+   "Quando il soggetto che vuole è diverso da quello che agisce, si usa que + congiuntivo: quiero que vengas (voglio che tu venga). Se il soggetto è lo stesso, si usa l'infinito: quiero venir.",
+   "Lo stesso vale per esperar que (sperare che), pedir que (chiedere che), preferir que (preferire che) e necesitar que (avere bisogno che). Dopo questi verbi il verbo di sopra è all'indicativo, quello dopo que è al congiuntivo.",
+   "Ojalá significa \"magari, speriamo\" e vuole sempre il congiuntivo: ojalá llueva (magari piova). Si può usare anche senza que."
+  ],
+  "table": {
+   "head": [
+    "Espressione",
+    "Spagnolo",
+    "Italiano"
+   ],
+   "rows": [
+    [
+     "querer que",
+     "Quiero que vengas.",
+     "Voglio che tu venga."
+    ],
+    [
+     "esperar que",
+     "Espero que estés bien.",
+     "Spero che tu stia bene."
+    ],
+    [
+     "pedir que",
+     "Te pido que hables bajo.",
+     "Ti chiedo di parlare piano."
+    ],
+    [
+     "ojalá",
+     "Ojalá haga sol.",
+     "Magari ci sia il sole."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Quiero que vengas conmigo.",
+    "it": "Voglio che tu venga con me."
+   },
+   {
+    "t": "Espero que estés bien.",
+    "it": "Spero che tu stia bene."
+   },
+   {
+    "t": "Ojalá haga buen tiempo mañana.",
+    "it": "Speriamo che domani faccia bel tempo."
+   },
+   {
+    "t": "Prefiero que hablemos después.",
+    "it": "Preferisco che parliamo dopo."
+   },
+   {
+    "t": "Quiero comer ahora.",
+    "it": "Voglio mangiare adesso."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Una invitación",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Pablo, mañana hay una fiesta en el club. ¿Vienes?",
+    "it": "Pablo, domani c'è una festa al club. Vieni?"
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Me encantaría. Espero que sea a una hora razonable.",
+    "it": "Mi piacerebbe tanto. Spero che sia a un'ora ragionevole."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Es a las nueve. Quiero que traigas una bebida.",
+    "it": "È alle nove. Voglio che tu porti una bevanda."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Claro. Una botella de vino, ¿te parece bien?",
+    "it": "Certo. Una bottiglia di vino, ti va bene?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Perfecto. Ojalá venga también el nuevo entrenador.",
+    "it": "Perfetto. Magari venga anche il nuovo allenatore."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "¿Quién es el invitado de honor?",
+    "it": "Chi è l'ospite d'onore?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Es la directora del club. Tiene muy buen nivel de inglés.",
+    "it": "È la direttrice del club. Ha un ottimo livello di inglese."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Entonces echaré un vistazo a mi inglés esta noche.",
+    "it": "Allora darò un'occhiata al mio inglese stasera."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "De repente me da pena dejarte solo en el bar.",
+    "it": "Di colpo mi dispiace lasciarti da solo al bar."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "No pasa nada. Te veo en un rato.",
+    "it": "Non preoccuparti. Ci vediamo tra un po'."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Quiero que vengas.",
+   "it": "Voglio che tu venga."
+  },
+  {
+   "t": "Espero que sí.",
+   "it": "Spero di sì."
+  },
+  {
+   "t": "Ojalá que no llueva.",
+   "it": "Speriamo che non piova."
+  },
+  {
+   "t": "¿Qué opinas al respecto?",
+   "it": "Cosa ne pensi a riguardo?"
+  },
+  {
+   "t": "Echa un vistazo.",
+   "it": "Dai un'occhiata."
+  },
+  {
+   "t": "De repente se fue la luz.",
+   "it": "Di colpo è andata via la luce."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Voglio che tu venga.»",
+   "a": "Quiero que vengas."
+  },
+  {
+   "q": "Completa: Espero que ___ (estar, tú) bien.",
+   "a": "estés"
+  },
+  {
+   "q": "Completa: ___ llueva mañana. (magari)",
+   "a": "Ojalá"
+  },
+  {
+   "q": "Traduci: «Dai un'occhiata.»",
+   "a": "Echa un vistazo."
+  },
+  {
+   "q": "Traduci: «Una bottiglia d'acqua, per favore.»",
+   "a": "Una botella de agua, por favor."
+  },
+  {
+   "q": "Completa: Quiero ___ (venir, io stesso) pronto.",
+   "a": "venir"
+  },
+  {
+   "q": "Traduci: «Di colpo ha cominciato a piovere.»",
+   "a": "De repente empezó a llover."
+  },
+  {
+   "q": "Completa: Espero que ellos ___ (llegar) temprano.",
+   "a": "lleguen"
+  }
+ ],
+ "tip": "Ojalá viene dall'arabo e voleva dire \"se Dio vuole\". Per questo in spagnolo è una parola così naturale e frequente: la senti dappertutto e ti toglie la fatica di costruire frasi lunghe."
+}

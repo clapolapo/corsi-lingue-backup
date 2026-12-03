@@ -1,0 +1,40 @@
+1 Pronomi personali; in russo al presente "essere" non si dice (Я студе́нт)
+2 Il genere dei nomi (maschile, femminile, neutro) e questo/questa (э́тот, э́та, э́то)
+3 Fare domande: intonazione, кто/что/где/когда́/почему́/как
+4 Il presente dei verbi: 1ª coniugazione (знать, де́лать, рабо́тать)
+5 Il presente: 2ª coniugazione (говори́ть) e irregolari (хоте́ть, мочь)
+6 Il plurale dei nomi (nominativo)
+7 I numeri e la forma del nome dopo 1, 2-4, 5+ (оди́н рубль, два рубля́, пять рубле́й)
+8 Il passato (был, была́, бы́ло, бы́ли)
+9 I possessivi (мой, твой, наш, ваш, его́, её, их)
+10 "Avere": у меня́ есть
+11 Gli aggettivi: accordo al nominativo
+12 L'accusativo: il complemento oggetto
+13 Il prepositivo: dove? (в/на + -е)
+14 Verbi di moto: идти́/ходи́ть, е́хать/е́здить
+15 Dove vs verso dove: где + prepositivo, куда́ + accusativo
+16 Il genitivo: нет + genitivo, possesso, quantità
+17 Il genitivo plurale e i numeri
+18 Il dativo: мне нра́вится, мне ну́жно, мне хо́лодно
+19 Il futuro imperfettivo: бу́ду + infinito
+20 L'aspetto verbale: imperfettivo e perfettivo
+21 Il futuro perfettivo (сде́лаю, скажу́)
+22 Lo strumentale: с + strumentale, занима́ться спо́ртом
+23 L'imperativo (скажи́/скажи́те, дава́й)
+24 I pronomi personali nei casi (меня́, тебе́, им...)
+25 I verbi riflessivi in -ся
+26 Verbi di moto con prefissi (при-, у-, в-, вы-, пере-)
+27 Il comparativo (бо́льше, лу́чше, быстре́е)
+28 Il superlativo (са́мый)
+29 Espressioni di tempo (в понеде́льник, в январе́, на про́шлой неде́ле)
+30 Frasi impersonali: мо́жно, нельзя́, на́до, ну́жно
+31 Subordinate: что, потому́ что, е́сли, когда́
+32 Il pronome relativo кото́рый
+33 Il condizionale con бы
+34 Verbi e casi: помога́ть + dativo, ждать + accusativo, боя́ться + genitivo
+35 Ore e date (кото́рый час?, в пять часо́в, пе́рвого ма́я)
+36 La doppia negazione (никто́ не, ничего́ не, никогда́ не)
+37 Il possessivo riflessivo свой
+38 Riconoscere participi e gerundi (base)
+39 Il discorso indiretto (он сказа́л, что...; спроси́л, ли...)
+40 Ripasso: i sei casi in una tabella

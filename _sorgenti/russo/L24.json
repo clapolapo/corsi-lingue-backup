@@ -1,0 +1,665 @@
+{
+ "n": 24,
+ "title": "Descrivere le persone",
+ "intro": "In questa lezione impari gli aggettivi per descrivere le persone: carattere, età, aspetto. Ti servono per parlare di clienti, colleghi e amici (alto, simpatico, serio, divertente). Vedi anche i pronomi personali nei vari casi: меня́, тебе́, им.",
+ "words": [
+  {
+   "w": "хоро́ший",
+   "tr": "kharòshii",
+   "it": "buono, bravo",
+   "pos": "adj",
+   "note": "adj; avv. хорошо́",
+   "ex": "Он хоро́ший тре́нер.",
+   "ex_it": "È un bravo allenatore."
+  },
+  {
+   "w": "вы́глядеть",
+   "tr": "výglidit'",
+   "it": "avere l'aspetto, sembrare",
+   "pos": "v",
+   "note": "impf.; я вы́гляжу, ты вы́глядишь",
+   "ex": "Ты хорошо́ вы́глядишь!",
+   "ex_it": "Stai bene! Hai un bell'aspetto!"
+  },
+  {
+   "w": "вид",
+   "tr": "vit",
+   "it": "aspetto, vista",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Отсю́да хоро́ший вид.",
+   "ex_it": "Da qui c'è una bella vista."
+  },
+  {
+   "w": "до́брый",
+   "tr": "dòbryi",
+   "it": "gentile, buono",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "У неё до́брое се́рдце.",
+   "ex_it": "Ha un cuore buono."
+  },
+  {
+   "w": "настоя́щий",
+   "tr": "nastaiàscii",
+   "it": "vero, attuale",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Он настоя́щий друг.",
+   "ex_it": "È un vero amico."
+  },
+  {
+   "w": "живо́й",
+   "tr": "zhivòi",
+   "it": "vivo, vivace",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Он о́чень живо́й ребёнок.",
+   "ex_it": "È un bambino molto vivace."
+  },
+  {
+   "w": "похо́жий",
+   "tr": "pakhòzhii",
+   "it": "simile",
+   "pos": "adj",
+   "note": "adj; похо́ж на + accusativo = assomiglia a",
+   "ex": "Ты похо́ж на отца́.",
+   "ex_it": "Assomigli a tuo padre."
+  },
+  {
+   "w": "молодо́й",
+   "tr": "maladòi",
+   "it": "giovane",
+   "pos": "adj",
+   "note": "adj; молоды́е = i giovani",
+   "ex": "Он ещё молодо́й.",
+   "ex_it": "È ancora giovane."
+  },
+  {
+   "w": "стра́нный",
+   "tr": "strànnyi",
+   "it": "strano",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Э́то стра́нный челове́к.",
+   "ex_it": "È una persona strana."
+  },
+  {
+   "w": "споко́йный",
+   "tr": "spakòinyi",
+   "it": "tranquillo",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Он споко́йный челове́к.",
+   "ex_it": "È una persona tranquilla."
+  },
+  {
+   "w": "за́нятый",
+   "tr": "zànityi",
+   "it": "occupato",
+   "pos": "adj",
+   "note": "adj; за́нят, занята́, за́нято = sono occupato",
+   "ex": "Я сего́дня о́чень за́нят.",
+   "ex_it": "Oggi sono molto occupato."
+  },
+  {
+   "w": "у́мный",
+   "tr": "ùmnyi",
+   "it": "intelligente",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Он у́мный па́рень.",
+   "ex_it": "È un ragazzo intelligente."
+  },
+  {
+   "w": "высо́кий",
+   "tr": "vysòkii",
+   "it": "alto",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Мой брат о́чень высо́кий.",
+   "ex_it": "Mio fratello è molto alto."
+  },
+  {
+   "w": "ста́рший",
+   "tr": "stàrshii",
+   "it": "maggiore, più anziano",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Э́то мой ста́рший брат.",
+   "ex_it": "Questo è mio fratello maggiore."
+  },
+  {
+   "w": "серьёзный",
+   "tr": "siriòznyi",
+   "it": "serio",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Э́то серьёзный вопро́с.",
+   "ex_it": "È una domanda seria."
+  },
+  {
+   "w": "глу́пый",
+   "tr": "glùpyi",
+   "it": "stupido",
+   "pos": "adj",
+   "note": "adj; può offendere",
+   "ex": "Э́то глу́пая иде́я.",
+   "ex_it": "È un'idea stupida."
+  },
+  {
+   "w": "спосо́бный",
+   "tr": "spasòbnyi",
+   "it": "capace",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Он спосо́бный студе́нт.",
+   "ex_it": "È uno studente capace."
+  },
+  {
+   "w": "сумасше́дший",
+   "tr": "sumashèdshii",
+   "it": "pazzo",
+   "pos": "adj",
+   "note": "adj; anche sostantivo",
+   "ex": "Э́то сумасше́дшая иде́я!",
+   "ex_it": "È un'idea pazza!"
+  },
+  {
+   "w": "ти́хий",
+   "tr": "tìkhii",
+   "it": "tranquillo, silenzioso",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Э́то ти́хий го́род.",
+   "ex_it": "È una città tranquilla."
+  },
+  {
+   "w": "круто́й",
+   "tr": "krutòi",
+   "it": "fico, ripido",
+   "pos": "adj",
+   "note": "adj; colloquiale",
+   "ex": "Он круто́й тре́нер.",
+   "ex_it": "È un allenatore fighissimo."
+  },
+  {
+   "w": "изве́стный",
+   "tr": "izvièsnyi",
+   "it": "famoso, noto",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Он изве́стный спортсме́н.",
+   "ex_it": "È uno sportivo famoso."
+  },
+  {
+   "w": "во́зраст",
+   "tr": "vòzrast",
+   "it": "età",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Како́й у него́ во́зраст?",
+   "ex_it": "Che età ha?"
+  },
+  {
+   "w": "норма́льный",
+   "tr": "narmàl'nyi",
+   "it": "normale",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Э́то норма́льная цена́.",
+   "ex_it": "È un prezzo normale."
+  },
+  {
+   "w": "прия́тный",
+   "tr": "priàtnyi",
+   "it": "piacevole",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "У неё прия́тный го́лос.",
+   "ex_it": "Ha una voce piacevole."
+  },
+  {
+   "w": "взро́слый",
+   "tr": "vzròslyi",
+   "it": "adulto",
+   "pos": "adj",
+   "note": "adj; anche sostantivo",
+   "ex": "Э́то взро́слая гру́ппа.",
+   "ex_it": "Questo è un gruppo per adulti."
+  },
+  {
+   "w": "пья́ный",
+   "tr": "piànyi",
+   "it": "ubriaco",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Не води́ маши́ну пья́ным.",
+   "ex_it": "Non guidare ubriaco."
+  },
+  {
+   "w": "де́тский",
+   "tr": "diètskii",
+   "it": "infantile, per bambini",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Э́то де́тская гру́ппа.",
+   "ex_it": "Questo è un gruppo per bambini."
+  },
+  {
+   "w": "кла́ссный",
+   "tr": "klàssnyi",
+   "it": "fantastico, ottimo",
+   "pos": "adj",
+   "note": "adj; colloquiale",
+   "ex": "У нас кла́ссный тре́нер!",
+   "ex_it": "Abbiamo un allenatore fantastico!"
+  },
+  {
+   "w": "ю́ный",
+   "tr": "iùnyi",
+   "it": "giovane",
+   "pos": "adj",
+   "note": "adj; stile letterario",
+   "ex": "Э́то ю́ный спортсме́н.",
+   "ex_it": "È un giovane sportivo."
+  },
+  {
+   "w": "откры́тый",
+   "tr": "atkrýtyi",
+   "it": "aperto",
+   "pos": "adj",
+   "note": "adj; откры́т, откры́та = è aperto",
+   "ex": "Он откры́тый челове́к.",
+   "ex_it": "È una persona aperta."
+  },
+  {
+   "w": "ли́чность",
+   "tr": "lìcnast'",
+   "it": "personalità",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У неё си́льная ли́чность.",
+   "ex_it": "Ha una forte personalità."
+  },
+  {
+   "w": "спосо́бность",
+   "tr": "spasòbnast'",
+   "it": "capacità",
+   "pos": "n",
+   "note": "f.; pl. спосо́бности",
+   "ex": "У него́ больши́е спосо́бности.",
+   "ex_it": "Ha grandi capacità."
+  },
+  {
+   "w": "мла́дший",
+   "tr": "mlàdshii",
+   "it": "minore, più giovane",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Мой мла́дший брат игра́ет в футбо́л.",
+   "ex_it": "Mio fratello minore gioca a calcio."
+  },
+  {
+   "w": "злой",
+   "tr": "zloi",
+   "it": "cattivo, arrabbiato",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Он не злой, он про́сто уста́л.",
+   "ex_it": "Non è cattivo, è solo stanco."
+  },
+  {
+   "w": "поведе́ние",
+   "tr": "pavidiènie",
+   "it": "comportamento",
+   "pos": "n",
+   "note": "n.",
+   "ex": "У неё хоро́шее поведе́ние.",
+   "ex_it": "Ha un buon comportamento."
+  },
+  {
+   "w": "смешно́й",
+   "tr": "smishnòi",
+   "it": "buffo, divertente",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Он о́чень смешно́й.",
+   "ex_it": "È molto buffo."
+  },
+  {
+   "w": "ве́жливый",
+   "tr": "vèzhlivyi",
+   "it": "educato, cortese",
+   "pos": "adj",
+   "note": "",
+   "ex": "Наш тре́нер всегда́ ве́жливый с клие́нтами.",
+   "ex_it": "Il nostro allenatore è sempre cortese con i clienti."
+  },
+  {
+   "w": "же́нский",
+   "tr": "zhènskii",
+   "it": "femminile",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Э́то же́нская гру́ппа.",
+   "ex_it": "Questo è un gruppo femminile."
+  },
+  {
+   "w": "благода́рный",
+   "tr": "blagadàrnyi",
+   "it": "grato",
+   "pos": "adj",
+   "note": "adj; благода́рен, благода́рна = sono grato",
+   "ex": "Я вам о́чень благода́рен.",
+   "ex_it": "Le sono molto grato."
+  },
+  {
+   "w": "прямо́й",
+   "tr": "primòi",
+   "it": "diretto, dritto",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Э́то пряма́я доро́га.",
+   "ex_it": "Questa è una strada dritta."
+  },
+  {
+   "w": "дово́льный",
+   "tr": "davòl'nyi",
+   "it": "soddisfatto",
+   "pos": "adj",
+   "note": "adj; дово́лен, дово́льна = sono soddisfatto",
+   "ex": "Я дово́лен результа́том.",
+   "ex_it": "Sono soddisfatto del risultato."
+  },
+  {
+   "w": "красота́",
+   "tr": "krasatà",
+   "it": "bellezza",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Красота́: э́то не всё.",
+   "ex_it": "La bellezza non è tutto."
+  },
+  {
+   "w": "безу́мный",
+   "tr": "bizùmnyi",
+   "it": "pazzo, folle",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Э́то безу́мная иде́я.",
+   "ex_it": "È un'idea folle."
+  },
+  {
+   "w": "тала́нт",
+   "tr": "talànt",
+   "it": "talento",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У него́ большо́й тала́нт.",
+   "ex_it": "Ha un grande talento."
+  },
+  {
+   "w": "весёлый",
+   "tr": "visiólyi",
+   "it": "allegro",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Она́ весёлая де́вушка.",
+   "ex_it": "È una ragazza allegra."
+  },
+  {
+   "w": "необы́чный",
+   "tr": "nibýcnyi",
+   "it": "insolito",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Э́то необы́чный спо́соб.",
+   "ex_it": "È un modo insolito."
+  },
+  {
+   "w": "заба́вный",
+   "tr": "zabàvnyi",
+   "it": "divertente, buffo",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Э́то заба́вная исто́рия.",
+   "ex_it": "È una storia divertente."
+  },
+  {
+   "w": "мужско́й",
+   "tr": "mushskòi",
+   "it": "maschile",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Э́то мужска́я раздева́лка.",
+   "ex_it": "Questo è lo spogliatoio maschile."
+  },
+  {
+   "w": "че́стный",
+   "tr": "cèsnyi",
+   "it": "onesto",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Он че́стный челове́к.",
+   "ex_it": "È una persona onesta."
+  },
+  {
+   "w": "хара́ктер",
+   "tr": "kharàktir",
+   "it": "carattere",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У неё си́льный хара́ктер.",
+   "ex_it": "Ha un carattere forte."
+  }
+ ],
+ "grammar": {
+  "title": "I pronomi personali nei casi (меня́, тебе́, им...)",
+  "text": [
+   "I pronomi personali cambiano forma nei casi, come i nomi. Sono le forme che usi di più: меня́ (me, di me), мне (a me), мной (con me). Dopo «non c'è» e molte preposizioni si usa il genitivo (у меня́ есть = ho); come complemento diretto l'accusativo, che per i pronomi ha la stessa forma del genitivo: Я зна́ю его́, Он ви́дит меня́.",
+   "Attenzione: dopo una preposizione, i pronomi di terza persona (его́, её, их, ему́, ей, им) prendono una н- davanti: у него́, к ней, с ним, для неё. Senza preposizione, no: Я зна́ю его́.",
+   "Il dativo serve per «a me, a te» e per le costruzioni come мне нра́вится. Lo strumentale serve dopo с (con): со мной, с тобо́й, с ним. Impara le forme come blocchi: с ней, для вас, о нас."
+  ],
+  "table": {
+   "head": [
+    "Nominativo",
+    "Genitivo / accusativo",
+    "Dativo",
+    "Strumentale"
+   ],
+   "rows": [
+    [
+     "я",
+     "меня́",
+     "мне",
+     "мной"
+    ],
+    [
+     "ты",
+     "тебя́",
+     "тебе́",
+     "тобо́й"
+    ],
+    [
+     "он",
+     "его́",
+     "ему́",
+     "им"
+    ],
+    [
+     "она́",
+     "её",
+     "ей",
+     "ей"
+    ],
+    [
+     "мы",
+     "нас",
+     "нам",
+     "на́ми"
+    ],
+    [
+     "вы",
+     "вас",
+     "вам",
+     "ва́ми"
+    ],
+    [
+     "они́",
+     "их",
+     "им",
+     "и́ми"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Он меня́ хорошо́ зна́ет.",
+    "it": "Mi conosce bene."
+   },
+   {
+    "t": "Мы говори́м с ней по телефо́ну.",
+    "it": "Parliamo con lei al telefono."
+   },
+   {
+    "t": "Э́то пода́рок для тебя́.",
+    "it": "Questo è un regalo per te."
+   },
+   {
+    "t": "Я дово́лен им.",
+    "it": "Sono soddisfatto di lui."
+   },
+   {
+    "t": "Позвони́ нам за́втра.",
+    "it": "Chiamaci domani."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Il nuovo allenatore",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Мари́я",
+    "t": "И́горь, ты ви́дел но́вого тре́нера?",
+    "it": "Igor, hai visto il nuovo allenatore?"
+   },
+   {
+    "s": "B",
+    "name": "И́горь",
+    "t": "Да, ви́дел. Он высо́кий и о́чень си́льный.",
+    "it": "Sì, l'ho visto. È alto e molto forte."
+   },
+   {
+    "s": "A",
+    "name": "Мари́я",
+    "t": "Он молодо́й?",
+    "it": "È giovane?"
+   },
+   {
+    "s": "B",
+    "name": "И́горь",
+    "t": "Ему́ три́дцать лет. Он о́чень хорошо́ вы́глядит.",
+    "it": "Ha trent'anni. Ha un ottimo aspetto."
+   },
+   {
+    "s": "A",
+    "name": "Мари́я",
+    "t": "А хара́ктер? Он до́брый?",
+    "it": "E il carattere? È gentile?"
+   },
+   {
+    "s": "B",
+    "name": "И́горь",
+    "t": "Да, он споко́йный и весёлый. Он всегда́ шу́тит.",
+    "it": "Sì, è tranquillo e allegro. Scherza sempre."
+   },
+   {
+    "s": "A",
+    "name": "Мари́я",
+    "t": "Мне он уже́ нра́вится!",
+    "it": "A me piace già!"
+   },
+   {
+    "s": "B",
+    "name": "И́горь",
+    "t": "Он у́мный и че́стный. Все клие́нты им дово́льны.",
+    "it": "È intelligente e onesto. Tutti i clienti sono contenti di lui."
+   },
+   {
+    "s": "A",
+    "name": "Мари́я",
+    "t": "Отли́чно! Ты с ним уже́ говори́л?",
+    "it": "Ottimo! Hai già parlato con lui?"
+   },
+   {
+    "s": "B",
+    "name": "И́горь",
+    "t": "Да. Он попроси́л меня́ помо́чь с програ́ммой.",
+    "it": "Sì. Mi ha chiesto di aiutarlo con il programma."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Ты хорошо́ вы́глядишь!",
+   "it": "Stai bene!"
+  },
+  {
+   "t": "Как он вы́глядит?",
+   "it": "Che aspetto ha?"
+  },
+  {
+   "t": "Мне нра́вится её хара́ктер.",
+   "it": "Mi piace il suo carattere."
+  },
+  {
+   "t": "Он о́чень у́мный и до́брый.",
+   "it": "È molto intelligente e gentile."
+  },
+  {
+   "t": "Она́ весёлая де́вушка.",
+   "it": "È una ragazza allegra."
+  },
+  {
+   "t": "Ско́лько ему́ лет?",
+   "it": "Quanti anni ha?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Mi conosce bene.»",
+   "a": "Он меня́ хорошо́ зна́ет."
+  },
+  {
+   "q": "Completa: Э́то пода́рок для ___ (ty). (тебя́ / тебе́)",
+   "a": "Э́то пода́рок для тебя́."
+  },
+  {
+   "q": "Traduci: «Parliamo con lei.»",
+   "a": "Мы говори́м с ней."
+  },
+  {
+   "q": "Completa: Позвони́ ___ за́втра. (a noi)",
+   "a": "Позвони́ нам за́втра."
+  },
+  {
+   "q": "Traduci: «Ha un carattere forte.» (lei)",
+   "a": "У неё си́льный хара́ктер."
+  },
+  {
+   "q": "Traduci: «È un bravo allenatore.»",
+   "a": "Он хоро́ший тре́нер."
+  },
+  {
+   "q": "Completa con il pronome: Я дово́лен ___. (di lui)",
+   "a": "Я дово́лен им."
+  },
+  {
+   "q": "Traduci: «Quanti anni ha?» (lui)",
+   "a": "Ско́лько ему́ лет?"
+  }
+ ],
+ "tip": "Per chiedere l'età in russo si usa il dativo: «Ско́лько тебе́ лет?» (letteralmente «quanti anni a te?»). La risposta usa лет per 5 e oltre (пять лет), го́да per 2-4 (два го́да), год per 1 (оди́н год)."
+}

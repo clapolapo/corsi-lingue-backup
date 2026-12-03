@@ -1,0 +1,608 @@
+{
+ "n": 4,
+ "title": "Collegare le frasi",
+ "intro": "In questa lezione impari le parole che collegano le frasi: e, ma, perché, anche se, prima, dopo, sempre, mai. Con queste puoi passare dalle frasi singole a discorsi veri.",
+ "words": [
+  {
+   "w": "que",
+   "it": "che",
+   "pos": "conj",
+   "note": "congiunzione, senza accento; si usa molto più dell'italiano \"che\"",
+   "ex": "Creo que tienes razón.",
+   "ex_it": "Credo che tu abbia ragione."
+  },
+  {
+   "w": "y",
+   "it": "e",
+   "pos": "conj",
+   "note": "davanti a \"i\" o \"hi\" diventa \"e\": padre e hijo",
+   "ex": "Mi hermano y yo vivimos aquí.",
+   "ex_it": "Io e mio fratello abitiamo qui."
+  },
+  {
+   "w": "pero",
+   "it": "ma",
+   "pos": "conj",
+   "note": "si usa dopo una frase affermativa o negativa",
+   "ex": "Quiero ir, pero no puedo.",
+   "ex_it": "Voglio andare, ma non posso."
+  },
+  {
+   "w": "si",
+   "it": "se",
+   "pos": "conj",
+   "note": "senza accento; con l'accento \"sí\" significa \"sì\"",
+   "ex": "Si quieres, vamos juntos.",
+   "ex_it": "Se vuoi, andiamo insieme."
+  },
+  {
+   "w": "como",
+   "it": "come, siccome",
+   "pos": "conj",
+   "note": "senza accento; con l'accento \"cómo\" è interrogativo",
+   "ex": "Como estoy cansado, me quedo en casa.",
+   "ex_it": "Siccome sono stanco, resto a casa."
+  },
+  {
+   "w": "ya",
+   "it": "già, ormai",
+   "pos": "adv",
+   "note": "si usa molto: \"ya voy\" = arrivo subito",
+   "ex": "Ya he terminado mi trabajo.",
+   "ex_it": "Ho già finito il mio lavoro."
+  },
+  {
+   "w": "así",
+   "it": "così",
+   "pos": "adv",
+   "note": "con l'accento",
+   "ex": "Hazlo así, por favor.",
+   "ex_it": "Fallo così, per favore."
+  },
+  {
+   "w": "ahora",
+   "it": "adesso",
+   "pos": "adv",
+   "note": "\"ahora mismo\" = proprio adesso",
+   "ex": "Ahora tengo que irme.",
+   "ex_it": "Adesso devo andare."
+  },
+  {
+   "w": "cuando",
+   "it": "quando",
+   "pos": "conj",
+   "note": "senza accento: congiunzione",
+   "ex": "Cuando llego a casa, ceno.",
+   "ex_it": "Quando arrivo a casa, ceno."
+  },
+  {
+   "w": "o",
+   "it": "o",
+   "pos": "conj",
+   "note": "davanti a \"o\" o \"ho\" diventa \"u\": siete u ocho",
+   "ex": "¿Té o café?",
+   "ex_it": "Tè o caffè?"
+  },
+  {
+   "w": "entonces",
+   "it": "allora",
+   "pos": "adv",
+   "note": "si usa spesso all'inizio della frase",
+   "ex": "Entonces, ¿qué hacemos?",
+   "ex_it": "Allora, che facciamo?"
+  },
+  {
+   "w": "nunca",
+   "it": "mai",
+   "pos": "adv",
+   "note": "con un verbo si dice \"no ... nunca\"",
+   "ex": "Nunca llego tarde al trabajo.",
+   "ex_it": "Non arrivo mai tardi al lavoro."
+  },
+  {
+   "w": "mejor",
+   "it": "migliore, meglio",
+   "pos": "adj",
+   "note": "non cambia al femminile; anche avverbio: \"meglio\"",
+   "ex": "Este gimnasio es el mejor.",
+   "ex_it": "Questa palestra è la migliore."
+  },
+  {
+   "w": "también",
+   "it": "anche",
+   "pos": "adv",
+   "note": "con l'accento; il contrario è \"tampoco\"",
+   "ex": "Yo también quiero un café.",
+   "ex_it": "Anch'io voglio un caffè."
+  },
+  {
+   "w": "siempre",
+   "it": "sempre",
+   "pos": "adv",
+   "note": "",
+   "ex": "Siempre desayuno en casa.",
+   "ex_it": "Faccio sempre colazione a casa."
+  },
+  {
+   "w": "antes",
+   "it": "prima",
+   "pos": "adv",
+   "note": "\"antes de\" + infinito: antes de comer",
+   "ex": "Antes voy al gimnasio.",
+   "ex_it": "Prima vado in palestra."
+  },
+  {
+   "w": "ni",
+   "it": "né, neanche",
+   "pos": "conj",
+   "note": "si usa nelle frasi negative: \"ni... ni...\"",
+   "ex": "No quiero ni café ni té.",
+   "ex_it": "Non voglio né caffè né tè."
+  },
+  {
+   "w": "después",
+   "it": "dopo",
+   "pos": "adv",
+   "note": "con l'accento; \"después de\" + infinito",
+   "ex": "Después del trabajo, voy al gimnasio.",
+   "ex_it": "Dopo il lavoro vado in palestra."
+  },
+  {
+   "w": "luego",
+   "it": "poi, dopo",
+   "pos": "adv",
+   "note": "\"hasta luego\" = a dopo",
+   "ex": "Primero entreno y luego ceno.",
+   "ex_it": "Prima mi alleno e poi ceno."
+  },
+  {
+   "w": "realmente",
+   "it": "davvero, realmente",
+   "pos": "adv",
+   "note": "avverbio in -mente; l'accento cade su \"real\"",
+   "ex": "Realmente me gusta este sitio.",
+   "ex_it": "Questo posto mi piace davvero."
+  },
+  {
+   "w": "aún",
+   "it": "ancora",
+   "pos": "adv",
+   "note": "con l'accento; come \"todavía\"",
+   "ex": "Aún no he terminado.",
+   "ex_it": "Non ho ancora finito."
+  },
+  {
+   "w": "todavía",
+   "it": "ancora",
+   "pos": "adv",
+   "note": "vale anche \"ancora\" nelle frasi negative",
+   "ex": "Todavía no son las ocho.",
+   "ex_it": "Non sono ancora le otto."
+  },
+  {
+   "w": "mientras",
+   "it": "mentre",
+   "pos": "conj",
+   "note": "non cambia mai",
+   "ex": "Escucho música mientras entreno.",
+   "ex_it": "Ascolto musica mentre mi alleno."
+  },
+  {
+   "w": "pues",
+   "it": "dunque, beh",
+   "pos": "conj",
+   "note": "si usa molto parlando: \"pues sí\" = beh, sì",
+   "ex": "Pues no lo sé.",
+   "ex_it": "Beh, non lo so."
+  },
+  {
+   "w": "quizás",
+   "it": "forse",
+   "pos": "adv",
+   "note": "si dice anche \"quizá\" o \"tal vez\"",
+   "ex": "Quizás vengo mañana.",
+   "ex_it": "Forse vengo domani."
+  },
+  {
+   "w": "pronto",
+   "it": "presto, subito",
+   "pos": "adv",
+   "note": "\"hasta pronto\" = a presto",
+   "ex": "Llego pronto a casa.",
+   "ex_it": "Arrivo presto a casa."
+  },
+  {
+   "w": "incluso",
+   "it": "perfino, anche",
+   "pos": "adv",
+   "note": "avverbio; \"incluso\" è anche participio di \"incluir\"",
+   "ex": "Incluso mi padre entrena.",
+   "ex_it": "Perfino mio padre si allena."
+  },
+  {
+   "w": "aunque",
+   "it": "anche se, sebbene",
+   "pos": "conj",
+   "note": "non cambia mai",
+   "ex": "Voy aunque llueva.",
+   "ex_it": "Vado anche se piove."
+  },
+  {
+   "w": "mayor",
+   "it": "maggiore, più grande",
+   "pos": "adj",
+   "note": "si usa per l'età: \"mi hermano mayor\"; \"una persona mayor\" = un anziano",
+   "ex": "Mi hermano mayor trabaja aquí.",
+   "ex_it": "Mio fratello maggiore lavora qui."
+  },
+  {
+   "w": "exactamente",
+   "it": "esattamente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Es exactamente lo que quiero.",
+   "ex_it": "È esattamente quello che voglio."
+  },
+  {
+   "w": "probablemente",
+   "it": "probabilmente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Probablemente llego tarde.",
+   "ex_it": "Probabilmente arrivo tardi."
+  },
+  {
+   "w": "tampoco",
+   "it": "neanche",
+   "pos": "adv",
+   "note": "con un verbo si dice \"no ... tampoco\"",
+   "ex": "Yo tampoco quiero ir.",
+   "ex_it": "Neanch'io voglio andare."
+  },
+  {
+   "w": "simplemente",
+   "it": "semplicemente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Es simplemente genial.",
+   "ex_it": "È semplicemente fantastico."
+  },
+  {
+   "w": "peor",
+   "it": "peggiore, peggio",
+   "pos": "adj",
+   "note": "non cambia al femminile",
+   "ex": "Hoy es el peor día.",
+   "ex_it": "Oggi è il giorno peggiore."
+  },
+  {
+   "w": "además",
+   "it": "inoltre, per di più",
+   "pos": "adv",
+   "note": "con l'accento",
+   "ex": "Es barato y, además, está cerca.",
+   "ex_it": "È economico e, per di più, è vicino."
+  },
+  {
+   "w": "sino",
+   "it": "bensì, ma",
+   "pos": "conj",
+   "note": "si usa dopo una negazione: no es A, sino B",
+   "ex": "No es caro, sino barato.",
+   "ex_it": "Non è caro, ma economico."
+  },
+  {
+   "w": "jamás",
+   "it": "mai, mai più",
+   "pos": "adv",
+   "note": "più forte di \"nunca\"; con l'accento",
+   "ex": "Jamás voy a olvidarlo.",
+   "ex_it": "Non lo dimenticherò mai."
+  },
+  {
+   "w": "completamente",
+   "it": "completamente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Estoy completamente de acuerdo.",
+   "ex_it": "Sono completamente d'accordo."
+  },
+  {
+   "w": "totalmente",
+   "it": "totalmente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Estoy totalmente seguro.",
+   "ex_it": "Sono totalmente sicuro."
+  },
+  {
+   "w": "sin embargo",
+   "it": "tuttavia",
+   "pos": "phrase",
+   "note": "si usa a inizio frase, con la virgola",
+   "ex": "Es caro; sin embargo, es muy bueno.",
+   "ex_it": "È caro; tuttavia, è molto buono."
+  },
+  {
+   "w": "finalmente",
+   "it": "finalmente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Finalmente llegamos al gimnasio.",
+   "ex_it": "Finalmente arriviamo in palestra."
+  },
+  {
+   "w": "apenas",
+   "it": "appena, a malapena",
+   "pos": "adv",
+   "note": "\"apenas llego\" = arrivo appena",
+   "ex": "Apenas tengo tiempo hoy.",
+   "ex_it": "Oggi ho a malapena tempo."
+  },
+  {
+   "w": "ojalá",
+   "it": "magari, speriamo",
+   "pos": "inter",
+   "note": "è seguito dal congiuntivo; di origine araba",
+   "ex": "Ojalá vengas mañana.",
+   "ex_it": "Magari tu venga domani."
+  },
+  {
+   "w": "obviamente",
+   "it": "ovviamente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Obviamente voy a ir.",
+   "ex_it": "Ovviamente ci andrò."
+  },
+  {
+   "w": "absolutamente",
+   "it": "assolutamente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "No estoy absolutamente seguro.",
+   "ex_it": "Non sono assolutamente sicuro."
+  },
+  {
+   "w": "especialmente",
+   "it": "specialmente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Me gusta entrenar, especialmente por la mañana.",
+   "ex_it": "Mi piace allenarmi, specialmente la mattina."
+  },
+  {
+   "w": "inmediatamente",
+   "it": "immediatamente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Respondo inmediatamente.",
+   "ex_it": "Rispondo immediatamente."
+  },
+  {
+   "w": "menor",
+   "it": "minore, più piccolo",
+   "pos": "adj",
+   "note": "non cambia al femminile; \"mi hermano menor\" = mio fratello minore",
+   "ex": "Mi hermana menor tiene diez años.",
+   "ex_it": "Mia sorella minore ha dieci anni."
+  },
+  {
+   "w": "solamente",
+   "it": "solamente",
+   "pos": "adv",
+   "note": "si dice anche \"solo\"",
+   "ex": "Solamente quiero un café.",
+   "ex_it": "Voglio solamente un caffè."
+  },
+  {
+   "w": "claramente",
+   "it": "chiaramente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Habla claramente.",
+   "ex_it": "Parla chiaramente."
+  }
+ ],
+ "grammar": {
+  "title": "Il verbo ser al presente",
+  "text": [
+   "Ser è uno dei due verbi \"essere\" dello spagnolo. Lo usi per dire chi sei, che lavoro fai, di dov'è una persona e com'è: \"Soy Marco\", \"Es entrenador\", \"Somos de Roma\", \"Es simpático\". È irregolare, quindi va imparato a memoria.",
+   "Si usa ser anche per l'ora e la data (\"Son las tres\", \"Es lunes\"), per il materiale (\"Es de madera\") e per dire di chi è una cosa (\"Es de mi hermano\"). In breve: ser per ciò che è stabile, per l'identità.",
+   "La negazione si fa mettendo no davanti: \"No soy italiano\". Il pronome soggetto di solito si omette: \"Soy Marco\" basta. Con le professioni non si usa l'articolo: \"Soy entrenador\", non \"Soy un entrenador\", a meno che tu non aggiunga un aggettivo."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "ser",
+    "Italiano"
+   ],
+   "rows": [
+    [
+     "yo",
+     "soy",
+     "io sono"
+    ],
+    [
+     "tú",
+     "eres",
+     "tu sei"
+    ],
+    [
+     "él / ella / usted",
+     "es",
+     "lui / lei / Lei è"
+    ],
+    [
+     "nosotros",
+     "somos",
+     "noi siamo"
+    ],
+    [
+     "vosotros",
+     "sois",
+     "voi siete"
+    ],
+    [
+     "ellos / ellas / ustedes",
+     "son",
+     "loro sono"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Soy el dueño del gimnasio.",
+    "it": "Sono il proprietario della palestra."
+   },
+   {
+    "t": "Eres muy simpático.",
+    "it": "Sei molto simpatico."
+   },
+   {
+    "t": "Ella es entrenadora.",
+    "it": "Lei è allenatrice."
+   },
+   {
+    "t": "Somos italianos, pero vivimos en Madrid.",
+    "it": "Siamo italiani, ma viviamo a Madrid."
+   },
+   {
+    "t": "Hoy es lunes y son las ocho.",
+    "it": "Oggi è lunedì e sono le otto."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Mettersi d'accordo per allenarsi",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Laura",
+    "t": "¡Hola, Pedro! ¿Vienes al gimnasio hoy?",
+    "it": "Ciao, Pedro! Vieni in palestra oggi?"
+   },
+   {
+    "s": "B",
+    "name": "Pedro",
+    "t": "Quizás, pero antes tengo que trabajar.",
+    "it": "Forse, ma prima devo lavorare."
+   },
+   {
+    "s": "A",
+    "name": "Laura",
+    "t": "Yo siempre entreno después del trabajo.",
+    "it": "Io mi alleno sempre dopo il lavoro."
+   },
+   {
+    "s": "B",
+    "name": "Pedro",
+    "t": "Pues yo también, aunque hoy estoy cansado.",
+    "it": "Beh, anch'io, anche se oggi sono stanco."
+   },
+   {
+    "s": "A",
+    "name": "Laura",
+    "t": "Entonces, ¿vamos juntos o cada uno por su lado?",
+    "it": "Allora, andiamo insieme o ognuno per conto suo?"
+   },
+   {
+    "s": "B",
+    "name": "Pedro",
+    "t": "Mejor juntos. Así hablamos mientras corremos.",
+    "it": "Meglio insieme. Così parliamo mentre corriamo."
+   },
+   {
+    "s": "A",
+    "name": "Laura",
+    "t": "Obviamente, pero luego no quiero ni correr ni hablar.",
+    "it": "Ovviamente, ma poi non voglio né correre né parlare."
+   },
+   {
+    "s": "B",
+    "name": "Pedro",
+    "t": "Ja, ja. Ya veremos. ¿A qué hora sales?",
+    "it": "Ah, ah. Vedremo. A che ora esci?"
+   },
+   {
+    "s": "A",
+    "name": "Laura",
+    "t": "Probablemente a las seis, o quizás un poco antes.",
+    "it": "Probabilmente alle sei, o forse un po' prima."
+   },
+   {
+    "s": "B",
+    "name": "Pedro",
+    "t": "Perfecto. Además, hoy tengo una clase nueva.",
+    "it": "Perfetto. Inoltre oggi ho una lezione nuova."
+   },
+   {
+    "s": "A",
+    "name": "Laura",
+    "t": "Genial, yo también quiero probarla. Hasta luego.",
+    "it": "Ottimo, voglio provarla anch'io. A dopo."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Sí, pero no tengo tiempo.",
+   "it": "Sì, ma non ho tempo."
+  },
+  {
+   "t": "Primero esto y luego eso.",
+   "it": "Prima questo e poi quello."
+  },
+  {
+   "t": "Yo también, gracias.",
+   "it": "Anch'io, grazie."
+  },
+  {
+   "t": "Ya voy, un momento.",
+   "it": "Arrivo subito, un momento."
+  },
+  {
+   "t": "Quizás mañana, ¿vale?",
+   "it": "Forse domani, va bene?"
+  },
+  {
+   "t": "Siempre llego pronto.",
+   "it": "Arrivo sempre presto."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Sono italiano.»",
+   "a": "Soy italiano."
+  },
+  {
+   "q": "Completa: «Ella ___ entrenadora.» (è)",
+   "a": "Ella es entrenadora."
+  },
+  {
+   "q": "Traduci: «Siamo di Roma.»",
+   "a": "Somos de Roma."
+  },
+  {
+   "q": "Completa: «Vosotros ___ mis amigos.» (siete)",
+   "a": "Vosotros sois mis amigos."
+  },
+  {
+   "q": "Traduci: «Non è caro, ma economico.»",
+   "a": "No es caro, sino barato."
+  },
+  {
+   "q": "Traduci: «Prima vado in palestra e poi ceno.»",
+   "a": "Primero voy al gimnasio y luego ceno."
+  },
+  {
+   "q": "Completa: «Quiero ir, ___ no puedo.» (ma)",
+   "a": "Quiero ir, pero no puedo."
+  },
+  {
+   "q": "Traduci: «Anch'io voglio un caffè.»",
+   "a": "Yo también quiero un café."
+  }
+ ],
+ "tip": "Gli spagnoli usano molto \"pues\" e \"entonces\" come riempitivi mentre pensano: sono l'equivalente di \"beh\" e \"allora\". Usarli ti fa suonare naturale."
+}

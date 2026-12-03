@@ -1,0 +1,647 @@
+{
+ "n": 26,
+ "title": "Verbi utili 3",
+ "intro": "In questa lezione impari 50 verbi molto utili per lavorare, chiedere, scusarsi e organizzarsi. Vedi anche come i prefissi cambiano il significato dei verbi di moto: arrivare, uscire, entrare.",
+ "words": [
+  {
+   "w": "заслу́живать",
+   "tr": "zaslùzhivat'",
+   "it": "meritare",
+   "pos": "v",
+   "note": "impf. (pf. заслужи́ть); я заслу́живаю, ты заслу́живаешь",
+   "ex": "Ты заслу́живаешь о́тдыха.",
+   "ex_it": "Ti meriti un riposo."
+  },
+  {
+   "w": "сохрани́ть",
+   "tr": "sakhranìt'",
+   "it": "conservare",
+   "pos": "v",
+   "note": "pf. (impf. храни́ть, сохраня́ть); я сохраню́, ты сохрани́шь",
+   "ex": "Я сохраню́ э́то письмо́.",
+   "ex_it": "Conserverò questa lettera."
+  },
+  {
+   "w": "разреши́ть",
+   "tr": "razrishìt'",
+   "it": "permettere",
+   "pos": "v",
+   "note": "pf. (impf. разреша́ть); я разрешу́, ты разреши́шь",
+   "ex": "Врач разреши́л мне бе́гать.",
+   "ex_it": "Il medico mi ha permesso di correre."
+  },
+  {
+   "w": "убеди́ть",
+   "tr": "ubidìt'",
+   "it": "convincere",
+   "pos": "v",
+   "note": "pf. (impf. убежда́ть); я убежду́, ты убеди́шь",
+   "ex": "Я не могу́ его́ убеди́ть.",
+   "ex_it": "Non riesco a convincerlo."
+  },
+  {
+   "w": "поступа́ть",
+   "tr": "pastupàt'",
+   "it": "agire, comportarsi",
+   "pos": "v",
+   "note": "impf. (pf. поступи́ть); я поступа́ю, ты поступа́ешь",
+   "ex": "Он поступа́ет че́стно.",
+   "ex_it": "Si comporta onestamente."
+  },
+  {
+   "w": "храни́ть",
+   "tr": "khranìt'",
+   "it": "conservare",
+   "pos": "v",
+   "note": "impf. (pf. сохрани́ть); я храню́, ты храни́шь",
+   "ex": "Храни́те проду́кты в холоди́льнике.",
+   "ex_it": "Conservate i cibi in frigorifero."
+  },
+  {
+   "w": "сметь",
+   "tr": "smet'",
+   "it": "osare",
+   "pos": "v",
+   "note": "impf.; я сме́ю, ты сме́ешь",
+   "ex": "Он не сме́ет сказа́ть пра́вду.",
+   "ex_it": "Non osa dire la verità."
+  },
+  {
+   "w": "по́льзоваться",
+   "tr": "pòl'zavatsa",
+   "it": "usare",
+   "pos": "v",
+   "note": "impf.; я по́льзуюсь, ты по́льзуешься; con lo strumentale",
+   "ex": "Я по́льзуюсь телефо́ном ка́ждый день.",
+   "ex_it": "Uso il telefono ogni giorno."
+  },
+  {
+   "w": "зада́ть",
+   "tr": "zadàt'",
+   "it": "porre, fare una domanda",
+   "pos": "v",
+   "note": "pf. (impf. задава́ть); я зада́м, ты зада́шь, он зада́ст",
+   "ex": "Мо́жно зада́ть вопро́с?",
+   "ex_it": "Posso fare una domanda?"
+  },
+  {
+   "w": "нужда́ться",
+   "tr": "nuzhdàtsa",
+   "it": "avere bisogno",
+   "pos": "v",
+   "note": "impf.; я нужда́юсь; si usa con в + prepositivo",
+   "ex": "Мы нужда́емся в по́мощи.",
+   "ex_it": "Abbiamo bisogno di aiuto."
+  },
+  {
+   "w": "помеша́ть",
+   "tr": "pamishàt'",
+   "it": "disturbare",
+   "pos": "v",
+   "note": "pf. (impf. меша́ть); я помеша́ю, ты помеша́ешь",
+   "ex": "Я вам не помеша́ю?",
+   "ex_it": "Non la disturbo?"
+  },
+  {
+   "w": "молча́ть",
+   "tr": "malcàt'",
+   "it": "tacere",
+   "pos": "v",
+   "note": "impf.; я молчу́, ты молчи́шь",
+   "ex": "Почему́ ты молчи́шь?",
+   "ex_it": "Perché stai zitto?"
+  },
+  {
+   "w": "обраща́ться",
+   "tr": "abrasciàtsa",
+   "it": "rivolgersi",
+   "pos": "v",
+   "note": "impf. (pf. обрати́ться); я обраща́юсь, ты обраща́ешься",
+   "ex": "Я обраща́юсь к тре́неру.",
+   "ex_it": "Mi rivolgo all'allenatore."
+  },
+  {
+   "w": "вы́пустить",
+   "tr": "výpustit'",
+   "it": "rilasciare, lasciar uscire",
+   "pos": "v",
+   "note": "pf. (impf. выпуска́ть); я вы́пущу, ты вы́пустишь",
+   "ex": "Они́ вы́пустили но́вую игру́.",
+   "ex_it": "Hanno rilasciato un nuovo gioco."
+  },
+  {
+   "w": "освободи́ть",
+   "tr": "asvabadìt'",
+   "it": "liberare",
+   "pos": "v",
+   "note": "pf. (impf. освобожда́ть); я освобожу́, ты освободи́шь",
+   "ex": "Освободи́те прохо́д, пожа́луйста.",
+   "ex_it": "Liberate il passaggio, per favore."
+  },
+  {
+   "w": "испра́вить",
+   "tr": "ispràvit'",
+   "it": "correggere",
+   "pos": "v",
+   "note": "pf. (impf. исправля́ть); я испра́влю, ты испра́вишь",
+   "ex": "Ну́жно испра́вить оши́бку.",
+   "ex_it": "Bisogna correggere l'errore."
+  },
+  {
+   "w": "тре́бовать",
+   "tr": "trèbavat'",
+   "it": "esigere, richiedere",
+   "pos": "v",
+   "note": "impf.; я тре́бую, ты тре́буешь",
+   "ex": "Э́та рабо́та тре́бует вре́мени.",
+   "ex_it": "Questo lavoro richiede tempo."
+  },
+  {
+   "w": "перезвони́ть",
+   "tr": "pirizvanìt'",
+   "it": "richiamare",
+   "pos": "v",
+   "note": "pf.; я перезвоню́, ты перезвони́шь",
+   "ex": "Я вам перезвоню́ за́втра.",
+   "ex_it": "La richiamo domani."
+  },
+  {
+   "w": "скрыва́ть",
+   "tr": "skryvàt'",
+   "it": "nascondere",
+   "pos": "v",
+   "note": "impf. (pf. скрыть); я скрыва́ю, ты скрыва́ешь",
+   "ex": "Он не скрыва́ет эмо́ции.",
+   "ex_it": "Non nasconde le emozioni."
+  },
+  {
+   "w": "обща́ться",
+   "tr": "apsciàtsa",
+   "it": "comunicare, frequentarsi",
+   "pos": "v",
+   "note": "impf.; я обща́юсь, ты обща́ешься",
+   "ex": "Мы обща́емся по телефо́ну.",
+   "ex_it": "Comunichiamo per telefono."
+  },
+  {
+   "w": "меша́ть",
+   "tr": "mishàt'",
+   "it": "disturbare",
+   "pos": "v",
+   "note": "impf. (pf. помеша́ть); я меша́ю, ты меша́ешь",
+   "ex": "Му́зыка мне не меша́ет.",
+   "ex_it": "La musica non mi disturba."
+  },
+  {
+   "w": "извини́ться",
+   "tr": "izvinìtsa",
+   "it": "scusarsi",
+   "pos": "v",
+   "note": "pf. (impf. извиня́ться); я извиню́сь, ты извини́шься",
+   "ex": "Я хочу́ извини́ться.",
+   "ex_it": "Voglio scusarmi."
+  },
+  {
+   "w": "возража́ть",
+   "tr": "vazrazhàt'",
+   "it": "obiettare",
+   "pos": "v",
+   "note": "impf. (pf. возрази́ть); я возража́ю, ты возража́ешь",
+   "ex": "Я не возража́ю.",
+   "ex_it": "Non ho obiezioni."
+  },
+  {
+   "w": "воспо́льзоваться",
+   "tr": "vaspòl'zavatsa",
+   "it": "approfittare, usare",
+   "pos": "v",
+   "note": "pf. (impf. по́льзоваться); я воспо́льзуюсь",
+   "ex": "Я воспо́льзуюсь ва́шим сове́том.",
+   "ex_it": "Seguirò il suo consiglio."
+  },
+  {
+   "w": "извиня́ться",
+   "tr": "izviniàtsa",
+   "it": "scusarsi",
+   "pos": "v",
+   "note": "impf. (pf. извини́ться); я извиня́юсь, ты извиня́ешься",
+   "ex": "Он всегда́ извиня́ется.",
+   "ex_it": "Si scusa sempre."
+  },
+  {
+   "w": "предупреди́ть",
+   "tr": "pridupridìt'",
+   "it": "avvisare",
+   "pos": "v",
+   "note": "pf. (impf. предупрежда́ть); я предупрежу́, ты предупреди́шь",
+   "ex": "Предупреди́те меня́ зара́нее.",
+   "ex_it": "Avvisatemi in anticipo."
+  },
+  {
+   "w": "пря́таться",
+   "tr": "priàtatsa",
+   "it": "nascondersi",
+   "pos": "v",
+   "note": "impf. (pf. спря́таться); я пря́чусь, ты пря́чешься",
+   "ex": "Де́ти пря́чутся в саду́.",
+   "ex_it": "I bambini si nascondono in giardino."
+  },
+  {
+   "w": "пусти́ть",
+   "tr": "pustìt'",
+   "it": "lasciare entrare",
+   "pos": "v",
+   "note": "pf. (impf. пуска́ть); я пущу́, ты пу́стишь",
+   "ex": "Пусти́те меня́ в зал, пожа́луйста.",
+   "ex_it": "Mi faccia entrare in sala, per favore."
+  },
+  {
+   "w": "перевести́",
+   "tr": "pirivistì",
+   "it": "tradurre",
+   "pos": "v",
+   "note": "pf. (impf. переводи́ть); я переведу́, ты переведёшь",
+   "ex": "Переведи́те, пожа́луйста, э́то сло́во.",
+   "ex_it": "Traduca questa parola, per favore."
+  },
+  {
+   "w": "постро́ить",
+   "tr": "pastròit'",
+   "it": "costruire",
+   "pos": "v",
+   "note": "pf. (impf. стро́ить); я постро́ю, ты постро́ишь",
+   "ex": "Они́ постро́или но́вый зал.",
+   "ex_it": "Hanno costruito una nuova palestra."
+  },
+  {
+   "w": "контроли́ровать",
+   "tr": "kantralìravat'",
+   "it": "controllare",
+   "pos": "v",
+   "note": "impf.; я контроли́рую, ты контроли́руешь",
+   "ex": "Тре́нер контроли́рует трениро́вку.",
+   "ex_it": "L'allenatore controlla l'allenamento."
+  },
+  {
+   "w": "зави́сеть",
+   "tr": "zavìsit'",
+   "it": "dipendere",
+   "pos": "v",
+   "note": "impf.; я зави́шу, ты зави́сишь; si usa con от + genitivo",
+   "ex": "Всё зави́сит от пого́ды.",
+   "ex_it": "Tutto dipende dal tempo."
+  },
+  {
+   "w": "назна́чить",
+   "tr": "naznàcit'",
+   "it": "fissare, stabilire",
+   "pos": "v",
+   "note": "pf. (impf. назнача́ть); я назна́чу, ты назна́чишь",
+   "ex": "Мы назна́чили встре́чу на пя́тницу.",
+   "ex_it": "Abbiamo fissato l'incontro per venerdì."
+  },
+  {
+   "w": "учи́тывать",
+   "tr": "ucìtyvat'",
+   "it": "tenere conto",
+   "pos": "v",
+   "note": "impf. (pf. учесть); я учи́тываю, ты учи́тываешь",
+   "ex": "Ну́жно учи́тывать ра́зные фа́кторы.",
+   "ex_it": "Bisogna tenere conto di vari fattori."
+  },
+  {
+   "w": "напомина́ть",
+   "tr": "napaminàt'",
+   "it": "ricordare",
+   "pos": "v",
+   "note": "impf. (pf. напо́мнить); я напомина́ю, ты напомина́ешь",
+   "ex": "Он напомина́ет мне бра́та.",
+   "ex_it": "Mi ricorda mio fratello."
+  },
+  {
+   "w": "посади́ть",
+   "tr": "passadìt'",
+   "it": "far sedere, piantare",
+   "pos": "v",
+   "note": "pf. (impf. сажа́ть); я посажу́, ты поса́дишь",
+   "ex": "Мы посади́ли де́рево во дворе́.",
+   "ex_it": "Abbiamo piantato un albero nel cortile."
+  },
+  {
+   "w": "умоля́ть",
+   "tr": "umalàt'",
+   "it": "supplicare",
+   "pos": "v",
+   "note": "impf.; я умоля́ю, ты умоля́ешь",
+   "ex": "Она́ умоля́ет его́ не уходи́ть.",
+   "ex_it": "Lo supplica di non andare via."
+  },
+  {
+   "w": "заслужи́ть",
+   "tr": "zasluzhìt'",
+   "it": "meritare",
+   "pos": "v",
+   "note": "pf. (impf. заслу́живать); я заслужу́, ты заслужи́шь",
+   "ex": "Он заслужи́л э́ту награ́ду.",
+   "ex_it": "Si è meritato questo premio."
+  },
+  {
+   "w": "доба́вить",
+   "tr": "dabàvit'",
+   "it": "aggiungere",
+   "pos": "v",
+   "note": "pf. (impf. добавля́ть); я доба́влю, ты доба́вишь",
+   "ex": "Доба́вьте немно́го со́ли.",
+   "ex_it": "Aggiungete un po' di sale."
+  },
+  {
+   "w": "привы́кнуть",
+   "tr": "privýknut'",
+   "it": "abituarsi",
+   "pos": "v",
+   "note": "pf. (impf. привыка́ть); я привы́кну, ты привы́кнешь; passato: привы́к, привы́кла",
+   "ex": "Я бы́стро привы́к к рабо́те.",
+   "ex_it": "Mi sono abituato presto al lavoro."
+  },
+  {
+   "w": "наслажда́ться",
+   "tr": "naslazhdàtsa",
+   "it": "godersi",
+   "pos": "v",
+   "note": "impf.; я наслажда́юсь, ты наслажда́ешься; con lo strumentale",
+   "ex": "Она́ наслажда́ется о́тпуском.",
+   "ex_it": "Si gode le vacanze."
+  },
+  {
+   "w": "подтверди́ть",
+   "tr": "pattvirdìt'",
+   "it": "confermare",
+   "pos": "v",
+   "note": "pf. (impf. подтвержда́ть); я подтвержу́, ты подтверди́шь",
+   "ex": "Подтверди́те, пожа́луйста, зака́з.",
+   "ex_it": "Confermi l'ordine, per favore."
+  },
+  {
+   "w": "спря́тать",
+   "tr": "spriàtat'",
+   "it": "nascondere",
+   "pos": "v",
+   "note": "pf. (impf. пря́тать); я спря́чу, ты спря́чешь",
+   "ex": "Она́ спря́тала ключи́.",
+   "ex_it": "Ha nascosto le chiavi."
+  },
+  {
+   "w": "не́рвничать",
+   "tr": "nèrvnicat'",
+   "it": "essere nervoso",
+   "pos": "v",
+   "note": "impf.; я не́рвничаю, ты не́рвничаешь",
+   "ex": "Я не́рвничаю пе́ред экза́меном.",
+   "ex_it": "Sono nervoso prima dell'esame."
+  },
+  {
+   "w": "допусти́ть",
+   "tr": "dapustìt'",
+   "it": "ammettere, permettere",
+   "pos": "v",
+   "note": "pf. (impf. допуска́ть); я допущу́, ты допу́стишь",
+   "ex": "Нельзя́ допусти́ть оши́бку.",
+   "ex_it": "Non si può ammettere un errore."
+  },
+  {
+   "w": "побы́ть",
+   "tr": "pabýt'",
+   "it": "stare un po'",
+   "pos": "v",
+   "note": "pf.; я побу́ду, ты побу́дешь",
+   "ex": "Я хочу́ побы́ть оди́н.",
+   "ex_it": "Voglio stare un po' da solo."
+  },
+  {
+   "w": "напо́мнить",
+   "tr": "napòmnit'",
+   "it": "ricordare",
+   "pos": "v",
+   "note": "pf. (impf. напомина́ть); я напо́мню, ты напо́мнишь",
+   "ex": "Напо́мните мне, пожа́луйста.",
+   "ex_it": "Me lo ricordi, per favore."
+  },
+  {
+   "w": "задава́ть",
+   "tr": "zadavàt'",
+   "it": "porre, fare una domanda",
+   "pos": "v",
+   "note": "impf. (pf. зада́ть); я задаю́, ты задаёшь",
+   "ex": "Не бо́йтесь задава́ть вопро́сы.",
+   "ex_it": "Non abbiate paura di fare domande."
+  },
+  {
+   "w": "обрати́ться",
+   "tr": "abratìtsa",
+   "it": "rivolgersi",
+   "pos": "v",
+   "note": "pf. (impf. обраща́ться); я обращу́сь, ты обрати́шься",
+   "ex": "Обрати́тесь к администра́тору.",
+   "ex_it": "Si rivolga all'amministratore."
+  },
+  {
+   "w": "предупрежда́ть",
+   "tr": "pridupirizhdàt'",
+   "it": "avvisare",
+   "pos": "v",
+   "note": "impf. (pf. предупреди́ть); я предупрежда́ю, ты предупрежда́ешь",
+   "ex": "Мы всегда́ предупрежда́ем клие́нтов.",
+   "ex_it": "Avvisiamo sempre i clienti."
+  }
+ ],
+ "grammar": {
+  "title": "Verbi di moto con prefissi (при-, у-, в-, вы-, пере-)",
+  "text": [
+   "I verbi di moto come идти́ (andare a piedi) cambiano significato quando aggiungi un prefisso davanti. Il prefisso dà la direzione: arrivare, andare via, entrare, uscire, attraversare.",
+   "Con il prefisso il verbo diventa perfettivo: indica un'azione finita, e il futuro si forma con la coniugazione semplice: я приду́ = «arriverò». Al passato: пришёл, ушёл, вошёл, вы́шел, перешёл.",
+   "Questo è solo un assaggio: nella lezione 28 vedrai molti di questi verbi. Per ora impara i cinque prefissi e il loro significato."
+  ],
+  "table": {
+   "head": [
+    "Prefisso",
+    "Significato",
+    "Verbo",
+    "Italiano"
+   ],
+   "rows": [
+    [
+     "при-",
+     "arrivare",
+     "прийти́",
+     "venire, arrivare"
+    ],
+    [
+     "у-",
+     "andare via",
+     "уйти́",
+     "andare via"
+    ],
+    [
+     "в-",
+     "entrare",
+     "войти́",
+     "entrare"
+    ],
+    [
+     "вы-",
+     "uscire",
+     "вы́йти",
+     "uscire"
+    ],
+    [
+     "пере-",
+     "attraversare",
+     "перейти́",
+     "attraversare"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Я приду́ в зал за́втра.",
+    "it": "Domani verrò in palestra."
+   },
+   {
+    "t": "Он ушёл домо́й.",
+    "it": "È andato a casa."
+   },
+   {
+    "t": "Войди́те, пожа́луйста.",
+    "it": "Entri, per favore."
+   },
+   {
+    "t": "Мы вы́шли из за́ла.",
+    "it": "Siamo usciti dalla sala."
+   },
+   {
+    "t": "Перейди́ доро́гу здесь.",
+    "it": "Attraversa la strada qui."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Una domanda in reception",
+  "lines": [
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Здра́вствуйте! Чем могу́ помо́чь?",
+    "it": "Buongiorno! Come posso aiutarla?"
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Я хочу́ зада́ть вопро́с об абонеме́нте.",
+    "it": "Vorrei fare una domanda sull'abbonamento."
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Коне́чно, зада́йте.",
+    "it": "Certo, la faccia pure."
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Ско́лько сто́ит годово́й абонеме́нт?",
+    "it": "Quanto costa l'abbonamento annuale?"
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Сейча́с я не могу́ сказа́ть то́чно. Я перезвоню́ вам за́втра.",
+    "it": "Adesso non so dirglielo con precisione. La richiamo domani."
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Хорошо́. И ещё́ вопро́с: мо́жно прийти́ ве́чером?",
+    "it": "Va bene. E un'altra domanda: posso venire la sera?"
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Да, мы рабо́таем до оди́ннадцати.",
+    "it": "Sì, siamo aperti fino alle undici."
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Спаси́бо! Я вам не помеша́ю, е́сли приду́ по́здно?",
+    "it": "Grazie! Non disturbo se arrivo tardi?"
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Нет, не помеша́ете. Мы вас ждём.",
+    "it": "No, non disturba. La aspettiamo."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Я не помеша́ю?",
+   "it": "Non disturbo?"
+  },
+  {
+   "t": "Мо́жно зада́ть вопро́с?",
+   "it": "Posso fare una domanda?"
+  },
+  {
+   "t": "Я вам перезвоню́.",
+   "it": "La richiamo io."
+  },
+  {
+   "t": "Подтверди́те, пожа́луйста.",
+   "it": "Confermi, per favore."
+  },
+  {
+   "t": "Я не возража́ю.",
+   "it": "Non ho obiezioni."
+  },
+  {
+   "t": "Извини́те, я не хоте́л.",
+   "it": "Scusi, non volevo."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Posso fare una domanda?»",
+   "a": "Мо́жно зада́ть вопро́с?"
+  },
+  {
+   "q": "Completa con il verbo перезвони́ть: Я вам ___ за́втра.",
+   "a": "перезвоню́"
+  },
+  {
+   "q": "Scegli la forma giusta: Я ___ телефо́ном. (по́льзуюсь / по́льзуешься)",
+   "a": "по́льзуюсь"
+  },
+  {
+   "q": "Traduci: «Ti richiamo domani.»",
+   "a": "Я тебе́ перезвоню́ за́втра."
+  },
+  {
+   "q": "Completa con il prefisso giusto (andare via): Он ___шёл домо́й. (при- / у- / в-)",
+   "a": "Он ушёл домо́й."
+  },
+  {
+   "q": "Traduci: «Non disturbare!» (a un amico)",
+   "a": "Не меша́й!"
+  },
+  {
+   "q": "Traduci: «Mi scuso.»",
+   "a": "Я извиня́юсь."
+  },
+  {
+   "q": "Scegli la forma giusta: Мы ___ клие́нтов. (предупрежда́ем / предупрежда́ют)",
+   "a": "предупрежда́ем"
+  }
+ ],
+ "tip": "Molti verbi russi vengono in coppia: imperfettivo (azione in corso o abituale) e perfettivo (azione finita). Impara sempre la coppia insieme, per esempio переводи́ть / перевести́. I verbi in -ся nelle forme in -ться si pronunciano «tsa»."
+}

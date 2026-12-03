@@ -1,0 +1,588 @@
+{
+ "n": 35,
+ "title": "Parole utili 3",
+ "intro": "In questa lezione impari altri 50 nomi utili per parlare di oggetti, eventi, persone e sensazioni. Vedrai anche il congiuntivo dopo cuando, para que e antes de que. Ti serve per fissare appuntamenti, dare istruzioni e parlare del futuro.",
+ "words": [
+  {
+   "w": "el voto",
+   "it": "voto",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Mi voto es para ella.",
+   "ex_it": "Il mio voto va a lei."
+  },
+  {
+   "w": "la serie",
+   "it": "serie",
+   "pos": "n",
+   "note": "femminile; invariabile al plurale: las series",
+   "ex": "Veo una serie nueva cada semana.",
+   "ex_it": "Guardo una serie nuova ogni settimana."
+  },
+  {
+   "w": "el hielo",
+   "it": "ghiaccio",
+   "pos": "n",
+   "note": "maschile; con hielo = con ghiaccio",
+   "ex": "Un refresco con mucho hielo, por favor.",
+   "ex_it": "Una bibita con molto ghiaccio, per favore."
+  },
+  {
+   "w": "el grado",
+   "it": "grado",
+   "pos": "n",
+   "note": "maschile; hoy hace 30 grados",
+   "ex": "Hoy hace treinta grados en la calle.",
+   "ex_it": "Oggi fuori ci sono trenta gradi."
+  },
+  {
+   "w": "la carga",
+   "it": "carico, peso",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Aumenta la carga poco a poco.",
+   "ex_it": "Aumenta il carico a poco a poco."
+  },
+  {
+   "w": "la distancia",
+   "it": "distanza",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La distancia hasta el gimnasio es corta.",
+   "ex_it": "La distanza fino alla palestra è breve."
+  },
+  {
+   "w": "el artículo",
+   "it": "articolo",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Leo un artículo sobre nutrición.",
+   "ex_it": "Leggo un articolo sull'alimentazione."
+  },
+  {
+   "w": "el modelo",
+   "it": "modello",
+   "pos": "n",
+   "note": "maschile; anche la modelo = la modella",
+   "ex": "Este modelo de zapatilla es cómodo.",
+   "ex_it": "Questo modello di scarpa è comodo."
+  },
+  {
+   "w": "la mirada",
+   "it": "sguardo",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Tiene una mirada muy amable.",
+   "ex_it": "Ha uno sguardo molto gentile."
+  },
+  {
+   "w": "el uso",
+   "it": "uso",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El uso de móviles está prohibido.",
+   "ex_it": "L'uso dei cellulari è vietato."
+  },
+  {
+   "w": "la criatura",
+   "it": "creatura, bebè",
+   "pos": "n",
+   "note": "femminile; anche \"neonato\" in spagnolo di Spagna",
+   "ex": "La criatura duerme en la cuna.",
+   "ex_it": "Il piccolo dorme nella culla."
+  },
+  {
+   "w": "el oeste",
+   "it": "ovest",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El sol se pone por el oeste.",
+   "ex_it": "Il sole tramonta a ovest."
+  },
+  {
+   "w": "el motor",
+   "it": "motore",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El motor hace un ruido raro.",
+   "ex_it": "Il motore fa un rumore strano."
+  },
+  {
+   "w": "la copia",
+   "it": "copia",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Necesito una copia de tu DNI.",
+   "ex_it": "Mi serve una copia del tuo documento."
+  },
+  {
+   "w": "el límite",
+   "it": "limite",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Respeta el límite de velocidad.",
+   "ex_it": "Rispetta il limite di velocità."
+  },
+  {
+   "w": "el humor",
+   "it": "umore, senso dell'umorismo",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Mi jefe tiene muy buen humor.",
+   "ex_it": "Il mio capo ha un ottimo umore."
+  },
+  {
+   "w": "el comienzo",
+   "it": "inizio",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Al comienzo del curso hay mucha gente.",
+   "ex_it": "All'inizio del corso c'è molta gente."
+  },
+  {
+   "w": "la búsqueda",
+   "it": "ricerca",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La búsqueda de trabajo es difícil.",
+   "ex_it": "La ricerca di lavoro è difficile."
+  },
+  {
+   "w": "el genio",
+   "it": "genio, carattere",
+   "pos": "n",
+   "note": "tener mal genio = avere un brutto carattere",
+   "ex": "Mi abuelo tiene mucho genio.",
+   "ex_it": "Mio nonno ha un carattere forte."
+  },
+  {
+   "w": "el campamento",
+   "it": "campeggio, campo",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "En verano vamos de campamento.",
+   "ex_it": "In estate andiamo in campeggio."
+  },
+  {
+   "w": "la promesa",
+   "it": "promessa",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Una promesa es una promesa.",
+   "ex_it": "Una promessa è una promessa."
+  },
+  {
+   "w": "el proceso",
+   "it": "processo, procedura",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El proceso de inscripción es fácil.",
+   "ex_it": "Il processo di iscrizione è facile."
+  },
+  {
+   "w": "el sujeto",
+   "it": "soggetto, tizio",
+   "pos": "n",
+   "note": "maschile; in grammatica = soggetto",
+   "ex": "El sujeto de la frase es \"yo\".",
+   "ex_it": "Il soggetto della frase è \"io\"."
+  },
+  {
+   "w": "la rueda",
+   "it": "ruota",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La rueda de mi bicicleta está pinchada.",
+   "ex_it": "La ruota della mia bici è bucata."
+  },
+  {
+   "w": "la autoridad",
+   "it": "autorità",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Las autoridades cierran la calle.",
+   "ex_it": "Le autorità chiudono la strada."
+  },
+  {
+   "w": "la voluntad",
+   "it": "volontà",
+   "pos": "n",
+   "note": "femminile; con voluntad = con determinazione",
+   "ex": "Con voluntad todo es posible.",
+   "ex_it": "Con la volontà tutto è possibile."
+  },
+  {
+   "w": "la ocasión",
+   "it": "occasione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Es una buena ocasión para empezar.",
+   "ex_it": "È una buona occasione per iniziare."
+  },
+  {
+   "w": "el milagro",
+   "it": "miracolo",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Es un milagro que lleguemos a tiempo.",
+   "ex_it": "È un miracolo che arriviamo in tempo."
+  },
+  {
+   "w": "el cigarrillo",
+   "it": "sigaretta",
+   "pos": "n",
+   "note": "maschile; anche el cigarro",
+   "ex": "Dejé el cigarrillo hace un año.",
+   "ex_it": "Ho smesso di fumare un anno fa."
+  },
+  {
+   "w": "la cadena",
+   "it": "catena",
+   "pos": "n",
+   "note": "femminile; anche catena televisiva",
+   "ex": "La cadena de mi bici se rompió.",
+   "ex_it": "La catena della mia bici si è rotta."
+  },
+  {
+   "w": "el personaje",
+   "it": "personaggio",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Mi personaje favorito es el abuelo.",
+   "ex_it": "Il mio personaggio preferito è il nonno."
+  },
+  {
+   "w": "la pesadilla",
+   "it": "incubo",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Tuve una pesadilla muy rara.",
+   "ex_it": "Ho avuto un incubo molto strano."
+  },
+  {
+   "w": "el vaso",
+   "it": "bicchiere",
+   "pos": "n",
+   "note": "maschile; copa = con il piede",
+   "ex": "Un vaso de agua, por favor.",
+   "ex_it": "Un bicchiere d'acqua, per favore."
+  },
+  {
+   "w": "el alcohol",
+   "it": "alcol",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "No bebo alcohol cuando entreno.",
+   "ex_it": "Non bevo alcol quando mi alleno."
+  },
+  {
+   "w": "la cura",
+   "it": "cura",
+   "pos": "n",
+   "note": "femminile; el cura = il prete",
+   "ex": "Esta crema es una cura para la piel.",
+   "ex_it": "Questa crema è una cura per la pelle."
+  },
+  {
+   "w": "el tesoro",
+   "it": "tesoro",
+   "pos": "n",
+   "note": "maschile; anche appellativo affettuoso",
+   "ex": "Mi hijo es mi mayor tesoro.",
+   "ex_it": "Mio figlio è il mio più grande tesoro."
+  },
+  {
+   "w": "el olor",
+   "it": "odore",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Hay un olor raro en el vestuario.",
+   "ex_it": "C'è uno strano odore nello spogliatoio."
+  },
+  {
+   "w": "la torre",
+   "it": "torre",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Subimos a la torre de la iglesia.",
+   "ex_it": "Saliamo sulla torre della chiesa."
+  },
+  {
+   "w": "la corriente",
+   "it": "corrente",
+   "pos": "n",
+   "note": "femminile; corriente de aire = spiffero",
+   "ex": "Cierra la ventana, hay corriente.",
+   "ex_it": "Chiudi la finestra, c'è corrente."
+  },
+  {
+   "w": "el gigante",
+   "it": "gigante",
+   "pos": "n",
+   "note": "maschile e femminile",
+   "ex": "Es un gigante de dos metros.",
+   "ex_it": "È un gigante di due metri."
+  },
+  {
+   "w": "el compromiso",
+   "it": "impegno",
+   "pos": "n",
+   "note": "maschile; sin compromiso = senza impegno",
+   "ex": "Tengo un compromiso mañana por la tarde.",
+   "ex_it": "Domani pomeriggio ho un impegno."
+  },
+  {
+   "w": "la taza",
+   "it": "tazza",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Quiero una taza de té caliente.",
+   "ex_it": "Voglio una tazza di tè caldo."
+  },
+  {
+   "w": "el evento",
+   "it": "evento",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Organizamos un evento deportivo en mayo.",
+   "ex_it": "Organizziamo un evento sportivo a maggio."
+  },
+  {
+   "w": "el rumor",
+   "it": "voce, diceria",
+   "pos": "n",
+   "note": "maschile; il suono è el ruido",
+   "ex": "Corre el rumor de que cierran.",
+   "ex_it": "Gira voce che chiudano."
+  },
+  {
+   "w": "la felicitación",
+   "it": "congratulazioni, auguri",
+   "pos": "n",
+   "note": "femminile; si usa anche al plurale: felicitaciones",
+   "ex": "¡Felicitaciones por tu nuevo trabajo!",
+   "ex_it": "Congratulazioni per il tuo nuovo lavoro!"
+  },
+  {
+   "w": "el canal",
+   "it": "canale",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Veo el partido en otro canal.",
+   "ex_it": "Guardo la partita su un altro canale."
+  },
+  {
+   "w": "la cirugía",
+   "it": "chirurgia",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Mi hermano necesita una cirugía de rodilla.",
+   "ex_it": "Mio fratello ha bisogno di un'operazione al ginocchio."
+  },
+  {
+   "w": "la nación",
+   "it": "nazione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Es una nación pequeña pero rica.",
+   "ex_it": "È una nazione piccola ma ricca."
+  },
+  {
+   "w": "el ciudadano",
+   "it": "cittadino",
+   "pos": "n",
+   "note": "femminile: la ciudadana",
+   "ex": "Cada ciudadano tiene derechos.",
+   "ex_it": "Ogni cittadino ha dei diritti."
+  },
+  {
+   "w": "el cáncer",
+   "it": "cancro, tumore",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Mi tío superó el cáncer.",
+   "ex_it": "Mio zio ha superato il cancro."
+  }
+ ],
+ "grammar": {
+  "title": "Il congiuntivo dopo cuando, para que, antes de que",
+  "text": [
+   "Dopo cuando si usa il congiuntivo quando si parla del futuro, cioè di qualcosa che non è ancora successo: cuando llegues, llámame (quando arrivi, chiamami). Se parli di un'abitudine o del passato, si usa l'indicativo: cuando llego, desayuno.",
+   "Para que (affinché) e antes de que (prima che) vogliono sempre il congiuntivo: te lo digo para que lo sepas; vete antes de que llueva.",
+   "Se il soggetto è lo stesso, si usa l'infinito: antes de salir, apaga la luz. Come in italiano, prima che e affinché richiedono il congiuntivo."
+  ],
+  "table": {
+   "head": [
+    "Espressione",
+    "Modo",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "cuando (futuro)",
+     "congiuntivo",
+     "Cuando llegues, llámame."
+    ],
+    [
+     "cuando (abitudine)",
+     "indicativo",
+     "Cuando llego, cenamos."
+    ],
+    [
+     "para que",
+     "congiuntivo",
+     "Te llamo para que vengas."
+    ],
+    [
+     "antes de que",
+     "congiuntivo",
+     "Sal antes de que llueva."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Cuando llegues, llámame.",
+    "it": "Quando arrivi, chiamami."
+   },
+   {
+    "t": "Te lo explico para que lo entiendas.",
+    "it": "Te lo spiego affinché tu lo capisca."
+   },
+   {
+    "t": "Vámonos antes de que llueva.",
+    "it": "Andiamo via prima che piova."
+   },
+   {
+    "t": "Cuando llego a casa, ceno.",
+    "it": "Quando arrivo a casa, ceno."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Preparar el evento",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Pablo, el evento del sábado es un compromiso importante.",
+    "it": "Pablo, l'evento di sabato è un impegno importante."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Lo sé. ¿Qué necesitas para que todo salga bien?",
+    "it": "Lo so. Cosa ti serve perché tutto vada bene?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Necesito copias del programa. Cuando las tengas, llévalas a la entrada.",
+    "it": "Mi servono copie del programma. Quando le avrai, portale all'ingresso."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Vale. ¿Hay hielo para las bebidas?",
+    "it": "Va bene. C'è il ghiaccio per le bevande?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "No, compra un saco antes de que lleguen los invitados.",
+    "it": "No, compra un sacco prima che arrivino gli invitati."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Hecho. ¿Y los vasos? Hay que llevar muchos.",
+    "it": "Fatto. E i bicchieri? Bisogna portarne molti."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Ya están en el almacén. Ojalá no haya ningún problema.",
+    "it": "Sono già in magazzino. Speriamo che non ci siano problemi."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Si hay una cosa que falla, te llamo.",
+    "it": "Se qualcosa non funziona, ti chiamo."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Cuando termines, descansa un rato. Te lo has ganado.",
+    "it": "Quando finisci, riposati un po'. Te lo sei meritato."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Gracias, Lucía. Ha sido una gran ocasión.",
+    "it": "Grazie, Lucía. È stata una grande occasione."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Cuando puedas, llámame.",
+   "it": "Quando puoi, chiamami."
+  },
+  {
+   "t": "Antes de que se me olvide.",
+   "it": "Prima che me ne dimentichi."
+  },
+  {
+   "t": "Te lo digo para que lo sepas.",
+   "it": "Te lo dico affinché tu lo sappia."
+  },
+  {
+   "t": "Tengo un compromiso.",
+   "it": "Ho un impegno."
+  },
+  {
+   "t": "¡Felicitaciones!",
+   "it": "Congratulazioni!"
+  },
+  {
+   "t": "Es una buena ocasión.",
+   "it": "È una buona occasione."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Quando arrivi, chiamami.»",
+   "a": "Cuando llegues, llámame."
+  },
+  {
+   "q": "Completa: Te llamo para que ___ (venir, tú).",
+   "a": "vengas"
+  },
+  {
+   "q": "Completa: Sal antes de que ___ (llover).",
+   "a": "llueva"
+  },
+  {
+   "q": "Traduci: «Un bicchiere d'acqua, per favore.»",
+   "a": "Un vaso de agua, por favor."
+  },
+  {
+   "q": "Completa: Cuando ___ (llegar, io) a casa, ceno. (abitudine)",
+   "a": "llego"
+  },
+  {
+   "q": "Traduci: «Domani ho un impegno.»",
+   "a": "Mañana tengo un compromiso."
+  },
+  {
+   "q": "Traduci: «Congratulazioni!»",
+   "a": "¡Felicitaciones!"
+  },
+  {
+   "q": "Completa: Antes de ___ (salir), apaga la luz.",
+   "a": "salir"
+  }
+ ],
+ "tip": "Per distinguere cuando + indicativo da cuando + congiuntivo basta una domanda: la cosa è già successa o succede abitualmente (indicativo), oppure deve ancora succedere (congiuntivo)? È lo stesso ragionamento che fai in italiano con \"quando sarai\"."
+}

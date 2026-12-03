@@ -1,0 +1,654 @@
+{
+ "n": 25,
+ "title": "Descrivere le cose",
+ "intro": "In questa lezione impari 50 parole per descrivere cose, luoghi e persone: grande, piccolo, importante, semplice. Vedi anche i verbi in -ся, molto frequenti nella vita di tutti i giorni, come «allenarsi».",
+ "words": [
+  {
+   "w": "большо́й",
+   "tr": "balshòi",
+   "it": "grande",
+   "pos": "adj",
+   "note": "",
+   "ex": "У нас большо́й спортза́л.",
+   "ex_it": "Abbiamo una palestra grande."
+  },
+  {
+   "w": "ну́жный",
+   "tr": "nùzhnyi",
+   "it": "necessario",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то о́чень ну́жная информа́ция.",
+   "ex_it": "Questa è un'informazione molto necessaria."
+  },
+  {
+   "w": "гото́вый",
+   "tr": "gatòvyi",
+   "it": "pronto",
+   "pos": "adj",
+   "note": "breve: гото́в, гото́ва, гото́во",
+   "ex": "Всё гото́во, начина́ем!",
+   "ex_it": "Tutto pronto, cominciamo!"
+  },
+  {
+   "w": "ма́ленький",
+   "tr": "màlin'kii",
+   "it": "piccolo",
+   "pos": "adj",
+   "note": "",
+   "ex": "У нас ма́ленькая ку́хня.",
+   "ex_it": "La nostra cucina è piccola."
+  },
+  {
+   "w": "плохо́й",
+   "tr": "plakhòi",
+   "it": "cattivo, brutto",
+   "pos": "adj",
+   "note": "",
+   "ex": "Сего́дня плоха́я пого́да.",
+   "ex_it": "Oggi il tempo è brutto."
+  },
+  {
+   "w": "еди́нственный",
+   "tr": "iedìnstvinnyi",
+   "it": "unico",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то еди́нственный вы́ход.",
+   "ex_it": "Questa è l'unica uscita."
+  },
+  {
+   "w": "часть",
+   "tr": "ciast'",
+   "it": "parte",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то ва́жная часть трениро́вки.",
+   "ex_it": "Questa è una parte importante dell'allenamento."
+  },
+  {
+   "w": "далёкий",
+   "tr": "daliòkii",
+   "it": "lontano",
+   "pos": "adj",
+   "note": "avverbio: далеко́",
+   "ex": "Мы живём далеко́ от це́нтра.",
+   "ex_it": "Abitiamo lontano dal centro."
+  },
+  {
+   "w": "по́лный",
+   "tr": "pòlnyi",
+   "it": "pieno",
+   "pos": "adj",
+   "note": "",
+   "ex": "Зал по́лный люде́й.",
+   "ex_it": "La palestra è piena di gente."
+  },
+  {
+   "w": "бы́стрый",
+   "tr": "býstryi",
+   "it": "veloce",
+   "pos": "adj",
+   "note": "",
+   "ex": "Он о́чень бы́стрый бегу́н.",
+   "ex_it": "È un corridore molto veloce."
+  },
+  {
+   "w": "ва́жный",
+   "tr": "vàzhnyi",
+   "it": "importante",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то о́чень ва́жный день.",
+   "ex_it": "È un giorno molto importante."
+  },
+  {
+   "w": "отли́чный",
+   "tr": "atlìcnyi",
+   "it": "ottimo",
+   "pos": "adj",
+   "note": "",
+   "ex": "У тебя́ отли́чный результа́т.",
+   "ex_it": "Hai un risultato ottimo."
+  },
+  {
+   "w": "прекра́сный",
+   "tr": "prikràsnyi",
+   "it": "bellissimo",
+   "pos": "adj",
+   "note": "",
+   "ex": "Сего́дня прекра́сная пого́да.",
+   "ex_it": "Oggi c'è un tempo bellissimo."
+  },
+  {
+   "w": "со́бственный",
+   "tr": "sòpstvinnyi",
+   "it": "proprio",
+   "pos": "adj",
+   "note": "",
+   "ex": "У него́ со́бственный би́знес.",
+   "ex_it": "Ha un'attività tutta sua."
+  },
+  {
+   "w": "це́лый",
+   "tr": "tsèlyi",
+   "it": "intero",
+   "pos": "adj",
+   "note": "",
+   "ex": "Я жду це́лый час.",
+   "ex_it": "Aspetto un'ora intera."
+  },
+  {
+   "w": "замеча́тельный",
+   "tr": "zamicàtil'nyi",
+   "it": "meraviglioso",
+   "pos": "adj",
+   "note": "",
+   "ex": "Он замеча́тельный тре́нер.",
+   "ex_it": "È un allenatore meraviglioso."
+  },
+  {
+   "w": "ка́мера",
+   "tr": "kàmira",
+   "it": "telecamera",
+   "pos": "n",
+   "note": "f.; anche: fotocamera, cella",
+   "ex": "В за́ле есть ка́мера.",
+   "ex_it": "In palestra c'è una telecamera."
+  },
+  {
+   "w": "ме́ра",
+   "tr": "mèra",
+   "it": "misura",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Ну́жно приня́ть ме́ры.",
+   "ex_it": "Bisogna prendere dei provvedimenti."
+  },
+  {
+   "w": "о́бщий",
+   "tr": "òpscii",
+   "it": "comune",
+   "pos": "adj",
+   "note": "",
+   "ex": "У нас о́бщие друзья́.",
+   "ex_it": "Abbiamo amici in comune."
+  },
+  {
+   "w": "ужа́сный",
+   "tr": "uzhàsnyi",
+   "it": "terribile",
+   "pos": "adj",
+   "note": "",
+   "ex": "Вчера́ была́ ужа́сная пого́да.",
+   "ex_it": "Ieri c'era un tempo terribile."
+  },
+  {
+   "w": "систе́ма",
+   "tr": "sistèma",
+   "it": "sistema",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У нас но́вая систе́ма.",
+   "ex_it": "Abbiamo un nuovo sistema."
+  },
+  {
+   "w": "пра́вило",
+   "tr": "pràvila",
+   "it": "regola",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то просто́е пра́вило.",
+   "ex_it": "È una regola semplice."
+  },
+  {
+   "w": "просто́й",
+   "tr": "prastòi",
+   "it": "semplice",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то просто́й вопро́с.",
+   "ex_it": "È una domanda semplice."
+  },
+  {
+   "w": "гла́вный",
+   "tr": "glàvnyi",
+   "it": "principale",
+   "pos": "adj",
+   "note": "",
+   "ex": "Гла́вный вход напра́во.",
+   "ex_it": "L'ingresso principale è a destra."
+  },
+  {
+   "w": "ли́чный",
+   "tr": "lìcnyi",
+   "it": "personale",
+   "pos": "adj",
+   "note": "",
+   "ex": "У меня́ ли́чный тре́нер.",
+   "ex_it": "Ho un allenatore personale."
+  },
+  {
+   "w": "свобо́дный",
+   "tr": "svabòdnyi",
+   "it": "libero",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то ме́сто свобо́дно?",
+   "ex_it": "Questo posto è libero?"
+  },
+  {
+   "w": "огро́мный",
+   "tr": "agròmnyi",
+   "it": "enorme",
+   "pos": "adj",
+   "note": "",
+   "ex": "У них огро́мный дом.",
+   "ex_it": "Hanno una casa enorme."
+  },
+  {
+   "w": "небольшо́й",
+   "tr": "nibalshòi",
+   "it": "piccolo",
+   "pos": "adj",
+   "note": "più neutro di ма́ленький",
+   "ex": "Мы живём в небольшо́м го́роде.",
+   "ex_it": "Viviamo in una piccola città."
+  },
+  {
+   "w": "вели́кий",
+   "tr": "vilìkii",
+   "it": "grande",
+   "pos": "adj",
+   "note": "nel senso di illustre",
+   "ex": "Пу́шкин — вели́кий поэ́т.",
+   "ex_it": "Puškin è un grande poeta."
+  },
+  {
+   "w": "обы́чный",
+   "tr": "abýcnyi",
+   "it": "normale",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то обы́чный день.",
+   "ex_it": "È un giorno normale."
+  },
+  {
+   "w": "очеви́дный",
+   "tr": "achivìdnyi",
+   "it": "ovvio",
+   "pos": "adj",
+   "note": "",
+   "ex": "Отве́т очеви́дный.",
+   "ex_it": "La risposta è ovvia."
+  },
+  {
+   "w": "кра́йний",
+   "tr": "kràinii",
+   "it": "estremo",
+   "pos": "adj",
+   "note": "colloquiale: «кра́йний» = ultimo in fila",
+   "ex": "Кто кра́йний в о́череди?",
+   "ex_it": "Chi è l'ultimo in fila?"
+  },
+  {
+   "w": "до́лгий",
+   "tr": "dòlghii",
+   "it": "lungo",
+   "pos": "adj",
+   "note": "di tempo",
+   "ex": "Э́то был до́лгий день.",
+   "ex_it": "È stata una lunga giornata."
+  },
+  {
+   "w": "ско́рый",
+   "tr": "skòryi",
+   "it": "rapido",
+   "pos": "adj",
+   "note": "poco usato; ско́рая по́мощь = ambulanza",
+   "ex": "Вы́зовите ско́рую по́мощь!",
+   "ex_it": "Chiamate l'ambulanza!"
+  },
+  {
+   "w": "ра́зный",
+   "tr": "ràznyi",
+   "it": "diverso",
+   "pos": "adj",
+   "note": "",
+   "ex": "Мы лю́бим ра́зную му́зыку.",
+   "ex_it": "Ci piace musica diversa."
+  },
+  {
+   "w": "интере́сный",
+   "tr": "intirèsnyi",
+   "it": "interessante",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то интере́сная кни́га.",
+   "ex_it": "È un libro interessante."
+  },
+  {
+   "w": "знак",
+   "tr": "znak",
+   "it": "segno",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то доро́жный знак.",
+   "ex_it": "È un segnale stradale."
+  },
+  {
+   "w": "то́чка",
+   "tr": "tòcka",
+   "it": "punto",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Поста́вь то́чку в конце́.",
+   "ex_it": "Metti il punto alla fine."
+  },
+  {
+   "w": "сигна́л",
+   "tr": "signàl",
+   "it": "segnale",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Здесь нет сигна́ла.",
+   "ex_it": "Qui non c'è segnale."
+  },
+  {
+   "w": "ка́чество",
+   "tr": "kàcistva",
+   "it": "qualità",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то хоро́шее ка́чество.",
+   "ex_it": "È di buona qualità."
+  },
+  {
+   "w": "осо́бенный",
+   "tr": "asòbinnyi",
+   "it": "speciale",
+   "pos": "adj",
+   "note": "",
+   "ex": "Сего́дня осо́бенный день.",
+   "ex_it": "Oggi è un giorno speciale."
+  },
+  {
+   "w": "ли́ния",
+   "tr": "lìnia",
+   "it": "linea",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то пе́рвая ли́ния.",
+   "ex_it": "È la prima linea."
+  },
+  {
+   "w": "звук",
+   "tr": "zvuk",
+   "it": "suono",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я не слы́шу э́тот звук.",
+   "ex_it": "Non sento questo suono."
+  },
+  {
+   "w": "сло́жный",
+   "tr": "slòzhnyi",
+   "it": "complesso",
+   "pos": "adj",
+   "note": "",
+   "ex": "Ру́сский язы́к не о́чень сло́жный.",
+   "ex_it": "Il russo non è molto difficile."
+  },
+  {
+   "w": "пусто́й",
+   "tr": "pustòi",
+   "it": "vuoto",
+   "pos": "adj",
+   "note": "",
+   "ex": "Холоди́льник пусто́й.",
+   "ex_it": "Il frigorifero è vuoto."
+  },
+  {
+   "w": "закры́тый",
+   "tr": "zakrýtyi",
+   "it": "chiuso",
+   "pos": "adj",
+   "note": "",
+   "ex": "Зал сего́дня закры́т.",
+   "ex_it": "Oggi la palestra è chiusa."
+  },
+  {
+   "w": "идеа́льный",
+   "tr": "idiàl'nyi",
+   "it": "ideale",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то идеа́льное ме́сто.",
+   "ex_it": "È il posto ideale."
+  },
+  {
+   "w": "челове́ческий",
+   "tr": "cilavièciskii",
+   "it": "umano",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то челове́ческая оши́бка.",
+   "ex_it": "È un errore umano."
+  },
+  {
+   "w": "реа́льный",
+   "tr": "riàl'nyi",
+   "it": "reale",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то реа́льная жизнь.",
+   "ex_it": "Questa è la vita reale."
+  },
+  {
+   "w": "проце́сс",
+   "tr": "pratsèss",
+   "it": "processo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то до́лгий проце́сс.",
+   "ex_it": "È un processo lungo."
+  }
+ ],
+ "grammar": {
+  "title": "I verbi riflessivi in -ся",
+  "text": [
+   "In russo molti verbi finiscono in -ся (o -сь dopo una vocale). Il piccolo -ся è un pezzetto che vuol dire «se stesso», come il si italiano di «lavarsi» o «allenarsi». Si attacca alla fine del verbo già coniugato.",
+   "Dopo una consonante si scrive -ся (он занима́ется), dopo una vocale si scrive -сь (я занима́юсь, вы занима́етесь). Il resto della coniugazione è normale.",
+   "Attenzione: alcuni verbi in -ся non hanno un vero significato riflessivo, ma vanno imparati interi: учи́ться (studiare), улыба́ться (sorridere), нра́виться (piacere)."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "занима́ться",
+    "Italiano"
+   ],
+   "rows": [
+    [
+     "я",
+     "занима́юсь",
+     "mi alleno, mi occupo"
+    ],
+    [
+     "ты",
+     "занима́ешься",
+     "ti alleni"
+    ],
+    [
+     "он, она́",
+     "занима́ется",
+     "si allena"
+    ],
+    [
+     "мы",
+     "занима́емся",
+     "ci alleniamo"
+    ],
+    [
+     "вы",
+     "занима́етесь",
+     "vi allenate, si allena (formale)"
+    ],
+    [
+     "они́",
+     "занима́ются",
+     "si allenano"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Я занима́юсь спо́ртом.",
+    "it": "Faccio sport."
+   },
+   {
+    "t": "Он занима́ется в за́ле.",
+    "it": "Lui si allena in palestra."
+   },
+   {
+    "t": "Мы занима́емся по утра́м.",
+    "it": "Ci alleniamo la mattina."
+   },
+   {
+    "t": "Как вы занима́етесь?",
+    "it": "Come vi allenate?"
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Il nuovo spazio",
+  "lines": [
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Приве́т, Ива́н! Как тебе́ наш но́вый зал?",
+    "it": "Ciao Ivan! Come ti sembra la nostra nuova palestra?"
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Он отли́чный! Большо́й и о́чень удо́бный.",
+    "it": "È ottima! Grande e molto comoda."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Спаси́бо! Э́то о́бщий зал. А вот ма́ленький зал для йо́ги.",
+    "it": "Grazie! Questa è la sala comune. E qui c'è la sala piccola per lo yoga."
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "А там свобо́дно?",
+    "it": "E lì è libero?"
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Да, сейча́с там свобо́дно.",
+    "it": "Sì, adesso lì è libero."
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Како́е здесь гла́вное пра́вило?",
+    "it": "Qual è la regola principale qui?"
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Гла́вное пра́вило — всегда́ брать с собо́й полоте́нце.",
+    "it": "La regola principale: portare sempre con sé l'asciugamano."
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Поня́тно. А ка́мера в за́ле есть?",
+    "it": "Chiaro. E c'è una telecamera in sala?"
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Да, э́то ва́жная ме́ра безопа́сности.",
+    "it": "Sì, è una misura di sicurezza importante."
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Хорошо́. Я гото́в начина́ть!",
+    "it": "Bene. Sono pronto a cominciare!"
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Отли́чно! Уда́чной трениро́вки!",
+    "it": "Perfetto! Buon allenamento!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Э́то о́чень ва́жно.",
+   "it": "Questo è molto importante."
+  },
+  {
+   "t": "Э́то не сло́жно.",
+   "it": "Non è difficile."
+  },
+  {
+   "t": "Всё гото́во?",
+   "it": "È tutto pronto?"
+  },
+  {
+   "t": "Э́то совсе́м не пло́хо.",
+   "it": "Non è per niente male."
+  },
+  {
+   "t": "Како́й большо́й!",
+   "it": "Che grande!"
+  },
+  {
+   "t": "Э́то отли́чная иде́я!",
+   "it": "È un'ottima idea!"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «È una palestra piccola.»",
+   "a": "Э́то ма́ленький зал."
+  },
+  {
+   "q": "Completa con l'aggettivo «grande»: Э́то ___ зал.",
+   "a": "большо́й"
+  },
+  {
+   "q": "Scegli la forma giusta (nuova): Э́то ___ систе́ма. (но́вый / но́вая)",
+   "a": "но́вая"
+  },
+  {
+   "q": "Traduci: «Sono pronto.»",
+   "a": "Я гото́в."
+  },
+  {
+   "q": "Completa con il verbo занима́ться: Я ___ спо́ртом.",
+   "a": "занима́юсь"
+  },
+  {
+   "q": "Traduci: «Questa è la regola principale.»",
+   "a": "Э́то гла́вное пра́вило."
+  },
+  {
+   "q": "Scegli la forma giusta (chiusa): Дверь ___. (закры́тый / закры́тая)",
+   "a": "закры́тая"
+  },
+  {
+   "q": "Traduci: «Che tempo bellissimo!»",
+   "a": "Кака́я прекра́сная пого́да!"
+  }
+ ],
+ "tip": "Impara ogni aggettivo insieme a un sostantivo, per esempio большо́й зал, ма́ленькая ку́хня. Così senti da solo la desinenza giusta: -ый/-ой al maschile, -ая al femminile, -ое al neutro."
+}

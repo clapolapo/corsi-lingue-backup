@@ -1,0 +1,592 @@
+{
+ "n": 25,
+ "title": "Natura, animali e meteo",
+ "intro": "In questa lezione impari 50 parole su natura, animali e meteo. Impari anche il comparativo: più... di, meno... di, tanto... quanto. Ti serve per parlare del tempo e per confrontare persone, cose e posti.",
+ "words": [
+  {
+   "w": "el mundo",
+   "it": "mondo",
+   "pos": "n",
+   "note": "m. «Todo el mundo» = tutti",
+   "ex": "Quiero viajar por todo el mundo.",
+   "ex_it": "Voglio viaggiare per tutto il mondo."
+  },
+  {
+   "w": "el perro",
+   "it": "cane",
+   "pos": "n",
+   "note": "m. Femminile: la perra",
+   "ex": "Mi perro corre por el parque.",
+   "ex_it": "Il mio cane corre nel parco."
+  },
+  {
+   "w": "la tierra",
+   "it": "terra",
+   "pos": "n",
+   "note": "f. Con la maiuscola è il pianeta: la Tierra",
+   "ex": "La tierra está muy seca.",
+   "ex_it": "La terra è molto asciutta."
+  },
+  {
+   "w": "el cielo",
+   "it": "cielo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Hoy el cielo está azul.",
+   "ex_it": "Oggi il cielo è azzurro."
+  },
+  {
+   "w": "el fuego",
+   "it": "fuoco",
+   "pos": "n",
+   "note": "m. «¡Fuego!» = al fuoco!",
+   "ex": "El fuego es peligroso.",
+   "ex_it": "Il fuoco è pericoloso."
+  },
+  {
+   "w": "el caballo",
+   "it": "cavallo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Mi hija monta a caballo.",
+   "ex_it": "Mia figlia va a cavallo."
+  },
+  {
+   "w": "el aire",
+   "it": "aria",
+   "pos": "n",
+   "note": "m. «Aire acondicionado» = aria condizionata",
+   "ex": "Necesito aire fresco.",
+   "ex_it": "Ho bisogno di aria fresca."
+  },
+  {
+   "w": "frío",
+   "it": "freddo",
+   "pos": "adj",
+   "note": "Aggettivo (f. fría) e nome (el frío). «Tener frío» = avere freddo",
+   "ex": "Tengo frío, cierra la ventana.",
+   "ex_it": "Ho freddo, chiudi la finestra."
+  },
+  {
+   "w": "la estrella",
+   "it": "stella",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Esta noche hay muchas estrellas.",
+   "ex_it": "Stanotte ci sono molte stelle."
+  },
+  {
+   "w": "el animal",
+   "it": "animale",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Mi hijo ama a los animales.",
+   "ex_it": "Mio figlio ama gli animali."
+  },
+  {
+   "w": "el sol",
+   "it": "sole",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Hoy hace mucho sol.",
+   "ex_it": "Oggi c'è molto sole."
+  },
+  {
+   "w": "el espacio",
+   "it": "spazio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Aquí hay mucho espacio.",
+   "ex_it": "Qui c'è molto spazio."
+  },
+  {
+   "w": "la luna",
+   "it": "luna",
+   "pos": "n",
+   "note": "f.",
+   "ex": "La luna está llena esta noche.",
+   "ex_it": "Stanotte la luna è piena."
+  },
+  {
+   "w": "el árbol",
+   "it": "albero",
+   "pos": "n",
+   "note": "m.",
+   "ex": "El árbol es muy alto.",
+   "ex_it": "L'albero è molto alto."
+  },
+  {
+   "w": "el planeta",
+   "it": "pianeta",
+   "pos": "n",
+   "note": "m. Maschile nonostante la «a» finale",
+   "ex": "La Tierra es un planeta azul.",
+   "ex_it": "La Terra è un pianeta azzurro."
+  },
+  {
+   "w": "el gato",
+   "it": "gatto",
+   "pos": "n",
+   "note": "m. Femminile: la gata",
+   "ex": "Mi gato duerme todo el día.",
+   "ex_it": "Il mio gatto dorme tutto il giorno."
+  },
+  {
+   "w": "el río",
+   "it": "fiume",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Pescamos en el río.",
+   "ex_it": "Peschiamo nel fiume."
+  },
+  {
+   "w": "el bosque",
+   "it": "bosco",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Corro por el bosque cada mañana.",
+   "ex_it": "Corro nel bosco ogni mattina."
+  },
+  {
+   "w": "la piedra",
+   "it": "pietra, sasso",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Hay una piedra en mi zapato.",
+   "ex_it": "C'è un sasso nella mia scarpa."
+  },
+  {
+   "w": "el rayo",
+   "it": "fulmine, raggio",
+   "pos": "n",
+   "note": "m. «Rayo de sol» = raggio di sole",
+   "ex": "Un rayo cayó cerca de casa.",
+   "ex_it": "Un fulmine è caduto vicino a casa."
+  },
+  {
+   "w": "el calor",
+   "it": "caldo",
+   "pos": "n",
+   "note": "m. «Tener calor» = avere caldo",
+   "ex": "Hace mucho calor en verano.",
+   "ex_it": "In estate fa molto caldo."
+  },
+  {
+   "w": "el mono",
+   "it": "scimmia",
+   "pos": "n",
+   "note": "m. Come aggettivo significa «carino» (in Spagna)",
+   "ex": "El mono come un plátano.",
+   "ex_it": "La scimmia mangia una banana."
+  },
+  {
+   "w": "el viento",
+   "it": "vento",
+   "pos": "n",
+   "note": "m. «Hace viento» = tira vento",
+   "ex": "Hoy hace mucho viento.",
+   "ex_it": "Oggi tira molto vento."
+  },
+  {
+   "w": "el pez",
+   "it": "pesce (vivo)",
+   "pos": "n",
+   "note": "m. Plurale: peces. Il pesce da mangiare è «el pescado»",
+   "ex": "Hay peces de colores en el lago.",
+   "ex_it": "Ci sono pesci colorati nel lago."
+  },
+  {
+   "w": "la naturaleza",
+   "it": "natura",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Me encanta la naturaleza.",
+   "ex_it": "Amo la natura."
+  },
+  {
+   "w": "la planta",
+   "it": "pianta",
+   "pos": "n",
+   "note": "f. Anche «piano» di un edificio: la planta baja = il piano terra",
+   "ex": "Riego las plantas cada día.",
+   "ex_it": "Annaffio le piante ogni giorno."
+  },
+  {
+   "w": "el universo",
+   "it": "universo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "El universo es enorme.",
+   "ex_it": "L'universo è enorme."
+  },
+  {
+   "w": "el pájaro",
+   "it": "uccello",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Un pájaro canta en el árbol.",
+   "ex_it": "Un uccello canta sull'albero."
+  },
+  {
+   "w": "salvaje",
+   "it": "selvaggio",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Es un animal salvaje.",
+   "ex_it": "È un animale selvatico."
+  },
+  {
+   "w": "el gas",
+   "it": "gas",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Cierro el gas por la noche.",
+   "ex_it": "Chiudo il gas di notte."
+  },
+  {
+   "w": "la oscuridad",
+   "it": "oscurità, buio",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Mi hijo tiene miedo a la oscuridad.",
+   "ex_it": "Mio figlio ha paura del buio."
+  },
+  {
+   "w": "el polvo",
+   "it": "polvere",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Hay mucho polvo en el garaje.",
+   "ex_it": "C'è molta polvere nel garage."
+  },
+  {
+   "w": "la tormenta",
+   "it": "temporale, tempesta",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Anoche hubo una tormenta fuerte.",
+   "ex_it": "Ieri sera c'è stato un forte temporale."
+  },
+  {
+   "w": "la sombra",
+   "it": "ombra",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Prefiero estar a la sombra.",
+   "ex_it": "Preferisco stare all'ombra."
+  },
+  {
+   "w": "la roca",
+   "it": "roccia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Subimos por las rocas.",
+   "ex_it": "Saliamo sulle rocce."
+  },
+  {
+   "w": "la rata",
+   "it": "ratto, topo",
+   "pos": "n",
+   "note": "f. Il topolino domestico è «el ratón»",
+   "ex": "Hay una rata en el sótano.",
+   "ex_it": "C'è un topo nello scantinato."
+  },
+  {
+   "w": "la lluvia",
+   "it": "pioggia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Me gusta el sonido de la lluvia.",
+   "ex_it": "Mi piace il suono della pioggia."
+  },
+  {
+   "w": "el lago",
+   "it": "lago",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Vivimos cerca de un lago.",
+   "ex_it": "Viviamo vicino a un lago."
+  },
+  {
+   "w": "la nieve",
+   "it": "neve",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Los niños juegan en la nieve.",
+   "ex_it": "I bambini giocano nella neve."
+  },
+  {
+   "w": "el incendio",
+   "it": "incendio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Hubo un incendio en el bosque.",
+   "ex_it": "C'è stato un incendio nel bosco."
+  },
+  {
+   "w": "la hoja",
+   "it": "foglia, foglio",
+   "pos": "n",
+   "note": "f. Anche «foglio di carta»",
+   "ex": "Las hojas caen en otoño.",
+   "ex_it": "Le foglie cadono in autunno."
+  },
+  {
+   "w": "el desierto",
+   "it": "deserto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "El desierto es muy seco.",
+   "ex_it": "Il deserto è molto asciutto."
+  },
+  {
+   "w": "la arena",
+   "it": "sabbia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Camino por la arena de la playa.",
+   "ex_it": "Cammino sulla sabbia della spiaggia."
+  },
+  {
+   "w": "la hierba",
+   "it": "erba",
+   "pos": "n",
+   "note": "f. Anche «yerba»",
+   "ex": "Los niños juegan en la hierba.",
+   "ex_it": "I bambini giocano sull'erba."
+  },
+  {
+   "w": "la nube",
+   "it": "nuvola",
+   "pos": "n",
+   "note": "f.",
+   "ex": "No hay ninguna nube hoy.",
+   "ex_it": "Oggi non c'è nessuna nuvola."
+  },
+  {
+   "w": "llover",
+   "it": "piovere",
+   "pos": "v",
+   "note": "irregolare: llueve, llovió. Verbo impersonale",
+   "ex": "Hoy llueve mucho.",
+   "ex_it": "Oggi piove molto."
+  },
+  {
+   "w": "el humo",
+   "it": "fumo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Hay humo en la cocina.",
+   "ex_it": "C'è fumo in cucina."
+  },
+  {
+   "w": "helar",
+   "it": "gelare",
+   "pos": "v",
+   "note": "irregolare: hiela, heló. Verbo impersonale",
+   "ex": "Esta noche va a helar.",
+   "ex_it": "Stanotte gelerà."
+  },
+  {
+   "w": "la ola",
+   "it": "onda",
+   "pos": "n",
+   "note": "f. FALSO AMICO: «hola» è il saluto, «ola» è l'onda",
+   "ex": "Las olas del mar son enormes.",
+   "ex_it": "Le onde del mare sono enormi."
+  },
+  {
+   "w": "el temporal",
+   "it": "maltempo, tempesta",
+   "pos": "n",
+   "note": "m. Come aggettivo significa «temporaneo»",
+   "ex": "El temporal llega mañana.",
+   "ex_it": "Il maltempo arriva domani."
+  }
+ ],
+ "grammar": {
+  "title": "Il comparativo",
+  "text": [
+   "Per confrontare due cose si usa «más... que» (più... di), «menos... que» (meno... di) e «tan... como» (così... come). Si mette l'aggettivo in mezzo: «Mi perro es más grande que tu gato».",
+   "Per i nomi si usa «más / menos + nome + que» e «tanto... como»: «Tengo más amigos que tú» e «Tengo tantos amigos como tú» (tanto concorda con il nome).",
+   "Quattro comparativi sono speciali e non si usa «más»: bueno → mejor (migliore), malo → peor (peggiore), grande → mayor (maggiore, più vecchio), pequeño → menor (minore, più giovane). Attenzione: davanti a un numero si dice «más de» («más de diez»)."
+  ],
+  "table": {
+   "head": [
+    "Forma",
+    "Significato",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "más... que",
+     "più... di",
+     "El río es más largo que el lago."
+    ],
+    [
+     "menos... que",
+     "meno... di",
+     "Hoy hace menos calor que ayer."
+    ],
+    [
+     "tan... como",
+     "così... come",
+     "Mi gato es tan listo como tu perro."
+    ],
+    [
+     "mejor / peor",
+     "migliore / peggiore",
+     "Este plan es mejor que el otro."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "El sol es más grande que la luna.",
+    "it": "Il sole è più grande della luna."
+   },
+   {
+    "t": "Hoy hace menos frío que ayer.",
+    "it": "Oggi fa meno freddo di ieri."
+   },
+   {
+    "t": "Mi perro es tan rápido como tu gato.",
+    "it": "Il mio cane è veloce quanto il tuo gatto."
+   },
+   {
+    "t": "Este lago es más profundo que el río.",
+    "it": "Questo lago è più profondo del fiume."
+   },
+   {
+    "t": "El tiempo de hoy es peor que el de ayer.",
+    "it": "Il tempo di oggi è peggiore di quello di ieri."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Un'escursione in montagna",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Marta",
+    "t": "¡Mira, Daniel! El cielo está muy azul hoy.",
+    "it": "Guarda, Daniel! Il cielo oggi è molto azzurro."
+   },
+   {
+    "s": "B",
+    "name": "Daniel",
+    "t": "Sí, y hace menos viento que ayer.",
+    "it": "Sì, e c'è meno vento di ieri."
+   },
+   {
+    "s": "A",
+    "name": "Marta",
+    "t": "Esta vez no tengo frío. Hace más calor que en la ciudad.",
+    "it": "Stavolta non ho freddo. Fa più caldo che in città."
+   },
+   {
+    "s": "B",
+    "name": "Daniel",
+    "t": "Eso es porque estamos al sol. Mira, hay un lago allí.",
+    "it": "Perché siamo al sole. Guarda, c'è un lago laggiù."
+   },
+   {
+    "s": "A",
+    "name": "Marta",
+    "t": "¡Qué bonito! El agua es tan clara como el cristal.",
+    "it": "Che bello! L'acqua è chiara come il vetro."
+   },
+   {
+    "s": "B",
+    "name": "Daniel",
+    "t": "Hay peces y también pájaros en los árboles.",
+    "it": "Ci sono pesci e anche uccelli sugli alberi."
+   },
+   {
+    "s": "A",
+    "name": "Marta",
+    "t": "Me encanta la naturaleza. Es mejor que el gimnasio.",
+    "it": "Amo la natura. È meglio della palestra."
+   },
+   {
+    "s": "B",
+    "name": "Daniel",
+    "t": "No digas eso. Tu gimnasio también es especial.",
+    "it": "Non dirlo. Anche la tua palestra è speciale."
+   },
+   {
+    "s": "A",
+    "name": "Marta",
+    "t": "Tienes razón. Pero hoy prefiero este bosque.",
+    "it": "Hai ragione. Ma oggi preferisco questo bosco."
+   },
+   {
+    "s": "B",
+    "name": "Daniel",
+    "t": "Perfecto. Y mañana lloverá, así que vamos a aprovechar.",
+    "it": "Perfetto. E domani pioverà, quindi approfittiamone."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Hace mucho calor.",
+   "it": "Fa molto caldo."
+  },
+  {
+   "t": "Hace mucho frío.",
+   "it": "Fa molto freddo."
+  },
+  {
+   "t": "¿Va a llover mañana?",
+   "it": "Domani pioverà?"
+  },
+  {
+   "t": "Hay mucho viento.",
+   "it": "C'è molto vento."
+  },
+  {
+   "t": "Me encanta la naturaleza.",
+   "it": "Amo la natura."
+  },
+  {
+   "t": "Hace un día precioso.",
+   "it": "È una bellissima giornata."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Il mio cane è più grande del tuo gatto.»",
+   "a": "Mi perro es más grande que tu gato."
+  },
+  {
+   "q": "Completa: Hoy hace ___ frío que ayer. (meno)",
+   "a": "menos"
+  },
+  {
+   "q": "Completa: Mi hermano es tan alto ___ yo. (come)",
+   "a": "como"
+  },
+  {
+   "q": "Traduci: «Il lago è più profondo del fiume.»",
+   "a": "El lago es más profundo que el río."
+  },
+  {
+   "q": "Completa con «mejor» o «peor»: Esta idea es ___ que la otra. (migliore)",
+   "a": "mejor"
+  },
+  {
+   "q": "Traduci: «Oggi tira molto vento.»",
+   "a": "Hoy hace mucho viento."
+  },
+  {
+   "q": "Completa con il plurale: Hay muchos ___ en el lago. (pez)",
+   "a": "peces"
+  },
+  {
+   "q": "Traduci: «Ho più amici di te.»",
+   "a": "Tengo más amigos que tú."
+  }
+ ],
+ "tip": "Per parlare del tempo gli spagnoli usano il verbo «hacer»: «hace calor, hace frío, hace viento, hace sol». Per la pioggia invece si dice «llueve», e per la neve «nieva». Attenzione al falso amico «ola» (onda): il saluto «hola» si scrive con la h."
+}

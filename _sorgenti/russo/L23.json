@@ -1,0 +1,647 @@
+{
+ "n": 23,
+ "title": "Emozioni e sentimenti",
+ "intro": "In questa lezione impari a parlare di emozioni e sentimenti: avere paura, sperare, essere felice, preoccuparsi, ridere, piangere. Sono parole che servono per parlare con clienti e amici in modo più umano. Vedi anche l'imperativo, per dare consigli e dire «dai, andiamo!».",
+ "words": [
+  {
+   "w": "чу́вствовать",
+   "tr": "cùstvavat'",
+   "it": "sentire, provare",
+   "pos": "v",
+   "note": "impf. (pf. почу́вствовать); я чу́вствую, ты чу́вствуешь; чу́вствовать себя́ = sentirsi",
+   "ex": "Как ты себя́ чу́вствуешь?",
+   "ex_it": "Come ti senti?"
+  },
+  {
+   "w": "наде́яться",
+   "tr": "nadièiatsa",
+   "it": "sperare",
+   "pos": "v",
+   "note": "impf.; я наде́юсь, ты наде́ешься",
+   "ex": "Я наде́юсь, что всё бу́дет хорошо́.",
+   "ex_it": "Spero che vada tutto bene."
+  },
+  {
+   "w": "боя́ться",
+   "tr": "baiàtsa",
+   "it": "avere paura",
+   "pos": "v",
+   "note": "impf.; я бою́сь, ты бои́шься",
+   "ex": "Не бо́йся, э́то не стра́шно.",
+   "ex_it": "Non avere paura, non è terribile."
+  },
+  {
+   "w": "уве́ренный",
+   "tr": "uviérinnyi",
+   "it": "sicuro, convinto",
+   "pos": "adj",
+   "note": "adj; уве́рен, уве́рена = sono sicuro, sicura",
+   "ex": "Я уве́рен, что мы вы́играем.",
+   "ex_it": "Sono sicuro che vinceremo."
+  },
+  {
+   "w": "жаль",
+   "tr": "zhal'",
+   "it": "peccato, mi dispiace",
+   "pos": "adv",
+   "note": "avv.; мне жаль = mi dispiace",
+   "ex": "Жаль, что ты не придёшь.",
+   "ex_it": "Peccato che tu non venga."
+  },
+  {
+   "w": "счастли́вый",
+   "tr": "sciastlìvyi",
+   "it": "felice",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Он счастли́вый челове́к.",
+   "ex_it": "È un uomo felice."
+  },
+  {
+   "w": "волнова́ться",
+   "tr": "valnavàtsa",
+   "it": "preoccuparsi, emozionarsi",
+   "pos": "v",
+   "note": "impf.; я волну́юсь, ты волну́ешься",
+   "ex": "Не волну́йтесь, всё хорошо́.",
+   "ex_it": "Non si preoccupi, va tutto bene."
+  },
+  {
+   "w": "рад",
+   "tr": "rat",
+   "it": "contento",
+   "pos": "adj",
+   "note": "adj; рад (m.), ра́да (f.), ра́ды (pl.)",
+   "ex": "Я рад вас ви́деть!",
+   "ex_it": "Sono contento di vederla!"
+  },
+  {
+   "w": "ненави́деть",
+   "tr": "ninavìdit'",
+   "it": "odiare",
+   "pos": "v",
+   "note": "impf.; я ненави́жу, ты ненави́дишь",
+   "ex": "Я ненави́жу опозда́ния.",
+   "ex_it": "Odio i ritardi."
+  },
+  {
+   "w": "душа́",
+   "tr": "dushà",
+   "it": "anima",
+   "pos": "n",
+   "note": "f.; pl. ду́ши",
+   "ex": "У него́ до́брая душа́.",
+   "ex_it": "Ha un'anima buona."
+  },
+  {
+   "w": "чу́вство",
+   "tr": "cùstva",
+   "it": "sentimento, senso",
+   "pos": "n",
+   "note": "n.; pl. чу́вства",
+   "ex": "У неё хоро́шее чу́вство ю́мора.",
+   "ex_it": "Ha un buon senso dell'umorismo."
+  },
+  {
+   "w": "беспоко́иться",
+   "tr": "bispakòit'sia",
+   "it": "preoccuparsi",
+   "pos": "v",
+   "note": "impf.; я беспоко́юсь, ты беспоко́ишься",
+   "ex": "Не беспоко́йся, я приду́.",
+   "ex_it": "Non ti preoccupare, verrò."
+  },
+  {
+   "w": "успоко́иться",
+   "tr": "uspakòit'sia",
+   "it": "calmarsi",
+   "pos": "v",
+   "note": "pf. (impf. успока́иваться); я успоко́юсь, ты успоко́ишься",
+   "ex": "Успоко́йся, пожа́луйста.",
+   "ex_it": "Calmati, per favore."
+  },
+  {
+   "w": "скуча́ть",
+   "tr": "skuciàt'",
+   "it": "annoiarsi, sentire la mancanza",
+   "pos": "v",
+   "note": "impf.; я скуча́ю, ты скуча́ешь; скуча́ть по + dativo = sentire la mancanza di",
+   "ex": "Я скуча́ю по до́му.",
+   "ex_it": "Ho nostalgia di casa."
+  },
+  {
+   "w": "винова́тый",
+   "tr": "vinavàtyi",
+   "it": "colpevole",
+   "pos": "adj",
+   "note": "adj; винова́т, вино́вата = è colpa mia, tua",
+   "ex": "Я не винова́т.",
+   "ex_it": "Non è colpa mia."
+  },
+  {
+   "w": "дух",
+   "tr": "dukh",
+   "it": "spirito",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У на́шей кома́нды си́льный дух.",
+   "ex_it": "La nostra squadra ha un forte spirito."
+  },
+  {
+   "w": "смея́ться",
+   "tr": "smiiàtsa",
+   "it": "ridere",
+   "pos": "v",
+   "note": "impf.; я смею́сь, ты смеёшься",
+   "ex": "Мы смеёмся и шу́тим.",
+   "ex_it": "Ridiamo e scherziamo."
+  },
+  {
+   "w": "пла́кать",
+   "tr": "plàkat'",
+   "it": "piangere",
+   "pos": "v",
+   "note": "impf.; я пла́чу, ты пла́чешь",
+   "ex": "Не плачь, всё хорошо́.",
+   "ex_it": "Non piangere, va tutto bene."
+  },
+  {
+   "w": "удово́льствие",
+   "tr": "udavòl'stvie",
+   "it": "piacere, soddisfazione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "С удово́льствием!",
+   "ex_it": "Con piacere!"
+  },
+  {
+   "w": "жела́ние",
+   "tr": "zhilànie",
+   "it": "desiderio",
+   "pos": "n",
+   "note": "n.",
+   "ex": "У меня́ есть жела́ние учи́ться.",
+   "ex_it": "Ho voglia di imparare."
+  },
+  {
+   "w": "сча́стье",
+   "tr": "sciàst'e",
+   "it": "felicità",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Здоро́вье и сча́стье!",
+   "ex_it": "Salute e felicità!"
+  },
+  {
+   "w": "свобо́да",
+   "tr": "svabòda",
+   "it": "libertà",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Свобо́да: э́то ва́жно.",
+   "ex_it": "La libertà è importante."
+  },
+  {
+   "w": "мечта́",
+   "tr": "mictà",
+   "it": "sogno, desiderio",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то моя́ мечта́.",
+   "ex_it": "Questo è il mio sogno."
+  },
+  {
+   "w": "стра́шный",
+   "tr": "stràshnyi",
+   "it": "spaventoso, terribile",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Э́то стра́шный фильм.",
+   "ex_it": "È un film spaventoso."
+  },
+  {
+   "w": "наде́жда",
+   "tr": "nadièzhda",
+   "it": "speranza",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Мы не теря́ем наде́жду.",
+   "ex_it": "Non perdiamo la speranza."
+  },
+  {
+   "w": "сожале́ть",
+   "tr": "sazhilièt'",
+   "it": "rimpiangere, dispiacersi",
+   "pos": "v",
+   "note": "impf.; я сожале́ю, ты сожале́ешь",
+   "ex": "Я сожале́ю, что опозда́л.",
+   "ex_it": "Mi dispiace di aver fatto tardi."
+  },
+  {
+   "w": "почу́вствовать",
+   "tr": "pacùstvavat'",
+   "it": "sentire",
+   "pos": "v",
+   "note": "pf. (impf. чу́вствовать); я почу́вствую, ты почу́вствуешь",
+   "ex": "Я почу́вствовал си́лу.",
+   "ex_it": "Ho sentito la forza."
+  },
+  {
+   "w": "ве́село",
+   "tr": "vièsila",
+   "it": "allegramente",
+   "pos": "adv",
+   "note": "avv.; мне ве́село = mi diverto",
+   "ex": "Нам бы́ло ве́село.",
+   "ex_it": "Ci siamo divertiti."
+  },
+  {
+   "w": "горди́ться",
+   "tr": "gardìtsa",
+   "it": "essere fiero",
+   "pos": "v",
+   "note": "impf.; я горжу́сь, ты горди́шься; + strumentale",
+   "ex": "Я горжу́сь тобо́й.",
+   "ex_it": "Sono fiero di te."
+  },
+  {
+   "w": "страх",
+   "tr": "strakh",
+   "it": "paura",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У меня́ нет стра́ха.",
+   "ex_it": "Non ho paura."
+  },
+  {
+   "w": "зли́ться",
+   "tr": "zlìtsa",
+   "it": "arrabbiarsi",
+   "pos": "v",
+   "note": "impf.; я злюсь, ты зли́шься",
+   "ex": "Не злись на меня́!",
+   "ex_it": "Non arrabbiarti con me!"
+  },
+  {
+   "w": "несча́стный",
+   "tr": "nisciàsnyi",
+   "it": "infelice, sfortunato",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Э́то был несча́стный слу́чай.",
+   "ex_it": "È stato un incidente."
+  },
+  {
+   "w": "сожале́ние",
+   "tr": "sazhilènie",
+   "it": "rimpianto, dispiacere",
+   "pos": "n",
+   "note": "n.",
+   "ex": "К сожале́нию, я не могу́.",
+   "ex_it": "Purtroppo non posso."
+  },
+  {
+   "w": "сюрпри́з",
+   "tr": "siurprìs",
+   "it": "sorpresa",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то сюрпри́з!",
+   "ex_it": "È una sorpresa!"
+  },
+  {
+   "w": "стра́шно",
+   "tr": "stràshna",
+   "it": "è spaventoso, ho paura",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Мне стра́шно.",
+   "ex_it": "Ho paura."
+  },
+  {
+   "w": "ра́дость",
+   "tr": "ràdast'",
+   "it": "gioia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то больша́я ра́дость.",
+   "ex_it": "È una grande gioia."
+  },
+  {
+   "w": "обожа́ть",
+   "tr": "abazhàt'",
+   "it": "adorare",
+   "pos": "v",
+   "note": "impf.; я обожа́ю, ты обожа́ешь",
+   "ex": "Я обожа́ю футбо́л.",
+   "ex_it": "Adoro il calcio."
+  },
+  {
+   "w": "напуга́ть",
+   "tr": "napugàt'",
+   "it": "spaventare",
+   "pos": "v",
+   "note": "pf. (impf. пуга́ть); я напуга́ю, ты напуга́ешь",
+   "ex": "Ты меня́ напуга́л!",
+   "ex_it": "Mi hai spaventato!"
+  },
+  {
+   "w": "мечта́ть",
+   "tr": "mictàt'",
+   "it": "sognare",
+   "pos": "v",
+   "note": "impf.; я мечта́ю, ты мечта́ешь",
+   "ex": "Я мечта́ю о большо́м спортза́ле.",
+   "ex_it": "Sogno una grande palestra."
+  },
+  {
+   "w": "вина́",
+   "tr": "vinà",
+   "it": "colpa",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то не моя́ вина́.",
+   "ex_it": "Non è colpa mia."
+  },
+  {
+   "w": "беспоко́ить",
+   "tr": "bispakòit'",
+   "it": "disturbare, preoccupare",
+   "pos": "v",
+   "note": "impf.; я беспоко́ю, ты беспоко́ишь",
+   "ex": "Извини́те, что беспоко́ю вас.",
+   "ex_it": "Scusi se la disturbo."
+  },
+  {
+   "w": "волнова́ть",
+   "tr": "valnavàt'",
+   "it": "preoccupare, emozionare",
+   "pos": "v",
+   "note": "impf.; я волну́ю, ты волну́ешь",
+   "ex": "Меня́ волну́ет э́тот тест.",
+   "ex_it": "Questo test mi preoccupa."
+  },
+  {
+   "w": "расстро́ить",
+   "tr": "rastròit'",
+   "it": "turbare, sconvolgere",
+   "pos": "v",
+   "note": "pf. (impf. расстра́ивать); я расстро́ю, ты расстро́ишь",
+   "ex": "Э́то меня́ расстро́ило.",
+   "ex_it": "Questo mi ha turbato."
+  },
+  {
+   "w": "чу́до",
+   "tr": "cùda",
+   "it": "miracolo",
+   "pos": "n",
+   "note": "n.; pl. чудеса́",
+   "ex": "Э́то настоя́щее чу́до!",
+   "ex_it": "È un vero miracolo!"
+  },
+  {
+   "w": "воспомина́ние",
+   "tr": "vaspaminànie",
+   "it": "ricordo",
+   "pos": "n",
+   "note": "n.; pl. воспомина́ния",
+   "ex": "У меня́ хоро́шие воспомина́ния.",
+   "ex_it": "Ho bei ricordi."
+  },
+  {
+   "w": "интере́с",
+   "tr": "intirès",
+   "it": "interesse",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У меня́ большо́й интере́с к спо́рту.",
+   "ex_it": "Ho un grande interesse per lo sport."
+  },
+  {
+   "w": "одино́кий",
+   "tr": "adinòkii",
+   "it": "solo, solitario",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Он чу́вствует себя́ одино́ким.",
+   "ex_it": "Si sente solo."
+  },
+  {
+   "w": "во́ля",
+   "tr": "vòlia",
+   "it": "volontà",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У неё си́льная во́ля.",
+   "ex_it": "Ha una forte volontà."
+  },
+  {
+   "w": "пуга́ть",
+   "tr": "pugàt'",
+   "it": "spaventare",
+   "pos": "v",
+   "note": "impf. (pf. напуга́ть); я пуга́ю, ты пуга́ешь",
+   "ex": "Не пуга́й меня́!",
+   "ex_it": "Non spaventarmi!"
+  },
+  {
+   "w": "испуга́ться",
+   "tr": "ispugàtsa",
+   "it": "spaventarsi",
+   "pos": "v",
+   "note": "pf. (impf. пуга́ться); я испуга́юсь, ты испуга́ешься",
+   "ex": "Я испуга́лся.",
+   "ex_it": "Mi sono spaventato."
+  }
+ ],
+ "grammar": {
+  "title": "L'imperativo (скажи́/скажи́те, дава́й)",
+  "text": [
+   "L'imperativo serve per dare ordini, consigli e inviti. Ha due forme: ty (скажи́) e vy o forma di cortesia (скажи́те). Aggiungi пожа́луйста per essere gentile. Per «noi» (andiamo!, facciamo!) usi дава́й / дава́йте + futuro: Дава́й сде́лаем!",
+   "Come si forma: parti dalla forma «loro» del presente e togli -ют/-ут/-ят/-ат. Se resta una vocale, aggiungi -й (де́лают - де́лай). Se resta una consonante e l'accento cade sulla desinenza, aggiungi -и (говоря́т - говори́). Se l'accento è sul tema, spesso si aggiunge -ь (пригото́вить - пригото́вь).",
+   "Per vietare qualcosa si usa не + imperativo del verbo imperfettivo: Не волну́йся! Не бо́йся! Con i verbi riflessivi si aggiunge -ся / -тесь: Успоко́йся! Успоко́йтесь!"
+  ],
+  "table": {
+   "head": [
+    "Infinito",
+    "ty",
+    "vy"
+   ],
+   "rows": [
+    [
+     "де́лать",
+     "де́лай",
+     "де́лайте"
+    ],
+    [
+     "говори́ть",
+     "говори́",
+     "говори́те"
+    ],
+    [
+     "сказа́ть",
+     "скажи́",
+     "скажи́те"
+    ],
+    [
+     "успоко́иться",
+     "успоко́йся",
+     "успоко́йтесь"
+    ],
+    [
+     "боя́ться",
+     "бо́йся",
+     "бо́йтесь"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Скажи́ мне пра́вду.",
+    "it": "Dimmi la verità."
+   },
+   {
+    "t": "Скажи́те, пожа́луйста, где зал?",
+    "it": "Mi dica, per favore, dov'è la sala?"
+   },
+   {
+    "t": "Дава́й сде́лаем фо́то!",
+    "it": "Facciamo una foto!"
+   },
+   {
+    "t": "Не волну́йтесь!",
+    "it": "Non si preoccupi!"
+   },
+   {
+    "t": "Успоко́йся, всё хорошо́.",
+    "it": "Calmati, va tutto bene."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Prima della gara",
+  "lines": [
+   {
+    "s": "A",
+    "name": "А́лла",
+    "t": "Ми́ша, мне стра́шно. Я о́чень волну́юсь.",
+    "it": "Miša, ho paura. Sono molto agitata."
+   },
+   {
+    "s": "B",
+    "name": "Ми́ша",
+    "t": "Не бо́йся! Ты си́льная.",
+    "it": "Non avere paura! Sei forte."
+   },
+   {
+    "s": "A",
+    "name": "А́лла",
+    "t": "Я не уве́рена. Вдруг я проигра́ю?",
+    "it": "Non sono sicura. E se perdo?"
+   },
+   {
+    "s": "B",
+    "name": "Ми́ша",
+    "t": "Не ду́май об э́том. Успоко́йся.",
+    "it": "Non pensarci. Calmati."
+   },
+   {
+    "s": "A",
+    "name": "А́лла",
+    "t": "Но я так хочу́ вы́играть! Э́то моя́ мечта́.",
+    "it": "Ma voglio tanto vincere! È il mio sogno."
+   },
+   {
+    "s": "B",
+    "name": "Ми́ша",
+    "t": "Я горжу́сь тобо́й. Ты мно́го тренирова́лась.",
+    "it": "Sono fiero di te. Ti sei allenata molto."
+   },
+   {
+    "s": "A",
+    "name": "А́лла",
+    "t": "Спаси́бо. Я ра́да, что ты здесь.",
+    "it": "Grazie. Sono contenta che tu sia qui."
+   },
+   {
+    "s": "B",
+    "name": "Ми́ша",
+    "t": "Дава́й сде́лаем фо́то на па́мять!",
+    "it": "Facciamo una foto ricordo!"
+   },
+   {
+    "s": "A",
+    "name": "А́лла",
+    "t": "Дава́й!",
+    "it": "Dai!"
+   },
+   {
+    "s": "B",
+    "name": "Ми́ша",
+    "t": "Улыба́йся! Всё бу́дет хорошо́.",
+    "it": "Sorridi! Andrà tutto bene."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Как ты себя́ чу́вствуешь?",
+   "it": "Come ti senti?"
+  },
+  {
+   "t": "Я о́чень рад вас ви́деть.",
+   "it": "Sono molto contento di vederla."
+  },
+  {
+   "t": "Не волну́йтесь!",
+   "it": "Non si preoccupi!"
+  },
+  {
+   "t": "К сожале́нию, я не могу́.",
+   "it": "Purtroppo non posso."
+  },
+  {
+   "t": "Мне ве́село.",
+   "it": "Mi diverto."
+  },
+  {
+   "t": "Я горжу́сь тобо́й.",
+   "it": "Sono fiero di te."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Non avere paura!» (tu)",
+   "a": "Не бо́йся!"
+  },
+  {
+   "q": "Traduci: «Dimmi la verità.» (tu)",
+   "a": "Скажи́ мне пра́вду."
+  },
+  {
+   "q": "Forma di cortesia: «Mi dica, per favore.»",
+   "a": "Скажи́те, пожа́луйста."
+  },
+  {
+   "q": "Traduci: «Facciamo una foto!»",
+   "a": "Дава́й сде́лаем фо́то!"
+  },
+  {
+   "q": "Traduci: «Purtroppo non posso.»",
+   "a": "К сожале́нию, я не могу́."
+  },
+  {
+   "q": "Traduci: «Calmati, va tutto bene.»",
+   "a": "Успоко́йся, всё хорошо́."
+  },
+  {
+   "q": "Traduci: «Ho paura.» (con мне)",
+   "a": "Мне стра́шно."
+  },
+  {
+   "q": "Traduci: «Sono fiero di te.»",
+   "a": "Я горжу́сь тобо́й."
+  }
+ ],
+ "tip": "In russo «Как ты себя́ чу́вствуешь?» è più naturale di «Come stai?» quando vuoi sapere come si sente qualcuno. Per consolare un cliente nervoso prima di una gara, usa «Не волну́йся!» (a un amico) o «Не волну́йтесь!» (con rispetto)."
+}

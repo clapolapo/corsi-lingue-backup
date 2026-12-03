@@ -1,0 +1,635 @@
+{
+ "n": 39,
+ "title": "Parole utili 1",
+ "intro": "In questa lezione impari 50 aggettivi, avverbi e numeri ordinali molto usati: «ultimo», «prossimo», «possibile», «perfettamente», «quarto». Impari anche il discorso indiretto con что e ли. Ti serve per riferire cosa ha detto qualcuno, per esempio quando organizzi un viaggio.",
+ "words": [
+  {
+   "w": "после́дний",
+   "tr": "paslèdnii",
+   "it": "ultimo",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Э́то мой после́дний уро́к.",
+   "ex_it": "È la mia ultima lezione."
+  },
+  {
+   "w": "сле́дующий",
+   "tr": "slèduiuscii",
+   "it": "prossimo, seguente",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "В сле́дующий раз я приду́ ра́ньше.",
+   "ex_it": "La prossima volta verrò prima."
+  },
+  {
+   "w": "ра́нний",
+   "tr": "rànnii",
+   "it": "presto, mattutino",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "У меня́ ра́нний рейс.",
+   "ex_it": "Ho un volo mattutino."
+  },
+  {
+   "w": "про́шлый",
+   "tr": "pròshlyi",
+   "it": "passato, scorso",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "В про́шлом году́ я был в Ита́лии.",
+   "ex_it": "L'anno scorso sono stato in Italia."
+  },
+  {
+   "w": "по́здний",
+   "tr": "pòzdnii",
+   "it": "tardo, tardi",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Уже́ по́здний ве́чер.",
+   "ex_it": "È già sera tarda."
+  },
+  {
+   "w": "возмо́жный",
+   "tr": "vazmòzhnyi",
+   "it": "possibile",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Э́то возмо́жный вариа́нт.",
+   "ex_it": "È un'opzione possibile."
+  },
+  {
+   "w": "осо́бый",
+   "tr": "assòbyi",
+   "it": "speciale, particolare",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Сего́дня осо́бый день.",
+   "ex_it": "Oggi è un giorno speciale."
+  },
+  {
+   "w": "глубо́кий",
+   "tr": "glubòkii",
+   "it": "profondo",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Здесь о́чень глубо́кое о́зеро.",
+   "ex_it": "Qui c'è un lago molto profondo."
+  },
+  {
+   "w": "великоле́пный",
+   "tr": "vilikalèpnyi",
+   "it": "magnifico",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "У нас великоле́пный вид из окна́.",
+   "ex_it": "Abbiamo una vista magnifica dalla finestra."
+  },
+  {
+   "w": "за́дний",
+   "tr": "zàdnii",
+   "it": "posteriore, di dietro",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Сади́сь на за́днее сиде́нье.",
+   "ex_it": "Siediti sul sedile posteriore."
+  },
+  {
+   "w": "да́нный",
+   "tr": "dànnyi",
+   "it": "dato, in questione",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "В да́нном слу́чае э́то не так.",
+   "ex_it": "In questo caso non è così."
+  },
+  {
+   "w": "отврати́тельный",
+   "tr": "atvratìtil'nyi",
+   "it": "disgustoso, pessimo",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Сего́дня отврати́тельная пого́да.",
+   "ex_it": "Oggi c'è un tempo pessimo."
+  },
+  {
+   "w": "подходя́щий",
+   "tr": "patkhadiàscii",
+   "it": "adatto",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Э́то подходя́щее вре́мя.",
+   "ex_it": "È il momento adatto."
+  },
+  {
+   "w": "ночно́й",
+   "tr": "nacnòi",
+   "it": "notturno",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Мы е́дем ночны́м по́ездом.",
+   "ex_it": "Andiamo con il treno notturno."
+  },
+  {
+   "w": "секре́тный",
+   "tr": "sikrètnyi",
+   "it": "segreto",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Э́то секре́тный докуме́нт.",
+   "ex_it": "È un documento segreto."
+  },
+  {
+   "w": "необходи́мый",
+   "tr": "niapkhadìmyi",
+   "it": "necessario",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Э́то необходи́мое усло́вие.",
+   "ex_it": "È una condizione necessaria."
+  },
+  {
+   "w": "чуде́сный",
+   "tr": "ciudèsnyi",
+   "it": "meraviglioso",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Сего́дня чуде́сный день.",
+   "ex_it": "Oggi è una giornata meravigliosa."
+  },
+  {
+   "w": "ча́стный",
+   "tr": "ciàstnyi",
+   "it": "privato",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Э́то ча́стный дом.",
+   "ex_it": "È una casa privata."
+  },
+  {
+   "w": "вну́тренний",
+   "tr": "vnùtrinnii",
+   "it": "interno",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "У нас вну́тренний дво́рик.",
+   "ex_it": "Abbiamo un cortile interno."
+  },
+  {
+   "w": "поле́зный",
+   "tr": "palèznyi",
+   "it": "utile",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Э́то о́чень поле́зный сове́т.",
+   "ex_it": "È un consiglio molto utile."
+  },
+  {
+   "w": "тру́дный",
+   "tr": "trùdnyi",
+   "it": "difficile",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Э́то тру́дный вопро́с.",
+   "ex_it": "È una domanda difficile."
+  },
+  {
+   "w": "чужо́й",
+   "tr": "ciuzhòi",
+   "it": "altrui, estraneo",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Не бери́ чужи́е ве́щи.",
+   "ex_it": "Non prendere le cose degli altri."
+  },
+  {
+   "w": "по-друго́му",
+   "tr": "po-drugòmu",
+   "it": "in un altro modo",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Попро́буй сде́лать э́то по-друго́му.",
+   "ex_it": "Prova a farlo in un altro modo."
+  },
+  {
+   "w": "по-твоему́",
+   "tr": "po-tvòimu",
+   "it": "secondo te",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "А по-твоему́, что лу́чше?",
+   "ex_it": "E secondo te, cosa è meglio?"
+  },
+  {
+   "w": "досто́йный",
+   "tr": "dastòinyi",
+   "it": "degno",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Он досто́йный челове́к.",
+   "ex_it": "È una persona degna."
+  },
+  {
+   "w": "реа́льно",
+   "tr": "riàl'na",
+   "it": "realmente, davvero",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Э́то реа́льно сде́лать за день.",
+   "ex_it": "È davvero fattibile in un giorno."
+  },
+  {
+   "w": "специа́льный",
+   "tr": "spitsiàl'nyi",
+   "it": "speciale",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "У нас есть специа́льное предложе́ние.",
+   "ex_it": "Abbiamo un'offerta speciale."
+  },
+  {
+   "w": "зря",
+   "tr": "zria",
+   "it": "invano, inutilmente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Я зря ждал.",
+   "ex_it": "Ho aspettato invano."
+  },
+  {
+   "w": "неплохо́й",
+   "tr": "neplakhòi",
+   "it": "niente male",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Э́то неплохо́й результа́т.",
+   "ex_it": "È un risultato niente male."
+  },
+  {
+   "w": "чуде́сно",
+   "tr": "ciudèsna",
+   "it": "splendidamente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Мы чуде́сно отдохну́ли.",
+   "ex_it": "Ci siamo riposati splendidamente."
+  },
+  {
+   "w": "специа́льно",
+   "tr": "spitsiàl'na",
+   "it": "apposta, appositamente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Я пришёл специа́льно к вам.",
+   "ex_it": "Sono venuto apposta da lei."
+  },
+  {
+   "w": "четвёртый",
+   "tr": "citviòrtyi",
+   "it": "quarto",
+   "pos": "num",
+   "note": "num.",
+   "ex": "Мы на четвёртом этаже́.",
+   "ex_it": "Siamo al quarto piano."
+  },
+  {
+   "w": "вновь",
+   "tr": "vnof'",
+   "it": "di nuovo",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Вновь пошёл дождь.",
+   "ex_it": "Ha ripreso a piovere."
+  },
+  {
+   "w": "ли́шний",
+   "tr": "lìshnii",
+   "it": "superfluo, in più",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "У меня́ есть ли́шний биле́т.",
+   "ex_it": "Ho un biglietto in più."
+  },
+  {
+   "w": "во-пе́рвых",
+   "tr": "vo-pèrvykh",
+   "it": "in primo luogo, primo",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Во-пе́рвых, э́то до́рого.",
+   "ex_it": "Primo, costa caro."
+  },
+  {
+   "w": "ура́",
+   "tr": "urà",
+   "it": "evviva",
+   "pos": "inter",
+   "note": "inter.",
+   "ex": "Ура́, мы вы́играли!",
+   "ex_it": "Evviva, abbiamo vinto!"
+  },
+  {
+   "w": "двойно́й",
+   "tr": "dvainòi",
+   "it": "doppio",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Мне двойно́й эспре́ссо, пожа́луйста.",
+   "ex_it": "Un espresso doppio, per favore."
+  },
+  {
+   "w": "глубоко́",
+   "tr": "glubakò",
+   "it": "profondamente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Дыши́ глубоко́!",
+   "ex_it": "Respira profondamente!"
+  },
+  {
+   "w": "идеа́льно",
+   "tr": "idiàl'na",
+   "it": "perfettamente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Всё прошло́ идеа́льно.",
+   "ex_it": "È andato tutto alla perfezione."
+  },
+  {
+   "w": "телефо́нный",
+   "tr": "tilifònnyi",
+   "it": "telefonico",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Мне ну́жен телефо́нный но́мер.",
+   "ex_it": "Mi serve un numero di telefono."
+  },
+  {
+   "w": "определённый",
+   "tr": "apridiliònnyi",
+   "it": "determinato, certo",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "В определённое вре́мя мы встре́тимся.",
+   "ex_it": "A una certa ora ci vedremo."
+  },
+  {
+   "w": "удиви́тельный",
+   "tr": "udivìtil'nyi",
+   "it": "sorprendente",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "У него́ удиви́тельная па́мять.",
+   "ex_it": "Ha una memoria sorprendente."
+  },
+  {
+   "w": "и́стинный",
+   "tr": "ìstinnyi",
+   "it": "vero, autentico",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Э́то и́стинная любо́вь.",
+   "ex_it": "È vero amore."
+  },
+  {
+   "w": "пя́тый",
+   "tr": "piàtyi",
+   "it": "quinto",
+   "pos": "num",
+   "note": "num.",
+   "ex": "Сего́дня пя́тое число́.",
+   "ex_it": "Oggi è il cinque."
+  },
+  {
+   "w": "кла́ссно",
+   "tr": "klàssna",
+   "it": "fantastico, benissimo",
+   "pos": "adv",
+   "note": "adv.; colloquiale",
+   "ex": "Кла́ссно! Спаси́бо!",
+   "ex_it": "Fantastico! Grazie!"
+  },
+  {
+   "w": "сре́дний",
+   "tr": "srèdnii",
+   "it": "medio",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Мне нужна́ ку́ртка сре́днего разме́ра.",
+   "ex_it": "Mi serve una giacca di taglia media."
+  },
+  {
+   "w": "наоборо́т",
+   "tr": "naabaròt",
+   "it": "al contrario",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Всё наоборо́т!",
+   "ex_it": "È tutto al contrario!"
+  },
+  {
+   "w": "обра́тный",
+   "tr": "abràtnyi",
+   "it": "inverso, di ritorno",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Купи́ обра́тный биле́т.",
+   "ex_it": "Compra il biglietto di ritorno."
+  },
+  {
+   "w": "жи́во",
+   "tr": "zhìva",
+   "it": "vivacemente, in modo vivo",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Он жи́во расска́зывает исто́рии.",
+   "ex_it": "Racconta storie in modo vivace."
+  },
+  {
+   "w": "соедини́ть",
+   "tr": "saidinìt'",
+   "it": "unire, collegare",
+   "pos": "v",
+   "note": "pf. (impf. соединя́ть); я соединю́, ты соедини́шь",
+   "ex": "Соедини́те меня́ с дире́ктором.",
+   "ex_it": "Mi passi il direttore."
+  }
+ ],
+ "grammar": {
+  "title": "Il discorso indiretto",
+  "text": [
+   "Per riferire quello che ha detto qualcuno si usa что per le affermazioni: «Он сказа́л, что он уста́л» (ha detto che è stanco). Prima di что c'è sempre la virgola.",
+   "Per una domanda con risposta sì o no si usa ли dopo il verbo: «Она́ спроси́ла, придёшь ли ты» (ha chiesto se verrai). Con кто, где, когда́, почему́ resta la parola interrogativa e non serve ли.",
+   "Attenzione: il tempo del verbo resta quello che aveva la frase originale. Si dice «Он сказа́л, что рабо́тает» (ha detto che lavora, cioè «lavorava»): non c'è la concordanza dei tempi dell'italiano."
+  ],
+  "table": {
+   "head": [
+    "Discorso diretto",
+    "Discorso indiretto"
+   ],
+   "rows": [
+    [
+     "Он сказа́л: «Я уста́л».",
+     "Он сказа́л, что он уста́л."
+    ],
+    [
+     "Она́ спроси́ла: «Ты придёшь?»",
+     "Она́ спроси́ла, придёшь ли ты."
+    ],
+    [
+     "Я спроси́л: «Где вокза́л?»",
+     "Я спроси́л, где вокза́л."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Он сказа́л, что рабо́тает.",
+    "it": "Ha detto che lavora."
+   },
+   {
+    "t": "Она́ спроси́ла, рабо́таю ли я.",
+    "it": "Ha chiesto se lavoro."
+   },
+   {
+    "t": "Ма́ма сказа́ла, что мы опа́здываем.",
+    "it": "La mamma ha detto che siamo in ritardo."
+   },
+   {
+    "t": "Я спроси́л, где нахо́дится вокза́л.",
+    "it": "Ho chiesto dove si trova la stazione."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Un volo molto presto",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "Серге́й, ты зна́ешь, что наш рейс ра́нний?",
+    "it": "Sergej, sai che il nostro volo è molto presto?"
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Да, я чита́л. А что сказа́ли в аге́нтстве?",
+    "it": "Sì, ho letto. E cosa hanno detto in agenzia?"
+   },
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "Они́ сказа́ли, что вы́лет в шесть утра́.",
+    "it": "Hanno detto che la partenza è alle sei del mattino."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Ужа́сно ра́но! Я спроси́л, есть ли по́здний рейс.",
+    "it": "Terribilmente presto! Ho chiesto se c'è un volo più tardi."
+   },
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "И что они́ отве́тили?",
+    "it": "E cosa hanno risposto?"
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Сказа́ли, что по́здний рейс то́лько ве́чером.",
+    "it": "Hanno detto che il volo più tardi è solo la sera."
+   },
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "Тогда́ лети́м у́тром. Я закажу́ такси́ на ночь.",
+    "it": "Allora voliamo la mattina. Prenoto un taxi per la notte."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Хорошо́. Я уже́ собра́л чемода́н.",
+    "it": "Va bene. Ho già fatto la valigia."
+   },
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "Молоде́ц! У тебя́ всё идеа́льно.",
+    "it": "Bravo! Hai tutto alla perfezione."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Я всегда́ гото́влюсь зара́нее.",
+    "it": "Mi preparo sempre in anticipo."
+   },
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "Тогда́ до за́втра! Не опозда́й!",
+    "it": "Allora a domani! Non fare tardi!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Что он сказа́л?",
+   "it": "Cosa ha detto?"
+  },
+  {
+   "t": "Я спроси́л, есть ли биле́ты.",
+   "it": "Ho chiesto se ci sono biglietti."
+  },
+  {
+   "t": "Э́то вполне́ возмо́жно.",
+   "it": "È del tutto possibile."
+  },
+  {
+   "t": "Мне ну́жен обра́тный биле́т.",
+   "it": "Mi serve un biglietto di ritorno."
+  },
+  {
+   "t": "Соедини́те меня́ с дире́ктором.",
+   "it": "Mi passi il direttore."
+  },
+  {
+   "t": "Э́то специа́льное предложе́ние.",
+   "it": "È un'offerta speciale."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Ha detto che è stanco.» (lui)",
+   "a": "Он сказа́л, что он уста́л."
+  },
+  {
+   "q": "Traduci: «Ha chiesto se c'è un volo più tardi.» (lui, рейс)",
+   "a": "Он спроси́л, есть ли по́здний рейс."
+  },
+  {
+   "q": "Completa: «Он сказа́л, ___ рабо́тает.» (che)",
+   "a": "Он сказа́л, что рабо́тает."
+  },
+  {
+   "q": "Traduci: «La prossima volta verrò prima.»",
+   "a": "В сле́дующий раз я приду́ ра́ньше."
+  },
+  {
+   "q": "Traduci: «Siamo al quarto piano.»",
+   "a": "Мы на четвёртом этаже́."
+  },
+  {
+   "q": "Completa con ли: «Она́ спроси́ла, ___ я ру́сский.» (se sono russo, usa «рабо́таю ли я» come modello)",
+   "a": "Она́ спроси́ла, ру́сский ли я."
+  },
+  {
+   "q": "Traduci: «Un espresso doppio, per favore.»",
+   "a": "Мне двойно́й эспре́ссо, пожа́луйста."
+  },
+  {
+   "q": "Traduci: «Oggi è un giorno speciale.»",
+   "a": "Сего́дня осо́бый день."
+  }
+ ],
+ "tip": "Nota la regola più comoda del discorso indiretto in russo: il tempo non cambia. Se qualcuno dice «Я рабо́таю», tu riferisci «Он сказа́л, что рабо́тает». Per i numeri ordinali (четвёртый, пя́тый) ricorda che si comportano come aggettivi."
+}

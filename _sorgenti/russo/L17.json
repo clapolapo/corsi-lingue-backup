@@ -1,0 +1,647 @@
+{
+ "n": 17,
+ "title": "Verbi utili 2",
+ "intro": "In questa lezione impari 50 verbi molto usati, tanti dei quali in coppia imperfettivo-perfettivo (alzarsi, chiudere, ricordare, ringraziare). Servono per raccontare cosa fai e cosa è successo. Vedi anche il genitivo plurale e come si usano i numeri.",
+ "words": [
+  {
+   "w": "ожида́ть",
+   "tr": "azhidàt'",
+   "it": "aspettarsi, attendere",
+   "pos": "v",
+   "note": "impf.; я ожида́ю, ты ожида́ешь",
+   "ex": "Я ожида́ю хоро́ших новосте́й.",
+   "ex_it": "Mi aspetto buone notizie."
+  },
+  {
+   "w": "жела́ть",
+   "tr": "zhilàt'",
+   "it": "desiderare, augurare",
+   "pos": "v",
+   "note": "impf. (pf. пожела́ть); я жела́ю, ты жела́ешь",
+   "ex": "Жела́ю вам хоро́шего дня.",
+   "ex_it": "Le auguro una buona giornata."
+  },
+  {
+   "w": "явля́ться",
+   "tr": "ivliàtsa",
+   "it": "essere, rappresentare",
+   "pos": "v",
+   "note": "impf.; registro formale; я явля́юсь, ты явля́ешься",
+   "ex": "Он явля́ется на́шим тре́нером.",
+   "ex_it": "È il nostro allenatore."
+  },
+  {
+   "w": "означа́ть",
+   "tr": "aznaciàt'",
+   "it": "significare",
+   "pos": "v",
+   "note": "impf.; он означа́ет",
+   "ex": "Что означа́ет э́то сло́во?",
+   "ex_it": "Che cosa significa questa parola?"
+  },
+  {
+   "w": "встать",
+   "tr": "fstat'",
+   "it": "alzarsi",
+   "pos": "v",
+   "note": "pf. (impf. встава́ть); я вста́ну, ты вста́нешь",
+   "ex": "За́втра я вста́ну в семь.",
+   "ex_it": "Domani mi alzo alle sette."
+  },
+  {
+   "w": "созда́ть",
+   "tr": "sazdàt'",
+   "it": "creare",
+   "pos": "v",
+   "note": "pf. (impf. создава́ть); я созда́м, ты созда́шь",
+   "ex": "Мы созда́ли но́вую гру́ппу.",
+   "ex_it": "Abbiamo creato un nuovo gruppo."
+  },
+  {
+   "w": "закры́ть",
+   "tr": "zakrýt'",
+   "it": "chiudere",
+   "pos": "v",
+   "note": "pf. (impf. закрыва́ть); я закро́ю, ты закро́ешь",
+   "ex": "Закро́йте окно́, пожа́луйста.",
+   "ex_it": "Chiuda la finestra, per favore."
+  },
+  {
+   "w": "вспо́мнить",
+   "tr": "fspòmnit'",
+   "it": "ricordare",
+   "pos": "v",
+   "note": "pf. (impf. вспомина́ть); я вспо́мню, ты вспо́мнишь",
+   "ex": "Я не мог вспо́мнить его́ и́мя.",
+   "ex_it": "Non riuscivo a ricordare il suo nome."
+  },
+  {
+   "w": "позабо́титься",
+   "tr": "pazabòtit'sia",
+   "it": "prendersi cura",
+   "pos": "v",
+   "note": "pf. (impf. забо́титься); я позабо́чусь, ты позабо́тишься",
+   "ex": "Я позабо́чусь о гостя́х.",
+   "ex_it": "Mi occuperò degli ospiti."
+  },
+  {
+   "w": "отказа́ться",
+   "tr": "atkazàtsa",
+   "it": "rifiutare",
+   "pos": "v",
+   "note": "pf. (impf. отка́зываться); я откажу́сь, ты откаже́шься",
+   "ex": "Он отказа́лся от ко́фе.",
+   "ex_it": "Ha rifiutato il caffè."
+  },
+  {
+   "w": "уда́ться",
+   "tr": "udàtsa",
+   "it": "riuscire",
+   "pos": "v",
+   "note": "pf.; si usa con il dativo: мне удало́сь",
+   "ex": "Мне удало́сь купи́ть биле́т.",
+   "ex_it": "Sono riuscito a comprare il biglietto."
+  },
+  {
+   "w": "пропусти́ть",
+   "tr": "prapustìt'",
+   "it": "saltare, perdere",
+   "pos": "v",
+   "note": "pf. (impf. пропуска́ть); я пропущу́, ты пропу́стишь",
+   "ex": "Я не хочу́ пропусти́ть трениро́вку.",
+   "ex_it": "Non voglio saltare l'allenamento."
+  },
+  {
+   "w": "благодари́ть",
+   "tr": "blagadarìt'",
+   "it": "ringraziare",
+   "pos": "v",
+   "note": "impf. (pf. поблагодари́ть); я благодарю́, ты благодари́шь",
+   "ex": "Я благодарю́ вас за по́мощь.",
+   "ex_it": "La ringrazio per l'aiuto."
+  },
+  {
+   "w": "обнару́жить",
+   "tr": "abnarùzhit'",
+   "it": "scoprire, trovare",
+   "pos": "v",
+   "note": "pf. (impf. обнару́живать); я обнару́жу, ты обнару́жишь",
+   "ex": "Я обнару́жил оши́бку в счёте.",
+   "ex_it": "Ho trovato un errore nel conto."
+  },
+  {
+   "w": "доказа́ть",
+   "tr": "dakazàt'",
+   "it": "dimostrare",
+   "pos": "v",
+   "note": "pf. (impf. дока́зывать); я докажу́, ты дока́жешь",
+   "ex": "Он до́лжен доказа́ть, что прав.",
+   "ex_it": "Deve dimostrare di avere ragione."
+  },
+  {
+   "w": "срабо́тать",
+   "tr": "srabòtat'",
+   "it": "funzionare",
+   "pos": "v",
+   "note": "pf. (impf. сраба́тывать); я срабо́таю, ты срабо́таешь",
+   "ex": "План срабо́тал!",
+   "ex_it": "Il piano ha funzionato!"
+  },
+  {
+   "w": "лежа́ть",
+   "tr": "lizhàt'",
+   "it": "stare disteso, essere appoggiato",
+   "pos": "v",
+   "note": "impf.; я лежу́, ты лежи́шь",
+   "ex": "Мой телефо́н лежи́т на столе́.",
+   "ex_it": "Il mio telefono è sul tavolo."
+  },
+  {
+   "w": "заня́ть",
+   "tr": "zaniàt'",
+   "it": "occupare",
+   "pos": "v",
+   "note": "pf. (impf. занима́ть); я займу́, ты займёшь",
+   "ex": "Кто за́нял моё ме́сто?",
+   "ex_it": "Chi ha occupato il mio posto?"
+  },
+  {
+   "w": "пережива́ть",
+   "tr": "pirizhivàt'",
+   "it": "preoccuparsi, vivere",
+   "pos": "v",
+   "note": "impf. (pf. пережи́ть); я пережива́ю, ты пережива́ешь",
+   "ex": "Не пережива́йте, всё хорошо́.",
+   "ex_it": "Non si preoccupi, va tutto bene."
+  },
+  {
+   "w": "встава́ть",
+   "tr": "fstavàt'",
+   "it": "alzarsi",
+   "pos": "v",
+   "note": "impf. (pf. встать); я встаю́, ты встаёшь",
+   "ex": "Я встаю́ в семь часо́в.",
+   "ex_it": "Mi alzo alle sette."
+  },
+  {
+   "w": "де́йствовать",
+   "tr": "dèistvavat'",
+   "it": "agire",
+   "pos": "v",
+   "note": "impf.; я де́йствую, ты де́йствуешь",
+   "ex": "На́до де́йствовать бы́стро.",
+   "ex_it": "Bisogna agire in fretta."
+  },
+  {
+   "w": "называ́ться",
+   "tr": "nazyvàtsa",
+   "it": "chiamarsi",
+   "pos": "v",
+   "note": "impf.; э́то называ́ется...",
+   "ex": "Как называ́ется э́та игра́?",
+   "ex_it": "Come si chiama questo gioco?"
+  },
+  {
+   "w": "лгать",
+   "tr": "lgat'",
+   "it": "mentire",
+   "pos": "v",
+   "note": "impf. (pf. солга́ть); я лгу, ты лжёшь",
+   "ex": "Не лги мне, пожа́луйста.",
+   "ex_it": "Non mentirmi, per favore."
+  },
+  {
+   "w": "договори́ться",
+   "tr": "dagavarìtsa",
+   "it": "mettersi d'accordo",
+   "pos": "v",
+   "note": "pf. (impf. догова́риваться); я договорю́сь, ты договори́шься",
+   "ex": "Мы договори́лись о встре́че.",
+   "ex_it": "Ci siamo messi d'accordo sull'incontro."
+  },
+  {
+   "w": "тро́гать",
+   "tr": "tròghat'",
+   "it": "toccare",
+   "pos": "v",
+   "note": "impf. (pf. тро́нуть); я тро́гаю, ты тро́гаешь",
+   "ex": "Не тро́гай мои́ ве́щи!",
+   "ex_it": "Non toccare le mie cose!"
+  },
+  {
+   "w": "крича́ть",
+   "tr": "kriciàt'",
+   "it": "gridare",
+   "pos": "v",
+   "note": "impf. (pf. кри́кнуть); я кричу́, ты кричи́шь",
+   "ex": "Не крича́те, пожа́луйста.",
+   "ex_it": "Non gridate, per favore."
+  },
+  {
+   "w": "принадлежа́ть",
+   "tr": "prinadlizhàt'",
+   "it": "appartenere",
+   "pos": "v",
+   "note": "impf.; я принадлежу́, ты принадлежи́шь",
+   "ex": "Э́та кни́га принадлежи́т мне.",
+   "ex_it": "Questo libro appartiene a me."
+  },
+  {
+   "w": "связа́ться",
+   "tr": "sviazàtsa",
+   "it": "mettersi in contatto",
+   "pos": "v",
+   "note": "pf. (impf. свя́зываться); я свяжу́сь, ты свя́жешься",
+   "ex": "Я свяжу́сь с ва́ми за́втра.",
+   "ex_it": "Mi metterò in contatto con voi domani."
+  },
+  {
+   "w": "изба́виться",
+   "tr": "izbàvit'sia",
+   "it": "sbarazzarsi, liberarsi",
+   "pos": "v",
+   "note": "pf. (impf. избавля́ться); я изба́влюсь, ты изба́вишься",
+   "ex": "Я хочу́ изба́виться от стре́сса.",
+   "ex_it": "Voglio liberarmi dallo stress."
+  },
+  {
+   "w": "успе́ть",
+   "tr": "uspèt'",
+   "it": "fare in tempo",
+   "pos": "v",
+   "note": "pf. (impf. успева́ть); я успе́ю, ты успе́ешь",
+   "ex": "Мы успе́ем на по́езд.",
+   "ex_it": "Faremo in tempo per il treno."
+  },
+  {
+   "w": "каса́ться",
+   "tr": "kasàtsa",
+   "it": "toccare, riguardare",
+   "pos": "v",
+   "note": "impf. (pf. косну́ться); что каса́ется + genitivo: per quanto riguarda",
+   "ex": "Что каса́ется цены́, я согла́сен.",
+   "ex_it": "Per quanto riguarda il prezzo, sono d'accordo."
+  },
+  {
+   "w": "убеди́ться",
+   "tr": "ubidìtsa",
+   "it": "accertarsi, convincersi",
+   "pos": "v",
+   "note": "pf. (impf. убежда́ться); я убежу́сь, ты убеди́шься",
+   "ex": "Я хочу́ убеди́ться, что всё гото́во.",
+   "ex_it": "Voglio accertarmi che sia tutto pronto."
+  },
+  {
+   "w": "призна́ть",
+   "tr": "priznàt'",
+   "it": "riconoscere",
+   "pos": "v",
+   "note": "pf. (impf. признава́ть); я призна́ю, ты призна́ешь",
+   "ex": "Я призна́ю свою́ оши́бку.",
+   "ex_it": "Riconosco il mio errore."
+  },
+  {
+   "w": "соверши́ть",
+   "tr": "savirshìt'",
+   "it": "compiere",
+   "pos": "v",
+   "note": "pf. (impf. соверша́ть); я совершу́, ты соверши́шь",
+   "ex": "Он соверши́л большу́ю оши́бку.",
+   "ex_it": "Ha commesso un grosso errore."
+  },
+  {
+   "w": "показа́ться",
+   "tr": "pakazàtsa",
+   "it": "sembrare",
+   "pos": "v",
+   "note": "pf. (impf. каза́ться); мне показа́лось, что...",
+   "ex": "Мне показа́лось, что он уста́л.",
+   "ex_it": "Mi è sembrato che fosse stanco."
+  },
+  {
+   "w": "обсуди́ть",
+   "tr": "apsudìt'",
+   "it": "discutere",
+   "pos": "v",
+   "note": "pf. (impf. обсужда́ть); я обсужу́, ты обсу́дишь",
+   "ex": "Дава́йте обсу́дим план.",
+   "ex_it": "Discutiamo il piano."
+  },
+  {
+   "w": "опозда́ть",
+   "tr": "apazdàt'",
+   "it": "fare tardi, arrivare in ritardo",
+   "pos": "v",
+   "note": "pf. (impf. опа́здывать); я опозда́ю, ты опозда́ешь",
+   "ex": "Я опозда́л на рабо́ту.",
+   "ex_it": "Sono arrivato tardi al lavoro."
+  },
+  {
+   "w": "позва́ть",
+   "tr": "pazvàt'",
+   "it": "chiamare",
+   "pos": "v",
+   "note": "pf. (impf. звать); я позову́, ты позовёшь",
+   "ex": "Позови́ тре́нера, пожа́луйста.",
+   "ex_it": "Chiama l'allenatore, per favore."
+  },
+  {
+   "w": "наблюда́ть",
+   "tr": "nabliudàt'",
+   "it": "osservare",
+   "pos": "v",
+   "note": "impf.; я наблюда́ю, ты наблюда́ешь",
+   "ex": "Мы наблюда́ем за игро́й.",
+   "ex_it": "Osserviamo la partita."
+  },
+  {
+   "w": "приходи́ться",
+   "tr": "prikhadìtsa",
+   "it": "dover fare, toccare a",
+   "pos": "v",
+   "note": "impf. (pf. прийти́сь); мне прихо́дится + infinito",
+   "ex": "Мне прихо́дится ра́но встава́ть.",
+   "ex_it": "Devo alzarmi presto."
+  },
+  {
+   "w": "призна́ться",
+   "tr": "priznàtsa",
+   "it": "ammettere, confessare",
+   "pos": "v",
+   "note": "pf. (impf. признава́ться); я призна́юсь, ты призна́ешься",
+   "ex": "Призна́юсь, я не люблю́ бе́гать.",
+   "ex_it": "Lo ammetto, non amo correre."
+  },
+  {
+   "w": "обсужда́ть",
+   "tr": "apsuzhdàt'",
+   "it": "discutere",
+   "pos": "v",
+   "note": "impf. (pf. обсуди́ть); я обсужда́ю, ты обсужда́ешь",
+   "ex": "Они́ обсужда́ют но́вый контра́кт.",
+   "ex_it": "Discutono il nuovo contratto."
+  },
+  {
+   "w": "пережи́ть",
+   "tr": "pirizhýt'",
+   "it": "sopravvivere, vivere",
+   "pos": "v",
+   "note": "pf. (impf. пережива́ть); я переживу́, ты переживёшь",
+   "ex": "Мы пережи́ли тру́дное вре́мя.",
+   "ex_it": "Abbiamo vissuto un periodo difficile."
+  },
+  {
+   "w": "опа́здывать",
+   "tr": "apàzdyvat'",
+   "it": "essere in ritardo",
+   "pos": "v",
+   "note": "impf. (pf. опозда́ть); я опа́здываю, ты опа́здываешь",
+   "ex": "Он всегда́ опа́здывает на встре́чу.",
+   "ex_it": "Arriva sempre in ritardo agli appuntamenti."
+  },
+  {
+   "w": "отка́зываться",
+   "tr": "atkàzyvatsa",
+   "it": "rifiutare",
+   "pos": "v",
+   "note": "impf. (pf. отказа́ться); я отка́зываюсь",
+   "ex": "Не отка́зывайтесь от по́мощи.",
+   "ex_it": "Non rifiuti l'aiuto."
+  },
+  {
+   "w": "поблагодари́ть",
+   "tr": "pablagadarìt'",
+   "it": "ringraziare",
+   "pos": "v",
+   "note": "pf. (impf. благодари́ть); я поблагодарю́, ты поблагодари́шь",
+   "ex": "На́до поблагодари́ть тре́нера.",
+   "ex_it": "Bisogna ringraziare l'allenatore."
+  },
+  {
+   "w": "пожела́ть",
+   "tr": "pazhilàt'",
+   "it": "augurare",
+   "pos": "v",
+   "note": "pf. (impf. жела́ть); я пожела́ю, ты пожела́ешь",
+   "ex": "Я пожела́ю тебе́ уда́чи.",
+   "ex_it": "Ti auguro buona fortuna."
+  },
+  {
+   "w": "создава́ть",
+   "tr": "sazdavàt'",
+   "it": "creare",
+   "pos": "v",
+   "note": "impf. (pf. созда́ть); я создаю́, ты создаёшь",
+   "ex": "Мы создаём но́вую програ́мму.",
+   "ex_it": "Stiamo creando un nuovo programma."
+  },
+  {
+   "w": "вспомина́ть",
+   "tr": "fspaminàt'",
+   "it": "ricordare",
+   "pos": "v",
+   "note": "impf. (pf. вспо́мнить); я вспомина́ю, ты вспомина́ешь",
+   "ex": "Я ча́сто вспомина́ю де́тство.",
+   "ex_it": "Ricordo spesso l'infanzia."
+  },
+  {
+   "w": "закрыва́ть",
+   "tr": "zakryvàt'",
+   "it": "chiudere",
+   "pos": "v",
+   "note": "impf. (pf. закры́ть); я закрыва́ю, ты закрыва́ешь",
+   "ex": "Мы закрыва́ем зал в оди́ннадцать.",
+   "ex_it": "Chiudiamo la sala alle undici."
+  }
+ ],
+ "grammar": {
+  "title": "Il genitivo plurale e i numeri",
+  "text": [
+   "Dopo i numeri il russo cambia la forma del nome. Con 1 il nome resta al singolare (оди́н час). Con 2, 3, 4 si usa il genitivo singolare (два часа́, три тре́нера). Con 5 e oltre si usa il genitivo plurale (пять часо́в, де́сять тре́неров).",
+   "Il genitivo plurale si forma così: i nomi maschili duri prendono -ов (час - часо́в), quelli con -ь, -й, ж, ш, ч, щ prendono -ей (день - дней, ключ - ключе́й). I femminili in -а e i neutri in -о perdono la vocale finale (кни́га - книг, окно́ - о́кон). I femminili in -ь prendono -ей (ночь - ноче́й).",
+   "Si usa il genitivo plurale anche dopo мно́го (molti), ма́ло (pochi), не́сколько (alcuni): мно́го люде́й, не́сколько трениро́вок."
+  ],
+  "table": {
+   "head": [
+    "Tipo",
+    "Nominativo",
+    "Genitivo plurale"
+   ],
+   "rows": [
+    [
+     "maschile duro",
+     "час",
+     "часо́в"
+    ],
+    [
+     "maschile in -ь / -й",
+     "день",
+     "дней"
+    ],
+    [
+     "femminile in -а",
+     "кни́га",
+     "книг"
+    ],
+    [
+     "femminile in -ь",
+     "ночь",
+     "ноче́й"
+    ],
+    [
+     "neutro in -о",
+     "окно́",
+     "о́кон"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "У меня́ пять трениро́вок.",
+    "it": "Ho cinque allenamenti."
+   },
+   {
+    "t": "Здесь два́дцать челове́к.",
+    "it": "Qui ci sono venti persone."
+   },
+   {
+    "t": "В за́ле мно́го люде́й.",
+    "it": "In sala c'è molta gente."
+   },
+   {
+    "t": "В на́шем спортза́ле три тре́нера.",
+    "it": "Nella nostra palestra ci sono tre allenatori."
+   },
+   {
+    "t": "У нас нет свобо́дных мест.",
+    "it": "Non abbiamo posti liberi."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Un ritardo in palestra",
+  "lines": [
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Приве́т, Ива́н! Ты сего́дня опозда́л.",
+    "it": "Ciao Ivan! Oggi sei in ritardo."
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Да, извини́. Я по́здно встал.",
+    "it": "Sì, scusa. Mi sono alzato tardi."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Ничего́. Мы ещё не на́чали.",
+    "it": "Niente. Non abbiamo ancora iniziato."
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Тре́нер уже́ пришёл?",
+    "it": "È già arrivato l'allenatore?"
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Да. Он хо́чет обсуди́ть програ́мму на неде́лю.",
+    "it": "Sì. Vuole discutere il programma della settimana."
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Хорошо́. Я хочу́ поблагодари́ть его́ за по́мощь.",
+    "it": "Bene. Voglio ringraziarlo per l'aiuto."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Не пережива́й, всё хорошо́.",
+    "it": "Non preoccuparti, va tutto bene."
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Мне удало́сь купи́ть абонеме́нт на год.",
+    "it": "Sono riuscito a comprare l'abbonamento per un anno."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Молоде́ц! Тогда́ идём в зал.",
+    "it": "Bravo! Allora andiamo in sala."
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Идём! Я не хочу́ пропусти́ть трениро́вку.",
+    "it": "Andiamo! Non voglio saltare l'allenamento."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Извини́те, я опозда́л.",
+   "it": "Mi scusi, sono in ritardo."
+  },
+  {
+   "t": "Я хочу́ поблагодари́ть вас.",
+   "it": "Voglio ringraziarla."
+  },
+  {
+   "t": "Не пережива́йте!",
+   "it": "Non si preoccupi!"
+  },
+  {
+   "t": "Как э́то называ́ется?",
+   "it": "Come si chiama questo?"
+  },
+  {
+   "t": "Мне удало́сь!",
+   "it": "Ce l'ho fatta!"
+  },
+  {
+   "t": "Я свяжу́сь с ва́ми за́втра.",
+   "it": "Mi metterò in contatto con lei domani."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Domani mi alzo alle sette.»",
+   "a": "За́втра я вста́ну в семь."
+  },
+  {
+   "q": "Completa con il genitivo plurale: У меня́ пять ___ (трениро́вка).",
+   "a": "У меня́ пять трениро́вок."
+  },
+  {
+   "q": "Completa: Здесь мно́го ___ (челове́к / люди).",
+   "a": "Здесь мно́го люде́й."
+  },
+  {
+   "q": "Traduci: «Non toccare le mie cose!»",
+   "a": "Не тро́гай мои́ ве́щи!"
+  },
+  {
+   "q": "Scegli la forma giusta: два (час / часа́ / часо́в).",
+   "a": "два часа́"
+  },
+  {
+   "q": "Traduci: «Mi auguro buona fortuna.» (Ti auguro...)",
+   "a": "Я пожела́ю тебе́ уда́чи."
+  },
+  {
+   "q": "Scegli la forma giusta: пять (тре́нер / тре́нера / тре́неров).",
+   "a": "пять тре́неров"
+  },
+  {
+   "q": "Traduci: «Come si chiama questo gioco?»",
+   "a": "Как называ́ется э́та игра́?"
+  }
+ ],
+ "tip": "In russo il verbo ha quasi sempre due forme, imperfettiva e perfettiva. Impara le coppie insieme (встава́ть - встать): nel dizionario sono scritte una accanto all'altra. Per i numeri, ripeti ad alta voce: оди́н час, два часа́, пять часо́в."
+}

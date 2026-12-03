@@ -1,0 +1,592 @@
+{
+ "n": 31,
+ "title": "Verbi utili 4",
+ "intro": "In questa lezione impari 50 verbi molto utili per parlare di azioni quotidiane, di casa e di palestra. Vedrai anche come usare muy, mucho, bien e bueno senza sbagliare. Sono errori tipici degli italiani, quindi vale la pena fermarsi un momento.",
+ "words": [
+  {
+   "w": "acostar",
+   "it": "mettere a letto, coricare",
+   "pos": "v",
+   "note": "spesso riflessivo: acostarse = andare a letto",
+   "ex": "Acuesto a los niños a las nueve.",
+   "ex_it": "Metto a letto i bambini alle nove."
+  },
+  {
+   "w": "pertenecer",
+   "it": "appartenere",
+   "pos": "v",
+   "note": "irregolare: pertenezco",
+   "ex": "Esta toalla pertenece al gimnasio.",
+   "ex_it": "Questo asciugamano appartiene alla palestra."
+  },
+  {
+   "w": "prestar",
+   "it": "prestare",
+   "pos": "v",
+   "note": "",
+   "ex": "¿Me prestas tu toalla, por favor?",
+   "ex_it": "Mi presti il tuo asciugamano, per favore?"
+  },
+  {
+   "w": "partir",
+   "it": "partire, dividere",
+   "pos": "v",
+   "note": "in Spagna si usa di più salir per \"partire\"; partir = dividere, spezzare",
+   "ex": "Voy a partir la manzana en dos.",
+   "ex_it": "Divido la mela in due."
+  },
+  {
+   "w": "causar",
+   "it": "causare",
+   "pos": "v",
+   "note": "",
+   "ex": "El ruido me causa dolor de cabeza.",
+   "ex_it": "Il rumore mi causa mal di testa."
+  },
+  {
+   "w": "depender",
+   "it": "dipendere",
+   "pos": "v",
+   "note": "si dice depender de",
+   "ex": "Depende del tiempo que tengamos.",
+   "ex_it": "Dipende dal tempo che abbiamo."
+  },
+  {
+   "w": "lastimar",
+   "it": "far male, ferire",
+   "pos": "v",
+   "note": "in America Latina è molto usato; in Spagna si dice più spesso hacer daño",
+   "ex": "No quiero lastimarte, ve más despacio.",
+   "ex_it": "Non voglio farti male, vai più piano."
+  },
+  {
+   "w": "cubrir",
+   "it": "coprire",
+   "pos": "v",
+   "note": "participio irregolare: cubierto",
+   "ex": "Cubre la comida con un plato.",
+   "ex_it": "Copri il cibo con un piatto."
+  },
+  {
+   "w": "alejar",
+   "it": "allontanare",
+   "pos": "v",
+   "note": "spesso riflessivo: alejarse",
+   "ex": "Aleja la silla de la ventana.",
+   "ex_it": "Allontana la sedia dalla finestra."
+  },
+  {
+   "w": "hallar",
+   "it": "trovare",
+   "pos": "v",
+   "note": "più letterario di encontrar; la h non si pronuncia",
+   "ex": "No hallo mis llaves por ningún lado.",
+   "ex_it": "Non trovo le mie chiavi da nessuna parte."
+  },
+  {
+   "w": "colgar",
+   "it": "appendere",
+   "pos": "v",
+   "note": "irregolare: cuelgo, cuelgas, cuelga",
+   "ex": "Cuelga la chaqueta en la percha.",
+   "ex_it": "Appendi la giacca all'appendiabiti."
+  },
+  {
+   "w": "cruzar",
+   "it": "attraversare",
+   "pos": "v",
+   "note": "",
+   "ex": "Cruzamos la calle con cuidado.",
+   "ex_it": "Attraversiamo la strada con attenzione."
+  },
+  {
+   "w": "quemar",
+   "it": "bruciare",
+   "pos": "v",
+   "note": "",
+   "ex": "Cuidado, no quemes la comida.",
+   "ex_it": "Attenzione, non bruciare il cibo."
+  },
+  {
+   "w": "alcanzar",
+   "it": "raggiungere, arrivare a prendere",
+   "pos": "v",
+   "note": "",
+   "ex": "No alcanzo el estante de arriba.",
+   "ex_it": "Non arrivo allo scaffale in alto."
+  },
+  {
+   "w": "soltar",
+   "it": "lasciare andare, mollare",
+   "pos": "v",
+   "note": "irregolare: suelto, sueltas, suelta",
+   "ex": "Suelta la barra despacio.",
+   "ex_it": "Lascia andare il bilanciere piano."
+  },
+  {
+   "w": "pegar",
+   "it": "picchiare, attaccare, incollare",
+   "pos": "v",
+   "note": "irregolare nel congiuntivo; pegar può anche essere \"incollare\"",
+   "ex": "Pega la foto en la ficha.",
+   "ex_it": "Incolla la foto sulla scheda."
+  },
+  {
+   "w": "ocultar",
+   "it": "nascondere",
+   "pos": "v",
+   "note": "",
+   "ex": "No oculto nada, te lo prometo.",
+   "ex_it": "Non nascondo nulla, te lo prometto."
+  },
+  {
+   "w": "tardar",
+   "it": "tardare, metterci tempo",
+   "pos": "v",
+   "note": "tardar en + infinito = metterci a",
+   "ex": "Tardo veinte minutos en llegar.",
+   "ex_it": "Ci metto venti minuti ad arrivare."
+  },
+  {
+   "w": "permanecer",
+   "it": "rimanere, restare",
+   "pos": "v",
+   "note": "irregolare: permanezco",
+   "ex": "Permanezca sentado, por favor.",
+   "ex_it": "Resti seduto, per favore."
+  },
+  {
+   "w": "atrever",
+   "it": "osare",
+   "pos": "v",
+   "note": "si usa atreverse a",
+   "ex": "No me atrevo a hablar en español.",
+   "ex_it": "Non oso parlare in spagnolo."
+  },
+  {
+   "w": "encerrar",
+   "it": "rinchiudere",
+   "pos": "v",
+   "note": "irregolare: encierro, encierras, encierra",
+   "ex": "Encierro al perro en el jardín.",
+   "ex_it": "Chiudo il cane in giardino."
+  },
+  {
+   "w": "arriesgar",
+   "it": "rischiare",
+   "pos": "v",
+   "note": "",
+   "ex": "No quiero arriesgar mi dinero.",
+   "ex_it": "Non voglio rischiare i miei soldi."
+  },
+  {
+   "w": "deshacer",
+   "it": "disfare",
+   "pos": "v",
+   "note": "irregolare come hacer: deshago, deshaces",
+   "ex": "Deshago la maleta al llegar.",
+   "ex_it": "Disfo la valigia appena arrivo."
+  },
+  {
+   "w": "perseguir",
+   "it": "inseguire, perseguire",
+   "pos": "v",
+   "note": "irregolare: persigo, persigues",
+   "ex": "El perro persigue a la pelota.",
+   "ex_it": "Il cane insegue la palla."
+  },
+  {
+   "w": "involucrar",
+   "it": "coinvolgere",
+   "pos": "v",
+   "note": "spesso involucrarse en",
+   "ex": "No quiero involucrarme en esto.",
+   "ex_it": "Non voglio essere coinvolto in questo."
+  },
+  {
+   "w": "observar",
+   "it": "osservare",
+   "pos": "v",
+   "note": "",
+   "ex": "Observo cómo se mueve el entrenador.",
+   "ex_it": "Osservo come si muove l'allenatore."
+  },
+  {
+   "w": "disponer",
+   "it": "disporre, avere a disposizione",
+   "pos": "v",
+   "note": "irregolare come poner: dispongo",
+   "ex": "Disponemos de dos salas nuevas.",
+   "ex_it": "Abbiamo a disposizione due sale nuove."
+  },
+  {
+   "w": "celebrar",
+   "it": "festeggiare, celebrare",
+   "pos": "v",
+   "note": "",
+   "ex": "Celebramos mi cumpleaños en casa.",
+   "ex_it": "Festeggiamo il mio compleanno a casa."
+  },
+  {
+   "w": "liberar",
+   "it": "liberare",
+   "pos": "v",
+   "note": "",
+   "ex": "Libera la mesa, por favor.",
+   "ex_it": "Libera il tavolo, per favore."
+  },
+  {
+   "w": "incluir",
+   "it": "includere",
+   "pos": "v",
+   "note": "irregolare: incluyo, incluyes",
+   "ex": "El precio incluye la clase de yoga.",
+   "ex_it": "Il prezzo include la lezione di yoga."
+  },
+  {
+   "w": "faltar",
+   "it": "mancare",
+   "pos": "v",
+   "note": "si usa come gustar: me falta tiempo",
+   "ex": "Me falta tiempo para entrenar.",
+   "ex_it": "Mi manca il tempo per allenarmi."
+  },
+  {
+   "w": "fingir",
+   "it": "fingere",
+   "pos": "v",
+   "note": "g davanti a o/a diventa j: finjo",
+   "ex": "No finjas, dime la verdad.",
+   "ex_it": "Non fingere, dimmi la verità."
+  },
+  {
+   "w": "llevarse",
+   "it": "portarsi via, andare d'accordo",
+   "pos": "v",
+   "note": "llevarse bien = andare d'accordo",
+   "ex": "Me llevo bien con mis vecinos.",
+   "ex_it": "Vado d'accordo con i miei vicini."
+  },
+  {
+   "w": "acostumbrar",
+   "it": "abituare, essere solito",
+   "pos": "v",
+   "note": "spesso acostumbrarse a = abituarsi a",
+   "ex": "Acostumbro a correr por la mañana.",
+   "ex_it": "Di solito corro la mattina."
+  },
+  {
+   "w": "colocar",
+   "it": "collocare, sistemare",
+   "pos": "v",
+   "note": "c diventa qu: coloque",
+   "ex": "Coloca las pesas en su sitio.",
+   "ex_it": "Rimetti i pesi al loro posto."
+  },
+  {
+   "w": "adorar",
+   "it": "adorare",
+   "pos": "v",
+   "note": "in spagnolo si usa anche per \"mi piace tantissimo\"",
+   "ex": "Adoro el chocolate con churros.",
+   "ex_it": "Adoro la cioccolata con i churros."
+  },
+  {
+   "w": "retirar",
+   "it": "ritirare, togliere",
+   "pos": "v",
+   "note": "",
+   "ex": "Retira tu bolsa del banco.",
+   "ex_it": "Togli la tua borsa dalla panchina."
+  },
+  {
+   "w": "formar",
+   "it": "formare",
+   "pos": "v",
+   "note": "",
+   "ex": "Quiero formar un grupo de running.",
+   "ex_it": "Voglio formare un gruppo di corsa."
+  },
+  {
+   "w": "fallar",
+   "it": "fallire, sbagliare",
+   "pos": "v",
+   "note": "",
+   "ex": "El motor falla cuando hace frío.",
+   "ex_it": "Il motore non funziona quando fa freddo."
+  },
+  {
+   "w": "apuntar",
+   "it": "puntare, annotare",
+   "pos": "v",
+   "note": "apuntarse = iscriversi",
+   "ex": "Apunto tu nombre en la lista.",
+   "ex_it": "Scrivo il tuo nome nella lista."
+  },
+  {
+   "w": "advertir",
+   "it": "avvertire, segnalare",
+   "pos": "v",
+   "note": "irregolare: advierto, adviertes",
+   "ex": "Te advierto que hoy hay mucha gente.",
+   "ex_it": "Ti avverto che oggi c'è molta gente."
+  },
+  {
+   "w": "obligar",
+   "it": "obbligare",
+   "pos": "v",
+   "note": "g diventa gu: obligue",
+   "ex": "Nadie te obliga a venir.",
+   "ex_it": "Nessuno ti obbliga a venire."
+  },
+  {
+   "w": "complicar",
+   "it": "complicare",
+   "pos": "v",
+   "note": "c diventa qu: complique",
+   "ex": "No compliques las cosas, por favor.",
+   "ex_it": "Non complicare le cose, per favore."
+  },
+  {
+   "w": "dedicar",
+   "it": "dedicare",
+   "pos": "v",
+   "note": "c diventa qu: dedique",
+   "ex": "Dedico una hora al día al deporte.",
+   "ex_it": "Dedico un'ora al giorno allo sport."
+  },
+  {
+   "w": "asumir",
+   "it": "assumere, accettare",
+   "pos": "v",
+   "note": "FALSO AMICO parziale: non significa \"assumere persone\" (contratar)",
+   "ex": "Asumo toda la responsabilidad.",
+   "ex_it": "Mi assumo tutta la responsabilità."
+  },
+  {
+   "w": "vencer",
+   "it": "vincere, scadere",
+   "pos": "v",
+   "note": "c diventa z: venzo; vencer = anche scadere (abbonamento)",
+   "ex": "Mi abono vence el viernes.",
+   "ex_it": "Il mio abbonamento scade venerdì."
+  },
+  {
+   "w": "montar",
+   "it": "montare, andare su",
+   "pos": "v",
+   "note": "montar en bici = andare in bici",
+   "ex": "Me gusta montar en bicicleta.",
+   "ex_it": "Mi piace andare in bicicletta."
+  },
+  {
+   "w": "registrar",
+   "it": "registrare, schedare",
+   "pos": "v",
+   "note": "",
+   "ex": "Registro la entrada de cada socio.",
+   "ex_it": "Registro l'ingresso di ogni socio."
+  },
+  {
+   "w": "explotar",
+   "it": "esplodere, sfruttare",
+   "pos": "v",
+   "note": "",
+   "ex": "La olla puede explotar si no hay agua.",
+   "ex_it": "La pentola può esplodere se non c'è acqua."
+  },
+  {
+   "w": "eliminar",
+   "it": "eliminare",
+   "pos": "v",
+   "note": "",
+   "ex": "Elimina el azúcar de tu dieta.",
+   "ex_it": "Elimina lo zucchero dalla tua dieta."
+  }
+ ],
+ "grammar": {
+  "title": "Muy o mucho? Bien o bueno?",
+  "text": [
+   "Muy si mette davanti a un aggettivo o a un avverbio e vuol dire \"molto\": muy cansado, muy rápido. Mucho si usa con i verbi e con i nomi: trabajo mucho, mucha gente. Davanti a un aggettivo non si dice mai mucho.",
+   "Bueno è un aggettivo (buono) e cambia: buen amigo, buena idea. Davanti a un nome maschile singolare diventa buen. Bien è un avverbio (bene) e non cambia mai: hablas bien.",
+   "Attenzione: con más, menos, mejor e peor si usa mucho (mucho más caro), mai muy."
+  ],
+  "table": {
+   "head": [
+    "Si usa",
+    "Davanti a",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "muy",
+     "aggettivo o avverbio",
+     "muy cansado, muy bien"
+    ],
+    [
+     "mucho / mucha",
+     "verbo o nome",
+     "trabajo mucho, mucha gente"
+    ],
+    [
+     "bueno / buena / buen",
+     "nome",
+     "un buen entrenador"
+    ],
+    [
+     "bien",
+     "verbo",
+     "entrenas bien"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Estoy muy cansado hoy.",
+    "it": "Oggi sono molto stanco."
+   },
+   {
+    "t": "Entreno mucho los lunes.",
+    "it": "Mi alleno molto il lunedì."
+   },
+   {
+    "t": "Es un buen entrenador.",
+    "it": "È un buon allenatore."
+   },
+   {
+    "t": "Esta clase está muy bien.",
+    "it": "Questa lezione va molto bene."
+   },
+   {
+    "t": "Hoy hay mucha gente.",
+    "it": "Oggi c'è molta gente."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Una clase de yoga",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¡Hola, Pablo! ¿Te apuntas a la clase de yoga?",
+    "it": "Ciao, Pablo! Ti iscrivi alla lezione di yoga?"
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "No me atrevo. Soy muy rígido y tengo miedo de lastimarme.",
+    "it": "Non oso. Sono molto rigido e ho paura di farmi male."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "No te preocupes. La clase es buena para principiantes.",
+    "it": "Non ti preoccupare. La lezione è buona per i principianti."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "¿Cuánto tarda la clase?",
+    "it": "Quanto dura la lezione?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Tarda una hora. El precio incluye la esterilla.",
+    "it": "Dura un'ora. Il prezzo include il tappetino."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "¿Y tengo que registrar mi nombre ahora?",
+    "it": "E devo registrare il mio nome adesso?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Sí, yo te apunto. Solo me falta tu teléfono.",
+    "it": "Sì, ti iscrivo io. Mi manca solo il tuo telefono."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Vale. Dependerá de cómo me sienta después.",
+    "it": "Va bene. Dipenderà da come mi sento dopo."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Si algo te duele, avísame y paramos.",
+    "it": "Se qualcosa ti fa male, avvisami e ci fermiamo."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Gracias, Lucía. Me llevo bien contigo.",
+    "it": "Grazie, Lucía. Vado d'accordo con te."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "¿Me prestas esto un momento?",
+   "it": "Mi presti questo un momento?"
+  },
+  {
+   "t": "Depende de ti.",
+   "it": "Dipende da te."
+  },
+  {
+   "t": "Me falta tiempo.",
+   "it": "Mi manca il tempo."
+  },
+  {
+   "t": "No me atrevo.",
+   "it": "Non oso."
+  },
+  {
+   "t": "Te lo advierto.",
+   "it": "Te lo dico per avvertirti."
+  },
+  {
+   "t": "Me llevo muy bien con él.",
+   "it": "Vado molto d'accordo con lui."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Mi presti la tua toalla?»",
+   "a": "¿Me prestas tu toalla?"
+  },
+  {
+   "q": "Completa: Estoy ___ cansado. (molto)",
+   "a": "muy"
+  },
+  {
+   "q": "Completa: Entreno ___ los lunes. (molto)",
+   "a": "mucho"
+  },
+  {
+   "q": "Scegli: un (bueno / buen) entrenador",
+   "a": "un buen entrenador"
+  },
+  {
+   "q": "Traduci: «Dipende dal tempo.»",
+   "a": "Depende del tiempo."
+  },
+  {
+   "q": "Completa: Hablas muy ___. (bene)",
+   "a": "bien"
+  },
+  {
+   "q": "Traduci: «Ci metto venti minuti.»",
+   "a": "Tardo veinte minutos."
+  },
+  {
+   "q": "Traduci: «Il mio abbonamento scade venerdì.»",
+   "a": "Mi abono vence el viernes."
+  }
+ ],
+ "tip": "Molti verbi di questa lezione si usano con una preposizione fissa: depender de, tardar en, atreverse a. Impara il verbo insieme alla sua preposizione, come un blocco unico."
+}

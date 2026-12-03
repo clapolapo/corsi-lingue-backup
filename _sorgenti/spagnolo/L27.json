@@ -1,0 +1,609 @@
+{
+ "n": 27,
+ "title": "Opinioni e pensieri",
+ "intro": "In questa lezione impari 50 parole per dare opinioni, scegliere, consigliare e spiegare un pensiero. Impari anche l'imperativo affermativo, per dare consigli e ordini. Ti serve per dire la tua e aiutare chi ti chiede un parere.",
+ "words": [
+  {
+   "w": "la culpa",
+   "it": "colpa",
+   "pos": "n",
+   "note": "f. «Tener la culpa» = avere la colpa",
+   "ex": "No es tu culpa.",
+   "ex_it": "Non è colpa tua."
+  },
+  {
+   "w": "imaginar",
+   "it": "immaginare",
+   "pos": "v",
+   "note": "imaginarse = immaginarsi",
+   "ex": "Imagina un mundo sin coches.",
+   "ex_it": "Immagina un mondo senza macchine."
+  },
+  {
+   "w": "el sentido",
+   "it": "senso, significato",
+   "pos": "n",
+   "note": "m. «Tiene sentido» = ha senso",
+   "ex": "Esta frase no tiene sentido.",
+   "ex_it": "Questa frase non ha senso."
+  },
+  {
+   "w": "preferir",
+   "it": "preferire",
+   "pos": "v",
+   "note": "irregolare: prefiero, prefieres, prefiere",
+   "ex": "Prefiero entrenar por la mañana.",
+   "ex_it": "Preferisco allenarmi la mattina."
+  },
+  {
+   "w": "averiguar",
+   "it": "scoprire, accertare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Voy a averiguar qué pasó.",
+   "ex_it": "Scoprirò che cosa è successo."
+  },
+  {
+   "w": "considerar",
+   "it": "considerare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Considero que es una buena idea.",
+   "ex_it": "Ritengo che sia una buona idea."
+  },
+  {
+   "w": "comprender",
+   "it": "capire, comprendere",
+   "pos": "v",
+   "note": "—",
+   "ex": "No comprendo esta palabra.",
+   "ex_it": "Non capisco questa parola."
+  },
+  {
+   "w": "la vista",
+   "it": "vista",
+   "pos": "n",
+   "note": "f. «Punto de vista» = punto di vista",
+   "ex": "Desde aquí hay una vista preciosa.",
+   "ex_it": "Da qui c'è una vista bellissima."
+  },
+  {
+   "w": "interesante",
+   "it": "interessante",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Es un libro muy interesante.",
+   "ex_it": "È un libro molto interessante."
+  },
+  {
+   "w": "el consejo",
+   "it": "consiglio",
+   "pos": "n",
+   "note": "m. «Dar un consejo» = dare un consiglio",
+   "ex": "Necesito un consejo tuyo.",
+   "ex_it": "Ho bisogno di un tuo consiglio."
+  },
+  {
+   "w": "acordar",
+   "it": "mettersi d'accordo, concordare",
+   "pos": "v",
+   "note": "«Acordarse de» = ricordarsi di",
+   "ex": "Acordamos una hora para vernos.",
+   "ex_it": "Ci mettiamo d'accordo su un'ora per vederci."
+  },
+  {
+   "w": "elegir",
+   "it": "scegliere",
+   "pos": "v",
+   "note": "irregolare: elijo, eliges, elige",
+   "ex": "Elige el color que quieras.",
+   "ex_it": "Scegli il colore che vuoi."
+  },
+  {
+   "w": "interesar",
+   "it": "interessare",
+   "pos": "v",
+   "note": "Come «gustar»: «me interesa» = mi interessa",
+   "ex": "Me interesa mucho tu proyecto.",
+   "ex_it": "Mi interessa molto il tuo progetto."
+  },
+  {
+   "w": "la opinión",
+   "it": "opinione",
+   "pos": "n",
+   "note": "f. «En mi opinión» = secondo me",
+   "ex": "Quiero saber tu opinión.",
+   "ex_it": "Voglio sapere la tua opinione."
+  },
+  {
+   "w": "la causa",
+   "it": "causa",
+   "pos": "n",
+   "note": "f.",
+   "ex": "¿Cuál es la causa del problema?",
+   "ex_it": "Qual è la causa del problema?"
+  },
+  {
+   "w": "la diferencia",
+   "it": "differenza",
+   "pos": "n",
+   "note": "f.",
+   "ex": "No veo ninguna diferencia.",
+   "ex_it": "Non vedo nessuna differenza."
+  },
+  {
+   "w": "la posibilidad",
+   "it": "possibilità",
+   "pos": "n",
+   "note": "f. Plurale: posibilidades",
+   "ex": "Hay otra posibilidad.",
+   "ex_it": "C'è un'altra possibilità."
+  },
+  {
+   "w": "el motivo",
+   "it": "motivo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "¿Cuál es el motivo de tu visita?",
+   "ex_it": "Qual è il motivo della tua visita?"
+  },
+  {
+   "w": "el respeto",
+   "it": "rispetto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "El respeto es muy importante.",
+   "ex_it": "Il rispetto è molto importante."
+  },
+  {
+   "w": "favorito",
+   "it": "preferito",
+   "pos": "adj",
+   "note": "f. favorita",
+   "ex": "¿Cuál es tu deporte favorito?",
+   "ex_it": "Qual è il tuo sport preferito?"
+  },
+  {
+   "w": "inocente",
+   "it": "innocente",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "El niño es inocente.",
+   "ex_it": "Il bambino è innocente."
+  },
+  {
+   "w": "admitir",
+   "it": "ammettere",
+   "pos": "v",
+   "note": "—",
+   "ex": "Admito que me equivoqué.",
+   "ex_it": "Ammetto che mi sono sbagliato."
+  },
+  {
+   "w": "culpable",
+   "it": "colpevole",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Nadie es culpable.",
+   "ex_it": "Nessuno è colpevole."
+  },
+  {
+   "w": "negar",
+   "it": "negare",
+   "pos": "v",
+   "note": "irregolare: niego, niegas, niega",
+   "ex": "No puedo negar la verdad.",
+   "ex_it": "Non posso negare la verità."
+  },
+  {
+   "w": "la elección",
+   "it": "scelta, elezione",
+   "pos": "n",
+   "note": "f. Al plurale: «las elecciones» = le elezioni",
+   "ex": "Es una elección difícil.",
+   "ex_it": "È una scelta difficile."
+  },
+  {
+   "w": "sugerir",
+   "it": "suggerire",
+   "pos": "v",
+   "note": "irregolare: sugiero, sugieres, sugiere",
+   "ex": "Te sugiero esperar un poco.",
+   "ex_it": "Ti suggerisco di aspettare un po'."
+  },
+  {
+   "w": "convencer",
+   "it": "convincere",
+   "pos": "v",
+   "note": "irregolare: convenzo (c → z davanti a o)",
+   "ex": "No me convences con eso.",
+   "ex_it": "Non mi convinci con questo."
+  },
+  {
+   "w": "adivinar",
+   "it": "indovinare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Adivina qué tengo aquí.",
+   "ex_it": "Indovina che cosa ho qui."
+  },
+  {
+   "w": "responsable",
+   "it": "responsabile",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Soy responsable de este equipo.",
+   "ex_it": "Sono responsabile di questa squadra."
+  },
+  {
+   "w": "el efecto",
+   "it": "effetto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Esta medicina tiene muy buen efecto.",
+   "ex_it": "Questa medicina ha un ottimo effetto."
+  },
+  {
+   "w": "la justicia",
+   "it": "giustizia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Quiero justicia para todos.",
+   "ex_it": "Voglio giustizia per tutti."
+  },
+  {
+   "w": "el interés",
+   "it": "interesse",
+   "pos": "n",
+   "note": "m. Plurale: intereses",
+   "ex": "Tengo mucho interés en el curso.",
+   "ex_it": "Ho molto interesse per il corso."
+  },
+  {
+   "w": "notar",
+   "it": "notare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Noto un cambio en ti.",
+   "ex_it": "Noto un cambiamento in te."
+  },
+  {
+   "w": "la fe",
+   "it": "fede",
+   "pos": "n",
+   "note": "f. Plurale: las fes",
+   "ex": "Tengo fe en nuestro equipo.",
+   "ex_it": "Ho fiducia nella nostra squadra."
+  },
+  {
+   "w": "escoger",
+   "it": "scegliere",
+   "pos": "v",
+   "note": "irregolare: escojo, escoges. Sinonimo di «elegir»",
+   "ex": "Escoge una camiseta, por favor.",
+   "ex_it": "Scegli una maglietta, per favore."
+  },
+  {
+   "w": "apoyar",
+   "it": "sostenere, appoggiare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Mi familia siempre me apoya.",
+   "ex_it": "La mia famiglia mi sostiene sempre."
+  },
+  {
+   "w": "la responsabilidad",
+   "it": "responsabilità",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Es una gran responsabilidad.",
+   "ex_it": "È una grande responsabilità."
+  },
+  {
+   "w": "el apoyo",
+   "it": "sostegno, appoggio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Gracias por tu apoyo.",
+   "ex_it": "Grazie del tuo sostegno."
+  },
+  {
+   "w": "el pensamiento",
+   "it": "pensiero",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Tengo un pensamiento extraño.",
+   "ex_it": "Ho un pensiero strano."
+  },
+  {
+   "w": "culpar",
+   "it": "incolpare",
+   "pos": "v",
+   "note": "—",
+   "ex": "No me culpes a mí.",
+   "ex_it": "Non dare la colpa a me."
+  },
+  {
+   "w": "confundir",
+   "it": "confondere",
+   "pos": "v",
+   "note": "confundirse = sbagliarsi",
+   "ex": "Perdón, me confundí de número.",
+   "ex_it": "Scusa, ho sbagliato numero."
+  },
+  {
+   "w": "opinar",
+   "it": "opinare, esprimere un'opinione",
+   "pos": "v",
+   "note": "—",
+   "ex": "Me gusta opinar sobre deporte.",
+   "ex_it": "Mi piace dire la mia sullo sport."
+  },
+  {
+   "w": "juzgar",
+   "it": "giudicare",
+   "pos": "v",
+   "note": "—",
+   "ex": "No juzgues a la gente tan rápido.",
+   "ex_it": "Non giudicare la gente così in fretta."
+  },
+  {
+   "w": "probable",
+   "it": "probabile",
+   "pos": "adj",
+   "note": "invariabile. «Es probable que» = è probabile che",
+   "ex": "Es probable que llueva.",
+   "ex_it": "È probabile che piova."
+  },
+  {
+   "w": "la visión",
+   "it": "visione",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Tiene una visión muy clara.",
+   "ex_it": "Ha una visione molto chiara."
+  },
+  {
+   "w": "respetar",
+   "it": "rispettare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Hay que respetar a los demás.",
+   "ex_it": "Bisogna rispettare gli altri."
+  },
+  {
+   "w": "la importancia",
+   "it": "importanza",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Entiendo la importancia del tema.",
+   "ex_it": "Capisco l'importanza del tema."
+  },
+  {
+   "w": "la consecuencia",
+   "it": "conseguenza",
+   "pos": "n",
+   "note": "f. «Como consecuencia» = di conseguenza",
+   "ex": "Todo tiene consecuencias.",
+   "ex_it": "Ogni cosa ha conseguenze."
+  },
+  {
+   "w": "la moral",
+   "it": "morale",
+   "pos": "n",
+   "note": "f. Con l'articolo femminile è l'etica; «el moral» (m.) è il morale",
+   "ex": "Tiene muy buena moral.",
+   "ex_it": "Ha una buona morale."
+  },
+  {
+   "w": "comparar",
+   "it": "confrontare, paragonare",
+   "pos": "v",
+   "note": "—",
+   "ex": "No compares tu vida con la mía.",
+   "ex_it": "Non paragonare la tua vita alla mia."
+  }
+ ],
+ "grammar": {
+  "title": "L'imperativo affermativo",
+  "text": [
+   "L'imperativo serve per dare ordini, consigli e istruzioni: «Come!» (mangia!), «Escucha» (ascolta). Per «tú» è facilissimo: si usa la terza persona singolare del presente. Hablas → «¡Habla!»; comes → «¡Come!»; escribes → «¡Escribe!».",
+   "Per «usted» (forma di cortesia) si usa la forma del congiuntivo: «Hable», «Coma», «Escriba». Per «vosotros» si toglie la -r dall'infinito e si mette -d: «hablad», «comed», «escribid» (in Spagna si usa molto).",
+   "Otto verbi hanno il «tú» irregolare, da imparare a memoria: decir → di, hacer → haz, ir → ve, poner → pon, salir → sal, ser → sé, tener → ten, venir → ven. I pronomi si attaccano alla fine: «Dímelo» (dimmelo), «Siéntate» (siediti)."
+  ],
+  "table": {
+   "head": [
+    "Infinito",
+    "tú",
+    "usted",
+    "vosotros"
+   ],
+   "rows": [
+    [
+     "hablar",
+     "habla",
+     "hable",
+     "hablad"
+    ],
+    [
+     "comer",
+     "come",
+     "coma",
+     "comed"
+    ],
+    [
+     "escribir",
+     "escribe",
+     "escriba",
+     "escribid"
+    ],
+    [
+     "hacer",
+     "haz",
+     "haga",
+     "haced"
+    ],
+    [
+     "decir",
+     "di",
+     "diga",
+     "decid"
+    ],
+    [
+     "venir",
+     "ven",
+     "venga",
+     "venid"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Escucha mi consejo.",
+    "it": "Ascolta il mio consiglio."
+   },
+   {
+    "t": "Dime tu opinión, por favor.",
+    "it": "Dimmi la tua opinione, per favore."
+   },
+   {
+    "t": "Pon la mochila aquí.",
+    "it": "Metti lo zaino qui."
+   },
+   {
+    "t": "Ten paciencia, ya viene.",
+    "it": "Abbi pazienza, sta arrivando."
+   },
+   {
+    "t": "Elija un número, por favor.",
+    "it": "Scelga un numero, per favore."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Un consiglio tra amici",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Natalia",
+    "t": "Sergio, necesito un consejo. ¿Puedo hablar contigo?",
+    "it": "Sergio, mi serve un consiglio. Posso parlare con te?"
+   },
+   {
+    "s": "B",
+    "name": "Sergio",
+    "t": "Claro. Siéntate y cuéntame qué pasa.",
+    "it": "Certo. Siediti e raccontami che cosa succede."
+   },
+   {
+    "s": "A",
+    "name": "Natalia",
+    "t": "Tengo dos ofertas de trabajo. No sé cuál elegir.",
+    "it": "Ho due offerte di lavoro. Non so quale scegliere."
+   },
+   {
+    "s": "B",
+    "name": "Sergio",
+    "t": "Primero, compara las dos con calma.",
+    "it": "Prima, confronta le due con calma."
+   },
+   {
+    "s": "A",
+    "name": "Natalia",
+    "t": "Una es más interesante, pero la otra paga mejor.",
+    "it": "Una è più interessante, ma l'altra paga meglio."
+   },
+   {
+    "s": "B",
+    "name": "Sergio",
+    "t": "En mi opinión, prefiere la que te interese más.",
+    "it": "Secondo me, preferisci quella che ti interessa di più."
+   },
+   {
+    "s": "A",
+    "name": "Natalia",
+    "t": "Pero mi madre dice que el dinero es lo más importante.",
+    "it": "Ma mia madre dice che i soldi sono la cosa più importante."
+   },
+   {
+    "s": "B",
+    "name": "Sergio",
+    "t": "Respeta su opinión, pero haz lo que tú sientas.",
+    "it": "Rispetta la sua opinione, ma fai quello che senti tu."
+   },
+   {
+    "s": "A",
+    "name": "Natalia",
+    "t": "Tienes razón. Voy a averiguar más sobre las dos empresas.",
+    "it": "Hai ragione. Mi informerò meglio sulle due aziende."
+   },
+   {
+    "s": "B",
+    "name": "Sergio",
+    "t": "Perfecto. Y llámame cuando decidas. Cuenta conmigo.",
+    "it": "Perfetto. E chiamami quando decidi. Conta su di me."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "¿Qué opinas?",
+   "it": "Che cosa ne pensi?"
+  },
+  {
+   "t": "En mi opinión, es una buena idea.",
+   "it": "Secondo me è una buona idea."
+  },
+  {
+   "t": "Tienes razón.",
+   "it": "Hai ragione."
+  },
+  {
+   "t": "No estoy de acuerdo.",
+   "it": "Non sono d'accordo."
+  },
+  {
+   "t": "Dime la verdad.",
+   "it": "Dimmi la verità."
+  },
+  {
+   "t": "Piénsalo con calma.",
+   "it": "Pensaci con calma."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Ascolta il mio consiglio.» (tu)",
+   "a": "Escucha mi consejo."
+  },
+  {
+   "q": "Completa con l'imperativo di «hacer» (tú): ___ lo que quieras.",
+   "a": "Haz"
+  },
+  {
+   "q": "Traduci: «Dimmi la verità.» (tu)",
+   "a": "Dime la verdad."
+  },
+  {
+   "q": "Scegli la forma giusta: ___ una camiseta, por favor. (escoge / escoger)",
+   "a": "Escoge"
+  },
+  {
+   "q": "Traduci: «Abbi pazienza.» (tu)",
+   "a": "Ten paciencia."
+  },
+  {
+   "q": "Traduci: «Scelga un numero, per favore.» (usted)",
+   "a": "Elija un número, por favor."
+  },
+  {
+   "q": "Scegli la forma per «vosotros»: ¡(Venid / Venir) aquí!",
+   "a": "Venid"
+  },
+  {
+   "q": "Traduci: «Secondo me è una buona idea.»",
+   "a": "En mi opinión, es una buena idea."
+  }
+ ],
+ "tip": "Per essere gentili in spagnolo, aggiungi «por favor» all'imperativo: «Dime, por favor». In Spagna si usano molto «vale» (va bene) e «venga» (dai, andiamo). Con le persone che non conosci usa «usted»: «Siéntese, por favor»."
+}

@@ -1,0 +1,659 @@
+{
+ "n": 4,
+ "title": "Avverbi e particelle",
+ "intro": "In questa lezione impari le parole che danno colore al parlato: molto, già, solo, certo, va bene, benissimo. Con queste piccole parole le tue frasi suonano naturali, e impari anche a coniugare i primi verbi al presente.",
+ "words": [
+  {
+   "w": "так",
+   "tr": "tak",
+   "it": "così",
+   "pos": "adv",
+   "note": "",
+   "ex": "Я всегда́ де́лаю так.",
+   "ex_it": "Faccio sempre così."
+  },
+  {
+   "w": "бы",
+   "tr": "by",
+   "it": "(condizionale)",
+   "pos": "part",
+   "note": "Con il passato forma il condizionale: я бы хоте́л = vorrei",
+   "ex": "Я бы хоте́л воды́.",
+   "ex_it": "Vorrei dell'acqua."
+  },
+  {
+   "w": "же",
+   "tr": "zhe",
+   "it": "ma, appunto",
+   "pos": "part",
+   "note": "Rafforza la parola che precede",
+   "ex": "Я же говори́л тебе́.",
+   "ex_it": "Te l'avevo detto."
+  },
+  {
+   "w": "про́сто",
+   "tr": "pròsta",
+   "it": "semplicemente, semplice",
+   "pos": "adv",
+   "note": "",
+   "ex": "Э́то про́сто, пове́рь мне.",
+   "ex_it": "È semplice, credimi."
+  },
+  {
+   "w": "ещё",
+   "tr": "isciò",
+   "it": "ancora, altro",
+   "pos": "adv",
+   "note": "Ещё ко́фе = ancora un caffè",
+   "ex": "Ещё оди́н круг, пожа́луйста.",
+   "ex_it": "Ancora un giro, per favore."
+  },
+  {
+   "w": "ну",
+   "tr": "nu",
+   "it": "dunque, beh",
+   "pos": "part",
+   "note": "Riempitivo molto frequente",
+   "ex": "Ну, пое́хали!",
+   "ex_it": "Beh, andiamo!"
+  },
+  {
+   "w": "хорошо́",
+   "tr": "kharashò",
+   "it": "bene",
+   "pos": "adv",
+   "note": "",
+   "ex": "Он хорошо́ говори́т по-ру́сски.",
+   "ex_it": "Parla bene il russo."
+  },
+  {
+   "w": "то́лько",
+   "tr": "tòl'ka",
+   "it": "solo",
+   "pos": "adv",
+   "note": "",
+   "ex": "Я зна́ю то́лько э́то.",
+   "ex_it": "So solo questo."
+  },
+  {
+   "w": "вот",
+   "tr": "vot",
+   "it": "ecco",
+   "pos": "part",
+   "note": "",
+   "ex": "Вот мой ключ.",
+   "ex_it": "Ecco la mia chiave."
+  },
+  {
+   "w": "о́чень",
+   "tr": "òcin'",
+   "it": "molto",
+   "pos": "adv",
+   "note": "",
+   "ex": "Мне о́чень нра́вится зал.",
+   "ex_it": "Mi piace molto la palestra."
+  },
+  {
+   "w": "уже́",
+   "tr": "uzhè",
+   "it": "già",
+   "pos": "adv",
+   "note": "",
+   "ex": "Я уже́ до́ма.",
+   "ex_it": "Sono già a casa."
+  },
+  {
+   "w": "ла́дно",
+   "tr": "làdna",
+   "it": "va bene, ok",
+   "pos": "part",
+   "note": "",
+   "ex": "Ла́дно, я приду́.",
+   "ex_it": "Va bene, vengo."
+  },
+  {
+   "w": "да́же",
+   "tr": "dàzhe",
+   "it": "perfino",
+   "pos": "part",
+   "note": "",
+   "ex": "Да́же ты не зна́ешь?",
+   "ex_it": "Perfino tu non lo sai?"
+  },
+  {
+   "w": "коне́чно",
+   "tr": "kanièshna",
+   "it": "certo",
+   "pos": "adv",
+   "note": "Si pronuncia «kaniéshna»",
+   "ex": "Коне́чно, я приду́.",
+   "ex_it": "Certo, vengo."
+  },
+  {
+   "w": "мо́жно",
+   "tr": "mòzhna",
+   "it": "si può",
+   "pos": "adv",
+   "note": "Anche per chiedere il permesso",
+   "ex": "Мо́жно здесь сиде́ть?",
+   "ex_it": "Si può stare seduti qui?"
+  },
+  {
+   "w": "ведь",
+   "tr": "viet'",
+   "it": "infatti",
+   "pos": "part",
+   "note": "Come dire: «lo sai bene, no?»",
+   "ex": "Ты ведь всё зна́ешь.",
+   "ex_it": "Tu sai tutto, no?"
+  },
+  {
+   "w": "возмо́жно",
+   "tr": "vazmòzhna",
+   "it": "forse, possibile",
+   "pos": "adv",
+   "note": "",
+   "ex": "Возмо́жно, я опозда́ю.",
+   "ex_it": "Forse arriverò in ritardo."
+  },
+  {
+   "w": "сли́шком",
+   "tr": "slìshkam",
+   "it": "troppo",
+   "pos": "adv",
+   "note": "",
+   "ex": "Э́то сли́шком до́рого.",
+   "ex_it": "È troppo caro."
+  },
+  {
+   "w": "то́чно",
+   "tr": "tòcna",
+   "it": "esattamente",
+   "pos": "adv",
+   "note": "",
+   "ex": "Он прихо́дит то́чно в семь.",
+   "ex_it": "Arriva alle sette in punto."
+  },
+  {
+   "w": "отли́чно",
+   "tr": "atlìcna",
+   "it": "benissimo, ottimo",
+   "pos": "adv",
+   "note": "",
+   "ex": "Отли́чно, спаси́бо!",
+   "ex_it": "Benissimo, grazie!"
+  },
+  {
+   "w": "и́менно",
+   "tr": "ìmienna",
+   "it": "proprio",
+   "pos": "part",
+   "note": "",
+   "ex": "И́менно э́то я хочу́.",
+   "ex_it": "Voglio proprio questo."
+  },
+  {
+   "w": "лишь",
+   "tr": "lish",
+   "it": "solo",
+   "pos": "part",
+   "note": "Più letterario di то́лько",
+   "ex": "Я хочу́ лишь отдохну́ть.",
+   "ex_it": "Voglio solo riposare."
+  },
+  {
+   "w": "ага́",
+   "tr": "agà",
+   "it": "ah, sì",
+   "pos": "inter",
+   "note": "Molto informale",
+   "ex": "Ага́, я по́нял.",
+   "ex_it": "Ah, ho capito."
+  },
+  {
+   "w": "совсе́м",
+   "tr": "safsièm",
+   "it": "del tutto",
+   "pos": "adv",
+   "note": "",
+   "ex": "Я совсе́м не уста́л.",
+   "ex_it": "Non sono per niente stanco."
+  },
+  {
+   "w": "действи́тельно",
+   "tr": "dieistvìtil'na",
+   "it": "davvero",
+   "pos": "adv",
+   "note": "",
+   "ex": "Э́то действи́тельно хорошо́.",
+   "ex_it": "È davvero bene."
+  },
+  {
+   "w": "ве́рно",
+   "tr": "vièrna",
+   "it": "giusto, vero",
+   "pos": "adv",
+   "note": "",
+   "ex": "Всё ве́рно.",
+   "ex_it": "È tutto giusto."
+  },
+  {
+   "w": "серьёзно",
+   "tr": "siriòzna",
+   "it": "seriamente",
+   "pos": "adv",
+   "note": "",
+   "ex": "Ты э́то серьёзно говори́шь?",
+   "ex_it": "Lo dici sul serio?"
+  },
+  {
+   "w": "бо́лее",
+   "tr": "bòlie",
+   "it": "più",
+   "pos": "adv",
+   "note": "Forma il comparativo: бо́лее интере́сный",
+   "ex": "Э́то бо́лее интере́сно.",
+   "ex_it": "Questo è più interessante."
+  },
+  {
+   "w": "вообще́",
+   "tr": "vaapscè",
+   "it": "in generale, affatto",
+   "pos": "adv",
+   "note": "",
+   "ex": "Я вообще́ не бе́гаю.",
+   "ex_it": "Non corro affatto."
+  },
+  {
+   "w": "нельзя́",
+   "tr": "nil'zià",
+   "it": "non si può",
+   "pos": "adv",
+   "note": "Divieto",
+   "ex": "Здесь кури́ть нельзя́.",
+   "ex_it": "Qui non si può fumare."
+  },
+  {
+   "w": "наве́рное",
+   "tr": "navièrnaie",
+   "it": "probabilmente",
+   "pos": "adv",
+   "note": "",
+   "ex": "Наве́рное, он уже́ до́ма.",
+   "ex_it": "Probabilmente è già a casa."
+  },
+  {
+   "w": "я́сно",
+   "tr": "iàsna",
+   "it": "chiaro",
+   "pos": "adv",
+   "note": "",
+   "ex": "Всё я́сно, спаси́бо.",
+   "ex_it": "Tutto chiaro, grazie."
+  },
+  {
+   "w": "всё равно́",
+   "tr": "fsio ravnò",
+   "it": "comunque",
+   "pos": "phrase",
+   "note": "Anche: «per me è uguale»",
+   "ex": "Я всё равно́ приду́.",
+   "ex_it": "Verrò comunque."
+  },
+  {
+   "w": "почти́",
+   "tr": "pachtì",
+   "it": "quasi",
+   "pos": "adv",
+   "note": "",
+   "ex": "Мы почти́ гото́вы.",
+   "ex_it": "Siamo quasi pronti."
+  },
+  {
+   "w": "норма́льно",
+   "tr": "narmàl'na",
+   "it": "normale, ok",
+   "pos": "adv",
+   "note": "",
+   "ex": "У меня́ всё норма́льно.",
+   "ex_it": "Per me va tutto bene."
+  },
+  {
+   "w": "хоть",
+   "tr": "khot",
+   "it": "almeno",
+   "pos": "part",
+   "note": "",
+   "ex": "Скажи́ хоть что́-нибудь.",
+   "ex_it": "Dì almeno qualcosa."
+  },
+  {
+   "w": "доста́точно",
+   "tr": "dastàtacna",
+   "it": "abbastanza",
+   "pos": "adv",
+   "note": "",
+   "ex": "Э́того доста́точно, спаси́бо.",
+   "ex_it": "Questo basta, grazie."
+  },
+  {
+   "w": "бы́стро",
+   "tr": "býstra",
+   "it": "velocemente",
+   "pos": "adv",
+   "note": "",
+   "ex": "Он бы́стро бежи́т.",
+   "ex_it": "Corre veloce."
+  },
+  {
+   "w": "пусть",
+   "tr": "pust'",
+   "it": "che, lascia che",
+   "pos": "part",
+   "note": "Per l'imperativo di terza persona",
+   "ex": "Пусть он ска́жет сам.",
+   "ex_it": "Che lo dica lui stesso."
+  },
+  {
+   "w": "пло́хо",
+   "tr": "plòkha",
+   "it": "male",
+   "pos": "adv",
+   "note": "",
+   "ex": "Мне сего́дня пло́хо.",
+   "ex_it": "Oggi sto male."
+  },
+  {
+   "w": "вро́де",
+   "tr": "vròdie",
+   "it": "come, sembra",
+   "pos": "part",
+   "note": "Esprime incertezza",
+   "ex": "Вро́де он до́ма.",
+   "ex_it": "Pare che sia a casa."
+  },
+  {
+   "w": "ва́жно",
+   "tr": "vàzhna",
+   "it": "è importante",
+   "pos": "adv",
+   "note": "",
+   "ex": "Ва́жно хорошо́ спать.",
+   "ex_it": "È importante dormire bene."
+  },
+  {
+   "w": "здо́рово",
+   "tr": "zdòrava",
+   "it": "benissimo, fantastico",
+   "pos": "adv",
+   "note": "Informale",
+   "ex": "Э́то здо́рово!",
+   "ex_it": "È fantastico!"
+  },
+  {
+   "w": "та́кже",
+   "tr": "tàkzhe",
+   "it": "anche, pure",
+   "pos": "adv",
+   "note": "",
+   "ex": "Он та́кже рабо́тает здесь.",
+   "ex_it": "Lavora anche qui."
+  },
+  {
+   "w": "прекра́сно",
+   "tr": "prikràsna",
+   "it": "benissimo",
+   "pos": "adv",
+   "note": "",
+   "ex": "Всё прекра́сно.",
+   "ex_it": "Va tutto benissimo."
+  },
+  {
+   "w": "скоре́е",
+   "tr": "skarièie",
+   "it": "piuttosto, presto",
+   "pos": "adv",
+   "note": "Anche «presto!»",
+   "ex": "Скоре́е, мы опа́здываем!",
+   "ex_it": "Presto, siamo in ritardo!"
+  },
+  {
+   "w": "поня́тно",
+   "tr": "panàtna",
+   "it": "chiaro, capito",
+   "pos": "adv",
+   "note": "",
+   "ex": "Поня́тно, спаси́бо.",
+   "ex_it": "Capito, grazie."
+  },
+  {
+   "w": "дово́льно",
+   "tr": "davòl'na",
+   "it": "abbastanza",
+   "pos": "adv",
+   "note": "",
+   "ex": "Здесь дово́льно ти́хо.",
+   "ex_it": "Qui è abbastanza tranquillo."
+  },
+  {
+   "w": "интере́сно",
+   "tr": "intirièsna",
+   "it": "interessante",
+   "pos": "adv",
+   "note": "",
+   "ex": "Э́то о́чень интере́сно.",
+   "ex_it": "È molto interessante."
+  },
+  {
+   "w": "стра́нно",
+   "tr": "stràna",
+   "it": "strano",
+   "pos": "adv",
+   "note": "",
+   "ex": "Как стра́нно!",
+   "ex_it": "Che strano!"
+  }
+ ],
+ "grammar": {
+  "title": "Il presente: la prima coniugazione",
+  "text": [
+   "I verbi russi all'infinito finiscono in -ть: знать (sapere), де́лать (fare), рабо́тать (lavorare). Per il presente togli -ть e aggiungi le terminazioni: -ю, -ешь, -ет, -ем, -ете, -ют.",
+   "Non esiste un presente «sto lavorando» diverso da «lavoro»: Я рабо́таю vale per tutti e due. Il verbo cambia con la persona, quindi il pronome si può anche omettere, ma all'inizio conviene tenerlo.",
+   "Questa è la prima coniugazione, la più comune. Nella lezione dopo vedrai la seconda."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "знать",
+    "де́лать",
+    "рабо́тать"
+   ],
+   "rows": [
+    [
+     "я",
+     "зна́ю",
+     "де́лаю",
+     "рабо́таю"
+    ],
+    [
+     "ты",
+     "зна́ешь",
+     "де́лаешь",
+     "рабо́таешь"
+    ],
+    [
+     "он / она́",
+     "зна́ет",
+     "де́лает",
+     "рабо́тает"
+    ],
+    [
+     "мы",
+     "зна́ем",
+     "де́лаем",
+     "рабо́таем"
+    ],
+    [
+     "вы",
+     "зна́ете",
+     "де́лаете",
+     "рабо́таете"
+    ],
+    [
+     "они́",
+     "зна́ют",
+     "де́лают",
+     "рабо́тают"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Я зна́ю э́то.",
+    "it": "Lo so."
+   },
+   {
+    "t": "Ты де́лаешь э́то хорошо́.",
+    "it": "Lo fai bene."
+   },
+   {
+    "t": "Он рабо́тает в за́ле.",
+    "it": "Lui lavora in palestra."
+   },
+   {
+    "t": "Мы зна́ем тре́нера.",
+    "it": "Conosciamo l'allenatore."
+   },
+   {
+    "t": "Они́ рабо́тают ве́чером.",
+    "it": "Loro lavorano di sera."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Il primo allenamento",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Ве́ра",
+    "t": "Анто́н, как дела́? Ты уже́ здесь?",
+    "it": "Anton, come va? Sei già qui?"
+   },
+   {
+    "s": "B",
+    "name": "Анто́н",
+    "t": "Да, я здесь с утра́. Всё норма́льно.",
+    "it": "Sì, sono qui dalla mattina. Va tutto bene."
+   },
+   {
+    "s": "A",
+    "name": "Ве́ра",
+    "t": "Мо́жно я за́втра приду́ на трениро́вку?",
+    "it": "Posso venire domani all'allenamento?"
+   },
+   {
+    "s": "B",
+    "name": "Анто́н",
+    "t": "Коне́чно! Пусть э́то бу́дет в семь.",
+    "it": "Certo! Che sia alle sette."
+   },
+   {
+    "s": "A",
+    "name": "Ве́ра",
+    "t": "Семь — э́то сли́шком ра́но для меня́.",
+    "it": "Le sette sono troppo presto per me."
+   },
+   {
+    "s": "B",
+    "name": "Анто́н",
+    "t": "Ла́дно. Тогда́ в во́семь.",
+    "it": "Va bene. Allora alle otto."
+   },
+   {
+    "s": "A",
+    "name": "Ве́ра",
+    "t": "Отли́чно! А что ну́жно взять?",
+    "it": "Benissimo! E che cosa serve portare?"
+   },
+   {
+    "s": "B",
+    "name": "Анто́н",
+    "t": "Про́сто во́ду и полоте́нце.",
+    "it": "Solo acqua e un asciugamano."
+   },
+   {
+    "s": "A",
+    "name": "Ве́ра",
+    "t": "Поня́тно. Э́то о́чень про́сто!",
+    "it": "Capito. È molto semplice!"
+   },
+   {
+    "s": "B",
+    "name": "Анто́н",
+    "t": "Вот и хорошо́! До за́втра.",
+    "it": "Ecco, benissimo! A domani."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Коне́чно!",
+   "it": "Certo!"
+  },
+  {
+   "t": "Ла́дно, хорошо́.",
+   "it": "Va bene, d'accordo."
+  },
+  {
+   "t": "Мо́жно мне во́ду?",
+   "it": "Posso avere dell'acqua?"
+  },
+  {
+   "t": "Э́то о́чень интере́сно.",
+   "it": "È molto interessante."
+  },
+  {
+   "t": "Мне пло́хо.",
+   "it": "Sto male."
+  },
+  {
+   "t": "Я всё равно́ приду́.",
+   "it": "Verrò comunque."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Lui lavora in palestra.»",
+   "a": "Он рабо́тает в спортза́ле."
+  },
+  {
+   "q": "Completa: Я ___ э́то. (знать)",
+   "a": "Я зна́ю э́то."
+  },
+  {
+   "q": "Completa: Вы ___ хорошо́. (де́лать)",
+   "a": "Вы де́лаете хорошо́."
+  },
+  {
+   "q": "Traduci: «Certo, vengo domani.»",
+   "a": "Коне́чно, я приду́ за́втра."
+  },
+  {
+   "q": "Scegli la forma: Они́ ___. (рабо́тает / рабо́тают)",
+   "a": "Они́ рабо́тают."
+  },
+  {
+   "q": "Traduci: «È troppo caro.»",
+   "a": "Э́то сли́шком до́рого."
+  },
+  {
+   "q": "Traduci: «Va bene, d'accordo.»",
+   "a": "Ла́дно, хорошо́."
+  },
+  {
+   "q": "Completa: Мы ___ тре́нера. (знать)",
+   "a": "Мы зна́ем тре́нера."
+  }
+ ],
+ "tip": "Nel russo parlato si sentono continuamente ну, вот, же, ла́дно: sono i riempitivi, come «allora», «ecco», «beh» in italiano. Ascoltali nell'audio e imitali: ti faranno suonare molto più naturale."
+}

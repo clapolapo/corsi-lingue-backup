@@ -1,0 +1,659 @@
+{
+ "n": 14,
+ "title": "La casa",
+ "intro": "In questa lezione impari le stanze, i mobili e le cose della casa. Ti servono per descrivere dove abiti, per capire un affitto o per parlare di un trasloco. Impari anche i verbi per dire «andare»: a piedi e con un mezzo.",
+ "words": [
+  {
+   "w": "дом",
+   "tr": "dom",
+   "it": "casa",
+   "pos": "n",
+   "note": "m.; pl. дома́; до́ма = a casa (dove si è)",
+   "ex": "Наш дом о́чень большо́й.",
+   "ex_it": "La nostra casa è molto grande."
+  },
+  {
+   "w": "вещь",
+   "tr": "viesc'",
+   "it": "cosa, oggetto",
+   "pos": "n",
+   "note": "f.; pl. ве́щи",
+   "ex": "Где мои́ ве́щи?",
+   "ex_it": "Dove sono le mie cose?"
+  },
+  {
+   "w": "дверь",
+   "tr": "dver'",
+   "it": "porta",
+   "pos": "n",
+   "note": "f.; в двери́",
+   "ex": "Закро́йте дверь, пожа́луйста.",
+   "ex_it": "Chiuda la porta, per favore."
+  },
+  {
+   "w": "ко́мната",
+   "tr": "kòmnata",
+   "it": "stanza",
+   "pos": "n",
+   "note": "f.",
+   "ex": "В мое́й ко́мнате два окна́.",
+   "ex_it": "Nella mia stanza ci sono due finestre."
+  },
+  {
+   "w": "свет",
+   "tr": "svet",
+   "it": "luce",
+   "pos": "n",
+   "note": "m.; anche «mondo»",
+   "ex": "Свет гори́т всю ночь.",
+   "ex_it": "La luce resta accesa tutta la notte."
+  },
+  {
+   "w": "кварти́ра",
+   "tr": "kvartìra",
+   "it": "appartamento",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У нас небольша́я кварти́ра.",
+   "ex_it": "Abbiamo un piccolo appartamento."
+  },
+  {
+   "w": "ключ",
+   "tr": "kliuc",
+   "it": "chiave",
+   "pos": "n",
+   "note": "m.; gen. ключа́",
+   "ex": "Где мой ключ?",
+   "ex_it": "Dov'è la mia chiave?"
+  },
+  {
+   "w": "шту́ка",
+   "tr": "shtùka",
+   "it": "cosa, pezzo",
+   "pos": "n",
+   "note": "f.; si usa per contare i pezzi: пять штук",
+   "ex": "Кака́я стра́нная шту́ка!",
+   "ex_it": "Che cosa strana!"
+  },
+  {
+   "w": "стол",
+   "tr": "stol",
+   "it": "tavolo",
+   "pos": "n",
+   "note": "m.; gen. стола́",
+   "ex": "Кни́га лежи́т на столе́.",
+   "ex_it": "Il libro è sul tavolo."
+  },
+  {
+   "w": "убра́ть",
+   "tr": "ubràt'",
+   "it": "togliere, pulire",
+   "pos": "v",
+   "note": "pf. (impf. убира́ть); уберу́, уберёшь",
+   "ex": "Я уберу́ ко́мнату сего́дня.",
+   "ex_it": "Oggi riordino la stanza."
+  },
+  {
+   "w": "стена́",
+   "tr": "stinà",
+   "it": "muro, parete",
+   "pos": "n",
+   "note": "f.; acc. сте́ну; pl. сте́ны",
+   "ex": "На стене́ виси́т ка́рта.",
+   "ex_it": "Sul muro è appesa una mappa."
+  },
+  {
+   "w": "окно́",
+   "tr": "aknò",
+   "it": "finestra",
+   "pos": "n",
+   "note": "n.; pl. о́кна",
+   "ex": "Откро́йте окно́, пожа́луйста.",
+   "ex_it": "Apra la finestra, per favore."
+  },
+  {
+   "w": "убира́ться",
+   "tr": "ubiràt'sia",
+   "it": "pulire, andarsene",
+   "pos": "v",
+   "note": "impf. (pf. убра́ться); убира́юсь; убира́ться = fare le pulizie",
+   "ex": "Я убира́юсь в кварти́ре по суббо́там.",
+   "ex_it": "Faccio le pulizie in casa il sabato."
+  },
+  {
+   "w": "крова́ть",
+   "tr": "kravàt'",
+   "it": "letto",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́та крова́ть о́чень удо́бная.",
+   "ex_it": "Questo letto è molto comodo."
+  },
+  {
+   "w": "туале́т",
+   "tr": "tualèt",
+   "it": "bagno, toilette",
+   "pos": "n",
+   "note": "m.; il locale con il WC",
+   "ex": "Где здесь туале́т?",
+   "ex_it": "Dov'è il bagno qui?"
+  },
+  {
+   "w": "замо́к",
+   "tr": "zamòk",
+   "it": "castello, serratura",
+   "pos": "n",
+   "note": "m.; замо́к = serratura, за́мок = castello",
+   "ex": "Замо́к на двери́ сло́ман.",
+   "ex_it": "La serratura della porta è rotta."
+  },
+  {
+   "w": "ку́хня",
+   "tr": "kùkhnia",
+   "it": "cucina",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Мы обе́даем на ку́хне.",
+   "ex_it": "Pranziamo in cucina."
+  },
+  {
+   "w": "посте́ль",
+   "tr": "pastèl'",
+   "it": "letto",
+   "pos": "n",
+   "note": "f.; il letto con le lenzuola",
+   "ex": "Он ещё в посте́ли.",
+   "ex_it": "È ancora a letto."
+  },
+  {
+   "w": "перее́хать",
+   "tr": "pirieèkhat'",
+   "it": "traslocare",
+   "pos": "v",
+   "note": "pf. (impf. переезжа́ть); перее́ду, перее́дешь",
+   "ex": "Мы перее́дем в но́вую кварти́ру.",
+   "ex_it": "Ci trasferiremo in un nuovo appartamento."
+  },
+  {
+   "w": "включи́ть",
+   "tr": "fkliucìt'",
+   "it": "accendere",
+   "pos": "v",
+   "note": "pf. (impf. включа́ть); включу́, вклю́чишь",
+   "ex": "Включи́те свет, пожа́луйста.",
+   "ex_it": "Accenda la luce, per favore."
+  },
+  {
+   "w": "коро́бка",
+   "tr": "karòpka",
+   "it": "scatola",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Положи́те ве́щи в коро́бку.",
+   "ex_it": "Metta le cose nella scatola."
+  },
+  {
+   "w": "кры́ша",
+   "tr": "krỳsha",
+   "it": "tetto",
+   "pos": "n",
+   "note": "f.",
+   "ex": "На кры́ше снег.",
+   "ex_it": "Sul tetto c'è la neve."
+  },
+  {
+   "w": "хозя́ин",
+   "tr": "khaziàin",
+   "it": "padrone",
+   "pos": "n",
+   "note": "m.; pl. хозя́ева; f. хозя́йка",
+   "ex": "Хозя́ин кварти́ры живёт в Москве́.",
+   "ex_it": "Il padrone dell'appartamento vive a Mosca."
+  },
+  {
+   "w": "я́щик",
+   "tr": "iàscik",
+   "it": "cassetto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Ключ лежи́т в я́щике стола́.",
+   "ex_it": "La chiave è nel cassetto del tavolo."
+  },
+  {
+   "w": "эта́ж",
+   "tr": "etàsh",
+   "it": "piano",
+   "pos": "n",
+   "note": "m.; gen. этажа́",
+   "ex": "Мы живём на тре́тьем этаже́.",
+   "ex_it": "Abitiamo al terzo piano."
+  },
+  {
+   "w": "пол",
+   "tr": "pol",
+   "it": "pavimento, sesso",
+   "pos": "n",
+   "note": "m.; на полу́ = per terra",
+   "ex": "Де́ти игра́ют на полу́.",
+   "ex_it": "I bambini giocano per terra."
+  },
+  {
+   "w": "запере́ть",
+   "tr": "zapirèt'",
+   "it": "chiudere a chiave",
+   "pos": "v",
+   "note": "pf. (impf. запира́ть); запру́, запрёшь; passato за́пер, заперла́",
+   "ex": "Не забу́дьте запере́ть дверь.",
+   "ex_it": "Non dimentichi di chiudere a chiave la porta."
+  },
+  {
+   "w": "дома́шний",
+   "tr": "damàshnii",
+   "it": "casalingo",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то дома́шняя еда́.",
+   "ex_it": "Questo è cibo casalingo."
+  },
+  {
+   "w": "телеви́зор",
+   "tr": "tilivìzar",
+   "it": "televisore",
+   "pos": "n",
+   "note": "m.",
+   "ex": "В ко́мнате стои́т телеви́зор.",
+   "ex_it": "In camera c'è un televisore."
+  },
+  {
+   "w": "двор",
+   "tr": "dvor",
+   "it": "cortile",
+   "pos": "n",
+   "note": "m.; во дворе́ = in cortile",
+   "ex": "Наш двор о́чень чи́стый.",
+   "ex_it": "Il nostro cortile è molto pulito."
+  },
+  {
+   "w": "ле́стница",
+   "tr": "lèsnitsa",
+   "it": "scala",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Ле́стница нахо́дится спра́ва.",
+   "ex_it": "La scala è sulla destra."
+  },
+  {
+   "w": "вы́ключить",
+   "tr": "vỳkliucit'",
+   "it": "spegnere",
+   "pos": "v",
+   "note": "pf. (impf. выключа́ть); вы́ключу, вы́ключишь",
+   "ex": "Вы́ключи свет и закро́й дверь.",
+   "ex_it": "Spegni la luce e chiudi la porta."
+  },
+  {
+   "w": "ва́нная",
+   "tr": "vànnaia",
+   "it": "bagno",
+   "pos": "n",
+   "note": "f.; la stanza con la vasca o la doccia",
+   "ex": "Ва́нная в конце́ коридо́ра.",
+   "ex_it": "Il bagno è in fondo al corridoio."
+  },
+  {
+   "w": "пове́сить",
+   "tr": "pavèsit'",
+   "it": "appendere",
+   "pos": "v",
+   "note": "pf. (impf. ве́шать); пове́шу, пове́сишь",
+   "ex": "Я пове́шу ка́рту на сте́ну.",
+   "ex_it": "Appenderò la mappa al muro."
+  },
+  {
+   "w": "спа́льня",
+   "tr": "spàl'nia",
+   "it": "camera da letto",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Моя́ спа́льня о́чень ма́ленькая.",
+   "ex_it": "La mia camera è molto piccola."
+  },
+  {
+   "w": "вы́бросить",
+   "tr": "vỳbrasit'",
+   "it": "buttare via",
+   "pos": "v",
+   "note": "pf. (impf. выбра́сывать); вы́брошу, вы́бросишь",
+   "ex": "Вы́бросьте му́сор, пожа́луйста.",
+   "ex_it": "Butti via la spazzatura, per favore."
+  },
+  {
+   "w": "му́сор",
+   "tr": "mùsar",
+   "it": "spazzatura",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Му́сор — в ведро́.",
+   "ex_it": "La spazzatura va nel secchio."
+  },
+  {
+   "w": "газ",
+   "tr": "gas",
+   "it": "gas",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Вы́ключите газ, пожа́луйста.",
+   "ex_it": "Spenga il gas, per favore."
+  },
+  {
+   "w": "подва́л",
+   "tr": "padvàl",
+   "it": "cantina",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Велосипе́д стои́т в подва́ле.",
+   "ex_it": "La bicicletta è in cantina."
+  },
+  {
+   "w": "стул",
+   "tr": "stul",
+   "it": "sedia",
+   "pos": "n",
+   "note": "m.; pl. сту́лья",
+   "ex": "Сади́тесь на стул, пожа́луйста.",
+   "ex_it": "Si sieda sulla sedia, per favore."
+  },
+  {
+   "w": "предме́т",
+   "tr": "pridmèt",
+   "it": "oggetto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "На столе́ лежи́т стра́нный предме́т.",
+   "ex_it": "Sul tavolo c'è un oggetto strano."
+  },
+  {
+   "w": "дива́н",
+   "tr": "divàn",
+   "it": "divano",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мы смо́трим фильм на дива́не.",
+   "ex_it": "Guardiamo un film sul divano."
+  },
+  {
+   "w": "кре́сло",
+   "tr": "krèsla",
+   "it": "poltrona",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Де́душка сиди́т в кре́сле.",
+   "ex_it": "Il nonno è seduto in poltrona."
+  },
+  {
+   "w": "коридо́р",
+   "tr": "karidòr",
+   "it": "corridoio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мои́ ключи́ в коридо́ре.",
+   "ex_it": "Le mie chiavi sono nel corridoio."
+  },
+  {
+   "w": "отключи́ть",
+   "tr": "atkliucìt'",
+   "it": "spegnere, staccare",
+   "pos": "v",
+   "note": "pf. (impf. отключа́ть); отключу́, отключи́шь",
+   "ex": "Отключи́те телефо́н, пожа́луйста.",
+   "ex_it": "Spenga il telefono, per favore."
+  },
+  {
+   "w": "лифт",
+   "tr": "lift",
+   "it": "ascensore",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Лифт не рабо́тает.",
+   "ex_it": "L'ascensore non funziona."
+  },
+  {
+   "w": "почини́ть",
+   "tr": "pachinìt'",
+   "it": "riparare",
+   "pos": "v",
+   "note": "pf. (impf. чини́ть); починю́, почи́нишь",
+   "ex": "Я сам починю́ кран.",
+   "ex_it": "Aggiusterò io il rubinetto."
+  },
+  {
+   "w": "шкаф",
+   "tr": "shkaf",
+   "it": "armadio",
+   "pos": "n",
+   "note": "m.; в шкафу́",
+   "ex": "Оде́жда лежи́т в шкафу́.",
+   "ex_it": "I vestiti sono nell'armadio."
+  },
+  {
+   "w": "труба́",
+   "tr": "trubà",
+   "it": "tubo",
+   "pos": "n",
+   "note": "f.; pl. тру́бы",
+   "ex": "Труба́ течёт.",
+   "ex_it": "Il tubo perde."
+  },
+  {
+   "w": "ва́нна",
+   "tr": "vànna",
+   "it": "vasca",
+   "pos": "n",
+   "note": "f.",
+   "ex": "В ва́нне тёплая вода́.",
+   "ex_it": "Nella vasca c'è acqua calda."
+  }
+ ],
+ "grammar": {
+  "title": "Verbi di moto: идти́/ходи́ть, е́хать/е́здить",
+  "text": [
+   "In russo «andare» ha più verbi, secondo come ci si muove e se l'azione è abituale o in corso. Идти́ = andare a piedi, adesso, in una direzione. Ходи́ть = andare a piedi di solito, ogni tanto, o andare e tornare. Е́хать = andare con un mezzo, adesso; е́здить = andare con un mezzo di solito.",
+   "Esempio: Я иду́ домо́й (sto andando a casa adesso). Я хожу́ в спортза́л три ра́за в неде́лю (ci vado di solito). Мы е́дем в Москву́ (stiamo andando in auto, in treno o in aereo). Он ча́сто е́здит на авто́бусе (va spesso in autobus).",
+   "Il presente di ходи́ть è regolare con alternanza (хожу́, хо́дишь...), quello di идти́ e е́хать va imparato a memoria: vedi la tabella."
+  ],
+  "table": {
+   "head": [
+    "",
+    "идти́ (a piedi, ora)",
+    "ходи́ть (a piedi, di solito)",
+    "е́хать (con mezzo, ora)"
+   ],
+   "rows": [
+    [
+     "я",
+     "иду́",
+     "хожу́",
+     "е́ду"
+    ],
+    [
+     "ты",
+     "идёшь",
+     "хо́дишь",
+     "е́дешь"
+    ],
+    [
+     "он, она́",
+     "идёт",
+     "хо́дит",
+     "е́дет"
+    ],
+    [
+     "мы",
+     "идём",
+     "хо́дим",
+     "е́дем"
+    ],
+    [
+     "вы",
+     "идёте",
+     "хо́дите",
+     "е́дете"
+    ],
+    [
+     "они́",
+     "иду́т",
+     "хо́дят",
+     "е́дут"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Я иду́ домо́й.",
+    "it": "Sto andando a casa."
+   },
+   {
+    "t": "Я хожу́ в спортза́л три ра́за в неде́лю.",
+    "it": "Vado in palestra tre volte a settimana."
+   },
+   {
+    "t": "Мы е́дем в Москву́.",
+    "it": "Andiamo a Mosca (con un mezzo)."
+   },
+   {
+    "t": "Он ча́сто е́здит на рабо́ту на авто́бусе.",
+    "it": "Va spesso al lavoro in autobus."
+   },
+   {
+    "t": "Куда́ ты идёшь?",
+    "it": "Dove vai?"
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Il trasloco",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Светла́на",
+    "t": "Андре́й, ты слы́шал? Мы перее́хали в но́вую кварти́ру!",
+    "it": "Andrej, hai sentito? Ci siamo trasferiti in un nuovo appartamento!"
+   },
+   {
+    "s": "B",
+    "name": "Андре́й",
+    "t": "Поздравля́ю! На како́м этаже́?",
+    "it": "Congratulazioni! A che piano?"
+   },
+   {
+    "s": "A",
+    "name": "Светла́на",
+    "t": "На пя́том. Есть лифт, и ко́мнат три.",
+    "it": "Al quinto. C'è l'ascensore e tre stanze."
+   },
+   {
+    "s": "B",
+    "name": "Андре́й",
+    "t": "А где ку́хня?",
+    "it": "E dov'è la cucina?"
+   },
+   {
+    "s": "A",
+    "name": "Светла́на",
+    "t": "Ря́дом с коридо́ром. Спа́льня больша́я, а ва́нная ма́ленькая.",
+    "it": "Vicino al corridoio. La camera è grande e il bagno è piccolo."
+   },
+   {
+    "s": "B",
+    "name": "Андре́й",
+    "t": "Мо́жно прийти́ к вам в суббо́ту?",
+    "it": "Posso venire da voi sabato?"
+   },
+   {
+    "s": "A",
+    "name": "Светла́на",
+    "t": "Коне́чно! Я пока́ ещё разбира́ю коро́бки.",
+    "it": "Certo! Per ora sto ancora sistemando le scatole."
+   },
+   {
+    "s": "B",
+    "name": "Андре́й",
+    "t": "Могу́ помо́чь с дива́ном и шкафо́м.",
+    "it": "Posso aiutarti con il divano e l'armadio."
+   },
+   {
+    "s": "A",
+    "name": "Светла́на",
+    "t": "Спаси́бо! Мне ещё ну́жно вы́бросить ста́рый стул.",
+    "it": "Grazie! Devo ancora buttare la vecchia sedia."
+   },
+   {
+    "s": "B",
+    "name": "Андре́й",
+    "t": "Хорошо́. Бу́ду у тебя́ в двена́дцать.",
+    "it": "Bene. Sarò da te a mezzogiorno."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Где нахо́дится туале́т?",
+   "it": "Dov'è il bagno?"
+  },
+  {
+   "t": "Откро́йте окно́, пожа́луйста.",
+   "it": "Apra la finestra, per favore."
+  },
+  {
+   "t": "Я живу́ на тре́тьем этаже́.",
+   "it": "Abito al terzo piano."
+  },
+  {
+   "t": "Лифт не рабо́тает.",
+   "it": "L'ascensore non funziona."
+  },
+  {
+   "t": "Мо́жно ключ?",
+   "it": "Posso avere la chiave?"
+  },
+  {
+   "t": "Я иду́ домо́й.",
+   "it": "Sto andando a casa."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Dov'è il bagno?»",
+   "a": "Где туале́т?"
+  },
+  {
+   "q": "Traduci: «Abito al terzo piano.»",
+   "a": "Я живу́ на тре́тьем этаже́."
+  },
+  {
+   "q": "Completa: Я ___ домо́й. (sto andando a piedi: иду́ / хожу́)",
+   "a": "Я иду́ домо́й."
+  },
+  {
+   "q": "Completa: Я ча́сто ___ в спортза́л. (vado, di solito: иду́ / хожу́)",
+   "a": "Я ча́сто хожу́ в спортза́л."
+  },
+  {
+   "q": "Traduci: «Andiamo (con un mezzo) a Mosca.»",
+   "a": "Мы е́дем в Москву́."
+  },
+  {
+   "q": "Traduci: «Spenga la luce, per favore.»",
+   "a": "Вы́ключите свет, пожа́луйста."
+  },
+  {
+   "q": "Traduci: «Le chiavi sono nel cassetto.»",
+   "a": "Ключи́ в я́щике."
+  },
+  {
+   "q": "Traduci: «Apra la finestra.»",
+   "a": "Откро́йте окно́."
+  }
+ ],
+ "tip": "Quando entri in una casa russa, di solito ti togli le scarpe all'ingresso e il padrone ti offre le та́почки (ciabatte per gli ospiti). In Russia il «primo piano» è quello a livello della strada, quindi il piano che in Italia chiamiamo «primo» è il второ́й эта́ж."
+}

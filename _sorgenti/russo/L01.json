@@ -1,0 +1,656 @@
+{
+ "n": 1,
+ "title": "Io, tu e le parole base",
+ "intro": "In questa lezione impari i pronomi e le parole più frequenti del russo: io, tu, lui, questo, mio, grazie. Sono le parole che userai in ogni frase, dal saluto in palestra alla presentazione di un cliente.",
+ "words": [
+  {
+   "w": "я",
+   "tr": "ia",
+   "it": "io",
+   "pos": "pron",
+   "note": "",
+   "ex": "Я рабо́таю в спортза́ле.",
+   "ex_it": "Lavoro in palestra."
+  },
+  {
+   "w": "не",
+   "tr": "ni",
+   "it": "non",
+   "pos": "part",
+   "note": "",
+   "ex": "Я не зна́ю.",
+   "ex_it": "Non lo so."
+  },
+  {
+   "w": "ты",
+   "tr": "ty",
+   "it": "tu",
+   "pos": "pron",
+   "note": "Con amici e familiari; con gli sconosciuti si usa вы",
+   "ex": "Ты гото́в?",
+   "ex_it": "Sei pronto?"
+  },
+  {
+   "w": "э́то",
+   "tr": "èta",
+   "it": "questo, è",
+   "pos": "pron",
+   "note": "Invariabile: vale per ogni genere",
+   "ex": "Э́то мой кабине́т.",
+   "ex_it": "Questo è il mio ufficio."
+  },
+  {
+   "w": "он",
+   "tr": "on",
+   "it": "lui",
+   "pos": "pron",
+   "note": "",
+   "ex": "Он тре́нер.",
+   "ex_it": "Lui è allenatore."
+  },
+  {
+   "w": "мы",
+   "tr": "my",
+   "it": "noi",
+   "pos": "pron",
+   "note": "",
+   "ex": "Мы сего́дня в спортза́ле.",
+   "ex_it": "Oggi siamo in palestra."
+  },
+  {
+   "w": "вы",
+   "tr": "vy",
+   "it": "voi, Lei",
+   "pos": "pron",
+   "note": "Anche forma di cortesia: Lei",
+   "ex": "Вы говори́те по-ру́сски?",
+   "ex_it": "Parla russo?"
+  },
+  {
+   "w": "она́",
+   "tr": "anà",
+   "it": "lei",
+   "pos": "pron",
+   "note": "",
+   "ex": "Она́ рабо́тает здесь.",
+   "ex_it": "Lei lavora qui."
+  },
+  {
+   "w": "они́",
+   "tr": "anì",
+   "it": "loro",
+   "pos": "pron",
+   "note": "",
+   "ex": "Они́ уже́ до́ма.",
+   "ex_it": "Loro sono già a casa."
+  },
+  {
+   "w": "да",
+   "tr": "da",
+   "it": "sì",
+   "pos": "part",
+   "note": "",
+   "ex": "Да, э́то я.",
+   "ex_it": "Sì, sono io."
+  },
+  {
+   "w": "всё",
+   "tr": "fsio",
+   "it": "tutto",
+   "pos": "pron",
+   "note": "",
+   "ex": "Всё хорошо́.",
+   "ex_it": "Va tutto bene."
+  },
+  {
+   "w": "нет",
+   "tr": "niet",
+   "it": "no",
+   "pos": "part",
+   "note": "",
+   "ex": "Нет, спаси́бо.",
+   "ex_it": "No, grazie."
+  },
+  {
+   "w": "мой",
+   "tr": "moi",
+   "it": "mio",
+   "pos": "pron",
+   "note": "f. моя́, n. моё, pl. мои́",
+   "ex": "Э́то мой телефо́н.",
+   "ex_it": "Questo è il mio telefono."
+  },
+  {
+   "w": "э́тот",
+   "tr": "ètat",
+   "it": "questo",
+   "pos": "pron",
+   "note": "f. э́та, n. э́то, pl. э́ти",
+   "ex": "Э́тот зал большо́й.",
+   "ex_it": "Questa palestra è grande."
+  },
+  {
+   "w": "тот",
+   "tr": "tot",
+   "it": "quello",
+   "pos": "pron",
+   "note": "f. та, n. то, pl. те",
+   "ex": "Я хочу́ тот биле́т.",
+   "ex_it": "Voglio quel biglietto."
+  },
+  {
+   "w": "твой",
+   "tr": "tvoi",
+   "it": "tuo",
+   "pos": "pron",
+   "note": "f. твоя́, n. твоё, pl. твои́",
+   "ex": "Э́то твоя́ су́мка?",
+   "ex_it": "Questa è la tua borsa?"
+  },
+  {
+   "w": "свой",
+   "tr": "svoi",
+   "it": "proprio",
+   "pos": "pron",
+   "note": "Si riferisce al soggetto della frase",
+   "ex": "Я беру́ свою́ су́мку.",
+   "ex_it": "Prendo la mia borsa."
+  },
+  {
+   "w": "весь",
+   "tr": "viès'",
+   "it": "tutto",
+   "pos": "pron",
+   "note": "f. вся, n. всё, pl. все",
+   "ex": "Я весь день до́ма.",
+   "ex_it": "Sono a casa tutto il giorno."
+  },
+  {
+   "w": "тако́й",
+   "tr": "takòi",
+   "it": "tale, così",
+   "pos": "pron",
+   "note": "",
+   "ex": "Он тако́й до́брый.",
+   "ex_it": "È così gentile."
+  },
+  {
+   "w": "ваш",
+   "tr": "vash",
+   "it": "vostro, Suo",
+   "pos": "pron",
+   "note": "f. ва́ша, n. ва́ше, pl. ва́ши",
+   "ex": "Где ваш телефо́н?",
+   "ex_it": "Dov'è il Suo telefono?"
+  },
+  {
+   "w": "себя́",
+   "tr": "sibià",
+   "it": "se stesso",
+   "pos": "pron",
+   "note": "Riflessivo: mi, ti, si...",
+   "ex": "Я чу́вствую себя́ хорошо́.",
+   "ex_it": "Mi sento bene."
+  },
+  {
+   "w": "наш",
+   "tr": "nash",
+   "it": "nostro",
+   "pos": "pron",
+   "note": "f. на́ша, n. на́ше, pl. на́ши",
+   "ex": "Э́то наш тре́нер.",
+   "ex_it": "Questo è il nostro allenatore."
+  },
+  {
+   "w": "спаси́бо",
+   "tr": "spassìba",
+   "it": "grazie",
+   "pos": "phrase",
+   "note": "",
+   "ex": "Большо́е спаси́бо!",
+   "ex_it": "Grazie mille!"
+  },
+  {
+   "w": "ничего́",
+   "tr": "nicivò",
+   "it": "niente",
+   "pos": "pron",
+   "note": "Anche: «non fa niente»",
+   "ex": "Ничего́ не ну́жно.",
+   "ex_it": "Non serve niente."
+  },
+  {
+   "w": "сам",
+   "tr": "sam",
+   "it": "stesso",
+   "pos": "pron",
+   "note": "f. сама́, n. само́, pl. са́ми",
+   "ex": "Я сам гото́влю у́жин.",
+   "ex_it": "Preparo la cena da solo."
+  },
+  {
+   "w": "его́/её/их",
+   "tr": "ivò/ieiò/ikh",
+   "it": "suo, loro",
+   "pos": "pron",
+   "note": "Invariabili: его́ di lui, её di lei, их di loro",
+   "ex": "Э́то его́ су́мка.",
+   "ex_it": "Questa è la sua borsa."
+  },
+  {
+   "w": "что-то",
+   "tr": "shtòta",
+   "it": "qualcosa",
+   "pos": "pron",
+   "note": "",
+   "ex": "Я слы́шу что́-то.",
+   "ex_it": "Sento qualcosa."
+  },
+  {
+   "w": "приве́т",
+   "tr": "privèt",
+   "it": "ciao",
+   "pos": "inter",
+   "note": "Informale",
+   "ex": "Приве́т, как дела́?",
+   "ex_it": "Ciao, come va?"
+  },
+  {
+   "w": "друго́й",
+   "tr": "drugòi",
+   "it": "altro",
+   "pos": "pron",
+   "note": "f. друга́я, n. друго́е",
+   "ex": "Дай мне друго́й ключ.",
+   "ex_it": "Dammi un'altra chiave."
+  },
+  {
+   "w": "то́же",
+   "tr": "tòzhe",
+   "it": "anche",
+   "pos": "adv",
+   "note": "",
+   "ex": "Я то́же иду́ в зал.",
+   "ex_it": "Vado anch'io in palestra."
+  },
+  {
+   "w": "ни",
+   "tr": "ni",
+   "it": "né, nemmeno",
+   "pos": "part",
+   "note": "Nelle negazioni: ни... ни = né... né",
+   "ex": "У меня́ нет ни ключа́, ни телефо́на.",
+   "ex_it": "Non ho né chiave né telefono."
+  },
+  {
+   "w": "пожа́луйста",
+   "tr": "pazhàlusta",
+   "it": "prego, per favore",
+   "pos": "phrase",
+   "note": "",
+   "ex": "Вода́, пожа́луйста.",
+   "ex_it": "Acqua, per favore."
+  },
+  {
+   "w": "никто́",
+   "tr": "niktò",
+   "it": "nessuno",
+   "pos": "pron",
+   "note": "Richiede la negazione: никто́ не...",
+   "ex": "Никто́ не зна́ет.",
+   "ex_it": "Nessuno lo sa."
+  },
+  {
+   "w": "кто-то",
+   "tr": "ktòta",
+   "it": "qualcuno",
+   "pos": "pron",
+   "note": "",
+   "ex": "Кто́-то стои́т у вхо́да.",
+   "ex_it": "Qualcuno è in piedi all'ingresso."
+  },
+  {
+   "w": "са́мый",
+   "tr": "sàmyi",
+   "it": "il più",
+   "pos": "pron",
+   "note": "Forma il superlativo: са́мый хоро́ший = il migliore",
+   "ex": "Э́то са́мый хоро́ший зал.",
+   "ex_it": "Questa è la palestra migliore."
+  },
+  {
+   "w": "ка́ждый",
+   "tr": "kàzhdyi",
+   "it": "ogni",
+   "pos": "pron",
+   "note": "",
+   "ex": "Я бегу́ ка́ждый день.",
+   "ex_it": "Corro ogni giorno."
+  },
+  {
+   "w": "что-нибудь",
+   "tr": "shtòn'ibut'",
+   "it": "qualcosa, qualsiasi cosa",
+   "pos": "pron",
+   "note": "Si usa in domande e richieste",
+   "ex": "Вы хоти́те что́-нибудь?",
+   "ex_it": "Vuole qualcosa?"
+  },
+  {
+   "w": "како́й-то",
+   "tr": "kakòi-ta",
+   "it": "un certo",
+   "pos": "pron",
+   "note": "",
+   "ex": "У меня́ како́й-то вопро́с.",
+   "ex_it": "Ho una domanda."
+  },
+  {
+   "w": "никако́й",
+   "tr": "nikakòi",
+   "it": "nessun",
+   "pos": "pron",
+   "note": "Richiede la negazione",
+   "ex": "Нет никако́й пробле́мы.",
+   "ex_it": "Nessun problema."
+  },
+  {
+   "w": "любо́й",
+   "tr": "liubòi",
+   "it": "qualsiasi",
+   "pos": "pron",
+   "note": "",
+   "ex": "Приходи́ в любо́й день.",
+   "ex_it": "Vieni in un giorno qualsiasi."
+  },
+  {
+   "w": "оно́",
+   "tr": "anò",
+   "it": "esso",
+   "pos": "pron",
+   "note": "Pronome neutro",
+   "ex": "Окно́ большо́е, оно́ ря́дом.",
+   "ex_it": "La finestra è grande, è vicina."
+  },
+  {
+   "w": "кое-что́",
+   "tr": "kaiestò",
+   "it": "qualcosa di preciso",
+   "pos": "pron",
+   "note": "Qualcosa che si sa ma non si dice",
+   "ex": "Я зна́ю кое-что́.",
+   "ex_it": "So qualcosa."
+  },
+  {
+   "w": "о́ба",
+   "tr": "òba",
+   "it": "entrambi",
+   "pos": "pron",
+   "note": "f. о́бе",
+   "ex": "Мы о́ба до́ма.",
+   "ex_it": "Siamo a casa tutti e due."
+  },
+  {
+   "w": "кто-нибудь",
+   "tr": "ktònibut'",
+   "it": "qualcuno, chiunque",
+   "pos": "pron",
+   "note": "Si usa in domande e richieste",
+   "ex": "Кто-нибу́дь зна́ет?",
+   "ex_it": "Qualcuno lo sa?"
+  },
+  {
+   "w": "не́который",
+   "tr": "nièkatoryi",
+   "it": "alcuni",
+   "pos": "pron",
+   "note": "Di solito al plurale: не́которые",
+   "ex": "Не́которые лю́ди лю́бят спорт.",
+   "ex_it": "Alcune persone amano lo sport."
+  },
+  {
+   "w": "остально́й",
+   "tr": "astal'nòi",
+   "it": "restante",
+   "pos": "pron",
+   "note": "Al plurale: остальны́е = gli altri",
+   "ex": "Остальны́е уже́ здесь.",
+   "ex_it": "Gli altri sono già qui."
+  },
+  {
+   "w": "вся́кий",
+   "tr": "fsiàkii",
+   "it": "ogni, qualsiasi",
+   "pos": "pron",
+   "note": "",
+   "ex": "Вся́кий тре́нер э́то зна́ет.",
+   "ex_it": "Ogni allenatore lo sa."
+  },
+  {
+   "w": "како́й-нибудь",
+   "tr": "kakòi-nibut'",
+   "it": "un qualche",
+   "pos": "pron",
+   "note": "",
+   "ex": "Дай како́й-нибу́дь сове́т.",
+   "ex_it": "Dammi un consiglio qualsiasi."
+  },
+  {
+   "w": "не́чего",
+   "tr": "niècivo",
+   "it": "niente da",
+   "pos": "pron",
+   "note": "Es.: не́чего де́лать = non c'è niente da fare",
+   "ex": "Мне не́чего де́лать.",
+   "ex_it": "Non ho niente da fare."
+  },
+  {
+   "w": "не́что",
+   "tr": "nièshta",
+   "it": "qualcosa",
+   "pos": "pron",
+   "note": "Registro alto, da libro",
+   "ex": "Э́то не́что но́вое.",
+   "ex_it": "È qualcosa di nuovo."
+  }
+ ],
+ "grammar": {
+  "title": "I pronomi personali e il verbo «essere»",
+  "text": [
+   "In russo i pronomi personali sono: я, ты, он, она́, оно́, мы, вы, они́. Il pronome вы vale sia «voi» sia «Lei» di cortesia: con un cliente che non conosci dai sempre del вы.",
+   "Grande differenza con l'italiano: al presente il verbo «essere» non si dice. «Io sono uno studente» diventa semplicemente «Io studente»: Я студе́нт. Per dire «lui è allenatore» basta Он тре́нер.",
+   "Per negare si mette не davanti alla parola: Я не студе́нт."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "Russo",
+    "Italiano"
+   ],
+   "rows": [
+    [
+     "1ª sing.",
+     "я",
+     "io"
+    ],
+    [
+     "2ª sing.",
+     "ты",
+     "tu"
+    ],
+    [
+     "3ª sing. m.",
+     "он",
+     "lui"
+    ],
+    [
+     "3ª sing. f.",
+     "она́",
+     "lei"
+    ],
+    [
+     "3ª sing. n.",
+     "оно́",
+     "esso"
+    ],
+    [
+     "1ª plur.",
+     "мы",
+     "noi"
+    ],
+    [
+     "2ª plur. / cortesia",
+     "вы",
+     "voi / Lei"
+    ],
+    [
+     "3ª plur.",
+     "они́",
+     "loro"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Я студе́нт.",
+    "it": "Sono uno studente."
+   },
+   {
+    "t": "Он тре́нер.",
+    "it": "Lui è allenatore."
+   },
+   {
+    "t": "Мы в спортза́ле.",
+    "it": "Siamo in palestra."
+   },
+   {
+    "t": "Вы здесь?",
+    "it": "È qui?"
+   },
+   {
+    "t": "Они́ не до́ма.",
+    "it": "Loro non sono a casa."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Il primo giorno in palestra",
+  "lines": [
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Приве́т! Ты но́вый тре́нер?",
+    "it": "Ciao! Sei il nuovo allenatore?"
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Да, э́то я. Меня́ зову́т Ива́н.",
+    "it": "Sì, sono io. Mi chiamo Ivan."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Я А́нна. Э́то мой зал.",
+    "it": "Io sono Anna. Questa è la mia palestra."
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "О́чень прия́тно! Э́то твой помо́щник?",
+    "it": "Molto piacere! Questo è il tuo assistente?"
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Нет, э́то наш друго́й тре́нер.",
+    "it": "No, è il nostro altro allenatore."
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Они́ уже́ здесь?",
+    "it": "Sono già qui?"
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Да, они́ тут. Вот Макси́м.",
+    "it": "Sì, sono qui. Ecco Maksim."
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Спаси́бо! Ты всё зна́ешь!",
+    "it": "Grazie! Sai tutto!"
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Пожа́луйста! Ничего́ сло́жного.",
+    "it": "Prego! Non è niente di difficile."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Приве́т!",
+   "it": "Ciao!"
+  },
+  {
+   "t": "Большо́е спаси́бо!",
+   "it": "Grazie mille!"
+  },
+  {
+   "t": "Пожа́луйста.",
+   "it": "Prego."
+  },
+  {
+   "t": "Я не зна́ю.",
+   "it": "Non lo so."
+  },
+  {
+   "t": "Да, всё хорошо́.",
+   "it": "Sì, va tutto bene."
+  },
+  {
+   "t": "Нет, спаси́бо.",
+   "it": "No, grazie."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Lui è allenatore.»",
+   "a": "Он тре́нер."
+  },
+  {
+   "q": "Traduci: «Noi siamo a casa.»",
+   "a": "Мы до́ма."
+  },
+  {
+   "q": "Completa con il pronome giusto: ___ студе́нт. (io)",
+   "a": "Я студе́нт."
+  },
+  {
+   "q": "Completa: Э́то ___ телефо́н. (tuo, m.)",
+   "a": "Э́то твой телефо́н."
+  },
+  {
+   "q": "Scegli: Э́то ___ су́мка. (мой / моя́)",
+   "a": "Э́то моя́ су́мка."
+  },
+  {
+   "q": "Traduci: «Non lo so.»",
+   "a": "Я не зна́ю."
+  },
+  {
+   "q": "Traduci: «Grazie, prego.»",
+   "a": "Спаси́бо. Пожа́луйста."
+  },
+  {
+   "q": "Completa: ___ рабо́таете здесь? (Lei)",
+   "a": "Вы рабо́таете здесь."
+  }
+ ],
+ "tip": "In russo si dà del ты solo a familiari, amici e bambini. In palestra, con un cliente nuovo, usa sempre вы: passare al ты lo decide di solito chi è più grande o più esperto."
+}

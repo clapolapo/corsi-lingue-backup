@@ -1,0 +1,644 @@
+{
+ "n": 31,
+ "title": "Opinioni e pensieri",
+ "intro": "In questa lezione impari le parole per dire cosa pensi, esprimere un'opinione, essere d'accordo o dubitare. Impari anche a collegare le frasi con «che», «perché», «se» e «quando».",
+ "words": [
+  {
+   "w": "де́ло",
+   "tr": "dèla",
+   "it": "affare, faccenda",
+   "pos": "n",
+   "note": "n.; pl. дела́",
+   "ex": "Э́то моё де́ло.",
+   "ex_it": "Sono affari miei."
+  },
+  {
+   "w": "ну́жно",
+   "tr": "nùzhna",
+   "it": "serve, bisogna",
+   "pos": "adv",
+   "note": "avv. impersonale",
+   "ex": "Мне ну́жно отдохну́ть.",
+   "ex_it": "Ho bisogno di riposare."
+  },
+  {
+   "w": "жизнь",
+   "tr": "zhizn'",
+   "it": "vita",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Жизнь прекра́сна!",
+   "ex_it": "La vita è bella!"
+  },
+  {
+   "w": "на́до",
+   "tr": "nàda",
+   "it": "bisogna",
+   "pos": "adv",
+   "note": "avv. impersonale",
+   "ex": "На́до идти́.",
+   "ex_it": "Bisogna andare."
+  },
+  {
+   "w": "пра́вда",
+   "tr": "pràvda",
+   "it": "verità",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то пра́вда?",
+   "ex_it": "È vero?"
+  },
+  {
+   "w": "бог",
+   "tr": "bokh",
+   "it": "dio",
+   "pos": "n",
+   "note": "m.; dat. бо́гу; Бо́же мой! = Dio mio!",
+   "ex": "Сла́ва бо́гу, всё хорошо́!",
+   "ex_it": "Grazie a Dio, va tutto bene!"
+  },
+  {
+   "w": "поря́док",
+   "tr": "parjàdak",
+   "it": "ordine",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Всё в поря́дке!",
+   "ex_it": "Tutto a posto!"
+  },
+  {
+   "w": "каза́ться",
+   "tr": "kazàtsa",
+   "it": "sembrare",
+   "pos": "v",
+   "note": "impf.; я кажу́сь, ты ка́жешься; ка́жется = pare",
+   "ex": "Мне ка́жется, э́то хоро́шая иде́я.",
+   "ex_it": "Mi sembra una buona idea."
+  },
+  {
+   "w": "пра́во",
+   "tr": "pràva",
+   "it": "diritto",
+   "pos": "n",
+   "note": "n.",
+   "ex": "У вас есть пра́во на отве́т.",
+   "ex_it": "Lei ha diritto a una risposta."
+  },
+  {
+   "w": "похо́же",
+   "tr": "pakhòzhe",
+   "it": "sembra",
+   "pos": "adv",
+   "note": "avv. impersonale",
+   "ex": "Похо́же, бу́дет дождь.",
+   "ex_it": "Sembra che pioverà."
+  },
+  {
+   "w": "ве́рить",
+   "tr": "vèrit'",
+   "it": "credere",
+   "pos": "v",
+   "note": "impf. (pf. пове́рить); я ве́рю, ты ве́ришь; ве́рить в + acc.",
+   "ex": "Я ве́рю в тебя́.",
+   "ex_it": "Credo in te."
+  },
+  {
+   "w": "смысл",
+   "tr": "smysl",
+   "it": "senso",
+   "pos": "n",
+   "note": "m.; gen. смы́сла",
+   "ex": "В э́том есть смысл.",
+   "ex_it": "Questo ha senso."
+  },
+  {
+   "w": "иде́я",
+   "tr": "idèia",
+   "it": "idea",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то отли́чная иде́я!",
+   "ex_it": "È un'ottima idea!"
+  },
+  {
+   "w": "причи́на",
+   "tr": "pricìna",
+   "it": "causa, motivo",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Кака́я причи́на?",
+   "ex_it": "Qual è il motivo?"
+  },
+  {
+   "w": "пове́рить",
+   "tr": "pavèrit'",
+   "it": "credere",
+   "pos": "v",
+   "note": "pf. (impf. ве́рить); я пове́рю, ты пове́ришь",
+   "ex": "Я не могу́ в э́то пове́рить.",
+   "ex_it": "Non riesco a crederci."
+  },
+  {
+   "w": "шанс",
+   "tr": "shans",
+   "it": "possibilità",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У нас есть шанс.",
+   "ex_it": "Abbiamo una possibilità."
+  },
+  {
+   "w": "ум",
+   "tr": "um",
+   "it": "mente, intelletto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У неё о́стрый ум.",
+   "ex_it": "Ha una mente acuta."
+  },
+  {
+   "w": "внима́ние",
+   "tr": "vnimànie",
+   "it": "attenzione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Внима́ние, пожа́луйста!",
+   "ex_it": "Attenzione, prego!"
+  },
+  {
+   "w": "полага́ть",
+   "tr": "palagàt'",
+   "it": "supporre",
+   "pos": "v",
+   "note": "impf.; я полага́ю; più usato nello scritto",
+   "ex": "Я полага́ю, он прав.",
+   "ex_it": "Suppongo che abbia ragione."
+  },
+  {
+   "w": "реше́ние",
+   "tr": "rishènie",
+   "it": "decisione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то моё реше́ние.",
+   "ex_it": "È una mia decisione."
+  },
+  {
+   "w": "спо́соб",
+   "tr": "spòsap",
+   "it": "modo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то лу́чший спо́соб.",
+   "ex_it": "È il modo migliore."
+  },
+  {
+   "w": "честь",
+   "tr": "cest'",
+   "it": "onore",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Для меня́ э́то честь.",
+   "ex_it": "Per me è un onore."
+  },
+  {
+   "w": "вы́бор",
+   "tr": "výbar",
+   "it": "scelta",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У вас большо́й вы́бор.",
+   "ex_it": "Avete una grande scelta."
+  },
+  {
+   "w": "возмо́жность",
+   "tr": "vazmòzhnast'",
+   "it": "possibilità, opportunità",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то но́вая возмо́жность.",
+   "ex_it": "È una nuova opportunità."
+  },
+  {
+   "w": "мысль",
+   "tr": "mysl'",
+   "it": "pensiero",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У меня́ есть мысль.",
+   "ex_it": "Ho un'idea."
+  },
+  {
+   "w": "согла́сный",
+   "tr": "saglàsnyi",
+   "it": "d'accordo",
+   "pos": "adj",
+   "note": "adj.; forma breve: согла́сен, согла́сна",
+   "ex": "Я согла́сен.",
+   "ex_it": "Sono d'accordo."
+  },
+  {
+   "w": "приду́мать",
+   "tr": "pridùmat'",
+   "it": "inventare, ideare",
+   "pos": "v",
+   "note": "pf. (impf. приду́мывать); я приду́маю, ты приду́маешь",
+   "ex": "Я приду́маю что-нибу́дь.",
+   "ex_it": "Mi inventerò qualcosa."
+  },
+  {
+   "w": "согласи́ться",
+   "tr": "saglasìtsa",
+   "it": "accettare, essere d'accordo",
+   "pos": "v",
+   "note": "pf. (impf. соглаша́ться); я соглашу́сь, ты согласи́шься",
+   "ex": "Я согласи́лся на э́то.",
+   "ex_it": "Ho accettato."
+  },
+  {
+   "w": "по́вод",
+   "tr": "pòvat",
+   "it": "motivo, occasione",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то хоро́ший по́вод для встре́чи.",
+   "ex_it": "È un buon motivo per incontrarci."
+  },
+  {
+   "w": "уда́ча",
+   "tr": "udàca",
+   "it": "fortuna",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Жела́ю уда́чи!",
+   "ex_it": "Ti auguro buona fortuna!"
+  },
+  {
+   "w": "существова́ть",
+   "tr": "suscistvavàt'",
+   "it": "esistere",
+   "pos": "v",
+   "note": "impf.; я существу́ю, ты существу́ешь",
+   "ex": "Така́я пробле́ма существу́ет.",
+   "ex_it": "Questo problema esiste."
+  },
+  {
+   "w": "пра́вый",
+   "tr": "pràvyi",
+   "it": "giusto, destro",
+   "pos": "adj",
+   "note": "adj.; breve: прав, права́, пра́вы",
+   "ex": "Он стои́т на пра́вой ноге́.",
+   "ex_it": "Sta in piedi sulla gamba destra."
+  },
+  {
+   "w": "повезти́",
+   "tr": "pavistì",
+   "it": "essere fortunato",
+   "pos": "v",
+   "note": "pf.; si usa in modo impersonale con il dativo",
+   "ex": "Мне сего́дня повезло́.",
+   "ex_it": "Oggi sono stato fortunato."
+  },
+  {
+   "w": "поня́тие",
+   "tr": "panàtie",
+   "it": "concetto",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то но́вое поня́тие.",
+   "ex_it": "È un concetto nuovo."
+  },
+  {
+   "w": "секре́т",
+   "tr": "sikrèt",
+   "it": "segreto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то наш секре́т.",
+   "ex_it": "È il nostro segreto."
+  },
+  {
+   "w": "власть",
+   "tr": "vlast'",
+   "it": "potere",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У него́ больша́я власть.",
+   "ex_it": "Ha molto potere."
+  },
+  {
+   "w": "мне́ние",
+   "tr": "mnènie",
+   "it": "opinione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "У меня́ друго́е мне́ние.",
+   "ex_it": "Ho un'altra opinione."
+  },
+  {
+   "w": "факт",
+   "tr": "fakt",
+   "it": "fatto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то факт.",
+   "ex_it": "È un fatto."
+  },
+  {
+   "w": "сомнева́ться",
+   "tr": "samnivàtsa",
+   "it": "dubitare",
+   "pos": "v",
+   "note": "impf.; я сомнева́юсь, ты сомнева́ешься",
+   "ex": "Я сомнева́юсь, что он придёт.",
+   "ex_it": "Dubito che venga."
+  },
+  {
+   "w": "ра́зница",
+   "tr": "ràznitsa",
+   "it": "differenza",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Кака́я ра́зница?",
+   "ex_it": "Che differenza fa?"
+  },
+  {
+   "w": "гла́вное",
+   "tr": "glàvnaie",
+   "it": "l'essenziale",
+   "pos": "n",
+   "note": "n.; aggettivo usato come sostantivo",
+   "ex": "Гла́вное — здоро́вье.",
+   "ex_it": "L'essenziale è la salute."
+  },
+  {
+   "w": "по-моему́",
+   "tr": "pamòiemu",
+   "it": "secondo me",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "По-моему́, э́то интере́сно.",
+   "ex_it": "Secondo me è interessante."
+  },
+  {
+   "w": "судьба́",
+   "tr": "sud'bà",
+   "it": "destino",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то судьба́.",
+   "ex_it": "È il destino."
+  },
+  {
+   "w": "па́мять",
+   "tr": "pàmit'",
+   "it": "memoria",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У меня́ плоха́я па́мять.",
+   "ex_it": "Ho una cattiva memoria."
+  },
+  {
+   "w": "де́йствие",
+   "tr": "dèistvie",
+   "it": "azione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Нам нужны́ де́йствия, а не слова́.",
+   "ex_it": "Ci servono azioni, non parole."
+  },
+  {
+   "w": "зло",
+   "tr": "zlo",
+   "it": "male",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Добро́ и зло.",
+   "ex_it": "Il bene e il male."
+  },
+  {
+   "w": "вариа́нт",
+   "tr": "variànt",
+   "it": "opzione, variante",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то хоро́ший вариа́нт.",
+   "ex_it": "È una buona opzione."
+  },
+  {
+   "w": "та́йна",
+   "tr": "tàina",
+   "it": "mistero, segreto",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то вели́кая та́йна.",
+   "ex_it": "È un grande mistero."
+  },
+  {
+   "w": "ход",
+   "tr": "khot",
+   "it": "mossa, corso",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Хоро́ший ход!",
+   "ex_it": "Bella mossa!"
+  },
+  {
+   "w": "о́бщество",
+   "tr": "òpscistva",
+   "it": "società",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Спорт ва́жен для о́бщества.",
+   "ex_it": "Lo sport è importante per la società."
+  }
+ ],
+ "grammar": {
+  "title": "Subordinate: что, потому́ что, е́сли, когда́",
+  "text": [
+   "Per collegare due frasi in russo si usano congiunzioni molto semplici. Prima della congiunzione ci vuole sempre la virgola, anche quando in italiano non c'è: Я зна́ю, что ты прав.",
+   "что = che. потому́ что = perché (nelle risposte, dopo «Почему́?»). е́сли = se (condizione). когда́ = quando. Dopo queste parole il verbo si coniuga normalmente.",
+   "Attenzione: «perché» in domanda è почему́, la risposta è потому́ что. Sono due parole diverse."
+  ],
+  "table": {
+   "head": [
+    "Congiunzione",
+    "Significato",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "что",
+     "che",
+     "Я зна́ю, что ты прав."
+    ],
+    [
+     "потому́ что",
+     "perché",
+     "Я не иду́, потому́ что бо́лен."
+    ],
+    [
+     "е́сли",
+     "se",
+     "Е́сли бу́дет вре́мя, я позвоню́."
+    ],
+    [
+     "когда́",
+     "quando",
+     "Когда́ я прихожу́ домо́й, я отдыха́ю."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Я зна́ю, что ты прав.",
+    "it": "So che hai ragione."
+   },
+   {
+    "t": "Я не иду́, потому́ что бо́лен.",
+    "it": "Non vado perché sono malato."
+   },
+   {
+    "t": "Е́сли бу́дет вре́мя, я позвоню́.",
+    "it": "Se avrò tempo, telefonerò."
+   },
+   {
+    "t": "Когда́ я прихожу́ домо́й, я отдыха́ю.",
+    "it": "Quando torno a casa, mi riposo."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Aprire una seconda palestra",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Ка́тя",
+    "t": "Па́вел, как ты ду́маешь, нам ну́жно откры́ть второ́й зал?",
+    "it": "Pavel, cosa pensi, dobbiamo aprire una seconda palestra?"
+   },
+   {
+    "s": "B",
+    "name": "Па́вел",
+    "t": "По-моему́, э́то хоро́шая иде́я.",
+    "it": "Secondo me è una buona idea."
+   },
+   {
+    "s": "A",
+    "name": "Ка́тя",
+    "t": "Почему́ ты так ду́маешь?",
+    "it": "Perché lo pensi?"
+   },
+   {
+    "s": "B",
+    "name": "Па́вел",
+    "t": "Потому́ что у нас мно́го клие́нтов.",
+    "it": "Perché abbiamo molti clienti."
+   },
+   {
+    "s": "A",
+    "name": "Ка́тя",
+    "t": "Но э́то большо́й риск. Я сомнева́юсь.",
+    "it": "Ma è un grande rischio. Ho dei dubbi."
+   },
+   {
+    "s": "B",
+    "name": "Па́вел",
+    "t": "Согла́сен, но е́сли мы найдём хоро́шее ме́сто, у нас бу́дет шанс.",
+    "it": "D'accordo, ma se troviamo un buon posto, avremo una possibilità."
+   },
+   {
+    "s": "A",
+    "name": "Ка́тя",
+    "t": "Мне ка́жется, на́до подожда́ть.",
+    "it": "Mi sembra che bisogni aspettare."
+   },
+   {
+    "s": "B",
+    "name": "Па́вел",
+    "t": "Хорошо́, но реше́ние на́до приня́ть бы́стро.",
+    "it": "Va bene, ma la decisione va presa in fretta."
+   },
+   {
+    "s": "A",
+    "name": "Ка́тя",
+    "t": "Когда́ мы мо́жем реши́ть?",
+    "it": "Quando possiamo decidere?"
+   },
+   {
+    "s": "B",
+    "name": "Па́вел",
+    "t": "В пя́тницу. До э́того я посмотрю́ вариа́нты.",
+    "it": "Venerdì. Prima guarderò le opzioni."
+   },
+   {
+    "s": "A",
+    "name": "Ка́тя",
+    "t": "Договори́лись!",
+    "it": "D'accordo!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Как ты ду́маешь?",
+   "it": "Cosa ne pensi?"
+  },
+  {
+   "t": "По-моему́, э́то хорошо́.",
+   "it": "Secondo me va bene."
+  },
+  {
+   "t": "Я с тобо́й согла́сен.",
+   "it": "Sono d'accordo con te."
+  },
+  {
+   "t": "Мне ка́жется, ты прав.",
+   "it": "Mi sembra che tu abbia ragione."
+  },
+  {
+   "t": "Всё в поря́дке.",
+   "it": "Va tutto bene."
+  },
+  {
+   "t": "Уда́чи!",
+   "it": "Buona fortuna!"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Secondo me è una buona idea.»",
+   "a": "По-моему́, э́то хоро́шая иде́я."
+  },
+  {
+   "q": "Completa: Я не иду́, ___ бо́лен. (perché)",
+   "a": "потому́ что"
+  },
+  {
+   "q": "Traduci: «Mi sembra che tu abbia ragione.»",
+   "a": "Мне ка́жется, ты прав."
+  },
+  {
+   "q": "Completa: ___ бу́дет вре́мя, я позвоню́. (Se)",
+   "a": "Е́сли"
+  },
+  {
+   "q": "Traduci: «Sono d'accordo.»",
+   "a": "Я согла́сен."
+  },
+  {
+   "q": "Scegli: Я зна́ю, ___ ты прав. (что / когда́)",
+   "a": "что"
+  },
+  {
+   "q": "Traduci: «Tutto a posto!»",
+   "a": "Всё в поря́дке!"
+  },
+  {
+   "q": "Completa: ___ я прихожу́ домо́й, я отдыха́ю. (Quando)",
+   "a": "Когда́"
+  }
+ ],
+ "tip": "Per esprimere un'opinione i russi usano spesso по-моему́ («secondo me») e мне ка́жется («mi sembra»). Sono più morbide di «io penso» e sono perfette per discutere senza sembrare troppo diretti."
+}

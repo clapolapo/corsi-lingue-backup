@@ -1,0 +1,618 @@
+{
+ "n": 3,
+ "title": "Preposizioni e luoghi",
+ "intro": "In questa lezione impari le piccole parole che dicono dove sono le cose e dove si va: a, en, de, cerca, lejos, a destra, a sinistra. Ti servono per chiedere e dare indicazioni stradali.",
+ "words": [
+  {
+   "w": "de",
+   "it": "di, da",
+   "pos": "prep",
+   "note": "indica possesso e provenienza: soy de Roma",
+   "ex": "Soy de Italia.",
+   "ex_it": "Sono dell'Italia."
+  },
+  {
+   "w": "a",
+   "it": "a, verso",
+   "pos": "prep",
+   "note": "davanti a persone si usa \"a\" (a personal): veo a Juan",
+   "ex": "Voy a casa ahora.",
+   "ex_it": "Vado a casa adesso."
+  },
+  {
+   "w": "en",
+   "it": "in, su, a",
+   "pos": "prep",
+   "note": "indica luogo e tempo",
+   "ex": "Trabajo en un gimnasio.",
+   "ex_it": "Lavoro in una palestra."
+  },
+  {
+   "w": "por",
+   "it": "per, da, attraverso",
+   "pos": "prep",
+   "note": "indica causa, passaggio o tempo: por la mañana",
+   "ex": "Paso por tu casa.",
+   "ex_it": "Passo da casa tua."
+  },
+  {
+   "w": "con",
+   "it": "con",
+   "pos": "prep",
+   "note": "con \"mí\" e \"ti\" diventa conmigo, contigo",
+   "ex": "¿Vienes conmigo al gimnasio?",
+   "ex_it": "Vieni con me in palestra?"
+  },
+  {
+   "w": "para",
+   "it": "per, a",
+   "pos": "prep",
+   "note": "indica scopo e destinatario",
+   "ex": "Este regalo es para ti.",
+   "ex_it": "Questo regalo è per te."
+  },
+  {
+   "w": "del",
+   "it": "del, dello",
+   "pos": "prep",
+   "note": "unione di \"de + el\"; si scrive sempre così",
+   "ex": "La llave del coche está aquí.",
+   "ex_it": "La chiave della macchina è qui."
+  },
+  {
+   "w": "aquí",
+   "it": "qui",
+   "pos": "adv",
+   "note": "con l'accento",
+   "ex": "Aquí está mi mochila.",
+   "ex_it": "Ecco il mio zaino."
+  },
+  {
+   "w": "al",
+   "it": "al, allo",
+   "pos": "prep",
+   "note": "unione di \"a + el\"; si scrive sempre così",
+   "ex": "Voy al gimnasio todos los días.",
+   "ex_it": "Vado in palestra tutti i giorni."
+  },
+  {
+   "w": "sobre",
+   "it": "su, sopra, circa",
+   "pos": "prep",
+   "note": "anche \"sobre\" = busta (el sobre)",
+   "ex": "El libro está sobre la mesa.",
+   "ex_it": "Il libro è sul tavolo."
+  },
+  {
+   "w": "sin",
+   "it": "senza",
+   "pos": "prep",
+   "note": "",
+   "ex": "Prefiero el café sin azúcar.",
+   "ex_it": "Preferisco il caffè senza zucchero."
+  },
+  {
+   "w": "hasta",
+   "it": "fino a",
+   "pos": "prep",
+   "note": "\"¡hasta luego!\" = a dopo",
+   "ex": "Trabajo hasta las seis.",
+   "ex_it": "Lavoro fino alle sei."
+  },
+  {
+   "w": "ahí",
+   "it": "lì",
+   "pos": "adv",
+   "note": "vicino a chi ascolta; con l'accento",
+   "ex": "Pon la bolsa ahí.",
+   "ex_it": "Metti la borsa lì."
+  },
+  {
+   "w": "desde",
+   "it": "da, fin da",
+   "pos": "prep",
+   "note": "indica un punto di partenza nel tempo o nello spazio",
+   "ex": "Vivo aquí desde 2020.",
+   "ex_it": "Vivo qui dal 2020."
+  },
+  {
+   "w": "allí",
+   "it": "là",
+   "pos": "adv",
+   "note": "più lontano di \"ahí\"; con l'accento",
+   "ex": "El baño está allí.",
+   "ex_it": "Il bagno è là."
+  },
+  {
+   "w": "junto",
+   "it": "insieme, accanto",
+   "pos": "adv",
+   "note": "femminile: junta; \"junto a\" = accanto a",
+   "ex": "Trabajamos juntos en el gimnasio.",
+   "ex_it": "Lavoriamo insieme in palestra."
+  },
+  {
+   "w": "entre",
+   "it": "tra, fra",
+   "pos": "prep",
+   "note": "non cambia mai",
+   "ex": "El banco está entre el bar y la tienda.",
+   "ex_it": "La banca è tra il bar e il negozio."
+  },
+  {
+   "w": "el lado",
+   "it": "il lato",
+   "pos": "n",
+   "note": "\"al lado de\" = accanto a",
+   "ex": "El baño está al lado de la sala.",
+   "ex_it": "Il bagno è accanto alla sala."
+  },
+  {
+   "w": "contra",
+   "it": "contro",
+   "pos": "prep",
+   "note": "",
+   "ex": "Juego contra mi hermano.",
+   "ex_it": "Gioco contro mio fratello."
+  },
+  {
+   "w": "durante",
+   "it": "durante",
+   "pos": "prep",
+   "note": "",
+   "ex": "Duermo bien durante la noche.",
+   "ex_it": "Dormo bene durante la notte."
+  },
+  {
+   "w": "dentro",
+   "it": "dentro",
+   "pos": "adv",
+   "note": "\"dentro de\" = dentro a",
+   "ex": "Tus llaves están dentro de la bolsa.",
+   "ex_it": "Le tue chiavi sono dentro la borsa."
+  },
+  {
+   "w": "hacia",
+   "it": "verso",
+   "pos": "prep",
+   "note": "indica direzione",
+   "ex": "Caminamos hacia el centro.",
+   "ex_it": "Camminiamo verso il centro."
+  },
+  {
+   "w": "bajo",
+   "it": "sotto",
+   "pos": "prep",
+   "note": "come aggettivo significa \"basso\": una mesa baja",
+   "ex": "El gato está bajo la silla.",
+   "ex_it": "Il gatto è sotto la sedia."
+  },
+  {
+   "w": "cerca",
+   "it": "vicino",
+   "pos": "adv",
+   "note": "\"cerca de\" = vicino a",
+   "ex": "Mi casa está cerca del gimnasio.",
+   "ex_it": "La mia casa è vicina alla palestra."
+  },
+  {
+   "w": "allá",
+   "it": "laggiù",
+   "pos": "adv",
+   "note": "più lontano di \"allí\"; con l'accento",
+   "ex": "Allá está el parque.",
+   "ex_it": "Laggiù c'è il parco."
+  },
+  {
+   "w": "arriba",
+   "it": "su, in alto",
+   "pos": "adv",
+   "note": "si dice anche \"arriba\" per \"al piano di sopra\"",
+   "ex": "El baño está arriba.",
+   "ex_it": "Il bagno è di sopra."
+  },
+  {
+   "w": "el medio",
+   "it": "il mezzo, il centro",
+   "pos": "n",
+   "note": "\"en medio de\" = in mezzo a; anche \"los medios\" = i mezzi di comunicazione",
+   "ex": "Estoy en medio de la sala.",
+   "ex_it": "Sono in mezzo alla sala."
+  },
+  {
+   "w": "abajo",
+   "it": "giù, in basso",
+   "pos": "adv",
+   "note": "il contrario di \"arriba\"",
+   "ex": "Los vestuarios están abajo.",
+   "ex_it": "Gli spogliatoi sono di sotto."
+  },
+  {
+   "w": "atrás",
+   "it": "indietro, dietro",
+   "pos": "adv",
+   "note": "con l'accento",
+   "ex": "Da un paso atrás, por favor.",
+   "ex_it": "Fai un passo indietro, per favore."
+  },
+  {
+   "w": "lejos",
+   "it": "lontano",
+   "pos": "adv",
+   "note": "\"lejos de\" = lontano da",
+   "ex": "Mi casa está lejos del trabajo.",
+   "ex_it": "La mia casa è lontana dal lavoro."
+  },
+  {
+   "w": "detrás",
+   "it": "dietro",
+   "pos": "adv",
+   "note": "\"detrás de\" = dietro a; con l'accento",
+   "ex": "Está detrás de la puerta.",
+   "ex_it": "È dietro la porta."
+  },
+  {
+   "w": "la frente",
+   "it": "la fronte",
+   "pos": "n",
+   "note": "femminile: la parte del viso; \"el frente\" è invece il fronte",
+   "ex": "Me duele la frente.",
+   "ex_it": "Mi fa male la fronte."
+  },
+  {
+   "w": "encima",
+   "it": "sopra",
+   "pos": "adv",
+   "note": "\"encima de\" = sopra a",
+   "ex": "El móvil está encima de la mesa.",
+   "ex_it": "Il cellulare è sopra il tavolo."
+  },
+  {
+   "w": "salvo",
+   "it": "tranne, salvo",
+   "pos": "prep",
+   "note": "come preposizione non cambia mai",
+   "ex": "Abrimos todos los días, salvo el domingo.",
+   "ex_it": "Apriamo tutti i giorni, tranne la domenica."
+  },
+  {
+   "w": "alrededor",
+   "it": "intorno",
+   "pos": "adv",
+   "note": "\"alrededor de\" = intorno a; anche \"circa\"",
+   "ex": "Hay árboles alrededor de la casa.",
+   "ex_it": "Ci sono alberi intorno alla casa."
+  },
+  {
+   "w": "tras",
+   "it": "dopo, dietro",
+   "pos": "prep",
+   "note": "più formale di \"después de\"",
+   "ex": "Tras el trabajo, voy al gimnasio.",
+   "ex_it": "Dopo il lavoro vado in palestra."
+  },
+  {
+   "w": "el centro",
+   "it": "il centro",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Vivo en el centro de la ciudad.",
+   "ex_it": "Vivo nel centro della città."
+  },
+  {
+   "w": "el través",
+   "it": "il traverso",
+   "pos": "n",
+   "note": "si usa quasi solo in \"a través de\" = attraverso",
+   "ex": "Entramos a través de la puerta.",
+   "ex_it": "Entriamo attraverso la porta."
+  },
+  {
+   "w": "el fondo",
+   "it": "il fondo",
+   "pos": "n",
+   "note": "\"al fondo\" = in fondo",
+   "ex": "La sala está al fondo.",
+   "ex_it": "La sala è in fondo."
+  },
+  {
+   "w": "delante",
+   "it": "davanti",
+   "pos": "adv",
+   "note": "\"delante de\" = davanti a",
+   "ex": "Mi coche está delante de la casa.",
+   "ex_it": "La mia macchina è davanti a casa."
+  },
+  {
+   "w": "la derecha",
+   "it": "la destra",
+   "pos": "n",
+   "note": "femminile; \"a la derecha\" = a destra",
+   "ex": "El baño está a la derecha.",
+   "ex_it": "Il bagno è a destra."
+  },
+  {
+   "w": "según",
+   "it": "secondo",
+   "pos": "prep",
+   "note": "non cambia mai",
+   "ex": "Según el entrenador, es mejor así.",
+   "ex_it": "Secondo l'allenatore, è meglio così."
+  },
+  {
+   "w": "ante",
+   "it": "davanti a, di fronte a",
+   "pos": "prep",
+   "note": "più formale; si usa con problemi e persone importanti",
+   "ex": "Estoy ante un gran problema.",
+   "ex_it": "Mi trovo di fronte a un grosso problema."
+  },
+  {
+   "w": "adentro",
+   "it": "dentro",
+   "pos": "adv",
+   "note": "in America Latina si usa più di \"dentro\"",
+   "ex": "Pasa adentro, hace frío.",
+   "ex_it": "Entra dentro, fa freddo."
+  },
+  {
+   "w": "la izquierda",
+   "it": "la sinistra",
+   "pos": "n",
+   "note": "femminile; \"a la izquierda\" = a sinistra",
+   "ex": "Gira a la izquierda.",
+   "ex_it": "Gira a sinistra."
+  },
+  {
+   "w": "el norte",
+   "it": "il nord",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Vivo en el norte de España.",
+   "ex_it": "Vivo nel nord della Spagna."
+  },
+  {
+   "w": "excepto",
+   "it": "eccetto",
+   "pos": "prep",
+   "note": "come \"salvo\"",
+   "ex": "Vienen todos, excepto Juan.",
+   "ex_it": "Vengono tutti, eccetto Juan."
+  },
+  {
+   "w": "debajo",
+   "it": "sotto",
+   "pos": "adv",
+   "note": "\"debajo de\" = sotto a",
+   "ex": "Mi bolsa está debajo de la silla.",
+   "ex_it": "La mia borsa è sotto la sedia."
+  },
+  {
+   "w": "el sur",
+   "it": "il sud",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Me gusta el sur de España.",
+   "ex_it": "Mi piace il sud della Spagna."
+  },
+  {
+   "w": "aparte",
+   "it": "a parte, separatamente",
+   "pos": "adv",
+   "note": "\"aparte de\" = a parte",
+   "ex": "Tengo otra cuenta aparte.",
+   "ex_it": "Ho un altro conto a parte."
+  }
+ ],
+ "grammar": {
+  "title": "Fare domande: qué, quién, dónde, cuándo, por qué, cómo",
+  "text": [
+   "In spagnolo le domande hanno due segni: ¿ all'inizio e ? alla fine. Il primo, rovesciato, è obbligatorio e ti dice subito che stai leggendo una domanda. Lo stesso vale per ¡ ! nelle esclamazioni.",
+   "Le parole interrogative hanno sempre l'accento scritto: qué, quién, dónde, cuándo, cómo, cuánto, cuál. Senza accento sono altre parole: \"que\" = che, \"como\" = come (paragone), \"cuando\" = quando (non domanda). Attenzione: \"por qué\" (domanda, due parole) = perché? e \"porque\" (risposta, una parola) = perché.",
+   "Nelle domande l'ordine può restare uguale all'affermazione: \"Vienes mañana\" diventa \"¿Vienes mañana?\" con l'intonazione. Con una parola interrogativa, di solito viene prima del verbo: \"¿Dónde vives?\", \"¿Cuándo empieza la clase?\"."
+  ],
+  "table": {
+   "head": [
+    "Parola",
+    "Significato",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "qué",
+     "che cosa",
+     "¿Qué haces?"
+    ],
+    [
+     "quién",
+     "chi",
+     "¿Quién eres?"
+    ],
+    [
+     "dónde",
+     "dove",
+     "¿Dónde vives?"
+    ],
+    [
+     "cuándo",
+     "quando",
+     "¿Cuándo vienes?"
+    ],
+    [
+     "cómo",
+     "come",
+     "¿Cómo estás?"
+    ],
+    [
+     "cuánto",
+     "quanto",
+     "¿Cuánto cuesta?"
+    ],
+    [
+     "cuál",
+     "quale",
+     "¿Cuál quieres?"
+    ],
+    [
+     "por qué",
+     "perché (domanda)",
+     "¿Por qué no vienes?"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "¿Dónde está el gimnasio?",
+    "it": "Dov'è la palestra?"
+   },
+   {
+    "t": "¿Cómo te llamas?",
+    "it": "Come ti chiami?"
+   },
+   {
+    "t": "¿Por qué llegas tarde? Porque hay mucho tráfico.",
+    "it": "Perché arrivi tardi? Perché c'è molto traffico."
+   },
+   {
+    "t": "¿Cuánto cuesta el abono?",
+    "it": "Quanto costa l'abbonamento?"
+   },
+   {
+    "t": "¿Quién es ese chico?",
+    "it": "Chi è quel ragazzo?"
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Chiedere la strada",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Marta",
+    "t": "Perdona, ¿dónde está el gimnasio Fénix?",
+    "it": "Scusa, dov'è la palestra Fénix?"
+   },
+   {
+    "s": "B",
+    "name": "Andrés",
+    "t": "Está cerca, en el centro. Sigue todo recto.",
+    "it": "È vicino, in centro. Vai sempre dritto."
+   },
+   {
+    "s": "A",
+    "name": "Marta",
+    "t": "¿Está lejos de aquí?",
+    "it": "È lontano da qui?"
+   },
+   {
+    "s": "B",
+    "name": "Andrés",
+    "t": "No, está a diez minutos andando.",
+    "it": "No, è a dieci minuti a piedi."
+   },
+   {
+    "s": "A",
+    "name": "Marta",
+    "t": "¿Hay que girar a la derecha o a la izquierda?",
+    "it": "Bisogna girare a destra o a sinistra?"
+   },
+   {
+    "s": "B",
+    "name": "Andrés",
+    "t": "Primero a la derecha, y luego todo recto hasta el parque.",
+    "it": "Prima a destra, e poi sempre dritto fino al parco."
+   },
+   {
+    "s": "A",
+    "name": "Marta",
+    "t": "¿Y el gimnasio está delante del parque?",
+    "it": "E la palestra è davanti al parco?"
+   },
+   {
+    "s": "B",
+    "name": "Andrés",
+    "t": "Sí, está al lado de una farmacia, entre el banco y el bar.",
+    "it": "Sì, è accanto a una farmacia, tra la banca e il bar."
+   },
+   {
+    "s": "A",
+    "name": "Marta",
+    "t": "Muchas gracias. ¿Voy por esta calle?",
+    "it": "Grazie mille. Vado per questa strada?"
+   },
+   {
+    "s": "B",
+    "name": "Andrés",
+    "t": "Sí, por esta calle. Yo también voy hacia allí.",
+    "it": "Sì, per questa strada. Anch'io vado da quella parte."
+   },
+   {
+    "s": "A",
+    "name": "Marta",
+    "t": "Entonces, vamos juntos.",
+    "it": "Allora andiamo insieme."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "¿Dónde está el gimnasio, por favor?",
+   "it": "Dov'è la palestra, per favore?"
+  },
+  {
+   "t": "Todo recto y luego a la izquierda.",
+   "it": "Sempre dritto e poi a sinistra."
+  },
+  {
+   "t": "Está al lado del banco.",
+   "it": "È accanto alla banca."
+  },
+  {
+   "t": "¿Está cerca o lejos de aquí?",
+   "it": "È vicino o lontano da qui?"
+  },
+  {
+   "t": "Voy contigo, si quieres.",
+   "it": "Vengo con te, se vuoi."
+  },
+  {
+   "t": "Es para ti.",
+   "it": "È per te."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Dov'è il bagno?»",
+   "a": "¿Dónde está el baño?"
+  },
+  {
+   "q": "Completa: «¿___ cuesta el abono?» (quanto)",
+   "a": "¿Cuánto cuesta el abono?"
+  },
+  {
+   "q": "Traduci: «Quando comincia la lezione?»",
+   "a": "¿Cuándo empieza la clase?"
+  },
+  {
+   "q": "Scegli: «¿___ vienes tarde?» (perché, domanda): por qué o porque?",
+   "a": "¿Por qué vienes tarde?"
+  },
+  {
+   "q": "Traduci: «Come ti chiami?»",
+   "a": "¿Cómo te llamas?"
+  },
+  {
+   "q": "Completa: «¿___ es ese chico?» (chi)",
+   "a": "¿Quién es ese chico?"
+  },
+  {
+   "q": "Traduci: «Vado in palestra.»",
+   "a": "Voy al gimnasio."
+  },
+  {
+   "q": "Traduci: «Quale preferisci?»",
+   "a": "¿Cuál prefieres?"
+  }
+ ],
+ "tip": "In Spagna per indicare un percorso si dice \"todo recto\" (sempre dritto). In America Latina molti dicono \"derecho\" o \"todo derecho\"."
+}

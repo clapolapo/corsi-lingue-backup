@@ -1,0 +1,597 @@
+{
+ "n": 32,
+ "title": "Verbi utili 5",
+ "intro": "In questa lezione impari altri 50 verbi di uso frequente, tra lavoro, sport e vita di tutti i giorni. Vedrai anche le preposizioni a, en, de, desde e hasta, che in spagnolo funzionano in modo un po' diverso dall'italiano. Ti servono per dare indicazioni, parlare di orari e dire dove vai.",
+ "words": [
+  {
+   "w": "realizar",
+   "it": "realizzare, svolgere",
+   "pos": "v",
+   "note": "",
+   "ex": "Realizo mis ejercicios cada mañana.",
+   "ex_it": "Faccio i miei esercizi ogni mattina."
+  },
+  {
+   "w": "representar",
+   "it": "rappresentare",
+   "pos": "v",
+   "note": "",
+   "ex": "Este logo representa nuestro gimnasio.",
+   "ex_it": "Questo logo rappresenta la nostra palestra."
+  },
+  {
+   "w": "pretender",
+   "it": "cercare di, aspirare a",
+   "pos": "v",
+   "note": "FALSO AMICO: non è \"pretendere\" ma \"avere l'intenzione di\"",
+   "ex": "Pretendo mejorar mi técnica este año.",
+   "ex_it": "Voglio migliorare la mia tecnica quest'anno."
+  },
+  {
+   "w": "insistir",
+   "it": "insistere",
+   "pos": "v",
+   "note": "si usa insistir en",
+   "ex": "Insisto en pagar yo la cena.",
+   "ex_it": "Insisto per pagare io la cena."
+  },
+  {
+   "w": "votar",
+   "it": "votare",
+   "pos": "v",
+   "note": "",
+   "ex": "Mañana votamos en el colegio de al lado.",
+   "ex_it": "Domani votiamo nella scuola qui accanto."
+  },
+  {
+   "w": "avanzar",
+   "it": "avanzare, procedere",
+   "pos": "v",
+   "note": "z diventa c: avance",
+   "ex": "Avanzamos poco a poco, sin prisa.",
+   "ex_it": "Avanziamo a poco a poco, senza fretta."
+  },
+  {
+   "w": "grabar",
+   "it": "registrare, incidere",
+   "pos": "v",
+   "note": "",
+   "ex": "Voy a grabar un vídeo del ejercicio.",
+   "ex_it": "Registrerò un video dell'esercizio."
+  },
+  {
+   "w": "atender",
+   "it": "assistere, servire (un cliente)",
+   "pos": "v",
+   "note": "irregolare: atiendo, atiendes",
+   "ex": "Atendemos a los clientes de nueve a dos.",
+   "ex_it": "Serviamo i clienti dalle nove alle due."
+  },
+  {
+   "w": "morder",
+   "it": "mordere",
+   "pos": "v",
+   "note": "irregolare: muerdo, muerdes",
+   "ex": "Mi perro no muerde a nadie.",
+   "ex_it": "Il mio cane non morde nessuno."
+  },
+  {
+   "w": "indicar",
+   "it": "indicare",
+   "pos": "v",
+   "note": "c diventa qu: indique",
+   "ex": "Indícame dónde está el vestuario.",
+   "ex_it": "Indicami dov'è lo spogliatoio."
+  },
+  {
+   "w": "apurar",
+   "it": "affrettare, finire",
+   "pos": "v",
+   "note": "in America Latina apurarse = sbrigarsi",
+   "ex": "Apura el café, que llegamos tarde.",
+   "ex_it": "Finisci il caffè, che arriviamo tardi."
+  },
+  {
+   "w": "producir",
+   "it": "produrre",
+   "pos": "v",
+   "note": "irregolare: produzco",
+   "ex": "Esta fábrica produce zapatillas deportivas.",
+   "ex_it": "Questa fabbrica produce scarpe sportive."
+  },
+  {
+   "w": "arrancar",
+   "it": "strappare, avviare",
+   "pos": "v",
+   "note": "c diventa qu: arranque; arrancar el coche = avviare l'auto",
+   "ex": "El coche no arranca esta mañana.",
+   "ex_it": "L'auto non parte questa mattina."
+  },
+  {
+   "w": "provocar",
+   "it": "provocare",
+   "pos": "v",
+   "note": "c diventa qu: provoque",
+   "ex": "El calor me provoca mucho sueño.",
+   "ex_it": "Il caldo mi fa venire molto sonno."
+  },
+  {
+   "w": "lucir",
+   "it": "sfoggiare, risplendere",
+   "pos": "v",
+   "note": "irregolare: luzco",
+   "ex": "Ella luce un vestido muy bonito.",
+   "ex_it": "Lei sfoggia un vestito molto bello."
+  },
+  {
+   "w": "comprometer",
+   "it": "impegnare, compromettere",
+   "pos": "v",
+   "note": "comprometerse = impegnarsi",
+   "ex": "Me comprometo a venir cada día.",
+   "ex_it": "Mi impegno a venire ogni giorno."
+  },
+  {
+   "w": "rodear",
+   "it": "circondare",
+   "pos": "v",
+   "note": "",
+   "ex": "Rodean la pista con una valla.",
+   "ex_it": "Circondano la pista con una recinzione."
+  },
+  {
+   "w": "aprovechar",
+   "it": "approfittare, sfruttare",
+   "pos": "v",
+   "note": "¡Que aproveche! = buon appetito",
+   "ex": "Aprovecha el buen tiempo para correr.",
+   "ex_it": "Approfitta del bel tempo per correre."
+  },
+  {
+   "w": "impresionar",
+   "it": "impressionare, colpire",
+   "pos": "v",
+   "note": "",
+   "ex": "Tu fuerza me impresiona mucho.",
+   "ex_it": "La tua forza mi impressiona molto."
+  },
+  {
+   "w": "llenar",
+   "it": "riempire",
+   "pos": "v",
+   "note": "",
+   "ex": "Llena tu botella en la fuente.",
+   "ex_it": "Riempi la tua bottiglia alla fontanella."
+  },
+  {
+   "w": "afectar",
+   "it": "colpire, riguardare",
+   "pos": "v",
+   "note": "",
+   "ex": "El cambio de horario afecta a todos.",
+   "ex_it": "Il cambio di orario riguarda tutti."
+  },
+  {
+   "w": "fijar",
+   "it": "fissare",
+   "pos": "v",
+   "note": "fijarse en = fare attenzione a",
+   "ex": "Fijamos la fecha para el lunes.",
+   "ex_it": "Fissiamo la data per lunedì."
+  },
+  {
+   "w": "destrozar",
+   "it": "distruggere, rovinare",
+   "pos": "v",
+   "note": "",
+   "ex": "La lluvia destrozó mi paraguas.",
+   "ex_it": "La pioggia ha distrutto il mio ombrello."
+  },
+  {
+   "w": "arrastrar",
+   "it": "trascinare",
+   "pos": "v",
+   "note": "",
+   "ex": "Arrastra la mesa hasta la pared.",
+   "ex_it": "Trascina il tavolo fino al muro."
+  },
+  {
+   "w": "ignorar",
+   "it": "ignorare, non sapere",
+   "pos": "v",
+   "note": "FALSO AMICO parziale: ignorar = anche \"non sapere\"",
+   "ex": "Ignoro dónde está la sala nueva.",
+   "ex_it": "Non so dov'è la sala nuova."
+  },
+  {
+   "w": "cobrar",
+   "it": "incassare, farsi pagare",
+   "pos": "v",
+   "note": "cobrar = anche \"riscuotere lo stipendio\"",
+   "ex": "Cobro mi sueldo el día uno.",
+   "ex_it": "Ricevo lo stipendio il primo del mese."
+  },
+  {
+   "w": "ofender",
+   "it": "offendere",
+   "pos": "v",
+   "note": "",
+   "ex": "No quiero ofender a nadie.",
+   "ex_it": "Non voglio offendere nessuno."
+  },
+  {
+   "w": "relacionar",
+   "it": "collegare, mettere in relazione",
+   "pos": "v",
+   "note": "",
+   "ex": "Relaciono esa palabra con mi infancia.",
+   "ex_it": "Collego quella parola alla mia infanzia."
+  },
+  {
+   "w": "prohibir",
+   "it": "vietare",
+   "pos": "v",
+   "note": "irregolare per l'accento: prohíbo, prohíbes",
+   "ex": "Prohíben fumar en el gimnasio.",
+   "ex_it": "Vietano di fumare in palestra."
+  },
+  {
+   "w": "requerir",
+   "it": "richiedere",
+   "pos": "v",
+   "note": "irregolare: requiero, requieres",
+   "ex": "Este trabajo requiere mucha paciencia.",
+   "ex_it": "Questo lavoro richiede molta pazienza."
+  },
+  {
+   "w": "establecer",
+   "it": "stabilire",
+   "pos": "v",
+   "note": "irregolare: establezco",
+   "ex": "Establezco mis metas cada mes.",
+   "ex_it": "Stabilisco i miei obiettivi ogni mese."
+  },
+  {
+   "w": "despejar",
+   "it": "sgombrare, schiarire",
+   "pos": "v",
+   "note": "despejado = sereno (cielo)",
+   "ex": "Despeja la mesa para comer.",
+   "ex_it": "Sgombra il tavolo per mangiare."
+  },
+  {
+   "w": "presionar",
+   "it": "premere, fare pressione",
+   "pos": "v",
+   "note": "",
+   "ex": "Presiona el botón para abrir.",
+   "ex_it": "Premi il pulsante per aprire."
+  },
+  {
+   "w": "marcar",
+   "it": "segnare, marcare",
+   "pos": "v",
+   "note": "c diventa qu: marque",
+   "ex": "Marco un gol cada domingo.",
+   "ex_it": "Segno un gol ogni domenica."
+  },
+  {
+   "w": "decepcionar",
+   "it": "deludere",
+   "pos": "v",
+   "note": "",
+   "ex": "No quiero decepcionar a mi equipo.",
+   "ex_it": "Non voglio deludere la mia squadra."
+  },
+  {
+   "w": "atravesar",
+   "it": "attraversare",
+   "pos": "v",
+   "note": "irregolare: atravieso, atraviesas",
+   "ex": "Atravesamos el parque en bicicleta.",
+   "ex_it": "Attraversiamo il parco in bicicletta."
+  },
+  {
+   "w": "capturar",
+   "it": "catturare",
+   "pos": "v",
+   "note": "",
+   "ex": "Capturo la mejor foto del día.",
+   "ex_it": "Scatto la foto migliore della giornata."
+  },
+  {
+   "w": "forzar",
+   "it": "forzare",
+   "pos": "v",
+   "note": "irregolare: fuerzo; z diventa c: fuerce",
+   "ex": "No fuerces la rodilla, por favor.",
+   "ex_it": "Non forzare il ginocchio, per favore."
+  },
+  {
+   "w": "agradar",
+   "it": "piacere, essere gradito",
+   "pos": "v",
+   "note": "si usa come gustar",
+   "ex": "Me agrada tu idea.",
+   "ex_it": "La tua idea mi piace."
+  },
+  {
+   "w": "girar",
+   "it": "girare",
+   "pos": "v",
+   "note": "girar a la derecha = girare a destra",
+   "ex": "Gira a la izquierda en el semáforo.",
+   "ex_it": "Gira a sinistra al semaforo."
+  },
+  {
+   "w": "basar",
+   "it": "basare",
+   "pos": "v",
+   "note": "spesso basarse en",
+   "ex": "Me baso en mi experiencia.",
+   "ex_it": "Mi baso sulla mia esperienza."
+  },
+  {
+   "w": "animar",
+   "it": "incoraggiare, animare",
+   "pos": "v",
+   "note": "animarse a = decidersi a",
+   "ex": "Anímate y ven a entrenar.",
+   "ex_it": "Fatti coraggio e vieni ad allenarti."
+  },
+  {
+   "w": "revelar",
+   "it": "rivelare",
+   "pos": "v",
+   "note": "",
+   "ex": "No te revelo el secreto.",
+   "ex_it": "Non ti rivelo il segreto."
+  },
+  {
+   "w": "contener",
+   "it": "contenere",
+   "pos": "v",
+   "note": "irregolare come tener: contengo, contienes",
+   "ex": "Esta bebida contiene mucho azúcar.",
+   "ex_it": "Questa bevanda contiene molto zucchero."
+  },
+  {
+   "w": "impedir",
+   "it": "impedire",
+   "pos": "v",
+   "note": "irregolare: impido, impides",
+   "ex": "La lluvia impide la clase fuera.",
+   "ex_it": "La pioggia impedisce la lezione all'aperto."
+  },
+  {
+   "w": "localizar",
+   "it": "localizzare, rintracciare",
+   "pos": "v",
+   "note": "z diventa c: localice",
+   "ex": "No localizo al entrenador por teléfono.",
+   "ex_it": "Non riesco a rintracciare l'allenatore al telefono."
+  },
+  {
+   "w": "aburrir",
+   "it": "annoiare",
+   "pos": "v",
+   "note": "aburrirse = annoiarsi",
+   "ex": "Me aburro cuando no hago nada.",
+   "ex_it": "Mi annoio quando non faccio niente."
+  },
+  {
+   "w": "participar",
+   "it": "partecipare",
+   "pos": "v",
+   "note": "participar en = partecipare a",
+   "ex": "Participo en la carrera del domingo.",
+   "ex_it": "Partecipo alla corsa di domenica."
+  },
+  {
+   "w": "vomitar",
+   "it": "vomitare",
+   "pos": "v",
+   "note": "",
+   "ex": "El niño vomita si viaja en coche.",
+   "ex_it": "Il bambino vomita se viaggia in auto."
+  },
+  {
+   "w": "apreciar",
+   "it": "apprezzare",
+   "pos": "v",
+   "note": "",
+   "ex": "Aprecio mucho tu ayuda.",
+   "ex_it": "Apprezzo molto il tuo aiuto."
+  }
+ ],
+ "grammar": {
+  "title": "Le preposizioni a (anche la \"a\" personale), en, de, desde, hasta",
+  "text": [
+   "A indica movimento verso un luogo (voy a Madrid) e l'ora (a las ocho). En indica dove sei (estoy en casa) e il mezzo di trasporto (en coche). De indica provenienza e appartenenza: soy de Italia, el coche de Ana.",
+   "Desde e hasta indicano l'inizio e la fine: desde las nueve hasta las dos. Si usano per orari, luoghi e date.",
+   "La \"a personale\" è tipica dello spagnolo: davanti a un complemento oggetto che è una persona si mette a. Veo a Ana, ma veo la televisión. Non si traduce in italiano."
+  ],
+  "table": {
+   "head": [
+    "Preposizione",
+    "Uso",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "a",
+     "direzione, ora, persona",
+     "Voy a Sevilla"
+    ],
+    [
+     "en",
+     "luogo, mezzo",
+     "Estoy en el gimnasio"
+    ],
+    [
+     "de",
+     "provenienza, possesso",
+     "Soy de Milán"
+    ],
+    [
+     "desde",
+     "da (inizio)",
+     "Trabajo desde las nueve"
+    ],
+    [
+     "hasta",
+     "fino a",
+     "Abrimos hasta las diez"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Voy a Valencia mañana.",
+    "it": "Domani vado a Valencia."
+   },
+   {
+    "t": "Llamo a mi hermano.",
+    "it": "Chiamo mio fratello."
+   },
+   {
+    "t": "Vivo en Madrid desde 2020.",
+    "it": "Vivo a Madrid dal 2020."
+   },
+   {
+    "t": "Trabajo hasta las seis.",
+    "it": "Lavoro fino alle sei."
+   },
+   {
+    "t": "Vengo en coche de casa.",
+    "it": "Vengo in auto da casa."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "En recepción",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Buenos días. ¿Quiere inscribirse en el gimnasio?",
+    "it": "Buongiorno. Vuole iscriversi in palestra?"
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Sí. Pretendo entrenar desde las siete hasta las ocho.",
+    "it": "Sì. Vorrei allenarmi dalle sette alle otto."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Perfecto. Atendemos a los socios desde las seis.",
+    "it": "Perfetto. Serviamo i soci dalle sei."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "¿Cobran la matrícula aparte?",
+    "it": "Fate pagare l'iscrizione a parte?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "No, la cuota incluye todo. Aquí tiene el contrato.",
+    "it": "No, la quota include tutto. Ecco il contratto."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Prohíben entrar con la bolsa a la sala, ¿verdad?",
+    "it": "Vietano di entrare in sala con la borsa, vero?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Sí, déjela en las taquillas. Se cierran con llave.",
+    "it": "Sì, la lasci negli armadietti. Si chiudono a chiave."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Voy a participar en la clase de las ocho.",
+    "it": "Parteciperò alla lezione delle otto."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Muy bien. Aprovecha la clase gratis de hoy.",
+    "it": "Molto bene. Approfitti della lezione gratuita di oggi."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Gracias, Lucía. Hasta luego.",
+    "it": "Grazie, Lucía. A dopo."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Voy a casa.",
+   "it": "Vado a casa."
+  },
+  {
+   "t": "¿Desde cuándo vives aquí?",
+   "it": "Da quando vivi qui?"
+  },
+  {
+   "t": "Estoy aquí hasta las cinco.",
+   "it": "Sono qui fino alle cinque."
+  },
+  {
+   "t": "Insisto, es mi invitación.",
+   "it": "Insisto, offro io."
+  },
+  {
+   "t": "Aprovecha el momento.",
+   "it": "Approfitta del momento."
+  },
+  {
+   "t": "¿Puedes grabarlo?",
+   "it": "Puoi registrarlo?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Vado a Madrid.»",
+   "a": "Voy a Madrid."
+  },
+  {
+   "q": "Completa: Veo ___ Ana. (a personale)",
+   "a": "a"
+  },
+  {
+   "q": "Completa: Estoy ___ el gimnasio. (in)",
+   "a": "en"
+  },
+  {
+   "q": "Traduci: «Lavoro dalle nove alle cinque.»",
+   "a": "Trabajo desde las nueve hasta las cinco."
+  },
+  {
+   "q": "Completa: Soy ___ Italia. (di)",
+   "a": "de"
+  },
+  {
+   "q": "Traduci: «Premi il pulsante.»",
+   "a": "Presiona el botón."
+  },
+  {
+   "q": "Traduci: «Non voglio offendere nessuno.»",
+   "a": "No quiero ofender a nadie."
+  },
+  {
+   "q": "Scegli: Llamo (a / en) mi madre.",
+   "a": "Llamo a mi madre."
+  }
+ ],
+ "tip": "In castellano si dice \"Que aproveche\" a chi sta mangiando: è l'equivalente di buon appetito. Un'espressione semplice che usa il verbo aprovechar."
+}

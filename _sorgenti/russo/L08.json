@@ -1,0 +1,642 @@
+{
+ "n": 8,
+ "title": "Calendario e tempo",
+ "intro": "In questa lezione impari le parole del tempo: giorni della settimana, mesi, stagioni, ora, minuto, mattina, sera. Servono per fissare appuntamenti, orari delle lezioni e le ferie. Impari anche il passato dei verbi per raccontare cosa hai fatto.",
+ "words": [
+  {
+   "w": "вре́мя",
+   "tr": "vrièmia",
+   "it": "tempo, ora",
+   "pos": "n",
+   "note": "n.; gen. вре́мени",
+   "ex": "У меня́ нет вре́мени.",
+   "ex_it": "Non ho tempo."
+  },
+  {
+   "w": "день",
+   "tr": "dien'",
+   "it": "giorno",
+   "pos": "n",
+   "note": "m.; pl. дни",
+   "ex": "Како́й сего́дня день?",
+   "ex_it": "Che giorno è oggi?"
+  },
+  {
+   "w": "раз",
+   "tr": "ras",
+   "it": "volta",
+   "pos": "n",
+   "note": "m.; gen. pl. раз",
+   "ex": "Я бегу́ оди́н раз в неде́лю.",
+   "ex_it": "Corro una volta a settimana."
+  },
+  {
+   "w": "год",
+   "tr": "got",
+   "it": "anno",
+   "pos": "n",
+   "note": "m.; pl. го́ды, dopo 5: лет",
+   "ex": "Э́то мой пе́рвый год.",
+   "ex_it": "Questo è il mio primo anno."
+  },
+  {
+   "w": "ночь",
+   "tr": "noc'",
+   "it": "notte",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Споко́йной но́чи!",
+   "ex_it": "Buonanotte!"
+  },
+  {
+   "w": "час",
+   "tr": "cas",
+   "it": "ora",
+   "pos": "n",
+   "note": "m.; dopo 2-4: часа́, dopo 5: часо́в",
+   "ex": "Я жду уже́ час.",
+   "ex_it": "Aspetto già da un'ora."
+  },
+  {
+   "w": "мину́та",
+   "tr": "minùta",
+   "it": "minuto",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Подожди́ одну́ мину́ту.",
+   "ex_it": "Aspetta un minuto."
+  },
+  {
+   "w": "коне́ц",
+   "tr": "kanièts",
+   "it": "fine",
+   "pos": "n",
+   "note": "m.; gen. конца́",
+   "ex": "Э́то коне́ц неде́ли.",
+   "ex_it": "È la fine della settimana."
+  },
+  {
+   "w": "неде́ля",
+   "tr": "nidièlia",
+   "it": "settimana",
+   "pos": "n",
+   "note": "f.",
+   "ex": "На э́той неде́ле я рабо́таю.",
+   "ex_it": "Questa settimana lavoro."
+  },
+  {
+   "w": "ме́сяц",
+   "tr": "mièsiats",
+   "it": "mese",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я хожу́ в зал уже́ ме́сяц.",
+   "ex_it": "Vado in palestra da un mese."
+  },
+  {
+   "w": "моме́нт",
+   "tr": "mamiènt",
+   "it": "momento, attimo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Подожди́ оди́н моме́нт, пожа́луйста.",
+   "ex_it": "Aspetta un attimo, per favore."
+  },
+  {
+   "w": "у́тро",
+   "tr": "ùtra",
+   "it": "mattina",
+   "pos": "n",
+   "note": "n.; До́брое у́тро! = buongiorno",
+   "ex": "Ка́ждое у́тро я бегу́.",
+   "ex_it": "Ogni mattina corro."
+  },
+  {
+   "w": "ве́чер",
+   "tr": "vièciar",
+   "it": "sera",
+   "pos": "n",
+   "note": "m.; До́брый ве́чер! = buonasera",
+   "ex": "Ве́чер был о́чень до́лгий.",
+   "ex_it": "La sera è stata molto lunga."
+  },
+  {
+   "w": "нача́ло",
+   "tr": "nacàla",
+   "it": "inizio",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Нача́ло трениро́вки в семь.",
+   "ex_it": "L'allenamento inizia alle sette."
+  },
+  {
+   "w": "секу́нда",
+   "tr": "sikùnda",
+   "it": "secondo",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Подожди́ одну́ секу́нду, пожа́луйста.",
+   "ex_it": "Aspetta un secondo, per favore."
+  },
+  {
+   "w": "бу́дущее",
+   "tr": "bùduscie",
+   "it": "futuro",
+   "pos": "n",
+   "note": "n.; anche aggettivo бу́дущий",
+   "ex": "Я ду́маю о бу́дущем.",
+   "ex_it": "Penso al futuro."
+  },
+  {
+   "w": "про́шлое",
+   "tr": "pròshlaie",
+   "it": "passato",
+   "pos": "n",
+   "note": "n.; anche aggettivo про́шлый",
+   "ex": "Э́то уже́ про́шлое.",
+   "ex_it": "Questo è già il passato."
+  },
+  {
+   "w": "выходно́й",
+   "tr": "vykhadnòi",
+   "it": "giorno libero",
+   "pos": "n",
+   "note": "m.; anche aggettivo",
+   "ex": "В воскресе́нье у меня́ выходно́й.",
+   "ex_it": "Domenica ho il giorno libero."
+  },
+  {
+   "w": "рождество́",
+   "tr": "razhdistvò",
+   "it": "Natale",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Мы встреча́ем Рождество́ до́ма.",
+   "ex_it": "Passiamo il Natale a casa."
+  },
+  {
+   "w": "сезо́н",
+   "tr": "sizòn",
+   "it": "stagione sportiva",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Но́вый сезо́н начался́.",
+   "ex_it": "La nuova stagione è iniziata."
+  },
+  {
+   "w": "сего́дняшний",
+   "tr": "sivòdnishnii",
+   "it": "di oggi",
+   "pos": "adj",
+   "note": "Aggettivo: сего́дняшняя трениро́вка",
+   "ex": "Сего́дняшняя трениро́вка была́ тяжёлой.",
+   "ex_it": "L'allenamento di oggi è stato pesante."
+  },
+  {
+   "w": "ле́то",
+   "tr": "lièta",
+   "it": "estate",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Ле́том я ча́ще бе́гаю.",
+   "ex_it": "In estate corro più spesso."
+  },
+  {
+   "w": "пра́здник",
+   "tr": "pràznik",
+   "it": "festa",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Сего́дня большо́й пра́здник.",
+   "ex_it": "Oggi è una grande festa."
+  },
+  {
+   "w": "век",
+   "tr": "viek",
+   "it": "secolo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то бы́ло в про́шлом ве́ке.",
+   "ex_it": "Era nel secolo scorso."
+  },
+  {
+   "w": "пя́тница",
+   "tr": "pyàtnitsa",
+   "it": "venerdì",
+   "pos": "n",
+   "note": "f.; в пя́тницу = venerdì",
+   "ex": "В пя́тницу я свобо́ден.",
+   "ex_it": "Venerdì sono libero."
+  },
+  {
+   "w": "суббо́та",
+   "tr": "subòta",
+   "it": "sabato",
+   "pos": "n",
+   "note": "f.; в суббо́ту = sabato",
+   "ex": "В суббо́ту мы бе́гаем.",
+   "ex_it": "Sabato corriamo."
+  },
+  {
+   "w": "воскресе́нье",
+   "tr": "vaskrisièn'ie",
+   "it": "domenica",
+   "pos": "n",
+   "note": "n.; в воскресе́нье = domenica",
+   "ex": "В воскресе́нье я отдыха́ю.",
+   "ex_it": "Domenica riposo."
+  },
+  {
+   "w": "среда́",
+   "tr": "sridà",
+   "it": "mercoledì",
+   "pos": "n",
+   "note": "f.; в сре́ду = mercoledì",
+   "ex": "В сре́ду у меня́ трениро́вка.",
+   "ex_it": "Mercoledì ho l'allenamento."
+  },
+  {
+   "w": "март",
+   "tr": "mart",
+   "it": "marzo",
+   "pos": "n",
+   "note": "m.; в ма́рте = a marzo",
+   "ex": "В ма́рте я е́ду в Росси́ю.",
+   "ex_it": "A marzo vado in Russia."
+  },
+  {
+   "w": "понеде́льник",
+   "tr": "panidièl'nik",
+   "it": "lunedì",
+   "pos": "n",
+   "note": "m.; в понеде́льник = lunedì",
+   "ex": "В понеде́льник мы закрыва́емся ра́но.",
+   "ex_it": "Lunedì chiudiamo presto."
+  },
+  {
+   "w": "полчаса́",
+   "tr": "polcasà",
+   "it": "mezz'ora",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я бегу́ полчаса́ ка́ждый день.",
+   "ex_it": "Corro mezz'ora ogni giorno."
+  },
+  {
+   "w": "вчера́шний",
+   "tr": "fciràshnii",
+   "it": "di ieri",
+   "pos": "adj",
+   "note": "Aggettivo: вчера́шняя трениро́вка",
+   "ex": "Вчера́шняя трениро́вка была́ дли́нной.",
+   "ex_it": "L'allenamento di ieri è stato lungo."
+  },
+  {
+   "w": "да́та",
+   "tr": "dàta",
+   "it": "data",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Кака́я сего́дня да́та?",
+   "ex_it": "Che data è oggi?"
+  },
+  {
+   "w": "ожида́ние",
+   "tr": "azhidàn'ie",
+   "it": "attesa",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Ко́мната ожида́ния здесь.",
+   "ex_it": "La sala d'attesa è qui."
+  },
+  {
+   "w": "вто́рник",
+   "tr": "ftòrnik",
+   "it": "martedì",
+   "pos": "n",
+   "note": "m.; во вто́рник = martedì",
+   "ex": "Во вто́рник мы закры́ты.",
+   "ex_it": "Martedì siamo chiusi."
+  },
+  {
+   "w": "четве́рг",
+   "tr": "citvièrk",
+   "it": "giovedì",
+   "pos": "n",
+   "note": "m.; в четве́рг = giovedì",
+   "ex": "В четве́рг я рабо́таю до семи́.",
+   "ex_it": "Giovedì lavoro fino alle sette."
+  },
+  {
+   "w": "янва́рь",
+   "tr": "invàr'",
+   "it": "gennaio",
+   "pos": "n",
+   "note": "m.; в январе́ = a gennaio",
+   "ex": "В январе́ хо́лодно.",
+   "ex_it": "A gennaio fa freddo."
+  },
+  {
+   "w": "февра́ль",
+   "tr": "fivràl'",
+   "it": "febbraio",
+   "pos": "n",
+   "note": "m.; в феврале́ = a febbraio",
+   "ex": "В феврале́ я ухожу́ в о́тпуск.",
+   "ex_it": "A febbraio vado in ferie."
+  },
+  {
+   "w": "апре́ль",
+   "tr": "aprièl'",
+   "it": "aprile",
+   "pos": "n",
+   "note": "m.; в апре́ле = ad aprile",
+   "ex": "В апре́ле начина́ется весна́.",
+   "ex_it": "Ad aprile inizia la primavera."
+  },
+  {
+   "w": "май",
+   "tr": "mai",
+   "it": "maggio",
+   "pos": "n",
+   "note": "m.; в ма́е = a maggio",
+   "ex": "В ма́е я бе́гаю в па́рке.",
+   "ex_it": "A maggio corro nel parco."
+  },
+  {
+   "w": "ию́нь",
+   "tr": "iiùn'",
+   "it": "giugno",
+   "pos": "n",
+   "note": "m.; в ию́не = a giugno",
+   "ex": "В ию́не уже́ жа́рко.",
+   "ex_it": "A giugno fa già caldo."
+  },
+  {
+   "w": "ию́ль",
+   "tr": "iiùl'",
+   "it": "luglio",
+   "pos": "n",
+   "note": "m.; в ию́ле = a luglio",
+   "ex": "В ию́ле я в о́тпуске.",
+   "ex_it": "A luglio sono in ferie."
+  },
+  {
+   "w": "а́вгуст",
+   "tr": "àvgust",
+   "it": "agosto",
+   "pos": "n",
+   "note": "m.; в а́вгусте = ad agosto",
+   "ex": "В а́вгусте зал закры́т.",
+   "ex_it": "Ad agosto la palestra è chiusa."
+  },
+  {
+   "w": "сентя́брь",
+   "tr": "sintiàbr'",
+   "it": "settembre",
+   "pos": "n",
+   "note": "m.; в сентябре́ = a settembre",
+   "ex": "В сентябре́ мы открыва́ем но́вый зал.",
+   "ex_it": "A settembre apriamo una nuova sala."
+  },
+  {
+   "w": "октя́брь",
+   "tr": "aktiàbr'",
+   "it": "ottobre",
+   "pos": "n",
+   "note": "m.; в октябре́ = a ottobre",
+   "ex": "В октябре́ ча́сто идёт дождь.",
+   "ex_it": "Ad ottobre piove spesso."
+  },
+  {
+   "w": "ноя́брь",
+   "tr": "naiàbr'",
+   "it": "novembre",
+   "pos": "n",
+   "note": "m.; в ноябре́ = a novembre",
+   "ex": "В ноябре́ уже́ хо́лодно.",
+   "ex_it": "A novembre fa già freddo."
+  },
+  {
+   "w": "дека́брь",
+   "tr": "dikàbr'",
+   "it": "dicembre",
+   "pos": "n",
+   "note": "m.; в декабре́ = a dicembre",
+   "ex": "В декабре́ мно́го пра́здников.",
+   "ex_it": "A dicembre ci sono molte feste."
+  },
+  {
+   "w": "зима́",
+   "tr": "zimà",
+   "it": "inverno",
+   "pos": "n",
+   "note": "f.; зимо́й = d'inverno",
+   "ex": "Зимо́й у нас хо́лодно.",
+   "ex_it": "D'inverno da noi fa freddo."
+  },
+  {
+   "w": "весна́",
+   "tr": "visnà",
+   "it": "primavera",
+   "pos": "n",
+   "note": "f.; весно́й = in primavera",
+   "ex": "Весно́й я бе́гаю в па́рке.",
+   "ex_it": "In primavera corro nel parco."
+  },
+  {
+   "w": "о́сень",
+   "tr": "òsin'",
+   "it": "autunno",
+   "pos": "n",
+   "note": "f.; о́сенью = in autunno",
+   "ex": "О́сенью идёт дождь.",
+   "ex_it": "In autunno piove."
+  }
+ ],
+ "grammar": {
+  "title": "Il passato",
+  "text": [
+   "Il passato russo è facile: non cambia con la persona, ma con il genere e il numero. Si toglie -ть dall'infinito e si aggiunge -л (maschile), -ла (femminile), -ло (neutro), -ли (plurale). Quindi: я рабо́тал (un uomo), я рабо́тала (una donna), мы рабо́тали.",
+   "Il verbo «essere» c'è solo al passato: был, была́, бы́ло, бы́ли. Вчера́ я был до́ма = ieri ero a casa. Un'unica forma serve per l'imperfetto e il passato prossimo italiano: il contesto o l'aspetto del verbo chiariscono il senso.",
+   "Alcuni verbi sono irregolari: идти́ fa шёл, шла, шло, шли."
+  ],
+  "table": {
+   "head": [
+    "Soggetto",
+    "быть",
+    "рабо́тать"
+   ],
+   "rows": [
+    [
+     "я, ты, он (m.)",
+     "был",
+     "рабо́тал"
+    ],
+    [
+     "я, ты, она́ (f.)",
+     "была́",
+     "рабо́тала"
+    ],
+    [
+     "оно́ (n.)",
+     "бы́ло",
+     "рабо́тало"
+    ],
+    [
+     "мы, вы, они́ (pl.)",
+     "бы́ли",
+     "рабо́тали"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Вчера́ я был до́ма.",
+    "it": "Ieri ero a casa."
+   },
+   {
+    "t": "Она́ была́ в за́ле.",
+    "it": "Lei era in palestra."
+   },
+   {
+    "t": "Мы рабо́тали ве́чером.",
+    "it": "Abbiamo lavorato di sera."
+   },
+   {
+    "t": "Бы́ло о́чень хо́лодно.",
+    "it": "Faceva molto freddo."
+   },
+   {
+    "t": "Они́ бы́ли здесь.",
+    "it": "Loro erano qui."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Quando ci vediamo?",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Мари́на",
+    "t": "Па́вел, како́й сего́дня день?",
+    "it": "Pavel, che giorno è oggi?"
+   },
+   {
+    "s": "B",
+    "name": "Па́вел",
+    "t": "Сего́дня среда́. Почему́ ты спра́шиваешь?",
+    "it": "Oggi è mercoledì. Perché lo chiedi?"
+   },
+   {
+    "s": "A",
+    "name": "Мари́на",
+    "t": "Вчера́ я была́ на трениро́вке, а сего́дня выходно́й.",
+    "it": "Ieri ero all'allenamento e oggi è il mio giorno libero."
+   },
+   {
+    "s": "B",
+    "name": "Па́вел",
+    "t": "Отли́чно! А в пя́тницу?",
+    "it": "Benissimo! E venerdì?"
+   },
+   {
+    "s": "A",
+    "name": "Мари́на",
+    "t": "В пя́тницу я рабо́таю до ве́чера.",
+    "it": "Venerdì lavoro fino a sera."
+   },
+   {
+    "s": "B",
+    "name": "Па́вел",
+    "t": "Тогда́ приходи́ в суббо́ту у́тром.",
+    "it": "Allora vieni sabato mattina."
+   },
+   {
+    "s": "A",
+    "name": "Мари́на",
+    "t": "В како́м часу́?",
+    "it": "A che ora?"
+   },
+   {
+    "s": "B",
+    "name": "Па́вел",
+    "t": "В де́сять. Мы начина́ем ро́вно в де́сять.",
+    "it": "Alle dieci. Iniziamo alle dieci in punto."
+   },
+   {
+    "s": "A",
+    "name": "Мари́на",
+    "t": "Хорошо́. А ско́лько мину́т дли́тся трениро́вка?",
+    "it": "Bene. Quanti minuti dura l'allenamento?"
+   },
+   {
+    "s": "B",
+    "name": "Па́вел",
+    "t": "Час: полчаса́ разми́нка и полчаса́ бег.",
+    "it": "Un'ora: mezz'ora di riscaldamento e mezz'ora di corsa."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Како́й сего́дня день?",
+   "it": "Che giorno è oggi?"
+  },
+  {
+   "t": "Кото́рый час?",
+   "it": "Che ore sono?"
+  },
+  {
+   "t": "До́брое у́тро!",
+   "it": "Buongiorno!"
+  },
+  {
+   "t": "До́брый ве́чер!",
+   "it": "Buonasera!"
+  },
+  {
+   "t": "Споко́йной но́чи!",
+   "it": "Buonanotte!"
+  },
+  {
+   "t": "До за́втра!",
+   "it": "A domani!"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Ieri ero a casa.»",
+   "a": "Вчера́ я был до́ма."
+  },
+  {
+   "q": "Completa: Она́ ___ в за́ле. (быть)",
+   "a": "Она́ была́ в за́ле."
+  },
+  {
+   "q": "Completa: Мы ___ ве́чером. (рабо́тать, passato)",
+   "a": "Мы рабо́тали ве́чером."
+  },
+  {
+   "q": "Traduci: «Venerdì sono libero.»",
+   "a": "В пя́тницу я свобо́ден."
+  },
+  {
+   "q": "Scrivi in russo: lunedì, martedì, mercoledì.",
+   "a": "Понеде́льник, вто́рник, среда́."
+  },
+  {
+   "q": "Traduci: «Che data è oggi?»",
+   "a": "Кака́я сего́дня да́та?"
+  },
+  {
+   "q": "Completa: Вчера́ я ___ ключ. (забы́ть, passato, m.)",
+   "a": "Вчера́ я забы́л ключ."
+  },
+  {
+   "q": "Traduci: «In autunno piove.»",
+   "a": "О́сенью идёт дождь."
+  }
+ ],
+ "tip": "In russo i giorni della settimana e i mesi si scrivono con la minuscola. Per i giorni si dice в + accusativo: в пя́тницу, в сре́ду. Per i mesi в + prepositivo: в ма́рте, в январе́."
+}

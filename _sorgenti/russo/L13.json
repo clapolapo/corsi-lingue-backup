@@ -1,0 +1,658 @@
+{
+ "n": 13,
+ "title": "Cibo e bevande",
+ "intro": "In questa lezione impari le parole di tutti i giorni su cibo, bevande e ristorante. Ti servono per ordinare, per chiacchierare di pranzi e cene e per parlare con i clienti dei loro pasti. Impari anche a dire dove sei con в e на.",
+ "words": [
+  {
+   "w": "вода́",
+   "tr": "vadà",
+   "it": "acqua",
+   "pos": "n",
+   "note": "f.; acc. во́ду",
+   "ex": "Мне, пожа́луйста, стака́н воды́.",
+   "ex_it": "Un bicchiere d'acqua, per favore."
+  },
+  {
+   "w": "вы́пить",
+   "tr": "vỳpit'",
+   "it": "bere",
+   "pos": "v",
+   "note": "pf. (impf. пить); вы́пью, вы́пьешь",
+   "ex": "Я хочу́ вы́пить воды́.",
+   "ex_it": "Voglio bere dell'acqua."
+  },
+  {
+   "w": "еда́",
+   "tr": "idà",
+   "it": "cibo",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Здесь о́чень вку́сная еда́.",
+   "ex_it": "Qui il cibo è molto buono."
+  },
+  {
+   "w": "пить",
+   "tr": "pit'",
+   "it": "bere",
+   "pos": "v",
+   "note": "impf. (pf. вы́пить); пью, пьёшь; passato пил, пила́",
+   "ex": "Я не пью ко́фе ве́чером.",
+   "ex_it": "Non bevo caffè la sera."
+  },
+  {
+   "w": "вино́",
+   "tr": "vinò",
+   "it": "vino",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Они́ пьют италья́нское вино́.",
+   "ex_it": "Bevono vino italiano."
+  },
+  {
+   "w": "ко́фе",
+   "tr": "kòfe",
+   "it": "caffè",
+   "pos": "n",
+   "note": "m., non cambia mai",
+   "ex": "Мне ко́фе с молоко́м, пожа́луйста.",
+   "ex_it": "Per me un caffè con il latte, per favore."
+  },
+  {
+   "w": "у́жин",
+   "tr": "ùzhin",
+   "it": "cena",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У́жин гото́в!",
+   "ex_it": "La cena è pronta!"
+  },
+  {
+   "w": "обе́д",
+   "tr": "abèt",
+   "it": "pranzo",
+   "pos": "n",
+   "note": "m.; in Russia è il pasto principale",
+   "ex": "Обе́д в два часа́.",
+   "ex_it": "Il pranzo è alle due."
+  },
+  {
+   "w": "гото́вить",
+   "tr": "gatòvit'",
+   "it": "cucinare, preparare",
+   "pos": "v",
+   "note": "impf. (pf. пригото́вить); гото́влю, гото́вишь",
+   "ex": "Моя́ жена́ хорошо́ гото́вит.",
+   "ex_it": "Mia moglie cucina bene."
+  },
+  {
+   "w": "съесть",
+   "tr": "sièst'",
+   "it": "mangiare",
+   "pos": "v",
+   "note": "pf. (impf. есть); съем, съешь; passato съел",
+   "ex": "Я съел весь суп.",
+   "ex_it": "Ho mangiato tutta la zuppa."
+  },
+  {
+   "w": "пи́во",
+   "tr": "pìva",
+   "it": "birra",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Он лю́бит холо́дное пи́во.",
+   "ex_it": "Gli piace la birra fredda."
+  },
+  {
+   "w": "пригото́вить",
+   "tr": "prigatòvit'",
+   "it": "preparare",
+   "pos": "v",
+   "note": "pf. (impf. гото́вить); пригото́влю, пригото́вишь",
+   "ex": "Сего́дня я пригото́влю у́жин.",
+   "ex_it": "Oggi preparo io la cena."
+  },
+  {
+   "w": "яйцо́",
+   "tr": "iitsò",
+   "it": "uovo",
+   "pos": "n",
+   "note": "n.; pl. я́йца",
+   "ex": "На за́втрак я ем два яйца́.",
+   "ex_it": "A colazione mangio due uova."
+  },
+  {
+   "w": "нож",
+   "tr": "nozh",
+   "it": "coltello",
+   "pos": "n",
+   "note": "m.; gen. ножа́",
+   "ex": "Да́йте, пожа́луйста, нож.",
+   "ex_it": "Mi dia un coltello, per favore."
+  },
+  {
+   "w": "чай",
+   "tr": "ciai",
+   "it": "tè",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я пью чёрный чай.",
+   "ex_it": "Bevo tè nero."
+  },
+  {
+   "w": "рестора́н",
+   "tr": "ristaràn",
+   "it": "ristorante",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мы у́жинаем в рестора́не.",
+   "ex_it": "Ceniamo al ristorante."
+  },
+  {
+   "w": "вкус",
+   "tr": "fkus",
+   "it": "gusto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У э́того сы́ра си́льный вкус.",
+   "ex_it": "Questo formaggio ha un sapore forte."
+  },
+  {
+   "w": "пода́ть",
+   "tr": "padàt'",
+   "it": "servire, presentare",
+   "pos": "v",
+   "note": "pf. (impf. подава́ть); пода́м, пода́шь; passato по́дал",
+   "ex": "Пода́йте, пожа́луйста, счёт.",
+   "ex_it": "Ci porti il conto, per favore."
+  },
+  {
+   "w": "горя́чий",
+   "tr": "gariàcii",
+   "it": "caldo, bollente",
+   "pos": "adj",
+   "note": "",
+   "ex": "Осторо́жно, чай горя́чий!",
+   "ex_it": "Attenzione, il tè è bollente!"
+  },
+  {
+   "w": "пое́сть",
+   "tr": "paièst'",
+   "it": "mangiare",
+   "pos": "v",
+   "note": "pf.; пое́м, пое́шь; si usa per «mangiare qualcosa»",
+   "ex": "Дава́йте пое́дем в кафе́.",
+   "ex_it": "Mangiamo qualcosa al bar."
+  },
+  {
+   "w": "кусо́к",
+   "tr": "kusòk",
+   "it": "pezzo",
+   "pos": "n",
+   "note": "m.; gen. куска́",
+   "ex": "Да́йте мне кусо́к то́рта, пожа́луйста.",
+   "ex_it": "Mi dia un pezzo di torta, per favore."
+  },
+  {
+   "w": "за́пах",
+   "tr": "zàpakh",
+   "it": "odore",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Како́й прекра́сный за́пах!",
+   "ex_it": "Che profumo splendido!"
+  },
+  {
+   "w": "буты́лка",
+   "tr": "butỳlka",
+   "it": "bottiglia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Одну́ буты́лку воды́, пожа́луйста.",
+   "ex_it": "Una bottiglia d'acqua, per favore."
+  },
+  {
+   "w": "ры́ба",
+   "tr": "rỳba",
+   "it": "pesce",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Я люблю́ жа́реную ры́бу.",
+   "ex_it": "Mi piace il pesce fritto."
+  },
+  {
+   "w": "па́хнуть",
+   "tr": "pàkhnut'",
+   "it": "profumare, puzzare",
+   "pos": "v",
+   "note": "impf.; па́хну, па́хнешь; passato пах, па́хла; con lo strumentale: па́хнет ры́бой",
+   "ex": "Здесь вку́сно па́хнет.",
+   "ex_it": "Qui c'è un buon profumo."
+  },
+  {
+   "w": "за́втрак",
+   "tr": "zàftrak",
+   "it": "colazione",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я ем за́втрак в во́семь.",
+   "ex_it": "Faccio colazione alle otto."
+  },
+  {
+   "w": "лить",
+   "tr": "lit'",
+   "it": "versare",
+   "pos": "v",
+   "note": "impf.; лью, льёшь; passato лил, лила́",
+   "ex": "Он льёт в чай молоко́.",
+   "ex_it": "Versa del latte nel tè."
+  },
+  {
+   "w": "све́жий",
+   "tr": "svèzhii",
+   "it": "fresco",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то све́жий хлеб.",
+   "ex_it": "Questo è pane fresco."
+  },
+  {
+   "w": "мя́со",
+   "tr": "miàsa",
+   "it": "carne",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Я не ем мя́со.",
+   "ex_it": "Non mangio carne."
+  },
+  {
+   "w": "молоко́",
+   "tr": "malakò",
+   "it": "latte",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Ребёнок пьёт молоко́.",
+   "ex_it": "Il bambino beve il latte."
+  },
+  {
+   "w": "ма́сло",
+   "tr": "màsla",
+   "it": "burro, olio",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Хлеб с ма́слом — вку́сно.",
+   "ex_it": "Pane e burro è buono."
+  },
+  {
+   "w": "сла́дкий",
+   "tr": "slàtkii",
+   "it": "dolce",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́тот чай сли́шком сла́дкий.",
+   "ex_it": "Questo tè è troppo dolce."
+  },
+  {
+   "w": "сок",
+   "tr": "sok",
+   "it": "succo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я хочу́ апельси́новый сок.",
+   "ex_it": "Voglio un succo d'arancia."
+  },
+  {
+   "w": "пиро́г",
+   "tr": "piròk",
+   "it": "torta salata",
+   "pos": "n",
+   "note": "m.; gen. пирога́",
+   "ex": "Ба́бушка печёт пиро́г.",
+   "ex_it": "La nonna prepara una torta salata."
+  },
+  {
+   "w": "пи́цца",
+   "tr": "pìttsa",
+   "it": "pizza",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Мы заказа́ли пи́ццу.",
+   "ex_it": "Abbiamo ordinato una pizza."
+  },
+  {
+   "w": "вку́сно",
+   "tr": "fkùsna",
+   "it": "buono (cibo)",
+   "pos": "adv",
+   "note": "",
+   "ex": "Как вку́сно!",
+   "ex_it": "Che buono!"
+  },
+  {
+   "w": "хлеб",
+   "tr": "khlep",
+   "it": "pane",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Купи́ хлеб и молоко́.",
+   "ex_it": "Compra pane e latte."
+  },
+  {
+   "w": "сыр",
+   "tr": "syr",
+   "it": "formaggio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я люблю́ италья́нский сыр.",
+   "ex_it": "Mi piace il formaggio italiano."
+  },
+  {
+   "w": "торт",
+   "tr": "tort",
+   "it": "torta",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мы купи́ли торт на день рожде́ния.",
+   "ex_it": "Abbiamo comprato una torta per il compleanno."
+  },
+  {
+   "w": "сто́лик",
+   "tr": "stòlik",
+   "it": "tavolino",
+   "pos": "n",
+   "note": "m.; al ristorante: tavolo",
+   "ex": "У вас есть свобо́дный сто́лик?",
+   "ex_it": "Avete un tavolo libero?"
+  },
+  {
+   "w": "напи́ток",
+   "tr": "napìtak",
+   "it": "bevanda",
+   "pos": "n",
+   "note": "m.; gen. напи́тка",
+   "ex": "Каки́е напи́тки у вас есть?",
+   "ex_it": "Che bevande avete?"
+  },
+  {
+   "w": "корми́ть",
+   "tr": "karmìt'",
+   "it": "nutrire",
+   "pos": "v",
+   "note": "impf.; кормлю́, ко́рмишь",
+   "ex": "Ма́ма ко́рмит ребёнка.",
+   "ex_it": "La mamma dà da mangiare al bambino."
+  },
+  {
+   "w": "кафе́",
+   "tr": "kafè",
+   "it": "bar, caffè",
+   "pos": "n",
+   "note": "n., non cambia mai",
+   "ex": "Дава́й встре́тимся в кафе́.",
+   "ex_it": "Troviamoci al bar."
+  },
+  {
+   "w": "подава́ть",
+   "tr": "padavàt'",
+   "it": "servire",
+   "pos": "v",
+   "note": "impf. (pf. пода́ть); подаю́, подаёшь",
+   "ex": "Здесь подаю́т о́чень вку́сный суп.",
+   "ex_it": "Qui servono una zuppa buonissima."
+  },
+  {
+   "w": "фрукт",
+   "tr": "frukt",
+   "it": "frutta",
+   "pos": "n",
+   "note": "m.; di solito al plurale: фру́кты",
+   "ex": "Я ем фру́кты ка́ждый день.",
+   "ex_it": "Mangio frutta ogni giorno."
+  },
+  {
+   "w": "о́вощ",
+   "tr": "òvasc",
+   "it": "verdura",
+   "pos": "n",
+   "note": "m.; di solito al plurale: о́вощи",
+   "ex": "Де́ти должны́ есть о́вощи.",
+   "ex_it": "I bambini devono mangiare verdura."
+  },
+  {
+   "w": "я́блоко",
+   "tr": "iàblaka",
+   "it": "mela",
+   "pos": "n",
+   "note": "n.; pl. я́блоки",
+   "ex": "Я ем я́блоко по утра́м.",
+   "ex_it": "Mangio una mela la mattina."
+  },
+  {
+   "w": "суп",
+   "tr": "sup",
+   "it": "zuppa",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Сего́дня на обе́д кури́ный суп.",
+   "ex_it": "Oggi a pranzo c'è zuppa di pollo."
+  },
+  {
+   "w": "са́хар",
+   "tr": "sàkhar",
+   "it": "zucchero",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Вам с са́харом?",
+   "ex_it": "La vuole con lo zucchero?"
+  },
+  {
+   "w": "соль",
+   "tr": "sol'",
+   "it": "sale",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Переда́йте, пожа́луйста, соль.",
+   "ex_it": "Mi passi il sale, per favore."
+  }
+ ],
+ "grammar": {
+  "title": "Il prepositivo: dove? (в/на + -е)",
+  "text": [
+   "Il prepositivo risponde alla domanda «dove?» (где?) e si usa con le preposizioni в (in, dentro) e на (su, in luoghi aperti o attività). La maggior parte dei nomi prende la desinenza -е: рестора́н → в рестора́не, Москва́ → в Москве́.",
+   "I nomi in -ия prendono -ии (Ита́лия → в Ита́лии); il nome indeclinabile кафе́ non cambia: в кафе́. Regola pratica: в per spazi chiusi (в рестора́не, в спортза́ле), на per spazi aperti, eventi e alcuni luoghi come на ку́хне.",
+   "Il prepositivo si usa anche con о («di, su»): я ду́маю о семье́ (penso alla famiglia). Questo caso esiste solo con una preposizione, da cui il nome."
+  ],
+  "table": {
+   "head": [
+    "Nominativo",
+    "Prepositivo",
+    "Italiano"
+   ],
+   "rows": [
+    [
+     "рестора́н",
+     "в рестора́не",
+     "al ristorante"
+    ],
+    [
+     "кафе́",
+     "в кафе́",
+     "al bar"
+    ],
+    [
+     "Москва́",
+     "в Москве́",
+     "a Mosca"
+    ],
+    [
+     "Ита́лия",
+     "в Ита́лии",
+     "in Italia"
+    ],
+    [
+     "ку́хня",
+     "на ку́хне",
+     "in cucina"
+    ],
+    [
+     "спортза́л",
+     "в спортза́ле",
+     "in palestra"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Мы у́жинаем в рестора́не.",
+    "it": "Ceniamo al ristorante."
+   },
+   {
+    "t": "Я рабо́таю в спортза́ле.",
+    "it": "Lavoro in palestra."
+   },
+   {
+    "t": "Мой друг живёт в Москве́.",
+    "it": "Il mio amico vive a Mosca."
+   },
+   {
+    "t": "Я пью ко́фе в кафе́.",
+    "it": "Bevo il caffè al bar."
+   },
+   {
+    "t": "Ма́ма гото́вит на ку́хне.",
+    "it": "La mamma cucina in cucina."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Al ristorante",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Мари́на",
+    "t": "До́брый ве́чер! Вы заброни́ровали сто́лик?",
+    "it": "Buonasera! Avete prenotato un tavolo?"
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Нет, но нам ну́жен сто́лик на двои́х.",
+    "it": "No, ma ci serve un tavolo per due."
+   },
+   {
+    "s": "A",
+    "name": "Мари́на",
+    "t": "Пожа́луйста, вот свобо́дный сто́лик у окна́.",
+    "it": "Prego, ecco un tavolo libero vicino alla finestra."
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Спаси́бо. Мо́жно меню́?",
+    "it": "Grazie. Posso avere il menù?"
+   },
+   {
+    "s": "A",
+    "name": "Мари́на",
+    "t": "Коне́чно. Что бу́дете пить?",
+    "it": "Certo. Cosa desidera bere?"
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Буты́лку воды́ и чай с лимо́ном.",
+    "it": "Una bottiglia d'acqua e un tè con limone."
+   },
+   {
+    "s": "A",
+    "name": "Мари́на",
+    "t": "А на горя́чее? Сего́дня о́чень вку́сная ры́ба.",
+    "it": "E per il secondo? Oggi il pesce è molto buono."
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Хорошо́, ры́бу и о́вощи.",
+    "it": "Bene, il pesce e verdura."
+   },
+   {
+    "s": "A",
+    "name": "Мари́на",
+    "t": "Хоти́те десе́рт? У нас есть торт.",
+    "it": "Desidera un dolce? Abbiamo la torta."
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Нет, спаси́бо. Пото́м то́лько ко́фе без са́хара.",
+    "it": "No, grazie. Dopo solo un caffè senza zucchero."
+   },
+   {
+    "s": "A",
+    "name": "Мари́на",
+    "t": "Хорошо́. Прия́тного аппети́та!",
+    "it": "Bene. Buon appetito!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Прия́тного аппети́та!",
+   "it": "Buon appetito!"
+  },
+  {
+   "t": "Принеси́те счёт, пожа́луйста.",
+   "it": "Ci porti il conto, per favore."
+  },
+  {
+   "t": "Как вку́сно!",
+   "it": "Che buono!"
+  },
+  {
+   "t": "Мне, пожа́луйста, ко́фе без са́хара.",
+   "it": "Per me un caffè senza zucchero, per favore."
+  },
+  {
+   "t": "Мо́жно меню́?",
+   "it": "Posso avere il menù?"
+  },
+  {
+   "t": "У вас есть сто́лик на двои́х?",
+   "it": "Avete un tavolo per due?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Una bottiglia d'acqua, per favore.»",
+   "a": "Буты́лку воды́, пожа́луйста."
+  },
+  {
+   "q": "Completa al prepositivo: Мы у́жинаем в ___. (рестора́н)",
+   "a": "Мы у́жинаем в рестора́не."
+  },
+  {
+   "q": "Traduci: «Non mangio carne.»",
+   "a": "Я не ем мя́со."
+  },
+  {
+   "q": "Completa al prepositivo: Я рабо́таю в ___. (спортза́л)",
+   "a": "Я рабо́таю в спортза́ле."
+  },
+  {
+   "q": "Traduci: «Che buono!»",
+   "a": "Как вку́сно!"
+  },
+  {
+   "q": "Traduci: «Il mio amico vive a Mosca.»",
+   "a": "Мой друг живёт в Москве́."
+  },
+  {
+   "q": "Scegli la forma giusta: Я пью ко́фе в ___. (кафе́ / кафе́е)",
+   "a": "Я пью ко́фе в кафе́."
+  },
+  {
+   "q": "Traduci: «Il tè è bollente.»",
+   "a": "Чай горя́чий."
+  }
+ ],
+ "tip": "In Russia il pranzo (обе́д) è il pasto più importante e spesso comincia con una zuppa (суп). Il tè (чай) si beve in ogni momento della giornata, di solito molto caldo e a volte con tanto zucchero."
+}

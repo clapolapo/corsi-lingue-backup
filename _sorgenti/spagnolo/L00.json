@@ -1,0 +1,539 @@
+{
+ "title": "Pronuncia",
+ "audio_intro": "Traccia zero. I suoni dello spagnolo. Ascolta ogni parola due volte e ripetila ad alta voce.",
+ "sections": [
+  {
+   "h": "Una buona notizia",
+   "p": [
+    "Per un italiano lo spagnolo è la lingua più facile da pronunciare: le vocali sono le nostre, si legge quasi tutto come si scrive e l'accento segue regole precise. Bastano una decina di regole, tutte in questa pagina.",
+    "Questo libro usa lo spagnolo di Spagna (la voce degli audio è spagnola). Dove l'America Latina dice una parola diversa, lo trovi nelle note: per esempio coche / carro (auto), zumo / jugo (succo)."
+   ]
+  },
+  {
+   "h": "Le regole, una per una",
+   "p": []
+  }
+ ],
+ "rules": [
+  {
+   "h": "Le vocali",
+   "p": "Cinque vocali, sempre chiare e brevi, come in italiano. Non esistono e/o aperte o chiuse.",
+   "ex": [
+    {
+     "t": "casa",
+     "it": "casa"
+    },
+    {
+     "t": "mesa",
+     "it": "tavolo"
+    },
+    {
+     "t": "libro",
+     "it": "libro"
+    },
+    {
+     "t": "uno",
+     "it": "uno"
+    }
+   ]
+  },
+  {
+   "h": "C e Z",
+   "p": "Ce, ci e z si pronunciano come il «th» inglese di «think», con la lingua tra i denti (in quasi tutta la Spagna). In America Latina e in parte dell'Andalusia suonano come una s.",
+   "ex": [
+    {
+     "t": "cena",
+     "it": "cena"
+    },
+    {
+     "t": "cinco",
+     "it": "cinque"
+    },
+    {
+     "t": "zapato",
+     "it": "scarpa"
+    },
+    {
+     "t": "gracias",
+     "it": "grazie"
+    }
+   ]
+  },
+  {
+   "h": "C dura e QU",
+   "p": "Ca, co, cu e que, qui suonano come in italiano «casa» e «chi». La u di que/qui non si pronuncia.",
+   "ex": [
+    {
+     "t": "casa",
+     "it": "casa"
+    },
+    {
+     "t": "queso",
+     "it": "formaggio"
+    },
+    {
+     "t": "aquí",
+     "it": "qui"
+    }
+   ]
+  },
+  {
+   "h": "J e G davanti a e, i",
+   "p": "La j e la g davanti a e/i sono una h aspirata e ruvida, come la ch tedesca di «Bach».",
+   "ex": [
+    {
+     "t": "jamón",
+     "it": "prosciutto"
+    },
+    {
+     "t": "jugar",
+     "it": "giocare"
+    },
+    {
+     "t": "gente",
+     "it": "gente"
+    },
+    {
+     "t": "gimnasio",
+     "it": "palestra"
+    }
+   ]
+  },
+  {
+   "h": "GU, GÜ",
+   "p": "Gue e gui si leggono «ghe» e «ghi» (la u è muta). Con la dieresi (güe, güi) la u si pronuncia.",
+   "ex": [
+    {
+     "t": "guerra",
+     "it": "guerra"
+    },
+    {
+     "t": "guitarra",
+     "it": "chitarra"
+    },
+    {
+     "t": "pingüino",
+     "it": "pinguino"
+    }
+   ]
+  },
+  {
+   "h": "H muta",
+   "p": "La h non si pronuncia mai.",
+   "ex": [
+    {
+     "t": "hola",
+     "it": "ciao"
+    },
+    {
+     "t": "hacer",
+     "it": "fare"
+    },
+    {
+     "t": "hoy",
+     "it": "oggi"
+    }
+   ]
+  },
+  {
+   "h": "LL e Y",
+   "p": "Nella pronuncia più diffusa ll e y suonano come la i di «ieri», un po' più tesa.",
+   "ex": [
+    {
+     "t": "llamar",
+     "it": "chiamare"
+    },
+    {
+     "t": "calle",
+     "it": "strada"
+    },
+    {
+     "t": "yo",
+     "it": "io"
+    }
+   ]
+  },
+  {
+   "h": "Ñ e CH",
+   "p": "Ñ è il nostro «gn» di «gnocchi». Ch è la c dolce di «ciao».",
+   "ex": [
+    {
+     "t": "España",
+     "it": "Spagna"
+    },
+    {
+     "t": "mañana",
+     "it": "domani"
+    },
+    {
+     "t": "mucho",
+     "it": "molto"
+    },
+    {
+     "t": "noche",
+     "it": "notte"
+    }
+   ]
+  },
+  {
+   "h": "R e RR",
+   "p": "La r singola tra vocali è breve, come in «caro». La rr, e la r a inizio parola, è vibrata a lungo. Pero (ma) e perro (cane) sono parole diverse.",
+   "ex": [
+    {
+     "t": "pero",
+     "it": "ma"
+    },
+    {
+     "t": "perro",
+     "it": "cane"
+    },
+    {
+     "t": "rápido",
+     "it": "veloce"
+    }
+   ]
+  },
+  {
+   "h": "B e V",
+   "p": "B e v hanno lo stesso suono: una b morbida, con le labbra appena socchiuse tra due vocali.",
+   "ex": [
+    {
+     "t": "vino",
+     "it": "vino"
+    },
+    {
+     "t": "bien",
+     "it": "bene"
+    },
+    {
+     "t": "beber",
+     "it": "bere"
+    }
+   ]
+  },
+  {
+   "h": "S sempre sorda",
+   "p": "La s è sempre sorda, come in «sole», anche tra due vocali: casa non si dice «caza».",
+   "ex": [
+    {
+     "t": "casa",
+     "it": "casa"
+    },
+    {
+     "t": "mesa",
+     "it": "tavolo"
+    },
+    {
+     "t": "rosa",
+     "it": "rosa"
+    }
+   ]
+  },
+  {
+   "h": "L'accento",
+   "p": "Se la parola finisce per vocale, n o s, l'accento cade sulla penultima sillaba; altrimenti sull'ultima. Quando la regola non vale, l'accento si scrive (tilde): café, teléfono, inglés.",
+   "ex": [
+    {
+     "t": "hablo",
+     "it": "parlo"
+    },
+    {
+     "t": "hablan",
+     "it": "parlano"
+    },
+    {
+     "t": "hablar",
+     "it": "parlare"
+    },
+    {
+     "t": "habló",
+     "it": "parlò"
+    },
+    {
+     "t": "teléfono",
+     "it": "telefono"
+    }
+   ]
+  },
+  {
+   "h": "¿ e ¡",
+   "p": "Domande ed esclamazioni hanno il segno anche all'inizio, capovolto: ¿Qué tal? ¡Hola! Ti avvisa in anticipo dell'intonazione.",
+   "ex": [
+    {
+     "t": "¿Qué tal?",
+     "it": "Come va?"
+    },
+    {
+     "t": "¡Hola!",
+     "it": "Ciao!"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "label": "Le vocali",
+   "desc": "",
+   "t": "casa",
+   "it": "casa"
+  },
+  {
+   "label": "Le vocali",
+   "desc": "",
+   "t": "mesa",
+   "it": "tavolo"
+  },
+  {
+   "label": "Le vocali",
+   "desc": "",
+   "t": "libro",
+   "it": "libro"
+  },
+  {
+   "label": "Le vocali",
+   "desc": "",
+   "t": "uno",
+   "it": "uno"
+  },
+  {
+   "label": "C e Z",
+   "desc": "",
+   "t": "cena",
+   "it": "cena"
+  },
+  {
+   "label": "C e Z",
+   "desc": "",
+   "t": "cinco",
+   "it": "cinque"
+  },
+  {
+   "label": "C e Z",
+   "desc": "",
+   "t": "zapato",
+   "it": "scarpa"
+  },
+  {
+   "label": "C e Z",
+   "desc": "",
+   "t": "gracias",
+   "it": "grazie"
+  },
+  {
+   "label": "C dura e QU",
+   "desc": "",
+   "t": "casa",
+   "it": "casa"
+  },
+  {
+   "label": "C dura e QU",
+   "desc": "",
+   "t": "queso",
+   "it": "formaggio"
+  },
+  {
+   "label": "C dura e QU",
+   "desc": "",
+   "t": "aquí",
+   "it": "qui"
+  },
+  {
+   "label": "J e G davanti a e, i",
+   "desc": "",
+   "t": "jamón",
+   "it": "prosciutto"
+  },
+  {
+   "label": "J e G davanti a e, i",
+   "desc": "",
+   "t": "jugar",
+   "it": "giocare"
+  },
+  {
+   "label": "J e G davanti a e, i",
+   "desc": "",
+   "t": "gente",
+   "it": "gente"
+  },
+  {
+   "label": "J e G davanti a e, i",
+   "desc": "",
+   "t": "gimnasio",
+   "it": "palestra"
+  },
+  {
+   "label": "GU, GÜ",
+   "desc": "",
+   "t": "guerra",
+   "it": "guerra"
+  },
+  {
+   "label": "GU, GÜ",
+   "desc": "",
+   "t": "guitarra",
+   "it": "chitarra"
+  },
+  {
+   "label": "GU, GÜ",
+   "desc": "",
+   "t": "pingüino",
+   "it": "pinguino"
+  },
+  {
+   "label": "H muta",
+   "desc": "",
+   "t": "hola",
+   "it": "ciao"
+  },
+  {
+   "label": "H muta",
+   "desc": "",
+   "t": "hacer",
+   "it": "fare"
+  },
+  {
+   "label": "H muta",
+   "desc": "",
+   "t": "hoy",
+   "it": "oggi"
+  },
+  {
+   "label": "LL e Y",
+   "desc": "",
+   "t": "llamar",
+   "it": "chiamare"
+  },
+  {
+   "label": "LL e Y",
+   "desc": "",
+   "t": "calle",
+   "it": "strada"
+  },
+  {
+   "label": "LL e Y",
+   "desc": "",
+   "t": "yo",
+   "it": "io"
+  },
+  {
+   "label": "Ñ e CH",
+   "desc": "",
+   "t": "España",
+   "it": "Spagna"
+  },
+  {
+   "label": "Ñ e CH",
+   "desc": "",
+   "t": "mañana",
+   "it": "domani"
+  },
+  {
+   "label": "Ñ e CH",
+   "desc": "",
+   "t": "mucho",
+   "it": "molto"
+  },
+  {
+   "label": "Ñ e CH",
+   "desc": "",
+   "t": "noche",
+   "it": "notte"
+  },
+  {
+   "label": "R e RR",
+   "desc": "",
+   "t": "pero",
+   "it": "ma"
+  },
+  {
+   "label": "R e RR",
+   "desc": "",
+   "t": "perro",
+   "it": "cane"
+  },
+  {
+   "label": "R e RR",
+   "desc": "",
+   "t": "rápido",
+   "it": "veloce"
+  },
+  {
+   "label": "B e V",
+   "desc": "",
+   "t": "vino",
+   "it": "vino"
+  },
+  {
+   "label": "B e V",
+   "desc": "",
+   "t": "bien",
+   "it": "bene"
+  },
+  {
+   "label": "B e V",
+   "desc": "",
+   "t": "beber",
+   "it": "bere"
+  },
+  {
+   "label": "S sempre sorda",
+   "desc": "",
+   "t": "casa",
+   "it": "casa"
+  },
+  {
+   "label": "S sempre sorda",
+   "desc": "",
+   "t": "mesa",
+   "it": "tavolo"
+  },
+  {
+   "label": "S sempre sorda",
+   "desc": "",
+   "t": "rosa",
+   "it": "rosa"
+  },
+  {
+   "label": "L'accento",
+   "desc": "",
+   "t": "hablo",
+   "it": "parlo"
+  },
+  {
+   "label": "L'accento",
+   "desc": "",
+   "t": "hablan",
+   "it": "parlano"
+  },
+  {
+   "label": "L'accento",
+   "desc": "",
+   "t": "hablar",
+   "it": "parlare"
+  },
+  {
+   "label": "L'accento",
+   "desc": "",
+   "t": "habló",
+   "it": "parlò"
+  },
+  {
+   "label": "L'accento",
+   "desc": "",
+   "t": "teléfono",
+   "it": "telefono"
+  },
+  {
+   "label": "¿ e ¡",
+   "desc": "",
+   "t": "¿Qué tal?",
+   "it": "Come va?"
+  },
+  {
+   "label": "¿ e ¡",
+   "desc": "",
+   "t": "¡Hola!",
+   "it": "Ciao!"
+  }
+ ]
+}

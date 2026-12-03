@@ -1,0 +1,613 @@
+{
+ "n": 17,
+ "title": "Scuola e studio",
+ "intro": "Impari il vocabolario della scuola e dello studio: libri, lezioni, esami, insegnanti. Impari anche i pronomi «me, te, le» e la forma «se lo». Ti serve per parlare di studio, corsi e imparare lo spagnolo.",
+ "words": [
+  {
+   "w": "la historia",
+   "it": "storia, racconto",
+   "pos": "n",
+   "note": "",
+   "ex": "Me gusta la historia de España.",
+   "ex_it": "Mi piace la storia della Spagna."
+  },
+  {
+   "w": "la palabra",
+   "it": "parola",
+   "pos": "n",
+   "note": "",
+   "ex": "No conozco esta palabra.",
+   "ex_it": "Non conosco questa parola."
+  },
+  {
+   "w": "la prueba",
+   "it": "prova, test",
+   "pos": "n",
+   "note": "",
+   "ex": "Mañana tengo una prueba de inglés.",
+   "ex_it": "Domani ho una prova d'inglese."
+  },
+  {
+   "w": "el libro",
+   "it": "libro",
+   "pos": "n",
+   "note": "",
+   "ex": "Estoy leyendo un libro muy bueno.",
+   "ex_it": "Sto leggendo un libro molto bello."
+  },
+  {
+   "w": "aprender",
+   "it": "imparare",
+   "pos": "v",
+   "note": "",
+   "ex": "Quiero aprender español rápido.",
+   "ex_it": "Voglio imparare lo spagnolo in fretta."
+  },
+  {
+   "w": "enseñar",
+   "it": "insegnare, mostrare",
+   "pos": "v",
+   "note": "",
+   "ex": "Mi hermano me enseña a nadar.",
+   "ex_it": "Mio fratello mi insegna a nuotare."
+  },
+  {
+   "w": "explicar",
+   "it": "spiegare",
+   "pos": "v",
+   "note": "",
+   "ex": "¿Puede explicar esta regla?",
+   "ex_it": "Può spiegare questa regola?"
+  },
+  {
+   "w": "el puesto",
+   "it": "posto, incarico",
+   "pos": "n",
+   "note": "",
+   "ex": "Busco un puesto en la escuela.",
+   "ex_it": "Cerco un posto nella scuola."
+  },
+  {
+   "w": "el resto",
+   "it": "resto",
+   "pos": "n",
+   "note": "",
+   "ex": "El resto lo hacemos mañana.",
+   "ex_it": "Il resto lo facciamo domani."
+  },
+  {
+   "w": "la falta",
+   "it": "mancanza, errore",
+   "pos": "n",
+   "note": "hacer falta = servire",
+   "ex": "Me hace falta más tiempo.",
+   "ex_it": "Mi serve più tempo."
+  },
+  {
+   "w": "descubrir",
+   "it": "scoprire",
+   "pos": "v",
+   "note": "",
+   "ex": "Quiero descubrir cosas nuevas.",
+   "ex_it": "Voglio scoprire cose nuove."
+  },
+  {
+   "w": "el trato",
+   "it": "trattamento, accordo",
+   "pos": "n",
+   "note": "",
+   "ex": "El trato con los alumnos es bueno.",
+   "ex_it": "Il rapporto con gli alunni è buono."
+  },
+  {
+   "w": "la universidad",
+   "it": "università",
+   "pos": "n",
+   "note": "",
+   "ex": "Mi hija va a la universidad.",
+   "ex_it": "Mia figlia va all'università."
+  },
+  {
+   "w": "la nota",
+   "it": "voto, nota",
+   "pos": "n",
+   "note": "",
+   "ex": "Saqué buena nota en el examen.",
+   "ex_it": "Ho preso un buon voto all'esame."
+  },
+  {
+   "w": "el tema",
+   "it": "tema, argomento",
+   "pos": "n",
+   "note": "maschile: el tema",
+   "ex": "El tema de hoy es la salud.",
+   "ex_it": "L'argomento di oggi è la salute."
+  },
+  {
+   "w": "inteligente",
+   "it": "intelligente",
+   "pos": "adj",
+   "note": "vale per maschile e femminile",
+   "ex": "Mi hijo es muy inteligente.",
+   "ex_it": "Mio figlio è molto intelligente."
+  },
+  {
+   "w": "estudiar",
+   "it": "studiare",
+   "pos": "v",
+   "note": "",
+   "ex": "Estudio español dos horas al día.",
+   "ex_it": "Studio spagnolo due ore al giorno."
+  },
+  {
+   "w": "el estudio",
+   "it": "studio",
+   "pos": "n",
+   "note": "",
+   "ex": "El estudio de idiomas es útil.",
+   "ex_it": "Lo studio delle lingue è utile."
+  },
+  {
+   "w": "el arte",
+   "it": "arte",
+   "pos": "n",
+   "note": "maschile al singolare, femminile al plurale: las artes",
+   "ex": "Me gusta el arte moderno.",
+   "ex_it": "Mi piace l'arte moderna."
+  },
+  {
+   "w": "el ejemplo",
+   "it": "esempio",
+   "pos": "n",
+   "note": "",
+   "ex": "Dame un ejemplo, por favor.",
+   "ex_it": "Dammi un esempio, per favore."
+  },
+  {
+   "w": "la memoria",
+   "it": "memoria",
+   "pos": "n",
+   "note": "",
+   "ex": "Tengo buena memoria para los nombres.",
+   "ex_it": "Ho una buona memoria per i nomi."
+  },
+  {
+   "w": "el colegio",
+   "it": "scuola (elementare o media)",
+   "pos": "n",
+   "note": "FALSO AMICO: non è \"collegio\"",
+   "ex": "Mis hijos van al colegio en autobús.",
+   "ex_it": "I miei figli vanno a scuola in autobus."
+  },
+  {
+   "w": "el examen",
+   "it": "esame",
+   "pos": "n",
+   "note": "",
+   "ex": "El examen es el lunes.",
+   "ex_it": "L'esame è lunedì."
+  },
+  {
+   "w": "inventar",
+   "it": "inventare",
+   "pos": "v",
+   "note": "",
+   "ex": "Los niños inventan juegos.",
+   "ex_it": "I bambini inventano giochi."
+  },
+  {
+   "w": "el científico",
+   "it": "scienziato",
+   "pos": "n",
+   "note": "femminile: la científica",
+   "ex": "Mi vecino es un científico.",
+   "ex_it": "Il mio vicino è uno scienziato."
+  },
+  {
+   "w": "la teoría",
+   "it": "teoria",
+   "pos": "n",
+   "note": "",
+   "ex": "Primero estudiamos la teoría.",
+   "ex_it": "Prima studiamo la teoria."
+  },
+  {
+   "w": "la página",
+   "it": "pagina",
+   "pos": "n",
+   "note": "",
+   "ex": "Abre el libro en la página diez.",
+   "ex_it": "Apri il libro a pagina dieci."
+  },
+  {
+   "w": "sabio",
+   "it": "saggio",
+   "pos": "adj",
+   "note": "femminile: sabia",
+   "ex": "Mi abuelo es muy sabio.",
+   "ex_it": "Mio nonno è molto saggio."
+  },
+  {
+   "w": "la ciencia",
+   "it": "scienza",
+   "pos": "n",
+   "note": "",
+   "ex": "Me gusta la ciencia.",
+   "ex_it": "Mi piace la scienza."
+  },
+  {
+   "w": "la pintura",
+   "it": "pittura",
+   "pos": "n",
+   "note": "",
+   "ex": "La pintura del museo es famosa.",
+   "ex_it": "La pittura del museo è famosa."
+  },
+  {
+   "w": "la lección",
+   "it": "lezione",
+   "pos": "n",
+   "note": "",
+   "ex": "La lección empieza a las cinco.",
+   "ex_it": "La lezione inizia alle cinque."
+  },
+  {
+   "w": "el curso",
+   "it": "corso",
+   "pos": "n",
+   "note": "",
+   "ex": "Hago un curso de cocina.",
+   "ex_it": "Faccio un corso di cucina."
+  },
+  {
+   "w": "el instituto",
+   "it": "liceo, istituto",
+   "pos": "n",
+   "note": "in Spagna: scuola superiore",
+   "ex": "Mi hermana va al instituto.",
+   "ex_it": "Mia sorella va al liceo."
+  },
+  {
+   "w": "la letra",
+   "it": "lettera, testo",
+   "pos": "n",
+   "note": "anche \"testo di una canzone\"",
+   "ex": "¿Qué letra es esta?",
+   "ex_it": "Che lettera è questa?"
+  },
+  {
+   "w": "el conocimiento",
+   "it": "conoscenza",
+   "pos": "n",
+   "note": "",
+   "ex": "Tiene mucho conocimiento del tema.",
+   "ex_it": "Ha molta conoscenza dell'argomento."
+  },
+  {
+   "w": "la inteligencia",
+   "it": "intelligenza",
+   "pos": "n",
+   "note": "",
+   "ex": "Tiene mucha inteligencia.",
+   "ex_it": "Ha molta intelligenza."
+  },
+  {
+   "w": "pintar",
+   "it": "dipingere, pitturare",
+   "pos": "v",
+   "note": "",
+   "ex": "Voy a pintar mi casa.",
+   "ex_it": "Dipingo la mia casa."
+  },
+  {
+   "w": "la explicación",
+   "it": "spiegazione",
+   "pos": "n",
+   "note": "",
+   "ex": "Su explicación es muy clara.",
+   "ex_it": "La sua spiegazione è molto chiara."
+  },
+  {
+   "w": "la traducción",
+   "it": "traduzione",
+   "pos": "n",
+   "note": "",
+   "ex": "Necesito una traducción rápida.",
+   "ex_it": "Mi serve una traduzione rapida."
+  },
+  {
+   "w": "la educación",
+   "it": "istruzione, buona educazione",
+   "pos": "n",
+   "note": "",
+   "ex": "La educación es muy importante.",
+   "ex_it": "L'istruzione è molto importante."
+  },
+  {
+   "w": "la conferencia",
+   "it": "conferenza",
+   "pos": "n",
+   "note": "",
+   "ex": "La conferencia es a las seis.",
+   "ex_it": "La conferenza è alle sei."
+  },
+  {
+   "w": "el análisis",
+   "it": "analisi",
+   "pos": "n",
+   "note": "maschile: el análisis",
+   "ex": "Hago un análisis del problema.",
+   "ex_it": "Faccio un'analisi del problema."
+  },
+  {
+   "w": "la frase",
+   "it": "frase",
+   "pos": "n",
+   "note": "",
+   "ex": "Esta frase es muy larga.",
+   "ex_it": "Questa frase è molto lunga."
+  },
+  {
+   "w": "el experimento",
+   "it": "esperimento",
+   "pos": "n",
+   "note": "",
+   "ex": "Hacemos un experimento hoy.",
+   "ex_it": "Oggi facciamo un esperimento."
+  },
+  {
+   "w": "la cultura",
+   "it": "cultura",
+   "pos": "n",
+   "note": "",
+   "ex": "Me interesa la cultura española.",
+   "ex_it": "Mi interessa la cultura spagnola."
+  },
+  {
+   "w": "el dibujo",
+   "it": "disegno",
+   "pos": "n",
+   "note": "",
+   "ex": "Mi hijo hace un dibujo.",
+   "ex_it": "Mio figlio fa un disegno."
+  },
+  {
+   "w": "el alumno",
+   "it": "alunno",
+   "pos": "n",
+   "note": "femminile: la alumna",
+   "ex": "Cada alumno tiene un libro.",
+   "ex_it": "Ogni alunno ha un libro."
+  },
+  {
+   "w": "el método",
+   "it": "metodo",
+   "pos": "n",
+   "note": "",
+   "ex": "Es un método muy fácil.",
+   "ex_it": "È un metodo molto facile."
+  },
+  {
+   "w": "traducir",
+   "it": "tradurre",
+   "pos": "v",
+   "note": "irregolare: traduzco, traduces",
+   "ex": "Quiero traducir esta carta.",
+   "ex_it": "Voglio tradurre questa lettera."
+  },
+  {
+   "w": "la lectura",
+   "it": "lettura",
+   "pos": "n",
+   "note": "",
+   "ex": "La lectura es mi hobby.",
+   "ex_it": "La lettura è il mio hobby."
+  }
+ ],
+ "grammar": {
+  "title": "Pronomi complemento indiretto e «se lo»",
+  "text": [
+   "Il complemento indiretto risponde a «a chi?»: me (a me), te (a te), le (a lui, a lei, a Lei), nos (a noi), os (a voi), les (a loro). Vanno prima del verbo: «Me das el libro» = «Mi dai il libro».",
+   "Quando hai insieme il pronome indiretto e quello diretto, l'indiretto viene prima: «Me lo das». Ma se l'indiretto è «le» o «les» e c'è «lo, la, los, las», diventa «se»: «Le doy el libro» → «Se lo doy» (non «le lo»).",
+   "In italiano è simile: «Glielo do». Ricorda: se = a lui, a lei, a Lei, a loro."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "Indiretto",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "a me",
+     "me",
+     "Me explica la lección."
+    ],
+    [
+     "a te",
+     "te",
+     "Te explico la lección."
+    ],
+    [
+     "a lui, a lei, a Lei",
+     "le",
+     "Le explico la lección."
+    ],
+    [
+     "a noi",
+     "nos",
+     "Nos explica la lección."
+    ],
+    [
+     "a voi",
+     "os",
+     "Os explico la lección."
+    ],
+    [
+     "a loro",
+     "les",
+     "Les explico la lección."
+    ],
+    [
+     "lo / la a lui o a loro",
+     "se lo, se la",
+     "Se lo explico."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "El profesor me explica la lección.",
+    "it": "L'insegnante mi spiega la lezione."
+   },
+   {
+    "t": "Te mando el libro mañana.",
+    "it": "Ti mando il libro domani."
+   },
+   {
+    "t": "Le doy el libro a Ana.",
+    "it": "Do il libro ad Ana."
+   },
+   {
+    "t": "Se lo doy hoy.",
+    "it": "Glielo do oggi."
+   },
+   {
+    "t": "Nos enseñan español en clase.",
+    "it": "Ci insegnano spagnolo in classe."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "A lezione di spagnolo",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Hola, Carlos. ¿Estudias para el examen?",
+    "it": "Ciao, Carlos. Studi per l'esame?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Sí, mañana tengo una prueba de español.",
+    "it": "Sì, domani ho una prova di spagnolo."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿Es difícil?",
+    "it": "È difficile?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Un poco. No conozco muchas palabras nuevas.",
+    "it": "Un po'. Non conosco molte parole nuove."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Yo te ayudo. Tengo una lista de vocabulario.",
+    "it": "Ti aiuto io. Ho una lista di vocaboli."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "¿Me la puedes mandar por correo?",
+    "it": "Me la puoi mandare per email?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Claro, te la mando ahora mismo.",
+    "it": "Certo, te la mando subito."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Gracias. Y la profesora, ¿explica bien?",
+    "it": "Grazie. E l'insegnante, spiega bene?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Sí, nos explica todo con ejemplos.",
+    "it": "Sì, ci spiega tutto con esempi."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Qué bien. Voy a estudiar tres horas hoy.",
+    "it": "Che bello. Oggi studio tre ore."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Mucha suerte, ¡seguro que sacas buena nota!",
+    "it": "Buona fortuna, sicuramente prendi un buon voto!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "No entiendo esta palabra.",
+   "it": "Non capisco questa parola."
+  },
+  {
+   "t": "¿Puede explicarlo otra vez?",
+   "it": "Può spiegarlo un'altra volta?"
+  },
+  {
+   "t": "¿Cómo se dice «palestra» en español?",
+   "it": "Come si dice «palestra» in spagnolo?"
+  },
+  {
+   "t": "Estoy aprendiendo español.",
+   "it": "Sto imparando lo spagnolo."
+  },
+  {
+   "t": "Hablo despacio, por favor.",
+   "it": "Parli piano, per favore."
+  },
+  {
+   "t": "¿Qué significa esta frase?",
+   "it": "Che cosa significa questa frase?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Mi spiega la lezione.»",
+   "a": "Me explica la lección."
+  },
+  {
+   "q": "Completa: «Yo ___ doy el libro a Ana.» (a lei)",
+   "a": "Yo le doy el libro a Ana."
+  },
+  {
+   "q": "Sostituisci con «se lo»: «Doy el libro a Ana.»",
+   "a": "Se lo doy."
+  },
+  {
+   "q": "Traduci: «Ci insegnano spagnolo.»",
+   "a": "Nos enseñan español."
+  },
+  {
+   "q": "Scegli: «Te (mando / mandas) el libro.» (io)",
+   "a": "Te mando el libro."
+  },
+  {
+   "q": "Traduci: «Domani ho un esame.»",
+   "a": "Mañana tengo un examen."
+  },
+  {
+   "q": "Completa: «Quiero ___ esta frase.» (tradurre)",
+   "a": "Quiero traducir esta frase."
+  },
+  {
+   "q": "Traduci: «Studio spagnolo due ore al giorno.»",
+   "a": "Estudio español dos horas al día."
+  }
+ ],
+ "tip": "Per imparare in fretta ripeti le frasi ad alta voce con l'audio: in spagnolo ogni lettera si pronuncia quasi sempre allo stesso modo. Studia pochi minuti ogni giorno, meglio di un'ora una volta a settimana."
+}

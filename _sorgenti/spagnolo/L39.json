@@ -1,0 +1,597 @@
+{
+ "n": 39,
+ "title": "Aggettivi utili",
+ "intro": "In questa lezione impari 50 aggettivi molto utili per descrivere persone, cose e situazioni. Vedrai anche i falsi amici, cioè le parole spagnole che assomigliano all'italiano ma hanno un altro significato. Riconoscerli ti evita figuracce nelle conversazioni.",
+ "words": [
+  {
+   "w": "caliente",
+   "it": "caldo",
+   "pos": "adj",
+   "note": "invariabile al femminile; estar caliente = essere caldo",
+   "ex": "El café está muy caliente.",
+   "ex_it": "Il caffè è molto caldo."
+  },
+  {
+   "w": "militar",
+   "it": "militare",
+   "pos": "adj",
+   "note": "invariabile; el militar = il militare",
+   "ex": "Mi hermano hace el servicio militar.",
+   "ex_it": "Mio fratello fa il servizio militare."
+  },
+  {
+   "w": "puro",
+   "it": "puro",
+   "pos": "adj",
+   "note": "femminile: pura",
+   "ex": "El aire de la montaña es puro.",
+   "ex_it": "L'aria di montagna è pura."
+  },
+  {
+   "w": "poderoso",
+   "it": "potente",
+   "pos": "adj",
+   "note": "femminile: poderosa",
+   "ex": "Es un motor muy poderoso.",
+   "ex_it": "È un motore molto potente."
+  },
+  {
+   "w": "contrario",
+   "it": "contrario",
+   "pos": "adj",
+   "note": "femminile: contraria; al contrario = al contrario",
+   "ex": "Opino lo contrario que tú.",
+   "ex_it": "La penso al contrario di te."
+  },
+  {
+   "w": "inmediato",
+   "it": "immediato",
+   "pos": "adj",
+   "note": "femminile: inmediata; de inmediato = subito",
+   "ex": "Necesito una respuesta inmediata.",
+   "ex_it": "Mi serve una risposta immediata."
+  },
+  {
+   "w": "social",
+   "it": "sociale",
+   "pos": "adj",
+   "note": "invariabile; redes sociales = social network",
+   "ex": "Es un problema social importante.",
+   "ex_it": "È un importante problema sociale."
+  },
+  {
+   "w": "superior",
+   "it": "superiore",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Mi nivel es superior al tuyo.",
+   "ex_it": "Il mio livello è superiore al tuo."
+  },
+  {
+   "w": "quieto",
+   "it": "fermo, tranquillo",
+   "pos": "adj",
+   "note": "femminile: quieta; estate quieto = stai fermo",
+   "ex": "Estate quieto un momento.",
+   "ex_it": "Stai fermo un momento."
+  },
+  {
+   "w": "central",
+   "it": "centrale",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "La oficina central está en Madrid.",
+   "ex_it": "L'ufficio centrale è a Madrid."
+  },
+  {
+   "w": "grandioso",
+   "it": "grandioso",
+   "pos": "adj",
+   "note": "femminile: grandiosa",
+   "ex": "Fue un concierto grandioso.",
+   "ex_it": "È stato un concerto grandioso."
+  },
+  {
+   "w": "impresionante",
+   "it": "impressionante",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "El paisaje es impresionante.",
+   "ex_it": "Il paesaggio è impressionante."
+  },
+  {
+   "w": "ciego",
+   "it": "cieco",
+   "pos": "adj",
+   "note": "femminile: ciega",
+   "ex": "Mi abuelo es ciego desde joven.",
+   "ex_it": "Mio nonno è cieco da giovane."
+  },
+  {
+   "w": "secundario",
+   "it": "secondario",
+   "pos": "adj",
+   "note": "femminile: secundaria",
+   "ex": "Es un problema secundario.",
+   "ex_it": "È un problema secondario."
+  },
+  {
+   "w": "afortunado",
+   "it": "fortunato",
+   "pos": "adj",
+   "note": "femminile: afortunada",
+   "ex": "Soy muy afortunado por mi familia.",
+   "ex_it": "Sono molto fortunato per la mia famiglia."
+  },
+  {
+   "w": "civil",
+   "it": "civile",
+   "pos": "adj",
+   "note": "invariabile; estado civil = stato civile",
+   "ex": "Mi estado civil es soltero.",
+   "ex_it": "Il mio stato civile è celibe."
+  },
+  {
+   "w": "firme",
+   "it": "fermo, saldo",
+   "pos": "adj",
+   "note": "invariabile; ¡firmes! = attenti!",
+   "ex": "Mantén la espalda firme al levantar.",
+   "ex_it": "Tieni la schiena salda quando sollevi."
+  },
+  {
+   "w": "anterior",
+   "it": "precedente",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "El año anterior fue muy duro.",
+   "ex_it": "L'anno precedente è stato molto duro."
+  },
+  {
+   "w": "adecuado",
+   "it": "adeguato",
+   "pos": "adj",
+   "note": "femminile: adecuada",
+   "ex": "Es la ropa adecuada para correr.",
+   "ex_it": "È l'abbigliamento adatto per correre."
+  },
+  {
+   "w": "mundial",
+   "it": "mondiale",
+   "pos": "adj",
+   "note": "invariabile; el mundial = il mondiale",
+   "ex": "Es una marca de fama mundial.",
+   "ex_it": "È una marca di fama mondiale."
+  },
+  {
+   "w": "bravo",
+   "it": "bravo, coraggioso, feroce",
+   "pos": "adj",
+   "note": "FALSO AMICO: bravo = anche \"arrabbiato\" in America Latina; toro bravo = toro da corrida",
+   "ex": "¡Bravo! Has corrido muy bien.",
+   "ex_it": "Bravo! Hai corso molto bene."
+  },
+  {
+   "w": "asombroso",
+   "it": "stupefacente",
+   "pos": "adj",
+   "note": "femminile: asombrosa",
+   "ex": "Es un resultado asombroso.",
+   "ex_it": "È un risultato stupefacente."
+  },
+  {
+   "w": "mágico",
+   "it": "magico",
+   "pos": "adj",
+   "note": "femminile: mágica",
+   "ex": "El mago hace un truco mágico.",
+   "ex_it": "Il mago fa un trucco magico."
+  },
+  {
+   "w": "interno",
+   "it": "interno",
+   "pos": "adj",
+   "note": "femminile: interna",
+   "ex": "Es un problema interno del club.",
+   "ex_it": "È un problema interno del club."
+  },
+  {
+   "w": "descubierto",
+   "it": "scoperto",
+   "pos": "adj",
+   "note": "femminile: descubierta; participio di descubrir",
+   "ex": "El tesoro fue descubierto ayer.",
+   "ex_it": "Il tesoro è stato scoperto ieri."
+  },
+  {
+   "w": "curioso",
+   "it": "curioso",
+   "pos": "adj",
+   "note": "femminile: curiosa; anche \"strano\"",
+   "ex": "Es un caso muy curioso.",
+   "ex_it": "È un caso molto curioso."
+  },
+  {
+   "w": "aburrido",
+   "it": "annoiato, noioso",
+   "pos": "adj",
+   "note": "ser aburrido = noioso; estar aburrido = annoiato",
+   "ex": "La película es muy aburrida.",
+   "ex_it": "Il film è molto noioso."
+  },
+  {
+   "w": "magnífico",
+   "it": "magnifico",
+   "pos": "adj",
+   "note": "femminile: magnífica",
+   "ex": "Hace un día magnífico hoy.",
+   "ex_it": "Oggi fa una giornata magnifica."
+  },
+  {
+   "w": "obvio",
+   "it": "ovvio",
+   "pos": "adj",
+   "note": "femminile: obvia",
+   "ex": "Es obvio que tienes razón.",
+   "ex_it": "È ovvio che hai ragione."
+  },
+  {
+   "w": "desesperado",
+   "it": "disperato",
+   "pos": "adj",
+   "note": "femminile: desesperada",
+   "ex": "Estoy desesperado, no encuentro trabajo.",
+   "ex_it": "Sono disperato, non trovo lavoro."
+  },
+  {
+   "w": "exterior",
+   "it": "esterno",
+   "pos": "adj",
+   "note": "invariabile; el exterior = l'esterno",
+   "ex": "La puerta exterior está cerrada.",
+   "ex_it": "La porta esterna è chiusa."
+  },
+  {
+   "w": "mental",
+   "it": "mentale",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Hacemos un ejercicio mental.",
+   "ex_it": "Facciamo un esercizio mentale."
+  },
+  {
+   "w": "adorable",
+   "it": "adorabile",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Tu perro es adorable.",
+   "ex_it": "Il tuo cane è adorabile."
+  },
+  {
+   "w": "disponible",
+   "it": "disponibile",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "¿Hay una mesa disponible?",
+   "ex_it": "C'è un tavolo disponibile?"
+  },
+  {
+   "w": "positivo",
+   "it": "positivo",
+   "pos": "adj",
+   "note": "femminile: positiva",
+   "ex": "Mi resultado fue positivo.",
+   "ex_it": "Il mio risultato è stato positivo."
+  },
+  {
+   "w": "mínimo",
+   "it": "minimo",
+   "pos": "adj",
+   "note": "femminile: mínima",
+   "ex": "Necesito el mínimo de ruido.",
+   "ex_it": "Mi serve il minimo di rumore."
+  },
+  {
+   "w": "auténtico",
+   "it": "autentico",
+   "pos": "adj",
+   "note": "femminile: auténtica",
+   "ex": "Es un jamón auténtico de Jabugo.",
+   "ex_it": "È un prosciutto autentico di Jabugo."
+  },
+  {
+   "w": "aéreo",
+   "it": "aereo",
+   "pos": "adj",
+   "note": "femminile: aérea; línea aérea = compagnia aerea",
+   "ex": "Viajo con una línea aérea barata.",
+   "ex_it": "Viaggio con una compagnia aerea economica."
+  },
+  {
+   "w": "desagradable",
+   "it": "sgradevole",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Es una noticia desagradable.",
+   "ex_it": "È una notizia sgradevole."
+  },
+  {
+   "w": "extremo",
+   "it": "estremo",
+   "pos": "adj",
+   "note": "femminile: extrema",
+   "ex": "Hace un frío extremo hoy.",
+   "ex_it": "Oggi fa un freddo estremo."
+  },
+  {
+   "w": "noble",
+   "it": "nobile",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Es un gesto muy noble.",
+   "ex_it": "È un gesto molto nobile."
+  },
+  {
+   "w": "incómodo",
+   "it": "scomodo",
+   "pos": "adj",
+   "note": "femminile: incómoda",
+   "ex": "Este sillón es muy incómodo.",
+   "ex_it": "Questa poltrona è molto scomoda."
+  },
+  {
+   "w": "máximo",
+   "it": "massimo",
+   "pos": "adj",
+   "note": "femminile: máxima; como máximo = al massimo",
+   "ex": "El máximo son diez personas.",
+   "ex_it": "Il massimo sono dieci persone."
+  },
+  {
+   "w": "clásico",
+   "it": "classico",
+   "pos": "adj",
+   "note": "femminile: clásica; el clásico = il derby tra Real e Barça",
+   "ex": "Es un plato clásico español.",
+   "ex_it": "È un piatto classico spagnolo."
+  },
+  {
+   "w": "emocionante",
+   "it": "emozionante",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "La carrera fue emocionante.",
+   "ex_it": "La gara è stata emozionante."
+  },
+  {
+   "w": "consciente",
+   "it": "consapevole",
+   "pos": "adj",
+   "note": "invariabile; estar consciente = essere cosciente",
+   "ex": "Soy consciente del problema.",
+   "ex_it": "Sono consapevole del problema."
+  },
+  {
+   "w": "espacial",
+   "it": "spaziale",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Vemos un museo espacial.",
+   "ex_it": "Visitiamo un museo spaziale."
+  },
+  {
+   "w": "misterioso",
+   "it": "misterioso",
+   "pos": "adj",
+   "note": "femminile: misteriosa",
+   "ex": "Hay un ruido misterioso en casa.",
+   "ex_it": "C'è un rumore misterioso in casa."
+  },
+  {
+   "w": "actual",
+   "it": "attuale",
+   "pos": "adj",
+   "note": "invariabile; actualmente = oggi, adesso (non \"in realtà\")",
+   "ex": "¿Cuál es tu trabajo actual?",
+   "ex_it": "Qual è il tuo lavoro attuale?"
+  },
+  {
+   "w": "la raíz",
+   "it": "radice",
+   "pos": "n",
+   "note": "femminile; plurale: las raíces",
+   "ex": "La raíz del árbol es profunda.",
+   "ex_it": "La radice dell'albero è profonda."
+  }
+ ],
+ "grammar": {
+  "title": "Falsi amici italiano-spagnolo (burro, salir, embarazada, largo...)",
+  "text": [
+   "Spagnolo e italiano sono molto simili, ma alcune parole ingannano. Burro in spagnolo è l'asino, non il burro (che è mantequilla). Largo significa \"lungo\", non \"largo\" (ancho). Embarazada è \"incinta\", non \"imbarazzata\" (avergonzada).",
+   "Anche i verbi cambiano senso: salir è \"uscire\", non \"salire\" (che in spagnolo è subir). Anche ropa non è \"roba\" ma \"vestiti\".",
+   "La regola d'oro: se una parola ti sembra uguale all'italiano, ricontrollala prima di usarla davanti agli altri."
+  ],
+  "table": {
+   "head": [
+    "Spagnolo",
+    "Significa",
+    "Non significa"
+   ],
+   "rows": [
+    [
+     "burro",
+     "asino",
+     "burro (mantequilla)"
+    ],
+    [
+     "largo",
+     "lungo",
+     "largo (ancho)"
+    ],
+    [
+     "embarazada",
+     "incinta",
+     "imbarazzata"
+    ],
+    [
+     "salir",
+     "uscire",
+     "salire (subir)"
+    ],
+    [
+     "ropa",
+     "vestiti",
+     "roba (cosas)"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Mi madre compra mantequilla.",
+    "it": "Mia madre compra il burro."
+   },
+   {
+    "t": "El camino es largo.",
+    "it": "La strada è lunga."
+   },
+   {
+    "t": "Mi hermana está embarazada.",
+    "it": "Mia sorella è incinta."
+   },
+   {
+    "t": "Salgo de casa a las ocho.",
+    "it": "Esco di casa alle otto."
+   },
+   {
+    "t": "Subo por las escaleras.",
+    "it": "Salgo per le scale."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Una conversación con un malentendido",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Hola, Pablo. ¿Quieres un poco de burro con el pan?",
+    "it": "Ciao, Pablo. Vuoi un po' di burro con il pane?"
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "¿Burro? En español es un animal, ¡qué gracia!",
+    "it": "Burro? In spagnolo è un animale, che buffo!"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Cierto. Aquí se dice mantequilla. Es un falso amigo.",
+    "it": "Vero. Qui si dice mantequilla. È un falso amico."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Entonces, ¿cómo digo \"sono imbarazzato\"?",
+    "it": "Allora, come dico \"sono imbarazzato\"?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Dices \"me da vergüenza\". Embarazada es otra cosa.",
+    "it": "Dici \"me da vergüenza\". Embarazada è un'altra cosa."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "¡Qué susto! Ya me veía en un problema desagradable.",
+    "it": "Che spavento! Mi vedevo già in un problema sgradevole."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Pasa mucho. Es un error muy curioso y común.",
+    "it": "Succede spesso. È un errore molto curioso e comune."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Otra duda: ¿\"largo\" es \"largo\" o \"lungo\"?",
+    "it": "Un altro dubbio: \"largo\" è \"largo\" o \"lungo\"?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Es \"lungo\". Y \"largo\" en italiano es ancho.",
+    "it": "È \"lungo\". E \"largo\" in italiano è ancho."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Gracias, Lucía. Estudiar contigo es emocionante.",
+    "it": "Grazie, Lucía. Studiare con te è emozionante."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Es un falso amigo.",
+   "it": "È un falso amico."
+  },
+  {
+   "t": "Está muy caliente.",
+   "it": "È molto caldo."
+  },
+  {
+   "t": "Es obvio.",
+   "it": "È ovvio."
+  },
+  {
+   "t": "Eso es muy curioso.",
+   "it": "Questo è molto curioso."
+  },
+  {
+   "t": "¿Está disponible?",
+   "it": "È disponibile?"
+  },
+  {
+   "t": "Estoy muy aburrido.",
+   "it": "Mi sto annoiando molto."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «il burro»",
+   "a": "la mantequilla"
+  },
+  {
+   "q": "Traduci: «Esco di casa alle otto.»",
+   "a": "Salgo de casa a las ocho."
+  },
+  {
+   "q": "Completa: El camino es ___. (lungo)",
+   "a": "largo"
+  },
+  {
+   "q": "Traduci: «Mia sorella è incinta.»",
+   "a": "Mi hermana está embarazada."
+  },
+  {
+   "q": "Traduci: «Il caffè è molto caldo.»",
+   "a": "El café está muy caliente."
+  },
+  {
+   "q": "Completa: Es ___ que tienes razón. (ovvio)",
+   "a": "obvio"
+  },
+  {
+   "q": "Scegli: La película es (aburrida / aburrido).",
+   "a": "aburrida"
+  },
+  {
+   "q": "Traduci: «Sono consapevole del problema.»",
+   "a": "Soy consciente del problema."
+  }
+ ],
+ "tip": "Quando una parola spagnola ti sembra \"troppo uguale\" all'italiano, prova a cercarla in un dizionario prima di usarla. Con burro e largo hai già visto due casi: una volta capiti, non li dimentichi più."
+}

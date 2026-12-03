@@ -1,0 +1,608 @@
+{
+ "n": 6,
+ "title": "I verbi indispensabili 2",
+ "intro": "In questa lezione impari altri cinquanta verbi molto usati: mangiare, comprare, pagare, aprire, chiudere, scrivere, leggere. Ti servono per parlare di giornate normali, di lavoro e di acquisti.",
+ "words": [
+  {
+   "w": "pedir",
+   "it": "chiedere, ordinare",
+   "pos": "v",
+   "note": "irregolare: pido, pides, pide, pedimos, pedís, piden; chiede una cosa (non una domanda)",
+   "ex": "Pido un café con leche.",
+   "ex_it": "Ordino un caffè con latte."
+  },
+  {
+   "w": "conseguir",
+   "it": "ottenere, riuscire",
+   "pos": "v",
+   "note": "irregolare come \"pedir\": consigo, consigues, consigue",
+   "ex": "Quiero conseguir un buen trabajo.",
+   "ex_it": "Voglio ottenere un buon lavoro."
+  },
+  {
+   "w": "empezar",
+   "it": "cominciare",
+   "pos": "v",
+   "note": "irregolare: empiezo, empiezas, empieza; \"empezar a + infinito\"",
+   "ex": "La clase empieza a las nueve.",
+   "ex_it": "La lezione comincia alle nove."
+  },
+  {
+   "w": "terminar",
+   "it": "terminare, finire",
+   "pos": "v",
+   "note": "regolare in -ar",
+   "ex": "Termino de trabajar a las seis.",
+   "ex_it": "Finisco di lavorare alle sei."
+  },
+  {
+   "w": "preocupar",
+   "it": "preocupare",
+   "pos": "v",
+   "note": "di solito \"preocuparse\" = preoccuparsi",
+   "ex": "No te preocupes, todo está bien.",
+   "ex_it": "Non preoccuparti, va tutto bene."
+  },
+  {
+   "w": "suponer",
+   "it": "supporre",
+   "pos": "v",
+   "note": "irregolare come \"poner\": supongo, supones, supone",
+   "ex": "Supongo que tienes razón.",
+   "ex_it": "Suppongo che tu abbia ragione."
+  },
+  {
+   "w": "usar",
+   "it": "usare",
+   "pos": "v",
+   "note": "regolare in -ar",
+   "ex": "Uso esta máquina cada día.",
+   "ex_it": "Uso questa macchina ogni giorno."
+  },
+  {
+   "w": "cambiar",
+   "it": "cambiare",
+   "pos": "v",
+   "note": "regolare in -ar",
+   "ex": "Quiero cambiar mi horario.",
+   "ex_it": "Voglio cambiare il mio orario."
+  },
+  {
+   "w": "comer",
+   "it": "mangiare, pranzare",
+   "pos": "v",
+   "note": "regolare in -er; in Spagna si pranza alle due",
+   "ex": "Como en casa a las dos.",
+   "ex_it": "Pranzo a casa alle due."
+  },
+  {
+   "w": "recordar",
+   "it": "ricordare",
+   "pos": "v",
+   "note": "irregolare: recuerdo, recuerdas, recuerda",
+   "ex": "¿Recuerdas mi nombre?",
+   "ex_it": "Ti ricordi il mio nome?"
+  },
+  {
+   "w": "olvidar",
+   "it": "dimenticare",
+   "pos": "v",
+   "note": "regolare in -ar; \"olvidarse de\" = dimenticarsi di",
+   "ex": "Olvido siempre las llaves.",
+   "ex_it": "Dimentico sempre le chiavi."
+  },
+  {
+   "w": "abrir",
+   "it": "aprire",
+   "pos": "v",
+   "note": "regolare in -ir; participio irregolare: abierto",
+   "ex": "El gimnasio abre a las siete.",
+   "ex_it": "La palestra apre alle sette."
+  },
+  {
+   "w": "dormir",
+   "it": "dormire",
+   "pos": "v",
+   "note": "irregolare: duermo, duermes, duerme, dormimos, dormís, duermen",
+   "ex": "Duermo ocho horas cada noche.",
+   "ex_it": "Dormo otto ore ogni notte."
+  },
+  {
+   "w": "mantener",
+   "it": "mantenere",
+   "pos": "v",
+   "note": "irregolare come \"tener\": mantengo, mantienes, mantiene",
+   "ex": "Quiero mantener mi peso.",
+   "ex_it": "Voglio mantenere il mio peso."
+  },
+  {
+   "w": "significar",
+   "it": "significare",
+   "pos": "v",
+   "note": "regolare in -ar",
+   "ex": "¿Qué significa esta palabra?",
+   "ex_it": "Che cosa significa questa parola?"
+  },
+  {
+   "w": "jugar",
+   "it": "giocare",
+   "pos": "v",
+   "note": "irregolare: juego, juegas, juega, jugamos, jugáis, juegan",
+   "ex": "Juego al fútbol los sábados.",
+   "ex_it": "Gioco a calcio il sabato."
+  },
+  {
+   "w": "sacar",
+   "it": "tirare fuori, prendere",
+   "pos": "v",
+   "note": "\"sacar fotos\" = fare foto; \"sacar entradas\" = comprare biglietti",
+   "ex": "Saco la toalla de la bolsa.",
+   "ex_it": "Tiro fuori l'asciugamano dalla borsa."
+  },
+  {
+   "w": "contar",
+   "it": "raccontare, contare",
+   "pos": "v",
+   "note": "irregolare: cuento, cuentas, cuenta",
+   "ex": "Te cuento una cosa.",
+   "ex_it": "Ti racconto una cosa."
+  },
+  {
+   "w": "pagar",
+   "it": "pagare",
+   "pos": "v",
+   "note": "regolare in -ar; io pago, ma \"pagué\" al passato",
+   "ex": "Pago la cuenta con tarjeta.",
+   "ex_it": "Pago il conto con la carta."
+  },
+  {
+   "w": "comprar",
+   "it": "comprare",
+   "pos": "v",
+   "note": "regolare in -ar",
+   "ex": "Compro pan en la tienda.",
+   "ex_it": "Compro il pane al negozio."
+  },
+  {
+   "w": "ocurrir",
+   "it": "accadere",
+   "pos": "v",
+   "note": "regolare in -ir; \"¿qué te ocurre?\" = che ti succede?",
+   "ex": "¿Qué ocurre aquí?",
+   "ex_it": "Che succede qui?"
+  },
+  {
+   "w": "encantar",
+   "it": "piacere moltissimo",
+   "pos": "v",
+   "note": "si usa come \"gustar\": me encanta, me encantan",
+   "ex": "Me encanta este gimnasio.",
+   "ex_it": "Questa palestra mi piace moltissimo."
+  },
+  {
+   "w": "ganar",
+   "it": "vincere, guadagnare",
+   "pos": "v",
+   "note": "regolare in -ar",
+   "ex": "Mi equipo gana hoy.",
+   "ex_it": "La mia squadra vince oggi."
+  },
+  {
+   "w": "suceder",
+   "it": "succedere",
+   "pos": "v",
+   "note": "regolare in -er",
+   "ex": "¿Qué sucede aquí?",
+   "ex_it": "Che succede qui?"
+  },
+  {
+   "w": "leer",
+   "it": "leggere",
+   "pos": "v",
+   "note": "regolare in -er; io leo, tu lees",
+   "ex": "Leo el periódico por la mañana.",
+   "ex_it": "Leggo il giornale la mattina."
+  },
+  {
+   "w": "regresar",
+   "it": "tornare",
+   "pos": "v",
+   "note": "molto usato in America Latina; in Spagna si dice \"volver\"",
+   "ex": "Regreso a casa a las seis.",
+   "ex_it": "Torno a casa alle sei."
+  },
+  {
+   "w": "funcionar",
+   "it": "funzionare",
+   "pos": "v",
+   "note": "regolare in -ar",
+   "ex": "La máquina no funciona.",
+   "ex_it": "La macchina non funziona."
+  },
+  {
+   "w": "enviar",
+   "it": "inviare, mandare",
+   "pos": "v",
+   "note": "irregolare: envío, envías, envía (accento sulla i)",
+   "ex": "Te envío un mensaje luego.",
+   "ex_it": "Ti mando un messaggio dopo."
+  },
+  {
+   "w": "recibir",
+   "it": "ricevere",
+   "pos": "v",
+   "note": "regolare in -ir",
+   "ex": "Recibo muchos mensajes cada día.",
+   "ex_it": "Ricevo molti messaggi ogni giorno."
+  },
+  {
+   "w": "acercar",
+   "it": "avvicinare",
+   "pos": "v",
+   "note": "\"acercarse\" = avvicinarsi",
+   "ex": "Acércate, por favor.",
+   "ex_it": "Avvicinati, per favore."
+  },
+  {
+   "w": "echar",
+   "it": "gettare, mettere",
+   "pos": "v",
+   "note": "\"echar de menos\" = sentire la mancanza",
+   "ex": "Echo de menos a mi familia.",
+   "ex_it": "Sento la mancanza della mia famiglia."
+  },
+  {
+   "w": "escribir",
+   "it": "scrivere",
+   "pos": "v",
+   "note": "regolare in -ir; participio irregolare: escrito",
+   "ex": "Escribo un mensaje a mi madre.",
+   "ex_it": "Scrivo un messaggio a mia madre."
+  },
+  {
+   "w": "beber",
+   "it": "bere",
+   "pos": "v",
+   "note": "regolare in -er",
+   "ex": "Bebo mucha agua en el gimnasio.",
+   "ex_it": "Bevo molta acqua in palestra."
+  },
+  {
+   "w": "caer",
+   "it": "cadere",
+   "pos": "v",
+   "note": "irregolare: caigo, caes, cae",
+   "ex": "Si corres, puedes caer.",
+   "ex_it": "Se corri, puoi cadere."
+  },
+  {
+   "w": "robar",
+   "it": "rubare",
+   "pos": "v",
+   "note": "regolare in -ar",
+   "ex": "Alguien ha robado mi bolsa.",
+   "ex_it": "Qualcuno ha rubato la mia borsa."
+  },
+  {
+   "w": "comenzar",
+   "it": "cominciare",
+   "pos": "v",
+   "note": "irregolare come \"empezar\": comienzo, comienzas",
+   "ex": "La clase comienza ahora.",
+   "ex_it": "La lezione comincia adesso."
+  },
+  {
+   "w": "subir",
+   "it": "salire, caricare",
+   "pos": "v",
+   "note": "regolare in -ir; anche \"aumentare\"",
+   "ex": "Subo por las escaleras.",
+   "ex_it": "Salgo per le scale."
+  },
+  {
+   "w": "meter",
+   "it": "mettere dentro",
+   "pos": "v",
+   "note": "regolare in -er",
+   "ex": "Meto la toalla en la bolsa.",
+   "ex_it": "Metto l'asciugamano nella borsa."
+  },
+  {
+   "w": "permitir",
+   "it": "permettere",
+   "pos": "v",
+   "note": "regolare in -ir",
+   "ex": "No se permite fumar aquí.",
+   "ex_it": "Qui non è permesso fumare."
+  },
+  {
+   "w": "decidir",
+   "it": "decidere",
+   "pos": "v",
+   "note": "regolare in -ir",
+   "ex": "Decido ir mañana.",
+   "ex_it": "Decido di andare domani."
+  },
+  {
+   "w": "sentar",
+   "it": "far sedere",
+   "pos": "v",
+   "note": "di solito \"sentarse\" = sedersi: me siento, te sientas",
+   "ex": "Me siento en la silla.",
+   "ex_it": "Mi siedo sulla sedia."
+  },
+  {
+   "w": "mover",
+   "it": "muovere",
+   "pos": "v",
+   "note": "irregolare: muevo, mueves, mueve, movemos, movéis, mueven",
+   "ex": "No puedo mover el brazo.",
+   "ex_it": "Non riesco a muovere il braccio."
+  },
+  {
+   "w": "cerrar",
+   "it": "chiudere",
+   "pos": "v",
+   "note": "irregolare: cierro, cierras, cierra, cerramos, cerráis, cierran",
+   "ex": "El gimnasio cierra a las diez.",
+   "ex_it": "La palestra chiude alle dieci."
+  },
+  {
+   "w": "sonar",
+   "it": "suonare",
+   "pos": "v",
+   "note": "irregolare: sueno, suenas, suena",
+   "ex": "Mi teléfono suena mucho.",
+   "ex_it": "Il mio telefono suona molto."
+  },
+  {
+   "w": "ocupar",
+   "it": "occupare",
+   "pos": "v",
+   "note": "regolare in -ar; \"ocupado\" = occupato",
+   "ex": "Esta máquina está ocupada.",
+   "ex_it": "Questa macchina è occupata."
+  },
+  {
+   "w": "confiar",
+   "it": "fidarsi",
+   "pos": "v",
+   "note": "regolare in -ar; \"confiar en\" = fidarsi di; io confío",
+   "ex": "Confío en mi entrenador.",
+   "ex_it": "Mi fido del mio allenatore."
+  },
+  {
+   "w": "detener",
+   "it": "fermare",
+   "pos": "v",
+   "note": "irregolare come \"tener\": detengo, detienes",
+   "ex": "El autobús se detiene aquí.",
+   "ex_it": "L'autobus si ferma qui."
+  },
+  {
+   "w": "quitar",
+   "it": "togliere",
+   "pos": "v",
+   "note": "regolare in -ar; \"quitarse\" = togliersi",
+   "ex": "Quito la silla de aquí.",
+   "ex_it": "Tolgo la sedia da qui."
+  },
+  {
+   "w": "convertir",
+   "it": "trasformare",
+   "pos": "v",
+   "note": "irregolare: convierto, conviertes, convierte",
+   "ex": "Convierto horas en minutos.",
+   "ex_it": "Trasformo le ore in minuti."
+  },
+  {
+   "w": "coger",
+   "it": "prendere",
+   "pos": "v",
+   "note": "in Spagna normale; in America Latina è volgare, si usa \"tomar\"",
+   "ex": "Cojo el autobús a las ocho.",
+   "ex_it": "Prendo l'autobus alle otto."
+  }
+ ],
+ "grammar": {
+  "title": "Il presente dei verbi regolari in -ar",
+  "text": [
+   "I verbi in -ar sono i più numerosi e i più regolari. Togli -ar dall'infinito e aggiungi: -o, -as, -a, -amos, -áis, -an. \"Trabajar\" diventa trabajo, trabajas, trabaja, trabajamos, trabajáis, trabajan. Impara questa serie una volta e la userai per centinaia di verbi.",
+   "Come in italiano, il pronome soggetto si omette: la desinenza dice già chi fa l'azione. \"Trabajo en un gimnasio\" basta. Ricorda la forma tú (-as) e la forma usted (-a): al cliente anziano dici \"Usted trabaja aquí\".",
+   "Alcuni verbi in -ar cambiano la vocale della radice nelle persone singolari e nella terza plurale, ma non in nosotros e vosotros: empezar (empiezo, empezamos), contar (cuento, contamos), jugar (juego, jugamos). Le desinenze restano sempre quelle normali."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "trabajar (-ar)",
+    "Italiano"
+   ],
+   "rows": [
+    [
+     "yo",
+     "trabajo",
+     "lavoro"
+    ],
+    [
+     "tú",
+     "trabajas",
+     "lavori"
+    ],
+    [
+     "él / ella / usted",
+     "trabaja",
+     "lavora"
+    ],
+    [
+     "nosotros",
+     "trabajamos",
+     "lavoriamo"
+    ],
+    [
+     "vosotros",
+     "trabajáis",
+     "lavorate"
+    ],
+    [
+     "ellos / ellas / ustedes",
+     "trabajan",
+     "lavorano"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Hablo español con mis clientes.",
+    "it": "Parlo spagnolo con i miei clienti."
+   },
+   {
+    "t": "¿Trabajas por la mañana?",
+    "it": "Lavori la mattina?"
+   },
+   {
+    "t": "Mi hermano compra el pan.",
+    "it": "Mio fratello compra il pane."
+   },
+   {
+    "t": "Nosotros entrenamos cada día.",
+    "it": "Noi ci alleniamo ogni giorno."
+   },
+   {
+    "t": "Vosotros llegáis siempre pronto.",
+    "it": "Voi arrivate sempre presto."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Informazioni sugli orari",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Rocío",
+    "t": "Buenos días. ¿Abrís los domingos?",
+    "it": "Buongiorno. Aprite la domenica?"
+   },
+   {
+    "s": "B",
+    "name": "Álvaro",
+    "t": "Sí, abrimos todos los días, de siete a diez.",
+    "it": "Sì, apriamo tutti i giorni, dalle sette alle dieci."
+   },
+   {
+    "s": "A",
+    "name": "Rocío",
+    "t": "¿Y cuándo empieza la clase de yoga?",
+    "it": "E quando comincia la lezione di yoga?"
+   },
+   {
+    "s": "B",
+    "name": "Álvaro",
+    "t": "Empieza a las nueve y termina a las diez.",
+    "it": "Comincia alle nove e finisce alle dieci."
+   },
+   {
+    "s": "A",
+    "name": "Rocío",
+    "t": "¿Cuánto pago por una clase?",
+    "it": "Quanto pago per una lezione?"
+   },
+   {
+    "s": "B",
+    "name": "Álvaro",
+    "t": "Pagas cinco euros, o ganas una clase gratis si traes a un amigo.",
+    "it": "Paghi cinque euro, o guadagni una lezione gratis se porti un amico."
+   },
+   {
+    "s": "A",
+    "name": "Rocío",
+    "t": "¡Qué bien! Me encanta el yoga, pero a veces olvido la toalla.",
+    "it": "Che bello! Adoro lo yoga, ma a volte dimentico l'asciugamano."
+   },
+   {
+    "s": "B",
+    "name": "Álvaro",
+    "t": "No pasa nada. Aquí compras una toalla por tres euros.",
+    "it": "Non fa niente. Qui compri un asciugamano a tre euro."
+   },
+   {
+    "s": "A",
+    "name": "Rocío",
+    "t": "Perfecto. ¿Puedo enviarte mis datos por correo?",
+    "it": "Perfetto. Posso mandarti i miei dati per email?"
+   },
+   {
+    "s": "B",
+    "name": "Álvaro",
+    "t": "Claro, escribe a la dirección que está en la puerta.",
+    "it": "Certo, scrivi all'indirizzo che c'è sulla porta."
+   },
+   {
+    "s": "A",
+    "name": "Rocío",
+    "t": "Muy bien. Hoy mismo te escribo.",
+    "it": "Molto bene. Ti scrivo oggi stesso."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "¿A qué hora abre el gimnasio?",
+   "it": "A che ora apre la palestra?"
+  },
+  {
+   "t": "La clase empieza a las nueve.",
+   "it": "La lezione comincia alle nove."
+  },
+  {
+   "t": "¿Puedo pagar con tarjeta?",
+   "it": "Posso pagare con la carta?"
+  },
+  {
+   "t": "Me encanta este sitio.",
+   "it": "Questo posto mi piace moltissimo."
+  },
+  {
+   "t": "Lo siento, he olvidado mi tarjeta.",
+   "it": "Mi dispiace, ho dimenticato la mia tessera."
+  },
+  {
+   "t": "Te escribo luego.",
+   "it": "Ti scrivo dopo."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Lavoro in palestra.»",
+   "a": "Trabajo en un gimnasio."
+  },
+  {
+   "q": "Completa: «Nosotros ___ cada día.» (allenarsi: entrenar)",
+   "a": "Nosotros entrenamos cada día."
+  },
+  {
+   "q": "Traduci: «Tu parli spagnolo?»",
+   "a": "¿Hablas español?"
+  },
+  {
+   "q": "Completa: «Ella ___ el pan.» (comprare)",
+   "a": "Ella compra el pan."
+  },
+  {
+   "q": "Scegli la forma giusta: «Vosotros (llegáis / llegan) pronto.»",
+   "a": "Vosotros llegáis pronto."
+  },
+  {
+   "q": "Traduci: «La lezione comincia alle nove.»",
+   "a": "La clase empieza a las nueve."
+  },
+  {
+   "q": "Completa: «Yo ___ muchos mensajes.» (ricevere)",
+   "a": "Yo recibo muchos mensajes."
+  },
+  {
+   "q": "Traduci: «Quanto pago?»",
+   "a": "¿Cuánto pago?"
+  }
+ ],
+ "tip": "Per fissare i verbi, scrivi ogni sera tre frasi su cosa hai fatto oggi usando verbi nuovi: \"Hoy leo, como y escribo\". Poche frasi al giorno valgono più di un'ora di studio una volta ogni tanto."
+}

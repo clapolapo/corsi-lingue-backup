@@ -1,0 +1,605 @@
+{
+ "n": 33,
+ "title": "Parole utili 1",
+ "intro": "In questa lezione impari 50 parole utili: nomi di tutti i giorni e alcuni verbi nuovi. Vedrai anche il congiuntivo presente, il modo che serve per esprimere desideri, dubbi e richieste. Con queste parole puoi già costruire frasi vere al bar, in palestra e al lavoro.",
+ "words": [
+  {
+   "w": "la línea",
+   "it": "linea, riga",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Hay una línea blanca en el suelo.",
+   "ex_it": "C'è una linea bianca sul pavimento."
+  },
+  {
+   "w": "la atención",
+   "it": "attenzione",
+   "pos": "n",
+   "note": "femminile; prestar atención = fare attenzione",
+   "ex": "Presta atención a tu postura.",
+   "ex_it": "Fai attenzione alla tua postura."
+  },
+  {
+   "w": "el gusto",
+   "it": "gusto, piacere",
+   "pos": "n",
+   "note": "mucho gusto = piacere di conoscerti",
+   "ex": "Mucho gusto, soy Pablo.",
+   "ex_it": "Piacere, sono Pablo."
+  },
+  {
+   "w": "la edad",
+   "it": "età",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "¿Qué edad tienes?",
+   "ex_it": "Quanti anni hai?"
+  },
+  {
+   "w": "el montón",
+   "it": "mucchio, un sacco",
+   "pos": "n",
+   "note": "un montón de = un sacco di (colloquiale)",
+   "ex": "Tengo un montón de trabajo hoy.",
+   "ex_it": "Oggi ho un sacco di lavoro."
+  },
+  {
+   "w": "el placer",
+   "it": "piacere",
+   "pos": "n",
+   "note": "maschile; meno comune di gusto",
+   "ex": "Es un placer conocerte.",
+   "ex_it": "È un piacere conoscerti."
+  },
+  {
+   "w": "la señal",
+   "it": "segnale, segno",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "No hay señal en el sótano.",
+   "ex_it": "Non c'è segnale nello scantinato."
+  },
+  {
+   "w": "el principio",
+   "it": "inizio, principio",
+   "pos": "n",
+   "note": "al principio = all'inizio",
+   "ex": "Al principio es difícil, luego mejora.",
+   "ex_it": "All'inizio è difficile, poi migliora."
+  },
+  {
+   "w": "el enemigo",
+   "it": "nemico",
+   "pos": "n",
+   "note": "femminile: la enemiga",
+   "ex": "No tengo enemigos en el gimnasio.",
+   "ex_it": "Non ho nemici in palestra."
+  },
+  {
+   "w": "la muestra",
+   "it": "campione, mostra",
+   "pos": "n",
+   "note": "femminile; muestra gratis = campione gratuito",
+   "ex": "Pedí una muestra de proteína.",
+   "ex_it": "Ho chiesto un campione di proteine."
+  },
+  {
+   "w": "la acción",
+   "it": "azione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Hoy vemos una película de acción.",
+   "ex_it": "Oggi guardiamo un film d'azione."
+  },
+  {
+   "w": "la prisa",
+   "it": "fretta",
+   "pos": "n",
+   "note": "tener prisa = avere fretta",
+   "ex": "Tengo prisa, llego tarde.",
+   "ex_it": "Ho fretta, sono in ritardo."
+  },
+  {
+   "w": "la escena",
+   "it": "scena",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Esa escena me hace reír.",
+   "ex_it": "Quella scena mi fa ridere."
+  },
+  {
+   "w": "la regla",
+   "it": "regola, righello",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La regla principal es calentar antes.",
+   "ex_it": "La regola principale è riscaldarsi prima."
+  },
+  {
+   "w": "el corte",
+   "it": "taglio",
+   "pos": "n",
+   "note": "maschile; la corte = la corte del re",
+   "ex": "Me hice un corte en la mano.",
+   "ex_it": "Mi sono tagliato la mano."
+  },
+  {
+   "w": "la locura",
+   "it": "pazzia, follia",
+   "pos": "n",
+   "note": "femminile; ¡qué locura! = che follia",
+   "ex": "¡Qué locura, hay mil personas!",
+   "ex_it": "Che follia, ci sono mille persone!"
+  },
+  {
+   "w": "la cerveza",
+   "it": "birra",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Una cerveza fría, por favor.",
+   "ex_it": "Una birra fredda, per favore."
+  },
+  {
+   "w": "el bar",
+   "it": "bar",
+   "pos": "n",
+   "note": "in Spagna è il luogo dove si mangia e beve tutto il giorno",
+   "ex": "Quedamos en el bar de la esquina.",
+   "ex_it": "Ci vediamo al bar all'angolo."
+  },
+  {
+   "w": "el intento",
+   "it": "tentativo",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Es mi tercer intento de levantar esto.",
+   "ex_it": "È il mio terzo tentativo di sollevare questo."
+  },
+  {
+   "w": "iniciar",
+   "it": "iniziare, avviare",
+   "pos": "v",
+   "note": "più formale di empezar",
+   "ex": "Iniciamos la clase a las nueve.",
+   "ex_it": "Iniziamo la lezione alle nove."
+  },
+  {
+   "w": "solucionar",
+   "it": "risolvere",
+   "pos": "v",
+   "note": "sinonimo: resolver",
+   "ex": "Voy a solucionar el problema hoy.",
+   "ex_it": "Risolverò il problema oggi."
+  },
+  {
+   "w": "tranquilizar",
+   "it": "tranquillizzare",
+   "pos": "v",
+   "note": "z diventa c: tranquilice",
+   "ex": "Tranquilízate, todo va bien.",
+   "ex_it": "Calmati, va tutto bene."
+  },
+  {
+   "w": "filmar",
+   "it": "filmare, riprendere",
+   "pos": "v",
+   "note": "",
+   "ex": "Filmo mi entrenamiento con el móvil.",
+   "ex_it": "Filmo il mio allenamento con il cellulare."
+  },
+  {
+   "w": "patear",
+   "it": "calciare",
+   "pos": "v",
+   "note": "in Spagna si dice più spesso dar patadas; patear è molto usato in America Latina",
+   "ex": "El niño patea el balón con fuerza.",
+   "ex_it": "Il bambino calcia il pallone con forza."
+  },
+  {
+   "w": "brillar",
+   "it": "brillare",
+   "pos": "v",
+   "note": "",
+   "ex": "Hoy el sol brilla mucho.",
+   "ex_it": "Oggi il sole brilla molto."
+  },
+  {
+   "w": "encajar",
+   "it": "incastrare, andare bene",
+   "pos": "v",
+   "note": "encajar = anche \"stare dentro\"",
+   "ex": "Esta pieza no encaja aquí.",
+   "ex_it": "Questo pezzo non ci sta qui."
+  },
+  {
+   "w": "surgir",
+   "it": "sorgere, nascere",
+   "pos": "v",
+   "note": "g diventa j: surjo",
+   "ex": "Siempre surge algún problema nuevo.",
+   "ex_it": "Salta sempre fuori qualche problema nuovo."
+  },
+  {
+   "w": "diseñar",
+   "it": "progettare, disegnare",
+   "pos": "v",
+   "note": "",
+   "ex": "Diseño mis propias rutinas de ejercicio.",
+   "ex_it": "Progetto le mie routine di allenamento."
+  },
+  {
+   "w": "apetecer",
+   "it": "andare a genio, aver voglia di",
+   "pos": "v",
+   "note": "si usa come gustar; irregolare: apetezco",
+   "ex": "¿Te apetece un café?",
+   "ex_it": "Ti va un caffè?"
+  },
+  {
+   "w": "aclarar",
+   "it": "chiarire, sciacquare",
+   "pos": "v",
+   "note": "",
+   "ex": "Necesito aclarar una duda.",
+   "ex_it": "Devo chiarire un dubbio."
+  },
+  {
+   "w": "garantizar",
+   "it": "garantire",
+   "pos": "v",
+   "note": "z diventa c: garantice",
+   "ex": "Te garantizo que vale la pena.",
+   "ex_it": "Ti garantisco che ne vale la pena."
+  },
+  {
+   "w": "exagerar",
+   "it": "esagerare",
+   "pos": "v",
+   "note": "",
+   "ex": "No exageres con el peso.",
+   "ex_it": "Non esagerare con il peso."
+  },
+  {
+   "w": "operar",
+   "it": "operare",
+   "pos": "v",
+   "note": "",
+   "ex": "Van a operar a mi padre mañana.",
+   "ex_it": "Domani operano mio padre."
+  },
+  {
+   "w": "ahogar",
+   "it": "affogare, soffocare",
+   "pos": "v",
+   "note": "g diventa gu: ahogue",
+   "ex": "No nades solo, puedes ahogarte.",
+   "ex_it": "Non nuotare da solo, puoi affogare."
+  },
+  {
+   "w": "dividir",
+   "it": "dividere",
+   "pos": "v",
+   "note": "",
+   "ex": "Dividimos la cuenta entre todos.",
+   "ex_it": "Dividiamo il conto tra tutti."
+  },
+  {
+   "w": "desarrollar",
+   "it": "sviluppare",
+   "pos": "v",
+   "note": "",
+   "ex": "Quiero desarrollar más fuerza.",
+   "ex_it": "Voglio sviluppare più forza."
+  },
+  {
+   "w": "coincidir",
+   "it": "coincidere, trovarsi",
+   "pos": "v",
+   "note": "",
+   "ex": "Coincidimos en el gimnasio cada lunes.",
+   "ex_it": "Ci troviamo in palestra ogni lunedì."
+  },
+  {
+   "w": "experimentar",
+   "it": "sperimentare, provare",
+   "pos": "v",
+   "note": "",
+   "ex": "Hoy voy a experimentar una clase nueva.",
+   "ex_it": "Oggi provo una lezione nuova."
+  },
+  {
+   "w": "determinar",
+   "it": "determinare",
+   "pos": "v",
+   "note": "",
+   "ex": "Hay que determinar el peso ideal.",
+   "ex_it": "Bisogna stabilire il peso ideale."
+  },
+  {
+   "w": "agotar",
+   "it": "esaurire",
+   "pos": "v",
+   "note": "agotarse = esaurirsi, sfinirsi; agotado = stremato",
+   "ex": "Las entradas se agotan enseguida.",
+   "ex_it": "I biglietti si esauriscono subito."
+  },
+  {
+   "w": "chocar",
+   "it": "scontrarsi, urtare",
+   "pos": "v",
+   "note": "c diventa qu: choque; ¡choca esos cinco! = batti il cinque",
+   "ex": "Dos coches chocaron en la esquina.",
+   "ex_it": "Due auto si sono scontrate all'angolo."
+  },
+  {
+   "w": "oponer",
+   "it": "opporre",
+   "pos": "v",
+   "note": "irregolare come poner: opongo; oponerse a = opporsi a",
+   "ex": "Me opongo a ese cambio de horario.",
+   "ex_it": "Mi oppongo a quel cambio di orario."
+  },
+  {
+   "w": "estropear",
+   "it": "rovinare, guastare",
+   "pos": "v",
+   "note": "estropearse = guastarsi",
+   "ex": "Se estropeó la máquina de correr.",
+   "ex_it": "Il tapis roulant si è guastato."
+  },
+  {
+   "w": "admirar",
+   "it": "ammirare",
+   "pos": "v",
+   "note": "",
+   "ex": "Admiro mucho a mi entrenador.",
+   "ex_it": "Ammiro molto il mio allenatore."
+  },
+  {
+   "w": "lamentar",
+   "it": "rammaricarsi, dispiacersi",
+   "pos": "v",
+   "note": "lo lamento = mi dispiace",
+   "ex": "Lamento llegar tarde.",
+   "ex_it": "Mi dispiace arrivare in ritardo."
+  },
+  {
+   "w": "exponer",
+   "it": "esporre",
+   "pos": "v",
+   "note": "irregolare come poner: expongo",
+   "ex": "Expongo mis fotos en el gimnasio.",
+   "ex_it": "Espongo le mie foto in palestra."
+  },
+  {
+   "w": "anotar",
+   "it": "annotare",
+   "pos": "v",
+   "note": "",
+   "ex": "Anota mi número, por favor.",
+   "ex_it": "Annota il mio numero, per favore."
+  },
+  {
+   "w": "tender",
+   "it": "tendere, stendere",
+   "pos": "v",
+   "note": "irregolare: tiendo; tender la ropa = stendere i panni",
+   "ex": "Tiendo la ropa en el balcón.",
+   "ex_it": "Stendo i panni sul balcone."
+  },
+  {
+   "w": "lidiar",
+   "it": "combattere, avere a che fare",
+   "pos": "v",
+   "note": "lidiar con = avere a che fare con",
+   "ex": "Lidio con clientes difíciles cada día.",
+   "ex_it": "Ho a che fare con clienti difficili ogni giorno."
+  },
+  {
+   "w": "extender",
+   "it": "estendere, allungare",
+   "pos": "v",
+   "note": "irregolare: extiendo",
+   "ex": "Extiende los brazos hacia arriba.",
+   "ex_it": "Allunga le braccia verso l'alto."
+  }
+ ],
+ "grammar": {
+  "title": "Il congiuntivo presente: come si forma",
+  "text": [
+   "Il congiuntivo presente si forma partendo dalla prima persona dell'indicativo presente: hablo diventa hable, como diventa coma. Si toglie la -o e si aggiungono le vocali \"opposte\": i verbi in -ar prendono la -e, quelli in -er e -ir prendono la -a.",
+   "Quindi: hablar → hable, hables, hable; comer → coma, comas, coma; vivir → viva, vivas, viva. Le persone sono sei, come all'indicativo.",
+   "Alcuni verbi sono irregolari: ser → sea, ir → vaya, saber → sepa, estar → esté, dar → dé. Nel resto della lezione li vedrai nelle frasi con i verbi di desiderio."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "hablar",
+    "comer",
+    "vivir"
+   ],
+   "rows": [
+    [
+     "yo",
+     "hable",
+     "coma",
+     "viva"
+    ],
+    [
+     "tú",
+     "hables",
+     "comas",
+     "vivas"
+    ],
+    [
+     "él / ella / usted",
+     "hable",
+     "coma",
+     "viva"
+    ],
+    [
+     "nosotros",
+     "hablemos",
+     "comamos",
+     "vivamos"
+    ],
+    [
+     "vosotros",
+     "habléis",
+     "comáis",
+     "viváis"
+    ],
+    [
+     "ellos / ustedes",
+     "hablen",
+     "coman",
+     "vivan"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Quiero que hables más despacio.",
+    "it": "Voglio che tu parli più piano."
+   },
+   {
+    "t": "Espero que comas bien.",
+    "it": "Spero che tu mangi bene."
+   },
+   {
+    "t": "Ojalá viva cerca del gimnasio.",
+    "it": "Magari viva vicino alla palestra."
+   },
+   {
+    "t": "Es importante que descanses.",
+    "it": "È importante che tu riposi."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "En el bar",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¡Hola! ¿Qué te apetece tomar?",
+    "it": "Ciao! Cosa ti va di bere?"
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Una cerveza fría, por favor. Tengo prisa.",
+    "it": "Una birra fredda, per favore. Ho fretta."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Con mucho gusto. ¿Quieres una tapa?",
+    "it": "Con molto piacere. Vuoi una tapa?"
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "No, gracias. Después de entrenar no quiero que se complique la dieta.",
+    "it": "No, grazie. Dopo l'allenamiento non voglio che la dieta si complichi."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Entonces, solo la cerveza. ¿Es tu primer día aquí?",
+    "it": "Allora solo la birra. È il tuo primo giorno qui?"
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Sí. Al principio todo me parece nuevo.",
+    "it": "Sì. All'inizio tutto mi sembra nuovo."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Tranquilo, es normal. Garantizo que aquí vas a estar bien.",
+    "it": "Tranquillo, è normale. Ti garantisco che qui starai bene."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Gracias. Una duda: ¿hay señal de wifi en el bar?",
+    "it": "Grazie. Un dubbio: c'è il wifi nel bar?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Sí, pide la clave en la barra. Es un placer atenderte.",
+    "it": "Sì, chiedi la password al bancone. È un piacere servirti."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Lo mismo digo. Anota mi nombre, soy Pablo.",
+    "it": "Altrettanto. Annota il mio nome, sono Pablo."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Mucho gusto.",
+   "it": "Piacere."
+  },
+  {
+   "t": "Tengo mucha prisa.",
+   "it": "Ho molta fretta."
+  },
+  {
+   "t": "Lo lamento mucho.",
+   "it": "Mi dispiace molto."
+  },
+  {
+   "t": "Ojalá que sí.",
+   "it": "Magari sì."
+  },
+  {
+   "t": "Tranquilízate, por favor.",
+   "it": "Calmati, per favore."
+  },
+  {
+   "t": "¿Te apetece una cerveza?",
+   "it": "Ti va una birra?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Ho fretta.»",
+   "a": "Tengo prisa."
+  },
+  {
+   "q": "Completa: Quiero que tú ___ (hablar) más despacio.",
+   "a": "hables"
+  },
+  {
+   "q": "Congiuntivo di comer, yo:",
+   "a": "coma"
+  },
+  {
+   "q": "Congiuntivo di vivir, nosotros:",
+   "a": "vivamos"
+  },
+  {
+   "q": "Traduci: «Piacere!»",
+   "a": "¡Mucho gusto!"
+  },
+  {
+   "q": "Traduci: «Una birra fredda, per favore.»",
+   "a": "Una cerveza fría, por favor."
+  },
+  {
+   "q": "Completa: Espero que ellos ___ (comer) bien.",
+   "a": "coman"
+  },
+  {
+   "q": "Traduci: «All'inizio è difficile.»",
+   "a": "Al principio es difícil."
+  }
+ ],
+ "tip": "In Spagna il bar non è solo il posto per il caffè: si fa colazione, si pranza e si beve qualcosa con gli amici. Si dice \"tomar algo\" per dire \"prendere qualcosa\", ed è un modo di dire molto usato per invitare qualcuno."
+}

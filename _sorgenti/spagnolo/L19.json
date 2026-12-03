@@ -1,0 +1,608 @@
+{
+ "n": 19,
+ "title": "Sport e palestra 1",
+ "intro": "Impari il vocabolario dello sport e della palestra: squadre, partite, macchine, allenatori. Impari anche il «pretérito perfecto» per dire che cosa hai fatto oggi o di recente. È la lezione più vicina al tuo lavoro.",
+ "words": [
+  {
+   "w": "la clase",
+   "it": "lezione, classe",
+   "pos": "n",
+   "note": "",
+   "ex": "La clase de yoga empieza a las siete.",
+   "ex_it": "La lezione di yoga inizia alle sette."
+  },
+  {
+   "w": "el equipo",
+   "it": "squadra, attrezzatura",
+   "pos": "n",
+   "note": "",
+   "ex": "Mi equipo juega el domingo.",
+   "ex_it": "La mia squadra gioca domenica."
+  },
+  {
+   "w": "el juego",
+   "it": "gioco",
+   "pos": "n",
+   "note": "",
+   "ex": "El juego dura una hora.",
+   "ex_it": "Il gioco dura un'ora."
+  },
+  {
+   "w": "correr",
+   "it": "correre",
+   "pos": "v",
+   "note": "",
+   "ex": "Corro tres kilómetros cada mañana.",
+   "ex_it": "Corro tre chilometri ogni mattina."
+  },
+  {
+   "w": "fuerte",
+   "it": "forte",
+   "pos": "adj",
+   "note": "vale per maschile e femminile",
+   "ex": "Mi hermano es muy fuerte.",
+   "ex_it": "Mio fratello è molto forte."
+  },
+  {
+   "w": "la fuerza",
+   "it": "forza",
+   "pos": "n",
+   "note": "",
+   "ex": "Necesito más fuerza en las piernas.",
+   "ex_it": "Mi serve più forza nelle gambe."
+  },
+  {
+   "w": "golpear",
+   "it": "colpire",
+   "pos": "v",
+   "note": "",
+   "ex": "No hay que golpear la pelota tan fuerte.",
+   "ex_it": "Non bisogna colpire la palla così forte."
+  },
+  {
+   "w": "levantar",
+   "it": "alzare, sollevare",
+   "pos": "v",
+   "note": "",
+   "ex": "Voy a levantar cincuenta kilos.",
+   "ex_it": "Sollevo cinquanta chili."
+  },
+  {
+   "w": "tirar",
+   "it": "tirare, buttare",
+   "pos": "v",
+   "note": "",
+   "ex": "Tira la pelota, por favor.",
+   "ex_it": "Tira la palla, per favore."
+  },
+  {
+   "w": "el campo",
+   "it": "campo",
+   "pos": "n",
+   "note": "",
+   "ex": "El campo está muy mojado.",
+   "ex_it": "Il campo è molto bagnato."
+  },
+  {
+   "w": "el profesor",
+   "it": "insegnante",
+   "pos": "n",
+   "note": "femminile: la profesora",
+   "ex": "El profesor de yoga es muy bueno.",
+   "ex_it": "L'insegnante di yoga è molto bravo."
+  },
+  {
+   "w": "luchar",
+   "it": "lottare",
+   "pos": "v",
+   "note": "",
+   "ex": "Hay que luchar hasta el final.",
+   "ex_it": "Bisogna lottare fino alla fine."
+  },
+  {
+   "w": "cansar",
+   "it": "stancare",
+   "pos": "v",
+   "note": "in uso: cansarse, stancarsi",
+   "ex": "Correr mucho me cansa.",
+   "ex_it": "Correre molto mi stanca."
+  },
+  {
+   "w": "atacar",
+   "it": "attaccare",
+   "pos": "v",
+   "note": "",
+   "ex": "El equipo ataca por la derecha.",
+   "ex_it": "La squadra attacca da destra."
+  },
+  {
+   "w": "la carrera",
+   "it": "corsa, carriera",
+   "pos": "n",
+   "note": "",
+   "ex": "Participo en una carrera el domingo.",
+   "ex_it": "Domenica partecipo a una corsa."
+  },
+  {
+   "w": "el ataque",
+   "it": "attacco",
+   "pos": "n",
+   "note": "",
+   "ex": "El ataque del equipo es muy rápido.",
+   "ex_it": "L'attacco della squadra è molto veloce."
+  },
+  {
+   "w": "la salud",
+   "it": "salute",
+   "pos": "n",
+   "note": "",
+   "ex": "El deporte es bueno para la salud.",
+   "ex_it": "Lo sport fa bene alla salute."
+  },
+  {
+   "w": "el partido",
+   "it": "partita",
+   "pos": "n",
+   "note": "",
+   "ex": "El partido empieza a las ocho.",
+   "ex_it": "La partita inizia alle otto."
+  },
+  {
+   "w": "la energía",
+   "it": "energia",
+   "pos": "n",
+   "note": "",
+   "ex": "Hoy tengo mucha energía.",
+   "ex_it": "Oggi ho molta energia."
+  },
+  {
+   "w": "la máquina",
+   "it": "macchina, attrezzo",
+   "pos": "n",
+   "note": "",
+   "ex": "Esta máquina no funciona.",
+   "ex_it": "Questo attrezzo non funziona."
+  },
+  {
+   "w": "la victoria",
+   "it": "vittoria",
+   "pos": "n",
+   "note": "",
+   "ex": "La victoria es de nuestro equipo.",
+   "ex_it": "La vittoria è della nostra squadra."
+  },
+  {
+   "w": "la bola",
+   "it": "palla, sfera",
+   "pos": "n",
+   "note": "",
+   "ex": "La bola entra en la portería.",
+   "ex_it": "La palla entra in porta."
+  },
+  {
+   "w": "la cinta",
+   "it": "nastro, tapis roulant",
+   "pos": "n",
+   "note": "cinta de correr = tapis roulant",
+   "ex": "Corro en la cinta cada día.",
+   "ex_it": "Corro sul tapis roulant ogni giorno."
+  },
+  {
+   "w": "el socio",
+   "it": "socio, iscritto",
+   "pos": "n",
+   "note": "femminile: la socia",
+   "ex": "Soy socio del gimnasio.",
+   "ex_it": "Sono socio della palestra."
+  },
+  {
+   "w": "débil",
+   "it": "debole",
+   "pos": "adj",
+   "note": "vale per maschile e femminile",
+   "ex": "Me siento débil hoy.",
+   "ex_it": "Oggi mi sento debole."
+  },
+  {
+   "w": "la velocidad",
+   "it": "velocità",
+   "pos": "n",
+   "note": "",
+   "ex": "Corro a poca velocidad.",
+   "ex_it": "Corro a poca velocità."
+  },
+  {
+   "w": "la pelota",
+   "it": "palla",
+   "pos": "n",
+   "note": "",
+   "ex": "Pásame la pelota.",
+   "ex_it": "Passami la palla."
+  },
+  {
+   "w": "el peso",
+   "it": "peso",
+   "pos": "n",
+   "note": "anche la moneta di vari paesi",
+   "ex": "Controlo mi peso cada semana.",
+   "ex_it": "Controllo il mio peso ogni settimana."
+  },
+  {
+   "w": "el premio",
+   "it": "premio",
+   "pos": "n",
+   "note": "",
+   "ex": "El premio es un viaje.",
+   "ex_it": "Il premio è un viaggio."
+  },
+  {
+   "w": "el jugador",
+   "it": "giocatore",
+   "pos": "n",
+   "note": "femminile: la jugadora",
+   "ex": "El jugador es muy rápido.",
+   "ex_it": "Il giocatore è molto veloce."
+  },
+  {
+   "w": "el entrenador",
+   "it": "allenatore",
+   "pos": "n",
+   "note": "femminile: la entrenadora",
+   "ex": "El entrenador habla con el equipo.",
+   "ex_it": "L'allenatore parla con la squadra."
+  },
+  {
+   "w": "pesado",
+   "it": "pesante",
+   "pos": "adj",
+   "note": "femminile: pesada",
+   "ex": "Esta barra es muy pesada.",
+   "ex_it": "Questo bilanciere è molto pesante."
+  },
+  {
+   "w": "el fútbol",
+   "it": "calcio",
+   "pos": "n",
+   "note": "",
+   "ex": "Jugamos al fútbol los sábados.",
+   "ex_it": "Giochiamo a calcio il sabato."
+  },
+  {
+   "w": "el ganador",
+   "it": "vincitore",
+   "pos": "n",
+   "note": "femminile: la ganadora",
+   "ex": "El ganador recibe un premio.",
+   "ex_it": "Il vincitore riceve un premio."
+  },
+  {
+   "w": "el ritmo",
+   "it": "ritmo",
+   "pos": "n",
+   "note": "",
+   "ex": "Sigo el ritmo de la música.",
+   "ex_it": "Seguo il ritmo della musica."
+  },
+  {
+   "w": "el entrenamiento",
+   "it": "allenamento",
+   "pos": "n",
+   "note": "",
+   "ex": "El entrenamiento dura una hora.",
+   "ex_it": "L'allenamento dura un'ora."
+  },
+  {
+   "w": "la sesión",
+   "it": "sessione, seduta",
+   "pos": "n",
+   "note": "",
+   "ex": "La sesión empieza a las seis.",
+   "ex_it": "La sessione inizia alle sei."
+  },
+  {
+   "w": "el campeón",
+   "it": "campione",
+   "pos": "n",
+   "note": "femminile: la campeona",
+   "ex": "Mi tío es campeón de tenis.",
+   "ex_it": "Mio zio è campione di tennis."
+  },
+  {
+   "w": "la piscina",
+   "it": "piscina",
+   "pos": "n",
+   "note": "in Messico: la alberca",
+   "ex": "La piscina abre a las ocho.",
+   "ex_it": "La piscina apre alle otto."
+  },
+  {
+   "w": "el deporte",
+   "it": "sport",
+   "pos": "n",
+   "note": "",
+   "ex": "Mi deporte favorito es el fútbol.",
+   "ex_it": "Il mio sport preferito è il calcio."
+  },
+  {
+   "w": "el ejercicio",
+   "it": "esercizio, movimento",
+   "pos": "n",
+   "note": "",
+   "ex": "Hago ejercicio todos los días.",
+   "ex_it": "Faccio esercizio ogni giorno."
+  },
+  {
+   "w": "la barra",
+   "it": "barra, bilanciere",
+   "pos": "n",
+   "note": "",
+   "ex": "Pongo más peso en la barra.",
+   "ex_it": "Metto più peso sul bilanciere."
+  },
+  {
+   "w": "la competencia",
+   "it": "competizione, concorrenza",
+   "pos": "n",
+   "note": "in Spagna anche \"la competición\"",
+   "ex": "La competencia empieza mañana.",
+   "ex_it": "La competizione inizia domani."
+  },
+  {
+   "w": "la camiseta",
+   "it": "maglietta",
+   "pos": "n",
+   "note": "",
+   "ex": "Llevo una camiseta roja.",
+   "ex_it": "Porto una maglietta rossa."
+  },
+  {
+   "w": "el concurso",
+   "it": "gara, concorso",
+   "pos": "n",
+   "note": "",
+   "ex": "Participamos en un concurso de cocina.",
+   "ex_it": "Partecipiamo a un concorso di cucina."
+  },
+  {
+   "w": "ligero",
+   "it": "leggero",
+   "pos": "adj",
+   "note": "femminile: ligera",
+   "ex": "Prefiero una comida ligera.",
+   "ex_it": "Preferisco un pasto leggero."
+  },
+  {
+   "w": "el golf",
+   "it": "golf",
+   "pos": "n",
+   "note": "",
+   "ex": "Mi padre juega al golf.",
+   "ex_it": "Mio padre gioca a golf."
+  },
+  {
+   "w": "el gimnasio",
+   "it": "palestra",
+   "pos": "n",
+   "note": "",
+   "ex": "Entreno en este gimnasio.",
+   "ex_it": "Mi alleno in questa palestra."
+  },
+  {
+   "w": "adelgazar",
+   "it": "dimagrire",
+   "pos": "v",
+   "note": "",
+   "ex": "Quiero adelgazar cinco kilos.",
+   "ex_it": "Voglio dimagrire cinque chili."
+  },
+  {
+   "w": "el músculo",
+   "it": "muscolo",
+   "pos": "n",
+   "note": "",
+   "ex": "Entreno los músculos de las piernas.",
+   "ex_it": "Alleno i muscoli delle gambe."
+  }
+ ],
+ "grammar": {
+  "title": "Il pretérito perfecto",
+  "text": [
+   "Il pretérito perfecto si usa per un'azione appena finita o in un tempo che non è ancora finito (hoy, esta semana, este año). Si forma come in italiano: haber + participio passato. «He comido» = «Ho mangiato».",
+   "Il participio dei verbi in -ar finisce in -ado (hablar → hablado), quelli in -er e -ir in -ido (comer → comido, vivir → vivido). Alcuni sono irregolari: hacer → hecho, ver → visto, escribir → escrito, decir → dicho.",
+   "Il verbo haber e il participio non si separano mai: «He entrenado hoy». In Spagna si usa molto per l'oggi; in America Latina spesso si preferisce il passato semplice."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "haber",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "yo",
+     "he",
+     "he comido"
+    ],
+    [
+     "tú",
+     "has",
+     "has comido"
+    ],
+    [
+     "él, ella, usted",
+     "ha",
+     "ha comido"
+    ],
+    [
+     "nosotros",
+     "hemos",
+     "hemos comido"
+    ],
+    [
+     "vosotros",
+     "habéis",
+     "habéis comido"
+    ],
+    [
+     "ellos, ustedes",
+     "han",
+     "han comido"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Hoy he entrenado una hora.",
+    "it": "Oggi mi sono allenato un'ora."
+   },
+   {
+    "t": "¿Has corrido esta mañana?",
+    "it": "Hai corso stamattina?"
+   },
+   {
+    "t": "Mi equipo ha ganado el partido.",
+    "it": "La mia squadra ha vinto la partita."
+   },
+   {
+    "t": "Hemos hecho mucho ejercicio.",
+    "it": "Abbiamo fatto molto esercizio."
+   },
+   {
+    "t": "Todavía no he comido.",
+    "it": "Non ho ancora mangiato."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Sport e palestra",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Hola, Carlos. ¿Has entrenado hoy?",
+    "it": "Ciao, Carlos. Ti sei allenato oggi?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Sí, he corrido cinco kilómetros en la cinta.",
+    "it": "Sì, ho corso cinque chilometri sul tapis roulant."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¡Qué bien! ¿Y has levantado peso?",
+    "it": "Che bello! E hai sollevato pesi?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Todavía no. Voy a hacerlo ahora.",
+    "it": "Non ancora. Lo faccio adesso."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿Quieres hacer una clase conmigo?",
+    "it": "Vuoi fare una lezione con me?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Vale. ¿Qué clase has elegido?",
+    "it": "Va bene. Che lezione hai scelto?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "La clase de fuerza con el entrenador nuevo.",
+    "it": "La lezione di forza con il nuovo allenatore."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Me gusta. Es muy bueno y siempre da buenos consejos.",
+    "it": "Mi piace. È molto bravo e dà sempre buoni consigli."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿A qué hora empieza?",
+    "it": "A che ora inizia?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "A las siete. Todavía tenemos diez minutos.",
+    "it": "Alle sette. Abbiamo ancora dieci minuti."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Perfecto. ¡Vamos a calentar!",
+    "it": "Perfetto. Andiamo a riscaldarci!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Hago ejercicio todos los días.",
+   "it": "Faccio esercizio ogni giorno."
+  },
+  {
+   "t": "Quiero adelgazar un poco.",
+   "it": "Voglio dimagrire un po'."
+  },
+  {
+   "t": "¿A qué hora empieza la clase?",
+   "it": "A che ora inizia la lezione?"
+  },
+  {
+   "t": "Soy socio del gimnasio.",
+   "it": "Sono socio della palestra."
+  },
+  {
+   "t": "Hoy he entrenado mucho.",
+   "it": "Oggi mi sono allenato molto."
+  },
+  {
+   "t": "¿Dónde está la piscina?",
+   "it": "Dov'è la piscina?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Oggi ho corso cinque chilometri.»",
+   "a": "Hoy he corrido cinco kilómetros."
+  },
+  {
+   "q": "Completa: «Mi equipo ___ ganado.» (ha / han)",
+   "a": "Mi equipo ha ganado."
+  },
+  {
+   "q": "Traduci: «Hai fatto esercizio oggi?» (tu)",
+   "a": "¿Has hecho ejercicio hoy?"
+  },
+  {
+   "q": "Scegli: «Nosotros (hemos / han) entrenado.»",
+   "a": "Nosotros hemos entrenado."
+  },
+  {
+   "q": "Traduci: «Non ho ancora mangiato.»",
+   "a": "Todavía no he comido."
+  },
+  {
+   "q": "Traduci: «Sono socio della palestra.»",
+   "a": "Soy socio del gimnasio."
+  },
+  {
+   "q": "Completa: «El profesor ___ explicado la clase.» (ha)",
+   "a": "El profesor ha explicado la clase."
+  },
+  {
+   "q": "Traduci: «Voglio dimagrire cinque chili.»",
+   "a": "Quiero adelgazar cinco kilos."
+  }
+ ],
+ "tip": "In Spagna lo sport più amato è il calcio, ma anche padel e tennis sono molto popolari. In palestra ci si saluta spesso con «¿Qué tal?» e si dice «¡Ánimo!» per incoraggiare."
+}

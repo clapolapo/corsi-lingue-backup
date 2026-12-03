@@ -1,0 +1,662 @@
+{
+ "n": 6,
+ "title": "I verbi indispensabili 2",
+ "intro": "In questa lezione impari altri verbi essenziali: chiedere, aspettare, ricordare, iniziare, finire, aprire, dimenticare. Sono i verbi della vita pratica: ti servono per organizzare il lavoro, chiedere aiuto e capire gli orari. Impari anche il plurale dei nomi.",
+ "words": [
+  {
+   "w": "проси́ть",
+   "tr": "prasìt'",
+   "it": "chiedere, pregare",
+   "pos": "v",
+   "note": "impf. (pf. попроси́ть); я прошу́, ты про́сишь",
+   "ex": "Я прошу́ тебя́ помо́чь.",
+   "ex_it": "Ti prego di aiutarmi."
+  },
+  {
+   "w": "оста́ться",
+   "tr": "astàtsa",
+   "it": "restare",
+   "pos": "v",
+   "note": "pf. (impf. остава́ться); я оста́нусь, ты оста́нешься",
+   "ex": "Я оста́нусь до́ма сего́дня.",
+   "ex_it": "Oggi resto a casa."
+  },
+  {
+   "w": "слу́шать",
+   "tr": "slùshat'",
+   "it": "ascoltare",
+   "pos": "v",
+   "note": "impf. (pf. послу́шать); я слу́шаю, ты слу́шаешь",
+   "ex": "Я слу́шаю му́зыку в за́ле.",
+   "ex_it": "Ascolto musica in palestra."
+  },
+  {
+   "w": "узна́ть",
+   "tr": "uznàt'",
+   "it": "scoprire, riconoscere",
+   "pos": "v",
+   "note": "pf. (impf. узнава́ть); я узнаю́, ты узнаёшь",
+   "ex": "Я узна́ю э́то за́втра.",
+   "ex_it": "Lo scoprirò domani."
+  },
+  {
+   "w": "ждать",
+   "tr": "zhdat'",
+   "it": "aspettare",
+   "pos": "v",
+   "note": "impf. (pf. подожда́ть); я жду, ты ждёшь",
+   "ex": "Я жду тре́нера.",
+   "ex_it": "Aspetto l'allenatore."
+  },
+  {
+   "w": "оста́вить",
+   "tr": "astàvit'",
+   "it": "lasciare",
+   "pos": "v",
+   "note": "pf. (impf. оставля́ть); я оста́влю, ты оста́вишь",
+   "ex": "Я оста́влю су́мку здесь.",
+   "ex_it": "Lascio la borsa qui."
+  },
+  {
+   "w": "по́мнить",
+   "tr": "pòmnit'",
+   "it": "ricordare",
+   "pos": "v",
+   "note": "impf.; я по́мню, ты по́мнишь",
+   "ex": "Я хорошо́ по́мню э́тот день.",
+   "ex_it": "Ricordo bene quel giorno."
+  },
+  {
+   "w": "подожда́ть",
+   "tr": "padazhdàt'",
+   "it": "aspettare un po'",
+   "pos": "v",
+   "note": "pf. (impf. ждать); я подожду́, ты подождёшь",
+   "ex": "Подожди́те мину́ту, пожа́луйста.",
+   "ex_it": "Aspetti un minuto, per favore."
+  },
+  {
+   "w": "нача́ть",
+   "tr": "nacàt'",
+   "it": "iniziare",
+   "pos": "v",
+   "note": "pf. (impf. начина́ть); я начну́, ты начнёшь",
+   "ex": "Мы начнём трениро́вку.",
+   "ex_it": "Iniziamo l'allenamento."
+  },
+  {
+   "w": "забы́ть",
+   "tr": "zabýt'",
+   "it": "dimenticare",
+   "pos": "v",
+   "note": "pf. (impf. забыва́ть); я забу́ду, ты забу́дешь",
+   "ex": "Я забы́л ключ до́ма.",
+   "ex_it": "Ho dimenticato la chiave a casa."
+  },
+  {
+   "w": "прийти́сь",
+   "tr": "prittìs'",
+   "it": "toccare, dover",
+   "pos": "v",
+   "note": "pf.; мне придётся = mi toccherà; passato: пришло́сь",
+   "ex": "Мне придётся ждать.",
+   "ex_it": "Mi toccherà aspettare."
+  },
+  {
+   "w": "послу́шать",
+   "tr": "paslùshat'",
+   "it": "ascoltare un po'",
+   "pos": "v",
+   "note": "pf. (impf. слу́шать); я послу́шаю",
+   "ex": "Дава́й послу́шаем му́зыку.",
+   "ex_it": "Ascoltiamo un po' di musica."
+  },
+  {
+   "w": "иска́ть",
+   "tr": "iskàt'",
+   "it": "cercare",
+   "pos": "v",
+   "note": "impf.; я ищу́, ты и́щешь",
+   "ex": "Я ищу́ свой ключ.",
+   "ex_it": "Cerco la mia chiave."
+  },
+  {
+   "w": "реши́ть",
+   "tr": "rishìt'",
+   "it": "decidere",
+   "pos": "v",
+   "note": "pf. (impf. реша́ть); я решу́, ты реши́шь",
+   "ex": "Я реши́л бе́гать ка́ждый день.",
+   "ex_it": "Ho deciso di correre ogni giorno."
+  },
+  {
+   "w": "счита́ть",
+   "tr": "scitàt'",
+   "it": "contare, ritenere",
+   "pos": "v",
+   "note": "impf.; я счита́ю, ты счита́ешь",
+   "ex": "Я счита́ю, э́то хорошо́.",
+   "ex_it": "Ritengo che sia bene."
+  },
+  {
+   "w": "звать",
+   "tr": "zvat'",
+   "it": "chiamare",
+   "pos": "v",
+   "note": "impf.; я зову́, ты зовёшь; Как тебя́ зову́т? = come ti chiami?",
+   "ex": "Меня́ зову́т Ива́н.",
+   "ex_it": "Mi chiamo Ivan."
+  },
+  {
+   "w": "показа́ть",
+   "tr": "pakazàt'",
+   "it": "mostrare",
+   "pos": "v",
+   "note": "pf. (impf. пока́зывать); я покажу́, ты пока́жешь",
+   "ex": "Я покажу́ тебе́ зал.",
+   "ex_it": "Ti mostro la palestra."
+  },
+  {
+   "w": "испо́льзовать",
+   "tr": "ispòl'zavat'",
+   "it": "usare",
+   "pos": "v",
+   "note": "impf. e pf.; я испо́льзую, ты испо́льзуешь",
+   "ex": "Я испо́льзую э́ту маши́ну.",
+   "ex_it": "Uso questa macchina."
+  },
+  {
+   "w": "хвати́ть",
+   "tr": "khvatìt'",
+   "it": "bastare",
+   "pos": "v",
+   "note": "pf. (impf. хвата́ть); хва́тит = basta",
+   "ex": "Хва́тит, пора́ домо́й.",
+   "ex_it": "Basta, è ora di andare a casa."
+  },
+  {
+   "w": "спроси́ть",
+   "tr": "sprasìt'",
+   "it": "chiedere una domanda",
+   "pos": "v",
+   "note": "pf. (impf. спра́шивать); я спрошу́, ты спро́сишь",
+   "ex": "Я спрошу́ у тре́нера.",
+   "ex_it": "Chiederò all'allenatore."
+  },
+  {
+   "w": "приня́ть",
+   "tr": "priniàt'",
+   "it": "accettare, prendere",
+   "pos": "v",
+   "note": "pf. (impf. принима́ть); я приму́, ты при́мешь; принять душ = fare la doccia",
+   "ex": "Я приму́ душ по́сле трениро́вки.",
+   "ex_it": "Faccio la doccia dopo l'allenamento."
+  },
+  {
+   "w": "зако́нчить",
+   "tr": "zakòncit'",
+   "it": "finire",
+   "pos": "v",
+   "note": "pf. (impf. зака́нчивать); я зако́нчу, ты зако́нчишь",
+   "ex": "Я зако́нчу рабо́ту в пять.",
+   "ex_it": "Finisco il lavoro alle cinque."
+  },
+  {
+   "w": "остава́ться",
+   "tr": "astavàtsa",
+   "it": "restare",
+   "pos": "v",
+   "note": "impf. (pf. оста́ться); я остаю́сь, ты остаёшься",
+   "ex": "Я остаю́сь до́ма.",
+   "ex_it": "Resto a casa."
+  },
+  {
+   "w": "сиде́ть",
+   "tr": "sidièt'",
+   "it": "stare seduto",
+   "pos": "v",
+   "note": "impf.; я сижу́, ты сиди́шь",
+   "ex": "Он сиди́т на ла́вке.",
+   "ex_it": "È seduto sulla panchina."
+  },
+  {
+   "w": "откры́ть",
+   "tr": "atkrýt'",
+   "it": "aprire",
+   "pos": "v",
+   "note": "pf. (impf. открыва́ть); я откро́ю, ты откро́ешь",
+   "ex": "Откро́й, пожа́луйста, окно́.",
+   "ex_it": "Apri la finestra, per favore."
+  },
+  {
+   "w": "верну́ть",
+   "tr": "virnùt'",
+   "it": "restituire",
+   "pos": "v",
+   "note": "pf. (impf. возвраща́ть); я верну́, ты вернёшь",
+   "ex": "Я верну́ тебе́ ключ за́втра.",
+   "ex_it": "Ti restituisco la chiave domani."
+  },
+  {
+   "w": "прове́рить",
+   "tr": "pravièrit'",
+   "it": "controllare",
+   "pos": "v",
+   "note": "pf. (impf. проверя́ть); я прове́рю, ты прове́ришь",
+   "ex": "Я прове́рю расписа́ние.",
+   "ex_it": "Controllo l'orario."
+  },
+  {
+   "w": "попро́бовать",
+   "tr": "papròbavat'",
+   "it": "provare",
+   "pos": "v",
+   "note": "pf. (impf. про́бовать); я попро́бую, ты попро́буешь",
+   "ex": "Я хочу́ попро́бовать э́то.",
+   "ex_it": "Voglio provare questo."
+  },
+  {
+   "w": "начина́ть",
+   "tr": "nacinàt'",
+   "it": "iniziare",
+   "pos": "v",
+   "note": "impf. (pf. нача́ть); я начина́ю, ты начина́ешь",
+   "ex": "Мы начина́ем в во́семь.",
+   "ex_it": "Iniziamo alle otto."
+  },
+  {
+   "w": "отда́ть",
+   "tr": "atdàt'",
+   "it": "restituire, dare",
+   "pos": "v",
+   "note": "pf. (impf. отдава́ть); я отда́м, ты отда́шь",
+   "ex": "Я отда́м тебе́ ключ.",
+   "ex_it": "Ti do la chiave."
+  },
+  {
+   "w": "попроси́ть",
+   "tr": "paprasìt'",
+   "it": "chiedere, pregare",
+   "pos": "v",
+   "note": "pf. (impf. проси́ть); я попрошу́, ты попро́сишь",
+   "ex": "Я попрошу́ тре́нера помо́чь.",
+   "ex_it": "Chiederò all'allenatore di aiutare."
+  },
+  {
+   "w": "сле́довать",
+   "tr": "slièdavat'",
+   "it": "seguire",
+   "pos": "v",
+   "note": "impf. (pf. после́довать); я сле́дую, ты сле́дуешь",
+   "ex": "Сле́дуйте за мной, пожа́луйста.",
+   "ex_it": "Mi segua, per favore."
+  },
+  {
+   "w": "переста́ть",
+   "tr": "piristàt'",
+   "it": "smettere",
+   "pos": "v",
+   "note": "pf. (impf. перестава́ть); я переста́ну, ты переста́нешь",
+   "ex": "Переста́нь говори́ть так.",
+   "ex_it": "Smetti di parlare così."
+  },
+  {
+   "w": "заста́вить",
+   "tr": "zastàvit'",
+   "it": "costringere",
+   "pos": "v",
+   "note": "pf. (impf. заставля́ть); я заста́влю, ты заста́вишь",
+   "ex": "Меня́ никто́ не заста́вит.",
+   "ex_it": "Nessuno mi costringerà."
+  },
+  {
+   "w": "спра́шивать",
+   "tr": "spràshivat'",
+   "it": "chiedere",
+   "pos": "v",
+   "note": "impf. (pf. спроси́ть); я спра́шиваю, ты спра́шиваешь",
+   "ex": "Он ча́сто спра́шивает про зал.",
+   "ex_it": "Chiede spesso della palestra."
+  },
+  {
+   "w": "принима́ть",
+   "tr": "prinimàt'",
+   "it": "accettare, prendere",
+   "pos": "v",
+   "note": "impf. (pf. приня́ть); я принима́ю, ты принима́ешь",
+   "ex": "Я принима́ю душ ка́ждый день.",
+   "ex_it": "Faccio la doccia ogni giorno."
+  },
+  {
+   "w": "хвата́ть",
+   "tr": "khvatàt'",
+   "it": "afferrare, bastare",
+   "pos": "v",
+   "note": "impf. (pf. хвати́ть); я хвата́ю, ты хвата́ешь",
+   "ex": "Мне не хвата́ет вре́мени.",
+   "ex_it": "Mi manca il tempo."
+  },
+  {
+   "w": "заставля́ть",
+   "tr": "zastavliàt'",
+   "it": "costringere",
+   "pos": "v",
+   "note": "impf. (pf. заста́вить); я заставля́ю, ты заставля́ешь",
+   "ex": "Он заставля́ет меня́ бе́гать.",
+   "ex_it": "Mi fa correre."
+  },
+  {
+   "w": "узнава́ть",
+   "tr": "uznavàt'",
+   "it": "scoprire, riconoscere",
+   "pos": "v",
+   "note": "impf. (pf. узна́ть); я узнаю́, ты узнаёшь",
+   "ex": "Я сра́зу узнаю́ тебя́.",
+   "ex_it": "Ti riconosco subito."
+  },
+  {
+   "w": "пока́зывать",
+   "tr": "pakàzyvat'",
+   "it": "mostrare",
+   "pos": "v",
+   "note": "impf. (pf. показа́ть); я пока́зываю, ты пока́зываешь",
+   "ex": "Тре́нер пока́зывает упражне́ние.",
+   "ex_it": "L'allenatore mostra l'esercizio."
+  },
+  {
+   "w": "оставля́ть",
+   "tr": "astavliàt'",
+   "it": "lasciare",
+   "pos": "v",
+   "note": "impf. (pf. оста́вить); я оставля́ю, ты оставля́ешь",
+   "ex": "Я не оставля́ю су́мку здесь.",
+   "ex_it": "Non lascio la borsa qui."
+  },
+  {
+   "w": "реша́ть",
+   "tr": "rishàt'",
+   "it": "decidere",
+   "pos": "v",
+   "note": "impf. (pf. реши́ть); я реша́ю, ты реша́ешь",
+   "ex": "Ты сам реша́ешь, что де́лать.",
+   "ex_it": "Decidi tu che cosa fare."
+  },
+  {
+   "w": "открыва́ть",
+   "tr": "atkryvàt'",
+   "it": "aprire",
+   "pos": "v",
+   "note": "impf. (pf. откры́ть); я открыва́ю, ты открыва́ешь",
+   "ex": "Мы открыва́ем зал в шесть.",
+   "ex_it": "Apriamo la palestra alle sei."
+  },
+  {
+   "w": "забыва́ть",
+   "tr": "zabyvàt'",
+   "it": "dimenticare",
+   "pos": "v",
+   "note": "impf. (pf. забы́ть); я забыва́ю, ты забыва́ешь",
+   "ex": "Я ча́сто забыва́ю ключ.",
+   "ex_it": "Dimentico spesso la chiave."
+  },
+  {
+   "w": "запо́мнить",
+   "tr": "zapòmnit'",
+   "it": "memorizzare",
+   "pos": "v",
+   "note": "pf. (impf. запомина́ть); я запо́мню, ты запо́мнишь",
+   "ex": "Я запо́мню э́то сло́во.",
+   "ex_it": "Memorizzerò questa parola."
+  },
+  {
+   "w": "проверя́ть",
+   "tr": "praviriàt'",
+   "it": "controllare",
+   "pos": "v",
+   "note": "impf. (pf. прове́рить); я проверя́ю, ты проверя́ешь",
+   "ex": "Я проверя́ю по́чту ка́ждое у́тро.",
+   "ex_it": "Controllo la posta ogni mattina."
+  },
+  {
+   "w": "отдава́ть",
+   "tr": "atdavàt'",
+   "it": "restituire, dare",
+   "pos": "v",
+   "note": "impf. (pf. отда́ть); я отдаю́, ты отдаёшь",
+   "ex": "Он отдаёт мне су́мку.",
+   "ex_it": "Mi restituisce la borsa."
+  },
+  {
+   "w": "про́бовать",
+   "tr": "pròbavat'",
+   "it": "provare",
+   "pos": "v",
+   "note": "impf. (pf. попро́бовать); я про́бую, ты про́буешь",
+   "ex": "Я про́бую но́вое упражне́ние.",
+   "ex_it": "Provo un nuovo esercizio."
+  },
+  {
+   "w": "вы́слушать",
+   "tr": "výslushat'",
+   "it": "ascoltare fino in fondo",
+   "pos": "v",
+   "note": "pf.; я вы́слушаю, ты вы́слушаешь",
+   "ex": "Вы́слушай меня́, пожа́луйста.",
+   "ex_it": "Ascoltami fino in fondo, per favore."
+  },
+  {
+   "w": "зака́нчивать",
+   "tr": "zakàncivat'",
+   "it": "finire",
+   "pos": "v",
+   "note": "impf. (pf. зако́нчить); я зака́нчиваю, ты зака́нчиваешь",
+   "ex": "Мы зака́нчиваем в семь.",
+   "ex_it": "Finiamo alle sette."
+  }
+ ],
+ "grammar": {
+  "title": "Il plurale dei nomi",
+  "text": [
+   "Per fare il plurale dei nomi russi cambia la finale. Maschili: si aggiunge -ы (зал → за́лы) o -и dopo ь e й (музе́й → музе́и). Femminili: -а → -ы, -я → -и (су́мка → су́мки). Neutri: -о → -а, -е → -я (окно́ → о́кна).",
+   "Dopo le lettere г, к, х, ж, ш, ч, щ si scrive sempre -и, mai -ы: су́мка → су́мки, ключ → ключи́.",
+   "Alcuni plurali sono irregolari e vanno imparati: челове́к → лю́ди, ребёнок → де́ти, друг → друзья́. Il plurale cambia anche gli aggettivi e э́тот: э́ти, мои́, но́вые."
+  ],
+  "table": {
+   "head": [
+    "Singolare",
+    "Plurale",
+    "Regola"
+   ],
+   "rows": [
+    [
+     "зал",
+     "за́лы",
+     "m. + -ы"
+    ],
+    [
+     "су́мка",
+     "су́мки",
+     "f. -а → -ы (-и dopo к)"
+    ],
+    [
+     "неде́ля",
+     "неде́ли",
+     "f. -я → -и"
+    ],
+    [
+     "окно́",
+     "о́кна",
+     "n. -о → -а"
+    ],
+    [
+     "упражне́ние",
+     "упражне́ния",
+     "n. -е → -я"
+    ],
+    [
+     "челове́к",
+     "лю́ди",
+     "irregolare"
+    ],
+    [
+     "друг",
+     "друзья́",
+     "irregolare"
+    ],
+    [
+     "ребёнок",
+     "де́ти",
+     "irregolare"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Э́то но́вые су́мки.",
+    "it": "Queste sono borse nuove."
+   },
+   {
+    "t": "Мои́ друзья́ здесь.",
+    "it": "I miei amici sono qui."
+   },
+   {
+    "t": "Лю́ди в за́ле.",
+    "it": "Ci sono persone in palestra."
+   },
+   {
+    "t": "О́кна откры́ты.",
+    "it": "Le finestre sono aperte."
+   },
+   {
+    "t": "Де́ти бе́гают в па́рке.",
+    "it": "I bambini corrono nel parco."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "La chiave perduta",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Ка́тя",
+    "t": "Андре́й, ты не ви́дел мой ключ?",
+    "it": "Andrej, hai visto la mia chiave?"
+   },
+   {
+    "s": "B",
+    "name": "Андре́й",
+    "t": "Нет. Ты хорошо́ по́мнишь, где оста́вила его́?",
+    "it": "No. Ricordi bene dove l'hai lasciata?"
+   },
+   {
+    "s": "A",
+    "name": "Ка́тя",
+    "t": "Мне ка́жется, в за́ле. Я ищу́ его́ уже́ час.",
+    "it": "Credo in palestra. La cerco già da un'ora."
+   },
+   {
+    "s": "B",
+    "name": "Андре́й",
+    "t": "Подожди́, я прове́рю в раздева́лке.",
+    "it": "Aspetta, controllo nello spogliatoio."
+   },
+   {
+    "s": "A",
+    "name": "Ка́тя",
+    "t": "Спаси́бо! Я подожду́ здесь.",
+    "it": "Grazie! Ti aspetto qui."
+   },
+   {
+    "s": "B",
+    "name": "Андре́й",
+    "t": "Вот он! Он был под ла́вкой.",
+    "it": "Eccola! Era sotto la panchina."
+   },
+   {
+    "s": "A",
+    "name": "Ка́тя",
+    "t": "Отли́чно! Как я могла́ забы́ть?",
+    "it": "Benissimo! Come ho potuto dimenticarla?"
+   },
+   {
+    "s": "B",
+    "name": "Андре́й",
+    "t": "Не волну́йся. Э́то быва́ет с ка́ждым.",
+    "it": "Non ti preoccupare. Capita a tutti."
+   },
+   {
+    "s": "A",
+    "name": "Ка́тя",
+    "t": "Тепе́рь я запо́мню: ключ всегда́ в су́мке.",
+    "it": "Ora ricorderò: la chiave è sempre nella borsa."
+   },
+   {
+    "s": "B",
+    "name": "Андре́й",
+    "t": "Хорошо́! А тепе́рь начина́ем трениро́вку.",
+    "it": "Bene! E ora iniziamo l'allenamento."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Подожди́те, пожа́луйста.",
+   "it": "Aspetti, per favore."
+  },
+  {
+   "t": "Мо́жно спроси́ть?",
+   "it": "Posso chiedere?"
+  },
+  {
+   "t": "Я забы́л ключ.",
+   "it": "Ho dimenticato la chiave."
+  },
+  {
+   "t": "Откро́йте окно́, пожа́луйста.",
+   "it": "Apra la finestra, per favore."
+  },
+  {
+   "t": "Я не по́мню.",
+   "it": "Non ricordo."
+  },
+  {
+   "t": "Хва́тит!",
+   "it": "Basta!"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Aspetto l'allenatore.»",
+   "a": "Я жду тре́нера."
+  },
+  {
+   "q": "Scrivi il plurale di зал.",
+   "a": "За́лы."
+  },
+  {
+   "q": "Scrivi il plurale di су́мка.",
+   "a": "Су́мки."
+  },
+  {
+   "q": "Completa: Я ___ ключ. (забы́ть, passato, m.)",
+   "a": "Я забы́л ключ."
+  },
+  {
+   "q": "Traduci: «Aspetti un minuto, per favore.»",
+   "a": "Подожди́те мину́ту, пожа́луйста."
+  },
+  {
+   "q": "Traduci: «Mi chiamo Anna.»",
+   "a": "Меня́ зову́т А́нна."
+  },
+  {
+   "q": "Completa: Мы ___ в во́семь. (начина́ть)",
+   "a": "Мы начина́ем в во́семь."
+  },
+  {
+   "q": "Scegli: Я не ___, где ключ. (по́мню / по́мнит)",
+   "a": "Я не по́мню, где ключ."
+  }
+ ],
+ "tip": "Per dire come ti chiami si usa Меня́ зову́т…, che letteralmente è «mi chiamano». Per chiedere a una persona: Как вас зову́т? (con Lei) o Как тебя́ зову́т? (con un amico)."
+}

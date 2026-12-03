@@ -1,0 +1,592 @@
+{
+ "n": 16,
+ "title": "Soldi e acquisti",
+ "intro": "Impari a parlare di soldi e acquisti: prezzi, pagamenti, sconti e ricevute. Impari anche i pronomi «lo, la, los, las», che servono per non ripetere le parole. Ti serve ogni volta che paghi o vendi.",
+ "words": [
+  {
+   "w": "el dinero",
+   "it": "soldi, denaro",
+   "pos": "n",
+   "note": "",
+   "ex": "No tengo dinero en efectivo.",
+   "ex_it": "Non ho soldi in contanti."
+  },
+  {
+   "w": "vender",
+   "it": "vendere",
+   "pos": "v",
+   "note": "",
+   "ex": "Vendemos ropa deportiva.",
+   "ex_it": "Vendiamo abbigliamento sportivo."
+  },
+  {
+   "w": "pobre",
+   "it": "povero",
+   "pos": "adj",
+   "note": "",
+   "ex": "Ese barrio no es pobre.",
+   "ex_it": "Quel quartiere non è povero."
+  },
+  {
+   "w": "el cliente",
+   "it": "cliente",
+   "pos": "n",
+   "note": "femminile: la clienta",
+   "ex": "El cliente quiere pagar con tarjeta.",
+   "ex_it": "Il cliente vuole pagare con la carta."
+  },
+  {
+   "w": "la caja",
+   "it": "cassa, scatola",
+   "pos": "n",
+   "note": "",
+   "ex": "Pague en la caja, por favor.",
+   "ex_it": "Paghi alla cassa, per favore."
+  },
+  {
+   "w": "rico",
+   "it": "ricco, buono (cibo)",
+   "pos": "adj",
+   "note": "anche \"buono\" parlando di cibo",
+   "ex": "Este helado está muy rico.",
+   "ex_it": "Questo gelato è molto buono."
+  },
+  {
+   "w": "costar",
+   "it": "costare",
+   "pos": "v",
+   "note": "irregolare: cuesta, cuestan",
+   "ex": "¿Cuánto cuesta este bolso?",
+   "ex_it": "Quanto costa questa borsetta?"
+  },
+  {
+   "w": "la bolsa",
+   "it": "borsa, sacchetto",
+   "pos": "n",
+   "note": "anche \"borsa valori\"",
+   "ex": "¿Necesita una bolsa?",
+   "ex_it": "Le serve un sacchetto?"
+  },
+  {
+   "w": "la tarjeta",
+   "it": "carta, tessera",
+   "pos": "n",
+   "note": "",
+   "ex": "¿Puedo pagar con tarjeta?",
+   "ex_it": "Posso pagare con la carta?"
+  },
+  {
+   "w": "el precio",
+   "it": "prezzo",
+   "pos": "n",
+   "note": "",
+   "ex": "El precio es muy bueno.",
+   "ex_it": "Il prezzo è molto buono."
+  },
+  {
+   "w": "el valor",
+   "it": "valore",
+   "pos": "n",
+   "note": "",
+   "ex": "Esta camiseta tiene mucho valor.",
+   "ex_it": "Questa maglietta ha molto valore."
+  },
+  {
+   "w": "la compra",
+   "it": "acquisto, spesa",
+   "pos": "n",
+   "note": "hacer la compra = fare la spesa",
+   "ex": "Hago la compra los sábados.",
+   "ex_it": "Faccio la spesa il sabato."
+  },
+  {
+   "w": "gastar",
+   "it": "spendere",
+   "pos": "v",
+   "note": "",
+   "ex": "No quiero gastar mucho dinero.",
+   "ex_it": "Non voglio spendere molti soldi."
+  },
+  {
+   "w": "la oferta",
+   "it": "offerta",
+   "pos": "n",
+   "note": "",
+   "ex": "Hoy hay una oferta especial.",
+   "ex_it": "Oggi c'è un'offerta speciale."
+  },
+  {
+   "w": "el pago",
+   "it": "pagamento",
+   "pos": "n",
+   "note": "",
+   "ex": "El pago es solo en efectivo.",
+   "ex_it": "Il pagamento è solo in contanti."
+  },
+  {
+   "w": "la venta",
+   "it": "vendita",
+   "pos": "n",
+   "note": "",
+   "ex": "La venta empieza mañana.",
+   "ex_it": "La vendita inizia domani."
+  },
+  {
+   "w": "la pérdida",
+   "it": "perdita",
+   "pos": "n",
+   "note": "",
+   "ex": "La pérdida fue pequeña.",
+   "ex_it": "La perdita è stata piccola."
+  },
+  {
+   "w": "gratis",
+   "it": "gratis",
+   "pos": "adj",
+   "note": "non cambia al femminile",
+   "ex": "La entrada es gratis.",
+   "ex_it": "L'ingresso è gratis."
+  },
+  {
+   "w": "el bolsillo",
+   "it": "tasca",
+   "pos": "n",
+   "note": "",
+   "ex": "Tengo las llaves en el bolsillo.",
+   "ex_it": "Ho le chiavi in tasca."
+  },
+  {
+   "w": "el crédito",
+   "it": "credito",
+   "pos": "n",
+   "note": "",
+   "ex": "No quiero comprar a crédito.",
+   "ex_it": "Non voglio comprare a credito."
+  },
+  {
+   "w": "el efectivo",
+   "it": "contanti",
+   "pos": "n",
+   "note": "",
+   "ex": "Pago siempre en efectivo.",
+   "ex_it": "Pago sempre in contanti."
+  },
+  {
+   "w": "el paquete",
+   "it": "pacco, pacchetto",
+   "pos": "n",
+   "note": "",
+   "ex": "El paquete llega mañana.",
+   "ex_it": "Il pacco arriva domani."
+  },
+  {
+   "w": "el cheque",
+   "it": "assegno",
+   "pos": "n",
+   "note": "",
+   "ex": "No acepto cheques.",
+   "ex_it": "Non accetto assegni."
+  },
+  {
+   "w": "la deuda",
+   "it": "debito",
+   "pos": "n",
+   "note": "",
+   "ex": "No quiero tener deudas.",
+   "ex_it": "Non voglio avere debiti."
+  },
+  {
+   "w": "el bolso",
+   "it": "borsetta, borsa",
+   "pos": "n",
+   "note": "",
+   "ex": "Mi bolso es nuevo.",
+   "ex_it": "La mia borsa è nuova."
+  },
+  {
+   "w": "el producto",
+   "it": "prodotto",
+   "pos": "n",
+   "note": "",
+   "ex": "Este producto es muy bueno.",
+   "ex_it": "Questo prodotto è molto buono."
+  },
+  {
+   "w": "la fortuna",
+   "it": "fortuna",
+   "pos": "n",
+   "note": "",
+   "ex": "Tuvo mucha fortuna en el negocio.",
+   "ex_it": "Ha avuto molta fortuna negli affari."
+  },
+  {
+   "w": "comercial",
+   "it": "commerciale",
+   "pos": "adj",
+   "note": "vale per maschile e femminile",
+   "ex": "Trabajo en un centro comercial.",
+   "ex_it": "Lavoro in un centro commerciale."
+  },
+  {
+   "w": "ahorrar",
+   "it": "risparmiare",
+   "pos": "v",
+   "note": "",
+   "ex": "Quiero ahorrar para un coche.",
+   "ex_it": "Voglio risparmiare per un'auto."
+  },
+  {
+   "w": "caro",
+   "it": "caro, costoso",
+   "pos": "adj",
+   "note": "",
+   "ex": "Este reloj es muy caro.",
+   "ex_it": "Questo orologio è molto caro."
+  },
+  {
+   "w": "la licencia",
+   "it": "licenza",
+   "pos": "n",
+   "note": "",
+   "ex": "Necesito una licencia especial.",
+   "ex_it": "Mi serve una licenza speciale."
+  },
+  {
+   "w": "el impuesto",
+   "it": "tassa, imposta",
+   "pos": "n",
+   "note": "",
+   "ex": "Los impuestos suben este año.",
+   "ex_it": "Le tasse salgono quest'anno."
+  },
+  {
+   "w": "solicitar",
+   "it": "richiedere",
+   "pos": "v",
+   "note": "",
+   "ex": "Voy a solicitar un permiso.",
+   "ex_it": "Richiedo un permesso."
+  },
+  {
+   "w": "el beneficio",
+   "it": "beneficio, utile",
+   "pos": "n",
+   "note": "",
+   "ex": "El beneficio es pequeño.",
+   "ex_it": "L'utile è piccolo."
+  },
+  {
+   "w": "la organización",
+   "it": "organizzazione",
+   "pos": "n",
+   "note": "",
+   "ex": "La organización es muy buena.",
+   "ex_it": "L'organizzazione è molto buona."
+  },
+  {
+   "w": "la pantalla",
+   "it": "schermo",
+   "pos": "n",
+   "note": "",
+   "ex": "La pantalla del móvil es grande.",
+   "ex_it": "Lo schermo del cellulare è grande."
+  },
+  {
+   "w": "aprobar",
+   "it": "approvare",
+   "pos": "v",
+   "note": "irregolare: apruebo, apruebas",
+   "ex": "El director aprueba el plan.",
+   "ex_it": "Il direttore approva il piano."
+  },
+  {
+   "w": "barato",
+   "it": "economico",
+   "pos": "adj",
+   "note": "opposto di \"caro\"",
+   "ex": "Este hotel es barato.",
+   "ex_it": "Questo albergo è economico."
+  },
+  {
+   "w": "el recibo",
+   "it": "ricevuta, bolletta",
+   "pos": "n",
+   "note": "",
+   "ex": "Guarde el recibo, por favor.",
+   "ex_it": "Conservi la ricevuta, per favore."
+  },
+  {
+   "w": "el reporte",
+   "it": "rapporto",
+   "pos": "n",
+   "note": "in Spagna si dice di più \"informe\"",
+   "ex": "Mando el reporte a las cinco.",
+   "ex_it": "Mando il rapporto alle cinque."
+  },
+  {
+   "w": "el gasto",
+   "it": "spesa",
+   "pos": "n",
+   "note": "",
+   "ex": "Los gastos del mes son altos.",
+   "ex_it": "Le spese del mese sono alte."
+  },
+  {
+   "w": "el vendedor",
+   "it": "venditore, commesso",
+   "pos": "n",
+   "note": "femminile: la vendedora",
+   "ex": "El vendedor es muy simpático.",
+   "ex_it": "Il commesso è molto simpatico."
+  },
+  {
+   "w": "la cartera",
+   "it": "portafoglio",
+   "pos": "n",
+   "note": "in America Latina anche la borsa",
+   "ex": "Mi cartera está en el coche.",
+   "ex_it": "Il mio portafoglio è in auto."
+  },
+  {
+   "w": "la alternativa",
+   "it": "alternativa",
+   "pos": "n",
+   "note": "",
+   "ex": "Hay otra alternativa.",
+   "ex_it": "C'è un'altra alternativa."
+  },
+  {
+   "w": "la unión",
+   "it": "unione",
+   "pos": "n",
+   "note": "",
+   "ex": "La unión hace la fuerza.",
+   "ex_it": "L'unione fa la forza."
+  },
+  {
+   "w": "la petición",
+   "it": "richiesta",
+   "pos": "n",
+   "note": "",
+   "ex": "Hacemos una petición oficial.",
+   "ex_it": "Facciamo una richiesta ufficiale."
+  },
+  {
+   "w": "la estrategia",
+   "it": "strategia",
+   "pos": "n",
+   "note": "",
+   "ex": "Tenemos una nueva estrategia.",
+   "ex_it": "Abbiamo una nuova strategia."
+  },
+  {
+   "w": "la calidad",
+   "it": "qualità",
+   "pos": "n",
+   "note": "",
+   "ex": "La calidad es muy buena.",
+   "ex_it": "La qualità è molto buona."
+  },
+  {
+   "w": "la cuota",
+   "it": "quota, retta",
+   "pos": "n",
+   "note": "",
+   "ex": "La cuota mensual es de treinta euros.",
+   "ex_it": "La quota mensile è di trenta euro."
+  },
+  {
+   "w": "el euro",
+   "it": "euro",
+   "pos": "n",
+   "note": "",
+   "ex": "Cuesta diez euros.",
+   "ex_it": "Costa dieci euro."
+  }
+ ],
+ "grammar": {
+  "title": "Pronomi complemento diretto: lo, la, los, las",
+  "text": [
+   "Per non ripetere una cosa già nominata si usa il pronome complemento diretto. È come l'italiano «lo, la, li, le»: «Compro el libro» diventa «Lo compro».",
+   "I pronomi sono: lo (maschile singolare), la (femminile singolare), los (maschile plurale), las (femminile plurale). Vanno prima del verbo: «La quiero» = «La voglio».",
+   "Con l'infinito puoi metterli prima o attaccarli alla fine: «Lo voy a comprar» o «Voy a comprarlo». Per le persone: me, te, nos, os."
+  ],
+  "table": {
+   "head": [
+    "Frase",
+    "Con pronome",
+    "Italiano"
+   ],
+   "rows": [
+    [
+     "Compro el bolso.",
+     "Lo compro.",
+     "Lo compro."
+    ],
+    [
+     "Compro la camiseta.",
+     "La compro.",
+     "La compro."
+    ],
+    [
+     "Compro los zapatos.",
+     "Los compro.",
+     "Li compro."
+    ],
+    [
+     "Compro las bolsas.",
+     "Las compro.",
+     "Le compro."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "¿El recibo? Lo tengo aquí.",
+    "it": "La ricevuta? La ho qui."
+   },
+   {
+    "t": "Me gusta la camiseta y la compro.",
+    "it": "Mi piace la maglietta e la compro."
+   },
+   {
+    "t": "No los vendemos en esta tienda.",
+    "it": "Non li vendiamo in questo negozio."
+   },
+   {
+    "t": "Las tarjetas las pago yo.",
+    "it": "Le carte le pago io."
+   },
+   {
+    "t": "Voy a pagarlo con efectivo.",
+    "it": "Lo pago in contanti."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Alla cassa",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Buenas tardes. ¿Cuánto cuesta esta camiseta?",
+    "it": "Buonasera. Quanto costa questa maglietta?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Cuesta quince euros, pero hay una oferta.",
+    "it": "Costa quindici euro, ma c'è un'offerta."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿Qué oferta es?",
+    "it": "Che offerta è?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Si compra dos, la segunda es gratis.",
+    "it": "Se ne compra due, la seconda è gratis."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Entonces las compro. ¿Puedo pagar con tarjeta?",
+    "it": "Allora le compro. Posso pagare con la carta?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Sí, claro. Pase la tarjeta por aquí.",
+    "it": "Sì, certo. Passi la carta qui."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Aquí tiene. ¿Necesita una bolsa?",
+    "it": "Ecco. Le serve un sacchetto?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Sí, por favor. ¿Me da el recibo también?",
+    "it": "Sì, per favore. Mi dà anche lo scontrino?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Claro. Aquí lo tiene. Son treinta euros.",
+    "it": "Certo. Eccolo. Sono trenta euro."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Muchas gracias, ¡hasta luego!",
+    "it": "Grazie mille, a presto!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "¿Cuánto cuesta?",
+   "it": "Quanto costa?"
+  },
+  {
+   "t": "Es muy caro para mí.",
+   "it": "È troppo caro per me."
+  },
+  {
+   "t": "¿Puedo pagar con tarjeta?",
+   "it": "Posso pagare con la carta?"
+  },
+  {
+   "t": "Pago en efectivo.",
+   "it": "Pago in contanti."
+  },
+  {
+   "t": "¿Me da el recibo, por favor?",
+   "it": "Mi dà lo scontrino, per favore?"
+  },
+  {
+   "t": "¿Hay alguna oferta?",
+   "it": "C'è qualche offerta?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Sostituisci con il pronome: «Compro el libro.»",
+   "a": "Lo compro."
+  },
+  {
+   "q": "Completa: «¿La camiseta? ___ compro.»",
+   "a": "¿La camiseta? La compro."
+  },
+  {
+   "q": "Scegli: «¿Los zapatos? (Los / Las) vendemos.»",
+   "a": "Los vendemos."
+  },
+  {
+   "q": "Traduci: «Quanto costa questa borsetta?»",
+   "a": "¿Cuánto cuesta este bolso?"
+  },
+  {
+   "q": "Traduci: «Posso pagare con la carta?»",
+   "a": "¿Puedo pagar con tarjeta?"
+  },
+  {
+   "q": "Completa: «El recibo? ___ tengo aquí.»",
+   "a": "Lo tengo aquí."
+  },
+  {
+   "q": "Traduci: «Voglio risparmiare soldi.»",
+   "a": "Quiero ahorrar dinero."
+  },
+  {
+   "q": "Traduci: «La quota mensile è di trenta euro.»",
+   "a": "La cuota mensual es de treinta euros."
+  }
+ ],
+ "tip": "In Spagna si usano sia i contanti sia la carta, ma nei piccoli bar e negozi i contanti sono ancora molto comuni. Il prezzo scritto «IVA incluido» include già le tasse."
+}

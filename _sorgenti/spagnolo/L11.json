@@ -1,0 +1,608 @@
+{
+ "n": 11,
+ "title": "Cibo e ristorante",
+ "intro": "Impari le parole per mangiare, bere e ordinare al ristorante o al bar. Sono utilissime in viaggio e ogni giorno. Alla fine sai chiedere un caffè, il conto del cibo e dire che cosa ti piace.",
+ "words": [
+  {
+   "w": "el agua",
+   "it": "acqua",
+   "pos": "n",
+   "note": "femminile, ma el agua (articolo el davanti ad a- tonica)",
+   "ex": "¿Me traes un vaso de agua, por favor?",
+   "ex_it": "Mi porti un bicchiere d'acqua, per favore?"
+  },
+  {
+   "w": "la comida",
+   "it": "cibo, pranzo",
+   "pos": "n",
+   "note": "in Spagna indica anche il pasto principale di mezzogiorno",
+   "ex": "La comida de este restaurante es buena.",
+   "ex_it": "Il cibo di questo ristorante è buono."
+  },
+  {
+   "w": "el vino",
+   "it": "vino",
+   "pos": "n",
+   "note": "",
+   "ex": "Quiero una copa de vino tinto.",
+   "ex_it": "Vorrei un calice di vino rosso."
+  },
+  {
+   "w": "servir",
+   "it": "servire",
+   "pos": "v",
+   "note": "irregolare: sirvo, sirves, sirve",
+   "ex": "¿Qué sirven hoy de segundo?",
+   "ex_it": "Che cosa servono oggi come secondo?"
+  },
+  {
+   "w": "probar",
+   "it": "provare, assaggiare",
+   "pos": "v",
+   "note": "irregolare: pruebo, pruebas, prueba",
+   "ex": "¿Quieres probar mi sopa?",
+   "ex_it": "Vuoi assaggiare la mia zuppa?"
+  },
+  {
+   "w": "el café",
+   "it": "caffè",
+   "pos": "n",
+   "note": "",
+   "ex": "Un café con leche, por favor.",
+   "ex_it": "Un caffè con latte, per favore."
+  },
+  {
+   "w": "el servicio",
+   "it": "servizio",
+   "pos": "n",
+   "note": "",
+   "ex": "El servicio de este bar es rápido.",
+   "ex_it": "Il servizio di questo bar è veloce."
+  },
+  {
+   "w": "dulce",
+   "it": "dolce",
+   "pos": "adj",
+   "note": "vale per maschile e femminile",
+   "ex": "Este pastel es muy dulce.",
+   "ex_it": "Questo dolce è molto dolce."
+  },
+  {
+   "w": "la cena",
+   "it": "cena",
+   "pos": "n",
+   "note": "",
+   "ex": "La cena es a las nueve.",
+   "ex_it": "La cena è alle nove."
+  },
+  {
+   "w": "el hambre",
+   "it": "fame",
+   "pos": "n",
+   "note": "femminile: el hambre, ma \"mucha hambre\"",
+   "ex": "Tengo mucha hambre después del gimnasio.",
+   "ex_it": "Ho molta fame dopo la palestra."
+  },
+  {
+   "w": "la sal",
+   "it": "sale",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Falta un poco de sal.",
+   "ex_it": "Manca un po' di sale."
+  },
+  {
+   "w": "cenar",
+   "it": "cenare",
+   "pos": "v",
+   "note": "",
+   "ex": "Hoy cenamos en casa.",
+   "ex_it": "Oggi ceniamo a casa."
+  },
+  {
+   "w": "la carne",
+   "it": "carne",
+   "pos": "n",
+   "note": "",
+   "ex": "No como carne los lunes.",
+   "ex_it": "Il lunedì non mangio carne."
+  },
+  {
+   "w": "el té",
+   "it": "tè",
+   "pos": "n",
+   "note": "ha l'accento per distinguerlo da \"te\" (ti)",
+   "ex": "Prefiero un té caliente.",
+   "ex_it": "Preferisco un tè caldo."
+  },
+  {
+   "w": "el huevo",
+   "it": "uovo",
+   "pos": "n",
+   "note": "",
+   "ex": "Desayuno dos huevos todos los días.",
+   "ex_it": "Faccio colazione con due uova ogni giorno."
+  },
+  {
+   "w": "el restaurante",
+   "it": "ristorante",
+   "pos": "n",
+   "note": "",
+   "ex": "Reservamos mesa en el restaurante.",
+   "ex_it": "Prenotiamo un tavolo al ristorante."
+  },
+  {
+   "w": "el cerdo",
+   "it": "maiale",
+   "pos": "n",
+   "note": "",
+   "ex": "No me gusta el cerdo.",
+   "ex_it": "Non mi piace il maiale."
+  },
+  {
+   "w": "la leche",
+   "it": "latte",
+   "pos": "n",
+   "note": "",
+   "ex": "¿Hay leche en la nevera?",
+   "ex_it": "C'è latte in frigo?"
+  },
+  {
+   "w": "el pan",
+   "it": "pane",
+   "pos": "n",
+   "note": "",
+   "ex": "Quiero más pan, por favor.",
+   "ex_it": "Vorrei altro pane, per favore."
+  },
+  {
+   "w": "el pastel",
+   "it": "torta, dolce",
+   "pos": "n",
+   "note": "in alcune zone indica il dolce singolo",
+   "ex": "Este pastel está muy rico.",
+   "ex_it": "Questo dolce è molto buono."
+  },
+  {
+   "w": "el pollo",
+   "it": "pollo",
+   "pos": "n",
+   "note": "",
+   "ex": "Pido pollo con patatas.",
+   "ex_it": "Ordino pollo con patate."
+  },
+  {
+   "w": "fresco",
+   "it": "fresco",
+   "pos": "adj",
+   "note": "",
+   "ex": "El pescado está muy fresco.",
+   "ex_it": "Il pesce è molto fresco."
+  },
+  {
+   "w": "cocinar",
+   "it": "cucinare",
+   "pos": "v",
+   "note": "",
+   "ex": "Mi madre cocina muy bien.",
+   "ex_it": "Mia madre cucina molto bene."
+  },
+  {
+   "w": "el almuerzo",
+   "it": "pranzo",
+   "pos": "n",
+   "note": "in Spagna si dice spesso \"la comida\"",
+   "ex": "El almuerzo está listo.",
+   "ex_it": "Il pranzo è pronto."
+  },
+  {
+   "w": "el helado",
+   "it": "gelato",
+   "pos": "n",
+   "note": "",
+   "ex": "¿Quieres un helado de chocolate?",
+   "ex_it": "Vuoi un gelato al cioccolato?"
+  },
+  {
+   "w": "el desayuno",
+   "it": "colazione",
+   "pos": "n",
+   "note": "",
+   "ex": "El desayuno es a las ocho.",
+   "ex_it": "La colazione è alle otto."
+  },
+  {
+   "w": "el queso",
+   "it": "formaggio",
+   "pos": "n",
+   "note": "",
+   "ex": "Me encanta el queso de cabra.",
+   "ex_it": "Adoro il formaggio di capra."
+  },
+  {
+   "w": "el chocolate",
+   "it": "cioccolato",
+   "pos": "n",
+   "note": "",
+   "ex": "Tomo chocolate caliente en invierno.",
+   "ex_it": "Bevo cioccolata calda in inverno."
+  },
+  {
+   "w": "alimentar",
+   "it": "nutrire",
+   "pos": "v",
+   "note": "",
+   "ex": "Hay que alimentar bien a los niños.",
+   "ex_it": "Bisogna nutrire bene i bambini."
+  },
+  {
+   "w": "delicioso",
+   "it": "delizioso",
+   "pos": "adj",
+   "note": "femminile: deliciosa",
+   "ex": "La tarta está deliciosa.",
+   "ex_it": "La torta è deliziosa."
+  },
+  {
+   "w": "la manzana",
+   "it": "mela",
+   "pos": "n",
+   "note": "",
+   "ex": "Como una manzana cada día.",
+   "ex_it": "Mangio una mela ogni giorno."
+  },
+  {
+   "w": "la pizza",
+   "it": "pizza",
+   "pos": "n",
+   "note": "",
+   "ex": "Esta noche pedimos pizza.",
+   "ex_it": "Stasera ordiniamo la pizza."
+  },
+  {
+   "w": "el pescado",
+   "it": "pesce (da mangiare)",
+   "pos": "n",
+   "note": "il pesce vivo è \"el pez\"",
+   "ex": "Me gusta el pescado a la plancha.",
+   "ex_it": "Mi piace il pesce alla piastra."
+  },
+  {
+   "w": "la galleta",
+   "it": "biscotto",
+   "pos": "n",
+   "note": "",
+   "ex": "Tomo galletas con el café.",
+   "ex_it": "Mangio biscotti con il caffè."
+  },
+  {
+   "w": "el azúcar",
+   "it": "zucchero",
+   "pos": "n",
+   "note": "maschile: el azúcar",
+   "ex": "¿Quieres azúcar en el café?",
+   "ex_it": "Vuoi lo zucchero nel caffè?"
+  },
+  {
+   "w": "la sopa",
+   "it": "zuppa, minestra",
+   "pos": "n",
+   "note": "",
+   "ex": "La sopa está muy caliente.",
+   "ex_it": "La zuppa è molto calda."
+  },
+  {
+   "w": "la miel",
+   "it": "miele",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Pongo miel en el té.",
+   "ex_it": "Metto il miele nel tè."
+  },
+  {
+   "w": "la salsa",
+   "it": "salsa",
+   "pos": "n",
+   "note": "",
+   "ex": "¿Quieres salsa con la carne?",
+   "ex_it": "Vuoi della salsa con la carne?"
+  },
+  {
+   "w": "la pasta",
+   "it": "pasta",
+   "pos": "n",
+   "note": "",
+   "ex": "En Italia comen pasta casi siempre.",
+   "ex_it": "In Italia mangiano pasta quasi sempre."
+  },
+  {
+   "w": "el sabor",
+   "it": "sapore, gusto",
+   "pos": "n",
+   "note": "",
+   "ex": "Me gusta el sabor del limón.",
+   "ex_it": "Mi piace il sapore del limone."
+  },
+  {
+   "w": "el alimento",
+   "it": "alimento, cibo",
+   "pos": "n",
+   "note": "",
+   "ex": "Las verduras son un alimento sano.",
+   "ex_it": "Le verdure sono un alimento sano."
+  },
+  {
+   "w": "la hamburguesa",
+   "it": "hamburger",
+   "pos": "n",
+   "note": "",
+   "ex": "Una hamburguesa con patatas, por favor.",
+   "ex_it": "Un hamburger con patatine, per favore."
+  },
+  {
+   "w": "la patata",
+   "it": "patata",
+   "pos": "n",
+   "note": "in America Latina: la papa",
+   "ex": "Quiero una tortilla de patata.",
+   "ex_it": "Vorrei una frittata di patate."
+  },
+  {
+   "w": "el aceite",
+   "it": "olio",
+   "pos": "n",
+   "note": "",
+   "ex": "Cocino con aceite de oliva.",
+   "ex_it": "Cucino con olio d'oliva."
+  },
+  {
+   "w": "hambriento",
+   "it": "affamato",
+   "pos": "adj",
+   "note": "",
+   "ex": "Llego hambriento a casa.",
+   "ex_it": "Arrivo a casa affamato."
+  },
+  {
+   "w": "almorzar",
+   "it": "pranzare",
+   "pos": "v",
+   "note": "irregolare: almuerzo, almuerzas, almuerza",
+   "ex": "Almorzamos a las dos.",
+   "ex_it": "Pranziamo alle due."
+  },
+  {
+   "w": "la tarta",
+   "it": "torta",
+   "pos": "n",
+   "note": "",
+   "ex": "La tarta de queso es mi favorita.",
+   "ex_it": "La torta al formaggio è la mia preferita."
+  },
+  {
+   "w": "la fruta",
+   "it": "frutta",
+   "pos": "n",
+   "note": "",
+   "ex": "Como fruta después de entrenar.",
+   "ex_it": "Mangio frutta dopo l'allenamento."
+  },
+  {
+   "w": "la verdura",
+   "it": "verdura",
+   "pos": "n",
+   "note": "",
+   "ex": "Hay que comer más verdura.",
+   "ex_it": "Bisogna mangiare più verdura."
+  },
+  {
+   "w": "el zumo",
+   "it": "succo",
+   "pos": "n",
+   "note": "in America Latina: el jugo",
+   "ex": "Un zumo de naranja, por favor.",
+   "ex_it": "Una spremuta d'arancia, per favore."
+  }
+ ],
+ "grammar": {
+  "title": "Gustar: me gusta / me gustan",
+  "text": [
+   "Per dire che una cosa ti piace si usa il verbo gustar. In spagnolo la cosa che piace è il soggetto: «Me gusta el café» significa letteralmente «Il caffè mi piace».",
+   "Il verbo concorda con la cosa che piace, non con chi parla: si dice «me gusta» se la cosa è una sola (o è un verbo), «me gustan» se sono più cose. Prima del verbo c'è il pronome: me (a me), te (a te), le (a lui, lei, a Lei), nos (a noi), os (a voi), les (a loro).",
+   "Per dire che una cosa piace molto si usa «encantar»: «Me encanta la pizza». Per la negazione metti no prima del pronome: «No me gusta el cerdo»."
+  ],
+  "table": {
+   "head": [
+    "Chi",
+    "Pronome",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "a me",
+     "me",
+     "Me gusta el pan."
+    ],
+    [
+     "a te",
+     "te",
+     "Te gustan las galletas."
+    ],
+    [
+     "a lui, a lei, a Lei",
+     "le",
+     "Le gusta la sopa."
+    ],
+    [
+     "a noi",
+     "nos",
+     "Nos gusta cenar tarde."
+    ],
+    [
+     "a voi",
+     "os",
+     "¿Os gusta el pescado?"
+    ],
+    [
+     "a loro",
+     "les",
+     "Les gustan los helados."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Me gusta el café con leche.",
+    "it": "Mi piace il caffè con latte."
+   },
+   {
+    "t": "No me gustan las verduras.",
+    "it": "Non mi piacciono le verdure."
+   },
+   {
+    "t": "¿Te gusta cocinar?",
+    "it": "Ti piace cucinare?"
+   },
+   {
+    "t": "Nos encanta la comida italiana.",
+    "it": "Ci piace moltissimo il cibo italiano."
+   },
+   {
+    "t": "A mi madre le gusta el pescado.",
+    "it": "A mia madre piace il pesce."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Al ristorante",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Buenas noches. ¿Tiene una mesa para dos?",
+    "it": "Buonasera. Ha un tavolo per due?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Sí, claro. Pasen por aquí, por favor.",
+    "it": "Sì, certo. Passate di qua, per favore."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿Qué nos recomienda para cenar?",
+    "it": "Che cosa ci consiglia per cena?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Hoy el pescado está muy fresco y la sopa está deliciosa.",
+    "it": "Oggi il pesce è molto fresco e la zuppa è deliziosa."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Para mí, la sopa y el pescado. ¿Y tú, Carlos?",
+    "it": "Per me la zuppa e il pesce. E tu, Carlos?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "A mí me gusta la carne. Quiero pollo con patatas.",
+    "it": "A me piace la carne. Voglio pollo con patate."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿Y para beber?",
+    "it": "E da bere?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Una botella de agua y una copa de vino blanco.",
+    "it": "Una bottiglia d'acqua e un calice di vino bianco."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿Quieren postre? Tenemos tarta de queso y helado.",
+    "it": "Volete il dolce? Abbiamo torta al formaggio e gelato."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Yo quiero probar la tarta, está muy rica.",
+    "it": "Voglio assaggiare la torta, è molto buona."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Perfecto. ¡Que aproveche!",
+    "it": "Perfetto. Buon appetito!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "¿Tiene una mesa para dos?",
+   "it": "Ha un tavolo per due?"
+  },
+  {
+   "t": "Quiero un café con leche, por favor.",
+   "it": "Vorrei un caffè con latte, per favore."
+  },
+  {
+   "t": "¿Qué me recomienda?",
+   "it": "Che cosa mi consiglia?"
+  },
+  {
+   "t": "La cuenta, por favor.",
+   "it": "Il conto, per favore."
+  },
+  {
+   "t": "Estaba todo delicioso.",
+   "it": "Era tutto delizioso."
+  },
+  {
+   "t": "Tengo hambre.",
+   "it": "Ho fame."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Mi piace il pane.»",
+   "a": "Me gusta el pan."
+  },
+  {
+   "q": "Traduci: «Non mi piacciono le uova.»",
+   "a": "No me gustan los huevos."
+  },
+  {
+   "q": "Completa: «A ella le ___ las galletas.» (gustar)",
+   "a": "A ella le gustan las galletas."
+  },
+  {
+   "q": "Scegli la forma giusta: «Me (gusta / gustan) el helado.»",
+   "a": "Me gusta el helado."
+  },
+  {
+   "q": "Traduci: «Ho molta fame.»",
+   "a": "Tengo mucha hambre."
+  },
+  {
+   "q": "Completa: «¿Quieres ___ en el café?» (zucchero)",
+   "a": "¿Quieres azúcar en el café?"
+  },
+  {
+   "q": "Traduci: «Una spremuta d'arancia, per favore.»",
+   "a": "Un zumo de naranja, por favor."
+  },
+  {
+   "q": "Traduci: «A noi piace cenare tardi.»",
+   "a": "Nos gusta cenar tarde."
+  }
+ ],
+ "tip": "In Spagna si cena tardi, di solito dopo le nove, e il pranzo è il pasto principale tra le due e le tre. Al ristorante la mancia non è obbligatoria: basta lasciare qualche moneta."
+}

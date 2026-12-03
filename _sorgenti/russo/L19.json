@@ -1,0 +1,658 @@
+{
+ "n": 19,
+ "title": "Sport e palestra 1",
+ "intro": "In questa lezione impari le parole dello sport e della palestra: giocare, correre, sollevare, allenarsi, squadra, allenatore, abbonamento. Sono parole che userai ogni giorno al lavoro. Vedi anche il futuro con бу́ду + infinito, per dire cosa farai.",
+ "words": [
+  {
+   "w": "игра́ть",
+   "tr": "igràt'",
+   "it": "giocare, suonare",
+   "pos": "v",
+   "note": "impf. (pf. сыгра́ть); я игра́ю, ты игра́ешь; игра́ть в + accusativo (sport), на + prepositivo (strumento)",
+   "ex": "Я игра́ю в футбо́л.",
+   "ex_it": "Gioco a calcio."
+  },
+  {
+   "w": "держа́ть",
+   "tr": "dirzhàt'",
+   "it": "tenere",
+   "pos": "v",
+   "note": "impf.; я держу́, ты де́ржишь",
+   "ex": "Держи́ мяч!",
+   "ex_it": "Tieni la palla!"
+  },
+  {
+   "w": "игра́",
+   "tr": "igrà",
+   "it": "gioco, partita",
+   "pos": "n",
+   "note": "f.; pl. и́гры",
+   "ex": "Э́то интере́сная игра́.",
+   "ex_it": "È un gioco interessante."
+  },
+  {
+   "w": "си́ла",
+   "tr": "sìla",
+   "it": "forza",
+   "pos": "n",
+   "note": "f.; pl. си́лы",
+   "ex": "У него́ больша́я си́ла.",
+   "ex_it": "Ha molta forza."
+  },
+  {
+   "w": "бро́сить",
+   "tr": "bròsit'",
+   "it": "lanciare, lasciare",
+   "pos": "v",
+   "note": "pf. (impf. броса́ть); я бро́шу, ты бро́сишь",
+   "ex": "Брось мне мяч!",
+   "ex_it": "Lanciami la palla!"
+  },
+  {
+   "w": "продолжа́ть",
+   "tr": "pradalzhàt'",
+   "it": "continuare",
+   "pos": "v",
+   "note": "impf. (pf. продо́лжить); я продолжа́ю, ты продолжа́ешь",
+   "ex": "Продолжа́йте, пожа́луйста!",
+   "ex_it": "Continuate, per favore!"
+  },
+  {
+   "w": "кома́нда",
+   "tr": "kamànda",
+   "it": "squadra",
+   "pos": "n",
+   "note": "f.",
+   "ex": "На́ша кома́нда игра́ет хорошо́.",
+   "ex_it": "La nostra squadra gioca bene."
+  },
+  {
+   "w": "пра́вильно",
+   "tr": "pràvil'na",
+   "it": "giusto, correttamente",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Вы де́лаете э́то пра́вильно.",
+   "ex_it": "Lo fa nel modo giusto."
+  },
+  {
+   "w": "си́льный",
+   "tr": "sìl'nyi",
+   "it": "forte",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Он о́чень си́льный спортсме́н.",
+   "ex_it": "È uno sportivo molto forte."
+  },
+  {
+   "w": "бежа́ть",
+   "tr": "bizhàt'",
+   "it": "correre",
+   "pos": "v",
+   "note": "impf.; я бегу́, ты бежи́шь, они́ бегу́т; di corsa verso un luogo",
+   "ex": "Я бегу́ на трениро́вку.",
+   "ex_it": "Corro all'allenamento."
+  },
+  {
+   "w": "гру́ппа",
+   "tr": "grùppa",
+   "it": "gruppo",
+   "pos": "n",
+   "note": "f.",
+   "ex": "На́ша гру́ппа занима́ется в семь.",
+   "ex_it": "Il nostro gruppo si allena alle sette."
+  },
+  {
+   "w": "си́льно",
+   "tr": "sìl'na",
+   "it": "molto, forte",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Он си́льно уста́л.",
+   "ex_it": "È molto stanco."
+  },
+  {
+   "w": "держа́ться",
+   "tr": "dirzhàtsa",
+   "it": "tenersi",
+   "pos": "v",
+   "note": "impf.; я держу́сь, ты де́ржишься",
+   "ex": "Держи́сь за мою́ ру́ку.",
+   "ex_it": "Tieniti alla mia mano."
+  },
+  {
+   "w": "пойма́ть",
+   "tr": "paimàt'",
+   "it": "prendere, afferrare",
+   "pos": "v",
+   "note": "pf. (impf. лови́ть); я пойма́ю, ты пойма́ешь",
+   "ex": "Я пойма́л мяч!",
+   "ex_it": "Ho preso la palla!"
+  },
+  {
+   "w": "цель",
+   "tr": "tsel'",
+   "it": "obiettivo, meta",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У меня́ есть цель.",
+   "ex_it": "Ho un obiettivo."
+  },
+  {
+   "w": "вы́играть",
+   "tr": "výigrat'",
+   "it": "vincere",
+   "pos": "v",
+   "note": "pf. (impf. выи́грывать); я вы́играю, ты вы́играешь",
+   "ex": "Мы вы́играли игру́!",
+   "ex_it": "Abbiamo vinto la partita!"
+  },
+  {
+   "w": "стара́ться",
+   "tr": "staràtsa",
+   "it": "impegnarsi, cercare di",
+   "pos": "v",
+   "note": "impf. (pf. постара́ться); я стара́юсь, ты стара́ешься",
+   "ex": "Я стара́юсь бе́гать ка́ждый день.",
+   "ex_it": "Cerco di correre ogni giorno."
+  },
+  {
+   "w": "результа́т",
+   "tr": "rizul'tàt",
+   "it": "risultato",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Результа́т хоро́ший!",
+   "ex_it": "Il risultato è buono!"
+  },
+  {
+   "w": "легко́",
+   "tr": "likhkò",
+   "it": "facile, facilmente",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Э́то легко́!",
+   "ex_it": "È facile!"
+  },
+  {
+   "w": "уда́р",
+   "tr": "udàr",
+   "it": "colpo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то си́льный уда́р.",
+   "ex_it": "È un colpo forte."
+  },
+  {
+   "w": "подня́ть",
+   "tr": "padniàt'",
+   "it": "alzare, sollevare",
+   "pos": "v",
+   "note": "pf. (impf. поднима́ть); я подниму́, ты подни́мешь",
+   "ex": "Подними́ ру́ки вверх.",
+   "ex_it": "Alza le braccia."
+  },
+  {
+   "w": "фо́рма",
+   "tr": "fòrma",
+   "it": "forma, divisa",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Я в хоро́шей фо́рме.",
+   "ex_it": "Sono in buona forma."
+  },
+  {
+   "w": "победи́ть",
+   "tr": "pabidìt'",
+   "it": "vincere",
+   "pos": "v",
+   "note": "pf.; la forma я победю́ non si usa; ты победи́шь",
+   "ex": "Мы победи́м!",
+   "ex_it": "Vinceremo!"
+  },
+  {
+   "w": "у́ровень",
+   "tr": "ùrovin'",
+   "it": "livello",
+   "pos": "n",
+   "note": "m.; gen. у́ровня",
+   "ex": "У вас хоро́ший у́ровень.",
+   "ex_it": "Ha un buon livello."
+  },
+  {
+   "w": "постара́ться",
+   "tr": "pastaràtsa",
+   "it": "impegnarsi",
+   "pos": "v",
+   "note": "pf. (impf. стара́ться); я постара́юсь, ты постара́ешься",
+   "ex": "Я постара́юсь прийти́ ра́ньше.",
+   "ex_it": "Cercherò di arrivare prima."
+  },
+  {
+   "w": "по́ле",
+   "tr": "pòlie",
+   "it": "campo",
+   "pos": "n",
+   "note": "n.; pl. поля́",
+   "ex": "Игроки́ на по́ле.",
+   "ex_it": "I giocatori sono in campo."
+  },
+  {
+   "w": "програ́мма",
+   "tr": "pragràmma",
+   "it": "programma",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то програ́мма на неде́лю.",
+   "ex_it": "È il programma per la settimana."
+  },
+  {
+   "w": "тяжело́",
+   "tr": "tizhilò",
+   "it": "pesante, duro, con fatica",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Мне тяжело́ бе́гать.",
+   "ex_it": "Faccio fatica a correre."
+  },
+  {
+   "w": "уда́рить",
+   "tr": "udàrit'",
+   "it": "colpire",
+   "pos": "v",
+   "note": "pf. (impf. бить); я уда́рю, ты уда́ришь",
+   "ex": "Он уда́рил по мячу́.",
+   "ex_it": "Ha colpito la palla."
+  },
+  {
+   "w": "бить",
+   "tr": "bit'",
+   "it": "picchiare, battere",
+   "pos": "v",
+   "note": "impf.; я бью, ты бьёшь",
+   "ex": "Они́ бьют по мячу́.",
+   "ex_it": "Calciano la palla."
+  },
+  {
+   "w": "броса́ть",
+   "tr": "brasàt'",
+   "it": "lanciare, lasciare",
+   "pos": "v",
+   "note": "impf. (pf. бро́сить); я броса́ю, ты броса́ешь",
+   "ex": "Не броса́й спорт.",
+   "ex_it": "Non lasciare lo sport."
+  },
+  {
+   "w": "боро́ться",
+   "tr": "baròtsa",
+   "it": "lottare",
+   "pos": "v",
+   "note": "impf.; я борю́сь, ты бо́решься",
+   "ex": "Мы бу́дем боро́ться до конца́.",
+   "ex_it": "Lotteremo fino alla fine."
+  },
+  {
+   "w": "продо́лжить",
+   "tr": "pradòlzhit'",
+   "it": "continuare",
+   "pos": "v",
+   "note": "pf. (impf. продолжа́ть); я продо́лжу, ты продо́лжишь",
+   "ex": "Продо́лжим трениро́вку!",
+   "ex_it": "Continuiamo l'allenamento!"
+  },
+  {
+   "w": "тест",
+   "tr": "test",
+   "it": "test",
+   "pos": "n",
+   "note": "m.",
+   "ex": "За́втра у нас тест.",
+   "ex_it": "Domani abbiamo un test."
+  },
+  {
+   "w": "сыгра́ть",
+   "tr": "sygràt'",
+   "it": "giocare, suonare",
+   "pos": "v",
+   "note": "pf. (impf. игра́ть); я сыгра́ю, ты сыгра́ешь",
+   "ex": "Дава́й сыгра́ем в те́ннис!",
+   "ex_it": "Giochiamo a tennis!"
+  },
+  {
+   "w": "мяч",
+   "tr": "miac",
+   "it": "palla",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Дай мне мяч!",
+   "ex_it": "Dammi la palla!"
+  },
+  {
+   "w": "тре́нер",
+   "tr": "trènir",
+   "it": "allenatore",
+   "pos": "n",
+   "note": "m.; pl. тре́неры",
+   "ex": "Наш тре́нер о́чень до́брый.",
+   "ex_it": "Il nostro allenatore è molto gentile."
+  },
+  {
+   "w": "бе́гать",
+   "tr": "biègat'",
+   "it": "correre",
+   "pos": "v",
+   "note": "impf.; я бе́гаю, ты бе́гаешь; in generale, senza meta",
+   "ex": "Я люблю́ бе́гать у́тром.",
+   "ex_it": "Mi piace correre la mattina."
+  },
+  {
+   "w": "поигра́ть",
+   "tr": "paigràt'",
+   "it": "giocare un po'",
+   "pos": "v",
+   "note": "pf.; я пои́граю, ты пои́граешь",
+   "ex": "Дава́й поигра́ем в бадминто́н.",
+   "ex_it": "Giochiamo un po' a badminton."
+  },
+  {
+   "w": "поднима́ть",
+   "tr": "padnimàt'",
+   "it": "sollevare",
+   "pos": "v",
+   "note": "impf. (pf. подня́ть); я поднима́ю, ты поднима́ешь",
+   "ex": "Я поднима́ю шта́нгу.",
+   "ex_it": "Sollevo il bilanciere."
+  },
+  {
+   "w": "вес",
+   "tr": "vies",
+   "it": "peso",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Како́й у тебя́ вес?",
+   "ex_it": "Quanto pesi?"
+  },
+  {
+   "w": "спортза́л",
+   "tr": "spartzàl",
+   "it": "palestra",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Спортза́л откры́т до десяти́.",
+   "ex_it": "La palestra è aperta fino alle dieci."
+  },
+  {
+   "w": "трениро́вка",
+   "tr": "traniròfka",
+   "it": "allenamento",
+   "pos": "n",
+   "note": "f.; gen. pl. трениро́вок",
+   "ex": "Трениро́вка начина́ется в шесть.",
+   "ex_it": "L'allenamento inizia alle sei."
+  },
+  {
+   "w": "упражне́ние",
+   "tr": "uprazhnènie",
+   "it": "esercizio",
+   "pos": "n",
+   "note": "n.; gen. pl. упражне́ний",
+   "ex": "Э́то упражне́ние о́чень тяжёлое.",
+   "ex_it": "Questo esercizio è molto pesante."
+  },
+  {
+   "w": "мы́шца",
+   "tr": "mýshtsa",
+   "it": "muscolo",
+   "pos": "n",
+   "note": "f.; pl. мы́шцы",
+   "ex": "У меня́ боля́т мы́шцы.",
+   "ex_it": "Mi fanno male i muscoli."
+  },
+  {
+   "w": "пла́вать",
+   "tr": "plàvat'",
+   "it": "nuotare",
+   "pos": "v",
+   "note": "impf.; я пла́ваю, ты пла́ваешь",
+   "ex": "Я пла́ваю в бассе́йне.",
+   "ex_it": "Nuoto in piscina."
+  },
+  {
+   "w": "абонеме́нт",
+   "tr": "abanimènt",
+   "it": "abbonamento",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У меня́ абонеме́нт на год.",
+   "ex_it": "Ho un abbonamento annuale."
+  },
+  {
+   "w": "спорт",
+   "tr": "sport",
+   "it": "sport",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я люблю́ спорт.",
+   "ex_it": "Amo lo sport."
+  },
+  {
+   "w": "тренирова́ться",
+   "tr": "tranirovàtsa",
+   "it": "allenarsi",
+   "pos": "v",
+   "note": "impf.; я трениру́юсь, ты трениру́ешься",
+   "ex": "Я трениру́юсь три ра́за в неде́лю.",
+   "ex_it": "Mi alleno tre volte a settimana."
+  },
+  {
+   "w": "похуде́ть",
+   "tr": "pakhudièt'",
+   "it": "dimagrire",
+   "pos": "v",
+   "note": "pf. (impf. худе́ть); я похуде́ю, ты похуде́ешь",
+   "ex": "Я хочу́ похуде́ть на пять килогра́ммов.",
+   "ex_it": "Voglio dimagrire di cinque chili."
+  }
+ ],
+ "grammar": {
+  "title": "Il futuro imperfettivo: бу́ду + infinito",
+  "text": [
+   "Per dire cosa farai, il russo usa il verbo «essere» al futuro (бу́ду, бу́дешь...) seguito dall'infinito del verbo imperfettivo. È facile: Я бу́ду игра́ть = giocherò, sarò a giocare. Non devi imparare nuove desinenze.",
+   "Questo futuro si usa per azioni che durano o si ripetono: Я бу́ду тренирова́ться ка́ждый день (mi allenerò ogni giorno). Per una azione singola e finita, c'è il futuro dei verbi perfettivi (lo vedrai nella lezione 21).",
+   "Il verbo «essere» da solo vale «ci sarà»: За́втра бу́дет трениро́вка = domani ci sarà un allenamento. Il presente di «essere» non si dice: Я в за́ле = sono in sala."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "бу́ду",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "я",
+     "бу́ду",
+     "Я бу́ду бе́гать."
+    ],
+    [
+     "ты",
+     "бу́дешь",
+     "Ты бу́дешь пла́вать."
+    ],
+    [
+     "он, она́",
+     "бу́дет",
+     "Он бу́дет игра́ть."
+    ],
+    [
+     "мы",
+     "бу́дем",
+     "Мы бу́дем рабо́тать."
+    ],
+    [
+     "вы",
+     "бу́дете",
+     "Вы бу́дете пить?"
+    ],
+    [
+     "они́",
+     "бу́дут",
+     "Они́ бу́дут занима́ться."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "За́втра я бу́ду бе́гать в па́рке.",
+    "it": "Domani correrò nel parco."
+   },
+   {
+    "t": "Ты бу́дешь пла́вать в бассе́йне?",
+    "it": "Nuoterai in piscina?"
+   },
+   {
+    "t": "Мы бу́дем тренирова́ться в семь.",
+    "it": "Ci alleneremo alle sette."
+   },
+   {
+    "t": "За́втра бу́дет тест.",
+    "it": "Domani ci sarà un test."
+   },
+   {
+    "t": "Они́ бу́дут игра́ть в футбо́л.",
+    "it": "Giocheranno a calcio."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "La prima lezione in palestra",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Ната́лья",
+    "t": "Здра́вствуйте! Я ваш тре́нер.",
+    "it": "Buongiorno! Sono il suo allenatore."
+   },
+   {
+    "s": "B",
+    "name": "Андре́й",
+    "t": "Здра́вствуйте! Я хочу́ похуде́ть и поднима́ть вес.",
+    "it": "Buongiorno! Voglio dimagrire e sollevare pesi."
+   },
+   {
+    "s": "A",
+    "name": "Ната́лья",
+    "t": "Хорошо́. Ско́лько раз в неде́лю вы бу́дете тренирова́ться?",
+    "it": "Bene. Quante volte a settimana si allenerà?"
+   },
+   {
+    "s": "B",
+    "name": "Андре́й",
+    "t": "Три ра́за. Я бу́ду бе́гать и пла́вать.",
+    "it": "Tre volte. Correrò e nuoterò."
+   },
+   {
+    "s": "A",
+    "name": "Ната́лья",
+    "t": "Отли́чно! Начнём с разми́нки.",
+    "it": "Ottimo! Cominciamo con il riscaldamento."
+   },
+   {
+    "s": "B",
+    "name": "Андре́й",
+    "t": "Э́то тяжело́!",
+    "it": "È dura!"
+   },
+   {
+    "s": "A",
+    "name": "Ната́лья",
+    "t": "Не броса́й! Держи́ спи́ну пря́мо.",
+    "it": "Non mollare! Tieni la schiena dritta."
+   },
+   {
+    "s": "B",
+    "name": "Андре́й",
+    "t": "Так пра́вильно?",
+    "it": "Così va bene?"
+   },
+   {
+    "s": "A",
+    "name": "Ната́лья",
+    "t": "Да, пра́вильно. Ты си́льный!",
+    "it": "Sì, va bene. Sei forte!"
+   },
+   {
+    "s": "B",
+    "name": "Андре́й",
+    "t": "Спаси́бо! Я стара́юсь.",
+    "it": "Grazie! Mi sto impegnando."
+   },
+   {
+    "s": "A",
+    "name": "Ната́лья",
+    "t": "Продолжа́й! Ещё пять упражне́ний.",
+    "it": "Continua! Ancora cinque esercizi."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Я хочу́ тренирова́ться.",
+   "it": "Voglio allenarmi."
+  },
+  {
+   "t": "Ско́лько раз в неде́лю?",
+   "it": "Quante volte a settimana?"
+  },
+  {
+   "t": "Я бу́ду бе́гать ка́ждый день.",
+   "it": "Correrò ogni giorno."
+  },
+  {
+   "t": "Как пра́вильно де́лать э́то упражне́ние?",
+   "it": "Come si fa correttamente questo esercizio?"
+  },
+  {
+   "t": "Мне ну́жен тре́нер.",
+   "it": "Mi serve un allenatore."
+  },
+  {
+   "t": "Я игра́ю в футбо́л.",
+   "it": "Gioco a calcio."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Domani correrò in palestra.» (usa бу́ду)",
+   "a": "За́втра я бу́ду бе́гать в спортза́ле."
+  },
+  {
+   "q": "Completa: Мы ___ тренирова́ться в семь. (бу́ду / бу́дем)",
+   "a": "Мы бу́дем тренирова́ться в семь."
+  },
+  {
+   "q": "Traduci: «Gioco a calcio.»",
+   "a": "Я игра́ю в футбо́л."
+  },
+  {
+   "q": "Completa: Ты ___ пла́вать? (бу́дешь / бу́дете) — domanda a un amico",
+   "a": "Ты бу́дешь пла́вать?"
+  },
+  {
+   "q": "Traduci: «Non lasciare lo sport.»",
+   "a": "Не броса́й спорт."
+  },
+  {
+   "q": "Traduci: «Domani ci sarà un test.»",
+   "a": "За́втра бу́дет тест."
+  },
+  {
+   "q": "Traduci: «Mi alleno tre volte a settimana.»",
+   "a": "Я трениру́юсь три ра́за в неде́лю."
+  },
+  {
+   "q": "Traduci: «Voglio dimagrire.»",
+   "a": "Я хочу́ похуде́ть."
+  }
+ ],
+ "tip": "Attenzione ai due «correre»: бежа́ть è andare di corsa verso un posto (Я бегу́ на рабо́ту), бе́гать è correre in generale, per sport (Я люблю́ бе́гать). È una distinzione tipica del russo: ricordala con un esempio per ciascuno."
+}

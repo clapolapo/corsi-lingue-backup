@@ -1,0 +1,654 @@
+{
+ "n": 21,
+ "title": "Il lavoro",
+ "intro": "In questa lezione impari le parole del lavoro: ufficio, contratto, riunione, assumere, firmare, esperienza, carriera. Ti servono per parlare della tua attività e per un colloquio con un candidato. Vedi anche il futuro dei verbi perfettivi, per dire «lo farò» (e davvero finirò).",
+ "words": [
+  {
+   "w": "рабо́та",
+   "tr": "rabòta",
+   "it": "lavoro",
+   "pos": "n",
+   "note": "f.; на рабо́те = al lavoro",
+   "ex": "Я иду́ на рабо́ту.",
+   "ex_it": "Vado al lavoro."
+  },
+  {
+   "w": "рабо́тать",
+   "tr": "rabòtat'",
+   "it": "lavorare",
+   "pos": "v",
+   "note": "impf.; я рабо́таю, ты рабо́таешь",
+   "ex": "Я рабо́таю в спортза́ле.",
+   "ex_it": "Lavoro in palestra."
+  },
+  {
+   "w": "занима́ться",
+   "tr": "zanimàtsa",
+   "it": "occuparsi di, praticare",
+   "pos": "v",
+   "note": "impf. (pf. заня́ться); я занима́юсь; + strumentale",
+   "ex": "Я занима́юсь спо́ртом ка́ждый день.",
+   "ex_it": "Faccio sport ogni giorno."
+  },
+  {
+   "w": "план",
+   "tr": "plan",
+   "it": "piano",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У нас есть план.",
+   "ex_it": "Abbiamo un piano."
+  },
+  {
+   "w": "встре́ча",
+   "tr": "fstrièca",
+   "it": "incontro, riunione",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У меня́ встре́ча в три.",
+   "ex_it": "Ho una riunione alle tre."
+  },
+  {
+   "w": "компа́ния",
+   "tr": "kampàniia",
+   "it": "compagnia, azienda",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Он рабо́тает в большо́й компа́нии.",
+   "ex_it": "Lavora in una grande azienda."
+  },
+  {
+   "w": "адвока́т",
+   "tr": "advakàt",
+   "it": "avvocato",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мой адвока́т сего́дня в суде́.",
+   "ex_it": "Il mio avvocato oggi è in tribunale."
+  },
+  {
+   "w": "заня́ться",
+   "tr": "zaniàtsa",
+   "it": "occuparsi di",
+   "pos": "v",
+   "note": "pf. (impf. занима́ться); я займу́сь, ты займёшься",
+   "ex": "Я займу́сь э́тим за́втра.",
+   "ex_it": "Me ne occuperò domani."
+  },
+  {
+   "w": "спи́сок",
+   "tr": "spìsak",
+   "it": "elenco, lista",
+   "pos": "n",
+   "note": "m.; gen. спи́ска",
+   "ex": "Вот спи́сок клие́нтов.",
+   "ex_it": "Ecco l'elenco dei clienti."
+  },
+  {
+   "w": "о́фис",
+   "tr": "òfis",
+   "it": "ufficio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мой о́фис в це́нтре.",
+   "ex_it": "Il mio ufficio è in centro."
+  },
+  {
+   "w": "за́пись",
+   "tr": "zàpis'",
+   "it": "registrazione, iscrizione",
+   "pos": "n",
+   "note": "f.",
+   "ex": "За́пись на трениро́вку обяза́тельна.",
+   "ex_it": "L'iscrizione all'allenamento è obbligatoria."
+  },
+  {
+   "w": "босс",
+   "tr": "bos",
+   "it": "capo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Наш босс сего́дня в о́фисе.",
+   "ex_it": "Il nostro capo oggi è in ufficio."
+  },
+  {
+   "w": "учи́ться",
+   "tr": "ucìtsa",
+   "it": "studiare, imparare",
+   "pos": "v",
+   "note": "impf. (pf. научи́ться); я учу́сь, ты у́чишься",
+   "ex": "Я учу́сь говори́ть по-ру́сски.",
+   "ex_it": "Imparo a parlare russo."
+  },
+  {
+   "w": "перево́дчик",
+   "tr": "pirivòtcik",
+   "it": "traduttore, interprete",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мне ну́жен перево́дчик.",
+   "ex_it": "Mi serve un interprete."
+  },
+  {
+   "w": "би́знес",
+   "tr": "bìznis",
+   "it": "affari, azienda",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У него́ свой би́знес.",
+   "ex_it": "Ha un'attività propria."
+  },
+  {
+   "w": "слу́жба",
+   "tr": "slùzhba",
+   "it": "servizio",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Я рабо́таю в слу́жбе доста́вки.",
+   "ex_it": "Lavoro nel servizio di consegna."
+  },
+  {
+   "w": "дире́ктор",
+   "tr": "dirièktar",
+   "it": "direttore",
+   "pos": "n",
+   "note": "m.; pl. директора́",
+   "ex": "Дире́ктор в о́фисе.",
+   "ex_it": "Il direttore è in ufficio."
+  },
+  {
+   "w": "по́иск",
+   "tr": "pòisk",
+   "it": "ricerca",
+   "pos": "n",
+   "note": "m.",
+   "ex": "По́иск рабо́ты занима́ет вре́мя.",
+   "ex_it": "Cercare lavoro richiede tempo."
+  },
+  {
+   "w": "учи́тель",
+   "tr": "ucìtil'",
+   "it": "insegnante",
+   "pos": "n",
+   "note": "m.; pl. учителя́",
+   "ex": "Мой учи́тель из Москвы́.",
+   "ex_it": "Il mio insegnante è di Mosca."
+  },
+  {
+   "w": "контро́ль",
+   "tr": "kantròl'",
+   "it": "controllo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Контро́ль: э́то ва́жно.",
+   "ex_it": "Il controllo è importante."
+  },
+  {
+   "w": "отде́л",
+   "tr": "atdièl",
+   "it": "reparto, ufficio",
+   "pos": "n",
+   "note": "m.; pl. отде́лы",
+   "ex": "Он рабо́тает в отде́ле прода́ж.",
+   "ex_it": "Lavora nel reparto vendite."
+  },
+  {
+   "w": "уво́лить",
+   "tr": "uvòlit'",
+   "it": "licenziare",
+   "pos": "v",
+   "note": "pf. (impf. увольня́ть); я уво́лю, ты уво́лишь",
+   "ex": "Дире́ктор уво́лил сотру́дника.",
+   "ex_it": "Il direttore ha licenziato un dipendente."
+  },
+  {
+   "w": "компью́тер",
+   "tr": "kampiùtir",
+   "it": "computer",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мой компью́тер не рабо́тает.",
+   "ex_it": "Il mio computer non funziona."
+  },
+  {
+   "w": "бума́га",
+   "tr": "bumàga",
+   "it": "carta",
+   "pos": "n",
+   "note": "f.; pl. бума́ги = documenti",
+   "ex": "На столе́ лежи́т бума́га.",
+   "ex_it": "Sul tavolo c'è un foglio."
+  },
+  {
+   "w": "научи́ться",
+   "tr": "naucìtsa",
+   "it": "imparare",
+   "pos": "v",
+   "note": "pf. (impf. учи́ться); я научу́сь, ты нау́чишься",
+   "ex": "Я хочу́ научи́ться пла́вать.",
+   "ex_it": "Voglio imparare a nuotare."
+  },
+  {
+   "w": "управля́ть",
+   "tr": "upravliàt'",
+   "it": "gestire, guidare",
+   "pos": "v",
+   "note": "impf.; я управля́ю, ты управля́ешь",
+   "ex": "Она́ управля́ет кома́ндой.",
+   "ex_it": "Lei guida la squadra."
+  },
+  {
+   "w": "профе́ссор",
+   "tr": "prafièssar",
+   "it": "professore",
+   "pos": "n",
+   "note": "m.; pl. профессора́",
+   "ex": "Профе́ссор чита́ет ле́кцию.",
+   "ex_it": "Il professore tiene una lezione."
+  },
+  {
+   "w": "подписа́ть",
+   "tr": "padpisàt'",
+   "it": "firmare",
+   "pos": "v",
+   "note": "pf. (impf. подпи́сывать); я подпишу́, ты подпи́шешь",
+   "ex": "Подпиши́те здесь, пожа́луйста.",
+   "ex_it": "Firmi qui, per favore."
+  },
+  {
+   "w": "плани́ровать",
+   "tr": "planìravat'",
+   "it": "pianificare",
+   "pos": "v",
+   "note": "impf.; я плани́рую, ты плани́руешь",
+   "ex": "Мы плани́руем откры́ть но́вый зал.",
+   "ex_it": "Pianifichiamo di aprire una nuova sala."
+  },
+  {
+   "w": "установи́ть",
+   "tr": "ustanavìt'",
+   "it": "installare, stabilire",
+   "pos": "v",
+   "note": "pf. (impf. устана́вливать); я установлю́, ты установи́шь",
+   "ex": "Я установлю́ програ́мму.",
+   "ex_it": "Installo il programma."
+  },
+  {
+   "w": "заключи́ть",
+   "tr": "zakliucìt'",
+   "it": "concludere",
+   "pos": "v",
+   "note": "pf. (impf. заключа́ть); я заключу́, ты заключи́шь",
+   "ex": "Мы заключи́ли контра́кт.",
+   "ex_it": "Abbiamo concluso il contratto."
+  },
+  {
+   "w": "учи́ть",
+   "tr": "ucìt'",
+   "it": "insegnare, studiare",
+   "pos": "v",
+   "note": "impf. (pf. научи́ть); я учу́, ты у́чишь",
+   "ex": "Я учу́ ру́сский язы́к.",
+   "ex_it": "Studio la lingua russa."
+  },
+  {
+   "w": "партнёр",
+   "tr": "partniór",
+   "it": "partner, socio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мой партнёр живёт в Мила́не.",
+   "ex_it": "Il mio socio vive a Milano."
+  },
+  {
+   "w": "научи́ть",
+   "tr": "naucìt'",
+   "it": "insegnare",
+   "pos": "v",
+   "note": "pf. (impf. учи́ть); я научу́, ты нау́чишь",
+   "ex": "Тре́нер нау́чит нас пла́вать.",
+   "ex_it": "L'allenatore ci insegnerà a nuotare."
+  },
+  {
+   "w": "рабо́чий",
+   "tr": "rabòcii",
+   "it": "di lavoro; operaio",
+   "pos": "adj",
+   "note": "adj; anche sostantivo",
+   "ex": "Рабо́чий день начина́ется в во́семь.",
+   "ex_it": "La giornata di lavoro inizia alle otto."
+  },
+  {
+   "w": "записа́ть",
+   "tr": "zapisàt'",
+   "it": "annotare, iscrivere",
+   "pos": "v",
+   "note": "pf. (impf. запи́сывать); я запишу́, ты запи́шешь",
+   "ex": "Запиши́те мой но́мер.",
+   "ex_it": "Scriva il mio numero."
+  },
+  {
+   "w": "усло́вие",
+   "tr": "uslòvie",
+   "it": "condizione",
+   "pos": "n",
+   "note": "n.; pl. усло́вия",
+   "ex": "Каки́е усло́вия контра́кта?",
+   "ex_it": "Quali sono le condizioni del contratto?"
+  },
+  {
+   "w": "успе́х",
+   "tr": "uspièkh",
+   "it": "successo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Жела́ю успе́ха!",
+   "ex_it": "Le auguro successo!"
+  },
+  {
+   "w": "отчёт",
+   "tr": "atciòt",
+   "it": "rapporto, relazione",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мне ну́жен отчёт за ме́сяц.",
+   "ex_it": "Mi serve il rapporto del mese."
+  },
+  {
+   "w": "прое́кт",
+   "tr": "praièkt",
+   "it": "progetto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то но́вый прое́кт.",
+   "ex_it": "È un nuovo progetto."
+  },
+  {
+   "w": "управле́ние",
+   "tr": "upravlièniie",
+   "it": "gestione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Управле́ние клу́бом: э́то рабо́та.",
+   "ex_it": "Gestire il club è un lavoro."
+  },
+  {
+   "w": "наня́ть",
+   "tr": "naniàt'",
+   "it": "assumere",
+   "pos": "v",
+   "note": "pf. (impf. нанима́ть); я найму́, ты наймёшь",
+   "ex": "Мы наймём но́вого тре́нера.",
+   "ex_it": "Assumeremo un nuovo allenatore."
+  },
+  {
+   "w": "до́ступ",
+   "tr": "dòstup",
+   "it": "accesso",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У меня́ нет до́ступа.",
+   "ex_it": "Non ho accesso."
+  },
+  {
+   "w": "о́пыт",
+   "tr": "òpyt",
+   "it": "esperienza",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У него́ большо́й о́пыт.",
+   "ex_it": "Ha molta esperienza."
+  },
+  {
+   "w": "глава́",
+   "tr": "glavà",
+   "it": "capo, capitolo",
+   "pos": "n",
+   "note": "f.; per un capo uomo: m. (глава́ компа́нии)",
+   "ex": "Он глава́ компа́нии.",
+   "ex_it": "È il capo dell'azienda."
+  },
+  {
+   "w": "зада́ние",
+   "tr": "zadànie",
+   "it": "compito",
+   "pos": "n",
+   "note": "n.; pl. зада́ния",
+   "ex": "У нас но́вое зада́ние.",
+   "ex_it": "Abbiamo un nuovo compito."
+  },
+  {
+   "w": "карье́ра",
+   "tr": "karièra",
+   "it": "carriera",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Она́ де́лает карье́ру.",
+   "ex_it": "Lei fa carriera."
+  },
+  {
+   "w": "заявле́ние",
+   "tr": "zaiavlènie",
+   "it": "dichiarazione, domanda",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Я пишу́ заявле́ние.",
+   "ex_it": "Scrivo una domanda."
+  },
+  {
+   "w": "служи́ть",
+   "tr": "sluzhìt'",
+   "it": "servire",
+   "pos": "v",
+   "note": "impf.; я служу́, ты слу́жишь",
+   "ex": "Он слу́жит в а́рмии.",
+   "ex_it": "Presta servizio nell'esercito."
+  },
+  {
+   "w": "доби́ться",
+   "tr": "dabìtsa",
+   "it": "ottenere",
+   "pos": "v",
+   "note": "pf. (impf. добива́ться); я добью́сь, ты добьёшься",
+   "ex": "Я добью́сь успе́ха.",
+   "ex_it": "Otterrò il successo."
+  }
+ ],
+ "grammar": {
+  "title": "Il futuro perfettivo (сде́лаю, скажу́)",
+  "text": [
+   "I verbi perfettivi non hanno il presente. La forma che sembra un presente (я сде́лаю) significa futuro: «lo farò, e sarà finito». Si coniuga come un presente normale, senza бу́ду.",
+   "Confronta: Я бу́ду де́лать отчёт = lo farò (ci lavorerò, sarà un processo). Я сде́лаю отчёт = lo farò (e lo finirò). Il perfettivo si usa quando prometti un risultato: Я позвоню́ за́втра (ti chiamerò domani).",
+   "Molti verbi perfettivi cambiano accento o consonante nella coniugazione: скажу́, ска́жешь (dire); напишу́, напи́шешь (scrivere). Impara la forma io e la forma tu con il verbo."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "сде́лать (fare)",
+    "сказа́ть (dire)"
+   ],
+   "rows": [
+    [
+     "я",
+     "сде́лаю",
+     "скажу́"
+    ],
+    [
+     "ты",
+     "сде́лаешь",
+     "ска́жешь"
+    ],
+    [
+     "он, она́",
+     "сде́лает",
+     "ска́жет"
+    ],
+    [
+     "мы",
+     "сде́лаем",
+     "ска́жем"
+    ],
+    [
+     "вы",
+     "сде́лаете",
+     "ска́жете"
+    ],
+    [
+     "они́",
+     "сде́лают",
+     "ска́жут"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Я сде́лаю э́то за́втра.",
+    "it": "Lo farò domani."
+   },
+   {
+    "t": "Я скажу́ дире́ктору.",
+    "it": "Lo dirò al direttore."
+   },
+   {
+    "t": "Ты подпи́шешь контра́кт сего́дня?",
+    "it": "Firmerai il contratto oggi?"
+   },
+   {
+    "t": "Мы зако́нчим в пять.",
+    "it": "Finiremo alle cinque."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Un colloquio di lavoro",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Еле́на",
+    "t": "Здра́вствуйте! Расскажи́те о себе́.",
+    "it": "Buongiorno! Mi parli di sé."
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Здра́вствуйте! Я тре́нер, у меня́ большо́й о́пыт.",
+    "it": "Buongiorno! Sono un allenatore, ho molta esperienza."
+   },
+   {
+    "s": "A",
+    "name": "Еле́на",
+    "t": "Где вы рабо́тали ра́ньше?",
+    "it": "Dove ha lavorato prima?"
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Я рабо́тал в большо́м спортза́ле. Я управля́л гру́ппой.",
+    "it": "Ho lavorato in una grande palestra. Guidavo un gruppo."
+   },
+   {
+    "s": "A",
+    "name": "Еле́на",
+    "t": "Что вы уме́ете де́лать?",
+    "it": "Che cosa sa fare?"
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Я могу́ научи́ть пла́вать и игра́ть в футбо́л.",
+    "it": "Posso insegnare a nuotare e a giocare a calcio."
+   },
+   {
+    "s": "A",
+    "name": "Еле́на",
+    "t": "Хорошо́. Рабо́чий день с восьми́ до шести́.",
+    "it": "Bene. La giornata di lavoro va dalle otto alle sei."
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Мне подхо́дит. Когда́ я смогу́ нача́ть?",
+    "it": "Mi va bene. Quando potrò cominciare?"
+   },
+   {
+    "s": "A",
+    "name": "Еле́на",
+    "t": "Вы смо́жете нача́ть в понеде́льник.",
+    "it": "Potrà cominciare lunedì."
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Хорошо́. Я подпишу́ контра́кт сего́дня.",
+    "it": "Va bene. Firmerò il contratto oggi."
+   },
+   {
+    "s": "A",
+    "name": "Еле́на",
+    "t": "Отли́чно. Добро́ пожа́ловать в на́шу кома́нду!",
+    "it": "Ottimo. Benvenuto nella nostra squadra!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "У меня́ встре́ча в три.",
+   "it": "Ho una riunione alle tre."
+  },
+  {
+   "t": "Я рабо́таю в спортза́ле.",
+   "it": "Lavoro in palestra."
+  },
+  {
+   "t": "Подпиши́те здесь, пожа́луйста.",
+   "it": "Firmi qui, per favore."
+  },
+  {
+   "t": "Мне ну́жен перево́дчик.",
+   "it": "Mi serve un interprete."
+  },
+  {
+   "t": "Я сде́лаю э́то за́втра.",
+   "it": "Lo farò domani."
+  },
+  {
+   "t": "У меня́ большо́й о́пыт.",
+   "it": "Ho molta esperienza."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Lavoro in palestra.»",
+   "a": "Я рабо́таю в спортза́ле."
+  },
+  {
+   "q": "Traduci: «Lo farò domani.» (perfettivo)",
+   "a": "Я сде́лаю э́то за́втра."
+  },
+  {
+   "q": "Completa: Я ___ дире́ктору. (скажу́ / ска́жешь)",
+   "a": "Я скажу́ дире́ктору."
+  },
+  {
+   "q": "Traduci: «Voglio imparare a nuotare.»",
+   "a": "Я хочу́ научи́ться пла́вать."
+  },
+  {
+   "q": "Traduci: «Firmi qui, per favore.»",
+   "a": "Подпиши́те здесь, пожа́луйста."
+  },
+  {
+   "q": "Completa il futuro: Ты ___ контра́кт? (подпи́сать → ty)",
+   "a": "Ты подпи́шешь контра́кт?"
+  },
+  {
+   "q": "Traduci: «Ho una riunione alle tre.»",
+   "a": "У меня́ встре́ча в три."
+  },
+  {
+   "q": "Traduci: «Assumeremo un nuovo allenatore.»",
+   "a": "Мы наймём но́вого тре́нера."
+  }
+ ],
+ "tip": "In un contesto di lavoro usa sempre «вы» (Lei) con clienti, candidati e capi. Attenzione a учи́ть e учи́ться: учи́ть è «insegnare» o «studiare qualcosa» (Я учу́ слова́), учи́ться è «studiare, essere studente» (Я учу́сь в университе́те)."
+}

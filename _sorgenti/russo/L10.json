@@ -1,0 +1,655 @@
+{
+ "n": 10,
+ "title": "Verbi utili 1",
+ "intro": "In questa lezione impari 50 verbi molto frequenti, quasi tutti in coppia (imperfettivo e perfettivo). Ti servono per parlare di ciò che fai, cambi e scegli ogni giorno. Impari anche a dire «ho» con у меня́ есть.",
+ "words": [
+  {
+   "w": "прекрати́ть",
+   "tr": "prikratìt'",
+   "it": "smettere",
+   "pos": "v",
+   "note": "pf. (impf. прекраща́ть); прекращу́, прекрати́шь",
+   "ex": "Прекрати́те шуме́ть, пожа́луйста.",
+   "ex_it": "Smettete di fare rumore, per favore."
+  },
+  {
+   "w": "называ́ть",
+   "tr": "nazyvàt'",
+   "it": "chiamare",
+   "pos": "v",
+   "note": "impf. (pf. назва́ть); называ́ю, называ́ешь",
+   "ex": "Они́ называ́ют его́ Макс.",
+   "ex_it": "Lo chiamano Max."
+  },
+  {
+   "w": "оказа́ться",
+   "tr": "akazàt'sia",
+   "it": "risultare, ritrovarsi",
+   "pos": "v",
+   "note": "pf. (impf. ока́зываться); окажу́сь, ока́жешься",
+   "ex": "Я оказа́лся в Москве́.",
+   "ex_it": "Mi sono ritrovato a Mosca."
+  },
+  {
+   "w": "находи́ться",
+   "tr": "nakhadìt'sia",
+   "it": "trovarsi",
+   "pos": "v",
+   "note": "impf.; нахожу́сь, нахо́дишься",
+   "ex": "Мой спортза́л нахо́дится в це́нтре.",
+   "ex_it": "La mia palestra si trova in centro."
+  },
+  {
+   "w": "привести́",
+   "tr": "privistì",
+   "it": "portare",
+   "pos": "v",
+   "note": "pf. (impf. приводи́ть); приведу́, приведёшь; passato привёл",
+   "ex": "Я приведу́ дру́га в спортза́л.",
+   "ex_it": "Porterò un amico in palestra."
+  },
+  {
+   "w": "останови́ть",
+   "tr": "astanavìt'",
+   "it": "fermare",
+   "pos": "v",
+   "note": "pf. (impf. остана́вливать); остановлю́, остано́вишь",
+   "ex": "Останови́те маши́ну здесь, пожа́луйста.",
+   "ex_it": "Fermi l'auto qui, per favore."
+  },
+  {
+   "w": "представля́ть",
+   "tr": "pridstavliàt'",
+   "it": "presentare, immaginare",
+   "pos": "v",
+   "note": "impf. (pf. предста́вить); представля́ю, представля́ешь",
+   "ex": "Я представля́ю, как вам тру́дно.",
+   "ex_it": "Immagino quanto sia difficile per voi."
+  },
+  {
+   "w": "отве́тить",
+   "tr": "atvètit'",
+   "it": "rispondere",
+   "pos": "v",
+   "note": "pf. (impf. отвеча́ть); отве́чу, отве́тишь",
+   "ex": "Он не отве́тил на письмо́.",
+   "ex_it": "Non ha risposto alla lettera."
+  },
+  {
+   "w": "спра́виться",
+   "tr": "spràvit'sia",
+   "it": "cavarsela",
+   "pos": "v",
+   "note": "pf. (impf. справля́ться); спра́влюсь, спра́вишься",
+   "ex": "Я с э́тим спра́влюсь.",
+   "ex_it": "Me la caverò."
+  },
+  {
+   "w": "появи́ться",
+   "tr": "payavìt'sia",
+   "it": "comparire",
+   "pos": "v",
+   "note": "pf. (impf. появля́ться); появлю́сь, поя́вишься",
+   "ex": "В за́ле появи́лся но́вый клие́нт.",
+   "ex_it": "In sala è comparso un nuovo cliente."
+  },
+  {
+   "w": "останови́ться",
+   "tr": "astanavìt'sia",
+   "it": "fermarsi",
+   "pos": "v",
+   "note": "pf. (impf. остана́вливаться); остановлю́сь, остано́вишься",
+   "ex": "Авто́бус останови́лся у вокза́ла.",
+   "ex_it": "L'autobus si è fermato alla stazione."
+  },
+  {
+   "w": "отпусти́ть",
+   "tr": "atpustìt'",
+   "it": "lasciar andare",
+   "pos": "v",
+   "note": "pf. (impf. отпуска́ть); отпущу́, отпу́стишь",
+   "ex": "Он отпусти́л ребёнка гуля́ть.",
+   "ex_it": "Ha lasciato il bambino a giocare fuori."
+  },
+  {
+   "w": "хоте́ться",
+   "tr": "khatèt'sia",
+   "it": "aver voglia",
+   "pos": "v",
+   "note": "impersonale: мне хо́чется = ho voglia; pf. захоте́ться",
+   "ex": "Мне хо́чется спать.",
+   "ex_it": "Ho voglia di dormire."
+  },
+  {
+   "w": "быва́ть",
+   "tr": "byvàt'",
+   "it": "capitare, essere stato",
+   "pos": "v",
+   "note": "impf.; быва́ю, быва́ешь; indica azione ripetuta",
+   "ex": "Я ча́сто быва́ю в Москве́.",
+   "ex_it": "Sono spesso a Mosca."
+  },
+  {
+   "w": "вы́брать",
+   "tr": "vỳbrat'",
+   "it": "scegliere",
+   "pos": "v",
+   "note": "pf. (impf. выбира́ть); вы́беру, вы́берешь",
+   "ex": "Мы вы́брали хоро́ший рестора́н.",
+   "ex_it": "Abbiamo scelto un buon ristorante."
+  },
+  {
+   "w": "назва́ть",
+   "tr": "nazvàt'",
+   "it": "chiamare",
+   "pos": "v",
+   "note": "pf. (impf. называ́ть); назову́, назовёшь",
+   "ex": "Назови́те ваш а́дрес, пожа́луйста.",
+   "ex_it": "Mi dica il suo indirizzo, per favore."
+  },
+  {
+   "w": "заме́тить",
+   "tr": "zamètit'",
+   "it": "notare",
+   "pos": "v",
+   "note": "pf. (impf. замеча́ть); заме́чу, заме́тишь",
+   "ex": "Я заме́тил э́ту оши́бку.",
+   "ex_it": "Ho notato questo errore."
+  },
+  {
+   "w": "предста́вить",
+   "tr": "pridstàvit'",
+   "it": "presentare",
+   "pos": "v",
+   "note": "pf. (impf. представля́ть); предста́влю, предста́вишь",
+   "ex": "Разреши́те предста́вить мою́ жену́.",
+   "ex_it": "Mi permetta di presentare mia moglie."
+  },
+  {
+   "w": "измени́ть",
+   "tr": "izminìt'",
+   "it": "cambiare",
+   "pos": "v",
+   "note": "pf. (impf. меня́ть); изменю́, измени́шь",
+   "ex": "Он измени́л план.",
+   "ex_it": "Ha cambiato il piano."
+  },
+  {
+   "w": "отвеча́ть",
+   "tr": "atvichàt'",
+   "it": "rispondere",
+   "pos": "v",
+   "note": "impf. (pf. отве́тить); отвеча́ю, отвеча́ешь",
+   "ex": "Он всегда́ бы́стро отвеча́ет.",
+   "ex_it": "Risponde sempre in fretta."
+  },
+  {
+   "w": "поста́вить",
+   "tr": "pastàvit'",
+   "it": "mettere",
+   "pos": "v",
+   "note": "pf. (impf. ста́вить); поста́влю, поста́вишь",
+   "ex": "Поста́вь су́мку на стул.",
+   "ex_it": "Metti la borsa sulla sedia."
+  },
+  {
+   "w": "стоя́ть",
+   "tr": "stayàt'",
+   "it": "stare in piedi",
+   "pos": "v",
+   "note": "impf.; стою́, стои́шь",
+   "ex": "Маши́на стои́т во дворе́.",
+   "ex_it": "L'auto è nel cortile."
+  },
+  {
+   "w": "погоди́ть",
+   "tr": "pagadìt'",
+   "it": "aspettare",
+   "pos": "v",
+   "note": "pf.; погожу́, погоди́шь; si usa spesso all'imperativo",
+   "ex": "Погоди́те мину́ту, пожа́луйста.",
+   "ex_it": "Aspetti un minuto, per favore."
+  },
+  {
+   "w": "разобра́ться",
+   "tr": "razabràt'sia",
+   "it": "capire, sistemare",
+   "pos": "v",
+   "note": "pf. (impf. разбира́ться); разберу́сь, разберёшься",
+   "ex": "Дава́йте вме́сте разберёмся.",
+   "ex_it": "Sistemiamo la cosa insieme."
+  },
+  {
+   "w": "уме́ть",
+   "tr": "umèt'",
+   "it": "saper fare",
+   "pos": "v",
+   "note": "impf.; уме́ю, уме́ешь",
+   "ex": "Он уме́ет пла́вать.",
+   "ex_it": "Sa nuotare."
+  },
+  {
+   "w": "следи́ть",
+   "tr": "slidìt'",
+   "it": "seguire, sorvegliare",
+   "pos": "v",
+   "note": "impf.; слежу́, следи́шь; si usa con за + strumentale",
+   "ex": "Я слежу́ за здоро́вьем.",
+   "ex_it": "Tengo d'occhio la salute."
+  },
+  {
+   "w": "зако́нчиться",
+   "tr": "zakònc'it'sia",
+   "it": "finire",
+   "pos": "v",
+   "note": "pf. (impf. зака́нчиваться); зако́нчится",
+   "ex": "Заня́тие зако́нчится в семь.",
+   "ex_it": "La lezione finirà alle sette."
+  },
+  {
+   "w": "пона́добиться",
+   "tr": "panadòbit'sia",
+   "it": "servire",
+   "pos": "v",
+   "note": "pf.; понадо́блюсь, понадо́бишься",
+   "ex": "Мне пона́добится ваш а́дрес.",
+   "ex_it": "Mi servirà il suo indirizzo."
+  },
+  {
+   "w": "устро́ить",
+   "tr": "ustròit'",
+   "it": "organizzare",
+   "pos": "v",
+   "note": "pf. (impf. устра́ивать); устро́ю, устро́ишь",
+   "ex": "Мы устро́им пра́здник.",
+   "ex_it": "Organizzeremo una festa."
+  },
+  {
+   "w": "вы́яснить",
+   "tr": "vỳiasnit'",
+   "it": "accertare",
+   "pos": "v",
+   "note": "pf. (impf. выясня́ть); вы́ясню, вы́яснишь",
+   "ex": "Я вы́яснил, где нахо́дится апте́ка.",
+   "ex_it": "Ho scoperto dove si trova la farmacia."
+  },
+  {
+   "w": "взгляну́ть",
+   "tr": "vzglinùt'",
+   "it": "dare un'occhiata",
+   "pos": "v",
+   "note": "pf.; взгляну́, взгляни́шь",
+   "ex": "Взгляни́те на э́ту ка́рту.",
+   "ex_it": "Dia un'occhiata a questa mappa."
+  },
+  {
+   "w": "поступи́ть",
+   "tr": "pastupìt'",
+   "it": "agire, essere ammesso",
+   "pos": "v",
+   "note": "pf. (impf. поступа́ть); поступлю́, посту́пишь",
+   "ex": "Он поступи́л в университе́т.",
+   "ex_it": "È stato ammesso all'università."
+  },
+  {
+   "w": "измени́ться",
+   "tr": "izminìt'sia",
+   "it": "cambiare",
+   "pos": "v",
+   "note": "pf. (impf. меня́ться); изменю́сь, измени́шься",
+   "ex": "Пого́да бы́стро измени́лась.",
+   "ex_it": "Il tempo è cambiato in fretta."
+  },
+  {
+   "w": "нача́ться",
+   "tr": "nacàt'sia",
+   "it": "iniziare",
+   "pos": "v",
+   "note": "pf. (impf. начина́ться); начнётся",
+   "ex": "Фильм начался́ в во́семь.",
+   "ex_it": "Il film è iniziato alle otto."
+  },
+  {
+   "w": "сади́ться",
+   "tr": "sadìt'sia",
+   "it": "sedersi",
+   "pos": "v",
+   "note": "impf. (pf. сесть); сажу́сь, сади́шься",
+   "ex": "Сади́тесь, пожа́луйста.",
+   "ex_it": "Si sieda, per favore."
+  },
+  {
+   "w": "сесть",
+   "tr": "sest'",
+   "it": "sedersi",
+   "pos": "v",
+   "note": "pf. (impf. сади́ться); ся́ду, ся́дешь; passato сел",
+   "ex": "Мо́жно я ся́ду здесь?",
+   "ex_it": "Posso sedermi qui?"
+  },
+  {
+   "w": "выбира́ть",
+   "tr": "vybiràt'",
+   "it": "scegliere",
+   "pos": "v",
+   "note": "impf. (pf. вы́брать); выбира́ю, выбира́ешь",
+   "ex": "Я до́лго выбира́ю пода́рок.",
+   "ex_it": "Scelgo il regalo a lungo."
+  },
+  {
+   "w": "ста́вить",
+   "tr": "stàvit'",
+   "it": "mettere",
+   "pos": "v",
+   "note": "impf. (pf. поста́вить); ста́влю, ста́вишь",
+   "ex": "Я всегда́ ста́влю су́мку здесь.",
+   "ex_it": "Metto sempre la borsa qui."
+  },
+  {
+   "w": "меня́ть",
+   "tr": "minàt'",
+   "it": "cambiare",
+   "pos": "v",
+   "note": "impf. (pf. измени́ть); меня́ю, меня́ешь",
+   "ex": "Он ча́сто меня́ет рабо́ту.",
+   "ex_it": "Cambia spesso lavoro."
+  },
+  {
+   "w": "начина́ться",
+   "tr": "nacinàt'sia",
+   "it": "iniziare",
+   "pos": "v",
+   "note": "impf. (pf. нача́ться); начина́ется",
+   "ex": "Заня́тие начина́ется в шесть.",
+   "ex_it": "La lezione inizia alle sei."
+  },
+  {
+   "w": "устра́ивать",
+   "tr": "ustràivat'",
+   "it": "organizzare",
+   "pos": "v",
+   "note": "impf. (pf. устро́ить); устра́иваю; э́то меня́ устра́ивает = mi va bene",
+   "ex": "Э́то меня́ устра́ивает.",
+   "ex_it": "Mi va bene."
+  },
+  {
+   "w": "появля́ться",
+   "tr": "payavliàt'sia",
+   "it": "comparire",
+   "pos": "v",
+   "note": "impf. (pf. появи́ться); появля́юсь",
+   "ex": "Он ре́дко появля́ется в спортза́ле.",
+   "ex_it": "Si fa vedere di rado in palestra."
+  },
+  {
+   "w": "ко́нчиться",
+   "tr": "kòncit'sia",
+   "it": "finire",
+   "pos": "v",
+   "note": "pf. (impf. конча́ться); ко́нчится",
+   "ex": "Рабо́та ко́нчится в шесть.",
+   "ex_it": "Il lavoro finisce alle sei."
+  },
+  {
+   "w": "справля́ться",
+   "tr": "spravliàt'sia",
+   "it": "cavarsela",
+   "pos": "v",
+   "note": "impf. (pf. спра́виться); справля́юсь",
+   "ex": "Он хорошо́ справля́ется с рабо́той.",
+   "ex_it": "Se la cava bene con il lavoro."
+  },
+  {
+   "w": "разбира́ться",
+   "tr": "razbiràt'sia",
+   "it": "intendersi di",
+   "pos": "v",
+   "note": "impf. (pf. разобра́ться); разбира́юсь",
+   "ex": "Он хорошо́ разбира́ется в маши́нах.",
+   "ex_it": "Se ne intende di automobili."
+  },
+  {
+   "w": "меня́ться",
+   "tr": "minàt'sia",
+   "it": "cambiare",
+   "pos": "v",
+   "note": "impf. (pf. измени́ться); меня́юсь",
+   "ex": "Всё бы́стро меня́ется.",
+   "ex_it": "Tutto cambia in fretta."
+  },
+  {
+   "w": "ока́зываться",
+   "tr": "akàzyvat'sia",
+   "it": "risultare",
+   "pos": "v",
+   "note": "impf. (pf. оказа́ться); ока́зываюсь",
+   "ex": "Иногда́ всё ока́зывается про́ще.",
+   "ex_it": "A volte tutto risulta più semplice."
+  },
+  {
+   "w": "замеча́ть",
+   "tr": "zamichàt'",
+   "it": "notare",
+   "pos": "v",
+   "note": "impf. (pf. заме́тить); замеча́ю",
+   "ex": "Я замеча́ю, что вы уста́ли.",
+   "ex_it": "Noto che siete stanchi."
+  },
+  {
+   "w": "остана́вливаться",
+   "tr": "astanàvlivat'sia",
+   "it": "fermarsi",
+   "pos": "v",
+   "note": "impf. (pf. останови́ться); остана́вливаюсь; anche «alloggiare»",
+   "ex": "Я остана́вливаюсь в гости́нице.",
+   "ex_it": "Alloggio in un albergo."
+  },
+  {
+   "w": "приводи́ть",
+   "tr": "privadìt'",
+   "it": "portare",
+   "pos": "v",
+   "note": "impf. (pf. привести́); привожу́, приво́дишь",
+   "ex": "Я ча́сто привожу́ дру́га в зал.",
+   "ex_it": "Porto spesso un amico in palestra."
+  }
+ ],
+ "grammar": {
+  "title": "«Avere»: у меня́ есть",
+  "text": [
+   "In russo non c'è un verbo come «avere». Per dire «ho» si dice «presso di me c'è»: у меня́ есть. Per esempio у меня́ есть брат = ho un fratello. Ciò che hai (il fratello) è il soggetto della frase.",
+   "La formula è sempre uguale: у + persona + есть + cosa. Le persone cambiano forma: у меня́ (io), у тебя́ (tu), у него́ (lui), у неё (lei), у нас (noi), у вас (voi, Lei), у них (loro).",
+   "Nel parlare veloce есть si può omettere, specialmente quando si descrive la cosa: у меня́ но́вая маши́на (ho una macchina nuova). Per dire «non ho» si usa нет: lo vedrai nella lezione 16."
+  ],
+  "table": {
+   "head": [
+    "Italiano",
+    "Russo"
+   ],
+   "rows": [
+    [
+     "io ho",
+     "у меня́ есть"
+    ],
+    [
+     "tu hai",
+     "у тебя́ есть"
+    ],
+    [
+     "lui ha",
+     "у него́ есть"
+    ],
+    [
+     "lei ha",
+     "у неё есть"
+    ],
+    [
+     "noi abbiamo",
+     "у нас есть"
+    ],
+    [
+     "voi avete, Lei ha",
+     "у вас есть"
+    ],
+    [
+     "loro hanno",
+     "у них есть"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "У меня́ есть брат.",
+    "it": "Ho un fratello."
+   },
+   {
+    "t": "У тебя́ есть вре́мя?",
+    "it": "Hai tempo?"
+   },
+   {
+    "t": "У нас есть сестра́.",
+    "it": "Abbiamo una sorella."
+   },
+   {
+    "t": "У неё есть маши́на.",
+    "it": "Lei ha una macchina."
+   },
+   {
+    "t": "У них есть дом.",
+    "it": "Loro hanno una casa."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Alla reception della palestra",
+  "lines": [
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "До́брый день! Чем могу́ помо́чь?",
+    "it": "Buongiorno! Come posso aiutarla?"
+   },
+   {
+    "s": "B",
+    "name": "Анто́н",
+    "t": "Здра́вствуйте. Я хочу́ нача́ть занима́ться.",
+    "it": "Buongiorno. Voglio iniziare ad allenarmi."
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Отли́чно! У вас есть вре́мя сего́дня?",
+    "it": "Ottimo! Ha tempo oggi?"
+   },
+   {
+    "s": "B",
+    "name": "Анто́н",
+    "t": "Да, у меня́ есть час.",
+    "it": "Sì, ho un'ora."
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Хорошо́. Сади́тесь, пожа́луйста. Я всё объясню́.",
+    "it": "Bene. Si sieda, per favore. Le spiego tutto."
+   },
+   {
+    "s": "B",
+    "name": "Анто́н",
+    "t": "Спаси́бо. Вы мо́жете отве́тить на оди́н вопро́с?",
+    "it": "Grazie. Può rispondere a una domanda?"
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Коне́чно.",
+    "it": "Certo."
+   },
+   {
+    "s": "B",
+    "name": "Анто́н",
+    "t": "Где нахо́дится раздева́лка?",
+    "it": "Dove si trova lo spogliatoio?"
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Она́ нахо́дится внизу́, ря́дом с ду́шем.",
+    "it": "È di sotto, vicino alle docce."
+   },
+   {
+    "s": "B",
+    "name": "Анто́н",
+    "t": "По́нял. И ещё: у вас есть тре́нер?",
+    "it": "Ho capito. E poi: avete un allenatore?"
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Да, у нас есть тре́неры. Подожди́те мину́ту.",
+    "it": "Sì, abbiamo degli allenatori. Aspetti un minuto."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "У меня́ есть вопро́с.",
+   "it": "Ho una domanda."
+  },
+  {
+   "t": "Как э́то называ́ется по-ру́сски?",
+   "it": "Come si dice in russo?"
+  },
+  {
+   "t": "Подожди́те мину́ту, пожа́луйста.",
+   "it": "Aspetti un minuto, per favore."
+  },
+  {
+   "t": "Сади́тесь, пожа́луйста.",
+   "it": "Si sieda, per favore."
+  },
+  {
+   "t": "Повтори́те, пожа́луйста.",
+   "it": "Ripeta, per favore."
+  },
+  {
+   "t": "Где нахо́дится спортза́л?",
+   "it": "Dove si trova la palestra?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Ho una sorella.»",
+   "a": "У меня́ есть сестра́."
+  },
+  {
+   "q": "Completa: У ___ есть маши́на. (lui)",
+   "a": "У него́ есть маши́на."
+  },
+  {
+   "q": "Traduci: «Abbiamo tempo.»",
+   "a": "У нас есть вре́мя."
+  },
+  {
+   "q": "Traduci: «Si sieda, per favore.»",
+   "a": "Сади́тесь, пожа́луйста."
+  },
+  {
+   "q": "Scegli la forma giusta: Заня́тие ___ в семь. (начина́ется / начина́ются)",
+   "a": "Заня́тие начина́ется в семь."
+  },
+  {
+   "q": "Traduci: «Dove si trova la farmacia?»",
+   "a": "Где нахо́дится апте́ка?"
+  },
+  {
+   "q": "Traduci: «Hai un fratello?»",
+   "a": "У тебя́ есть брат?"
+  },
+  {
+   "q": "Traduci: «Ho scelto questo tè.»",
+   "a": "Я вы́брал э́тот чай."
+  }
+ ],
+ "tip": "In russo quasi ogni verbo ha due forme: l'imperfettivo (l'azione in corso o abituale) e il perfettivo (l'azione conclusa, il risultato). Impara sempre la coppia insieme, per esempio отвеча́ть / отве́тить: all'inizio basta riconoscerle."
+}

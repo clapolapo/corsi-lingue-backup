@@ -1,0 +1,649 @@
+{
+ "n": 20,
+ "title": "Sport e palestra 2",
+ "intro": "In questa lezione continui con lo sport: allenamento, pausa, ripetere, eseguire, arrendersi, riposo, velocità. Sono parole utili per spiegare un esercizio o dare istruzioni a un cliente. Impari anche la differenza tra verbo imperfettivo e perfettivo, la parte più tipica del russo.",
+ "words": [
+  {
+   "w": "непра́вильно",
+   "tr": "nipràvil'na",
+   "it": "sbagliato, in modo scorretto",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Он де́лает упражне́ние непра́вильно.",
+   "ex_it": "Fa l'esercizio in modo sbagliato."
+  },
+  {
+   "w": "попы́тка",
+   "tr": "papýtka",
+   "it": "tentativo",
+   "pos": "n",
+   "note": "f.; gen. pl. попы́ток",
+   "ex": "У тебя́ три попы́тки.",
+   "ex_it": "Hai tre tentativi."
+  },
+  {
+   "w": "побе́да",
+   "tr": "pabièda",
+   "it": "vittoria",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то на́ша побе́да!",
+   "ex_it": "È la nostra vittoria!"
+  },
+  {
+   "w": "пра́вильный",
+   "tr": "pràvil'nyi",
+   "it": "giusto, corretto",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Э́то пра́вильный отве́т.",
+   "ex_it": "È la risposta giusta."
+  },
+  {
+   "w": "эне́ргия",
+   "tr": "enèrghiia",
+   "it": "energia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У меня́ мно́го эне́ргии.",
+   "ex_it": "Ho molta energia."
+  },
+  {
+   "w": "подде́рживать",
+   "tr": "paddèrzhivat'",
+   "it": "sostenere",
+   "pos": "v",
+   "note": "impf. (pf. поддержа́ть); я поддержива́ю, ты поддержива́ешь",
+   "ex": "Мы подде́рживаем на́шу кома́нду.",
+   "ex_it": "Sosteniamo la nostra squadra."
+  },
+  {
+   "w": "проигра́ть",
+   "tr": "praigràt'",
+   "it": "perdere (un gioco)",
+   "pos": "v",
+   "note": "pf. (impf. проигрыва́ть); я проигра́ю, ты проигра́ешь",
+   "ex": "Кома́нда проигра́ла игру́.",
+   "ex_it": "La squadra ha perso la partita."
+  },
+  {
+   "w": "уча́ствовать",
+   "tr": "uciàstvavat'",
+   "it": "partecipare",
+   "pos": "v",
+   "note": "impf.; я уча́ствую, ты уча́ствуешь",
+   "ex": "Я уча́ствую в соревнова́нии.",
+   "ex_it": "Partecipo alla gara."
+  },
+  {
+   "w": "движе́ние",
+   "tr": "dvizhènie",
+   "it": "movimento",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Движе́ние: э́то жизнь.",
+   "ex_it": "Il movimento è vita."
+  },
+  {
+   "w": "круг",
+   "tr": "kruk",
+   "it": "cerchio, giro",
+   "pos": "n",
+   "note": "m.; pl. круги́; после 2-4: кру́га",
+   "ex": "Я бегу́ три кру́га.",
+   "ex_it": "Corro tre giri."
+  },
+  {
+   "w": "зал",
+   "tr": "zal",
+   "it": "sala",
+   "pos": "n",
+   "note": "m.; в за́ле",
+   "ex": "Наш зал большо́й.",
+   "ex_it": "La nostra sala è grande."
+  },
+  {
+   "w": "ско́рость",
+   "tr": "skòrast'",
+   "it": "velocità",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Ско́рость: э́то гла́вное.",
+   "ex_it": "La velocità è la cosa principale."
+  },
+  {
+   "w": "повторя́ть",
+   "tr": "paftariàt'",
+   "it": "ripetere",
+   "pos": "v",
+   "note": "impf. (pf. повтори́ть); я повторя́ю, ты повторя́ешь",
+   "ex": "Повторя́йте за мной, пожа́луйста.",
+   "ex_it": "Ripetete dopo di me, per favore."
+  },
+  {
+   "w": "заня́тие",
+   "tr": "zaniàtie",
+   "it": "attività, lezione",
+   "pos": "n",
+   "note": "n.; gen. pl. заня́тий",
+   "ex": "Заня́тие начина́ется в де́вять.",
+   "ex_it": "La lezione inizia alle nove."
+  },
+  {
+   "w": "сла́бый",
+   "tr": "slàbyi",
+   "it": "debole",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Мои́ мы́шцы сла́бые.",
+   "ex_it": "I miei muscoli sono deboli."
+  },
+  {
+   "w": "отдохну́ть",
+   "tr": "atdakhnùt'",
+   "it": "riposarsi",
+   "pos": "v",
+   "note": "pf. (impf. отдыха́ть); я отдохну́, ты отдохнёшь",
+   "ex": "Мне на́до отдохну́ть.",
+   "ex_it": "Devo riposarmi."
+  },
+  {
+   "w": "гото́виться",
+   "tr": "gatòvit'sia",
+   "it": "prepararsi",
+   "pos": "v",
+   "note": "impf. (pf. пригото́виться); я гото́влюсь, ты гото́вишься",
+   "ex": "Я гото́влюсь к экза́мену.",
+   "ex_it": "Mi preparo all'esame."
+  },
+  {
+   "w": "преде́л",
+   "tr": "pridièl",
+   "it": "limite",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то мой преде́л.",
+   "ex_it": "Questo è il mio limite."
+  },
+  {
+   "w": "выполня́ть",
+   "tr": "vypalniàt'",
+   "it": "eseguire",
+   "pos": "v",
+   "note": "impf. (pf. вы́полнить); я выполня́ю, ты выполня́ешь",
+   "ex": "Я выполня́ю упражне́ния ка́ждый день.",
+   "ex_it": "Eseguo gli esercizi ogni giorno."
+  },
+  {
+   "w": "присе́сть",
+   "tr": "prisièst'",
+   "it": "sedersi un attimo",
+   "pos": "v",
+   "note": "pf. (impf. приседа́ть); я прися́ду, ты прися́дешь",
+   "ex": "Прися́дь, пожа́луйста.",
+   "ex_it": "Siediti un attimo, per favore."
+  },
+  {
+   "w": "приме́р",
+   "tr": "primièr",
+   "it": "esempio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Да́йте приме́р, пожа́луйста.",
+   "ex_it": "Mi faccia un esempio, per favore."
+  },
+  {
+   "w": "дости́гнуть",
+   "tr": "dastìgnut'",
+   "it": "raggiungere",
+   "pos": "v",
+   "note": "pf. (impf. достига́ть); я дости́гну, ты дости́гнешь",
+   "ex": "Я хочу́ дости́гнуть це́ли.",
+   "ex_it": "Voglio raggiungere l'obiettivo."
+  },
+  {
+   "w": "пози́ция",
+   "tr": "pazìtsiia",
+   "it": "posizione",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то пра́вильная пози́ция.",
+   "ex_it": "Questa è la posizione giusta."
+  },
+  {
+   "w": "сдава́ться",
+   "tr": "zdavàtsa",
+   "it": "arrendersi",
+   "pos": "v",
+   "note": "impf. (pf. сда́ться); я сдаю́сь, ты сдаёшься",
+   "ex": "Не сдава́йся!",
+   "ex_it": "Non arrenderti!"
+  },
+  {
+   "w": "вы́полнить",
+   "tr": "výpalnit'",
+   "it": "eseguire",
+   "pos": "v",
+   "note": "pf. (impf. выполня́ть); я вы́полню, ты вы́полнишь",
+   "ex": "Я вы́полню э́то упражне́ние.",
+   "ex_it": "Eseguirò questo esercizio."
+  },
+  {
+   "w": "терпе́ть",
+   "tr": "tirpièt'",
+   "it": "sopportare",
+   "pos": "v",
+   "note": "impf.; я терплю́, ты те́рпишь",
+   "ex": "Я не терплю́ жару́.",
+   "ex_it": "Non sopporto il caldo."
+  },
+  {
+   "w": "сда́ться",
+   "tr": "zdàtsa",
+   "it": "arrendersi",
+   "pos": "v",
+   "note": "pf. (impf. сдава́ться); я сда́мся, ты сда́шься",
+   "ex": "Я не сда́мся!",
+   "ex_it": "Non mi arrenderò!"
+  },
+  {
+   "w": "повтори́ть",
+   "tr": "paftarìt'",
+   "it": "ripetere",
+   "pos": "v",
+   "note": "pf. (impf. повторя́ть); я повторю́, ты повтори́шь",
+   "ex": "Повтори́те, пожа́луйста, ещё раз.",
+   "ex_it": "Ripeta ancora una volta, per favore."
+  },
+  {
+   "w": "поддержа́ть",
+   "tr": "padderzhàt'",
+   "it": "sostenere",
+   "pos": "v",
+   "note": "pf. (impf. подде́рживать); я поддержу́, ты поддержи́шь",
+   "ex": "Он поддержа́л мою́ иде́ю.",
+   "ex_it": "Ha sostenuto la mia idea."
+  },
+  {
+   "w": "опусти́ть",
+   "tr": "apustìt'",
+   "it": "abbassare",
+   "pos": "v",
+   "note": "pf. (impf. опуска́ть); я опущу́, ты опу́стишь",
+   "ex": "Опусти́ ру́ки.",
+   "ex_it": "Abbassa le braccia."
+  },
+  {
+   "w": "лови́ть",
+   "tr": "lavìt'",
+   "it": "prendere, acchiappare",
+   "pos": "v",
+   "note": "impf. (pf. пойма́ть); я ловлю́, ты ло́вишь",
+   "ex": "Я ловлю́ мяч.",
+   "ex_it": "Prendo la palla."
+  },
+  {
+   "w": "подгото́вить",
+   "tr": "padgatòvit'",
+   "it": "preparare",
+   "pos": "v",
+   "note": "pf. (impf. подгота́вливать); я подгото́влю, ты подгото́вишь",
+   "ex": "Я подгото́влю програ́мму.",
+   "ex_it": "Preparerò il programma."
+  },
+  {
+   "w": "игро́к",
+   "tr": "igròk",
+   "it": "giocatore",
+   "pos": "n",
+   "note": "m.; pl. игроки́",
+   "ex": "Он лу́чший игро́к.",
+   "ex_it": "È il miglior giocatore."
+  },
+  {
+   "w": "ме́дленно",
+   "tr": "mièdlinna",
+   "it": "lentamente",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Говори́те ме́дленно, пожа́луйста.",
+   "ex_it": "Parli lentamente, per favore."
+  },
+  {
+   "w": "па́ртия",
+   "tr": "pàrtiia",
+   "it": "partita, partito",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Мы сыгра́ли па́ртию в ша́хматы.",
+   "ex_it": "Abbiamo giocato una partita a scacchi."
+  },
+  {
+   "w": "переры́в",
+   "tr": "pirirýf",
+   "it": "pausa",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У нас переры́в пять мину́т.",
+   "ex_it": "Abbiamo una pausa di cinque minuti."
+  },
+  {
+   "w": "тяну́ть",
+   "tr": "tinùt'",
+   "it": "tirare",
+   "pos": "v",
+   "note": "impf.; я тяну́, ты тя́нешь",
+   "ex": "Тяни́ ру́ку вперёд.",
+   "ex_it": "Tira il braccio in avanti."
+  },
+  {
+   "w": "продолжа́ться",
+   "tr": "pradalzhàtsa",
+   "it": "continuare, durare",
+   "pos": "v",
+   "note": "impf.; di solito alla terza persona: продолжа́ется",
+   "ex": "Трениро́вка продолжа́ется час.",
+   "ex_it": "L'allenamento dura un'ora."
+  },
+  {
+   "w": "сжечь",
+   "tr": "szhiec",
+   "it": "bruciare",
+   "pos": "v",
+   "note": "pf.; я сожгу́, ты сожжёшь",
+   "ex": "Я хочу́ сжечь кало́рии.",
+   "ex_it": "Voglio bruciare calorie."
+  },
+  {
+   "w": "повреди́ть",
+   "tr": "pavridìt'",
+   "it": "danneggiare, farsi male a",
+   "pos": "v",
+   "note": "pf. (impf. поврежда́ть); я поврежу́, ты повреди́шь",
+   "ex": "Он повреди́л но́гу.",
+   "ex_it": "Si è fatto male alla gamba."
+  },
+  {
+   "w": "футбо́л",
+   "tr": "fudbòl",
+   "it": "calcio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я люблю́ футбо́л.",
+   "ex_it": "Amo il calcio."
+  },
+  {
+   "w": "горе́ть",
+   "tr": "gharièt'",
+   "it": "bruciare",
+   "pos": "v",
+   "note": "impf.; я горю́, ты гори́шь, они́ горя́т",
+   "ex": "У меня́ горя́т мы́шцы.",
+   "ex_it": "Mi bruciano i muscoli."
+  },
+  {
+   "w": "пры́гать",
+   "tr": "prýgat'",
+   "it": "saltare",
+   "pos": "v",
+   "note": "impf. (pf. пры́гнуть); я пры́гаю, ты пры́гаешь",
+   "ex": "Де́ти лю́бят пры́гать.",
+   "ex_it": "I bambini amano saltare."
+  },
+  {
+   "w": "кре́пкий",
+   "tr": "kriepkii",
+   "it": "robusto, forte",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Он кре́пкий па́рень.",
+   "ex_it": "È un tipo robusto."
+  },
+  {
+   "w": "сосредото́читься",
+   "tr": "sasridatòcit'sia",
+   "it": "concentrarsi",
+   "pos": "v",
+   "note": "pf. (impf. сосредота́чиваться); я сосредото́чусь, ты сосредото́чишься",
+   "ex": "Мне на́до сосредото́читься.",
+   "ex_it": "Devo concentrarmi."
+  },
+  {
+   "w": "бассе́йн",
+   "tr": "bassèin",
+   "it": "piscina",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Бассе́йн откры́т ка́ждый день.",
+   "ex_it": "La piscina è aperta ogni giorno."
+  },
+  {
+   "w": "пригото́виться",
+   "tr": "prigatòvit'sia",
+   "it": "prepararsi",
+   "pos": "v",
+   "note": "pf. (impf. гото́виться); я пригото́влюсь, ты пригото́вишься",
+   "ex": "Пригото́вьтесь к ста́рту!",
+   "ex_it": "Preparatevi alla partenza!"
+  },
+  {
+   "w": "о́тдых",
+   "tr": "òtdykh",
+   "it": "riposo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Вам ну́жен о́тдых.",
+   "ex_it": "Le serve riposo."
+  },
+  {
+   "w": "ряд",
+   "tr": "riat",
+   "it": "fila, serie",
+   "pos": "n",
+   "note": "m.; pl. ряды́; в ряду́",
+   "ex": "Мы сиди́м в пе́рвом ряду́.",
+   "ex_it": "Siamo seduti in prima fila."
+  },
+  {
+   "w": "го́нка",
+   "tr": "gònka",
+   "it": "corsa, gara",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то го́нка на сто ме́тров.",
+   "ex_it": "È una gara sui cento metri."
+  }
+ ],
+ "grammar": {
+  "title": "L'aspetto verbale: imperfettivo e perfettivo",
+  "text": [
+   "Quasi tutti i verbi russi hanno due forme, chiamate aspetti. L'imperfettivo (impf.) dice che l'azione dura, si ripete o è in corso: Я повторя́ю упражне́ние. Il perfettivo (pf.) dice che l'azione è finita e ha un risultato: Я повтори́л упражне́ние (l'ho ripetuto, ora è fatto).",
+   "Il dizionario dà le coppie insieme. Di solito il perfettivo si forma con un prefisso (де́лать - сде́лать) oppure cambia la parte finale (отдыха́ть - отдохну́ть). Impara le coppie come due parole legate.",
+   "Regola pratica: se chiedi «che cosa fai di solito» o «per quanto tempo», usa l'imperfettivo. Se dici «ho finito» o «riuscirò a farlo», usa il perfettivo. Il perfettivo non ha il presente: la forma che sembra un presente (я вы́полню) è già futuro."
+  ],
+  "table": {
+   "head": [
+    "Imperfettivo",
+    "Perfettivo",
+    "Italiano"
+   ],
+   "rows": [
+    [
+     "повторя́ть",
+     "повтори́ть",
+     "ripetere"
+    ],
+    [
+     "выполня́ть",
+     "вы́полнить",
+     "eseguire"
+    ],
+    [
+     "сдава́ться",
+     "сда́ться",
+     "arrendersi"
+    ],
+    [
+     "отдыха́ть",
+     "отдохну́ть",
+     "riposarsi"
+    ],
+    [
+     "гото́виться",
+     "пригото́виться",
+     "prepararsi"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Он ка́ждый день выполня́ет упражне́ния.",
+    "it": "Ogni giorno esegue gli esercizi."
+   },
+   {
+    "t": "Сего́дня он вы́полнил все упражне́ния.",
+    "it": "Oggi ha eseguito tutti gli esercizi."
+   },
+   {
+    "t": "Я до́лго отдыха́л.",
+    "it": "Mi sono riposato a lungo."
+   },
+   {
+    "t": "Я отдохну́л и гото́в.",
+    "it": "Mi sono riposato e sono pronto."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Una pausa durante l'allenamento",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Ири́на",
+    "t": "Серге́й, у нас переры́в пять мину́т.",
+    "it": "Sergej, abbiamo cinque minuti di pausa."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Хорошо́. Мне на́до отдохну́ть.",
+    "it": "Bene. Devo riposarmi."
+   },
+   {
+    "s": "A",
+    "name": "Ири́на",
+    "t": "Ты си́льно уста́л?",
+    "it": "Sei molto stanco?"
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Да, у меня́ горя́т мы́шцы.",
+    "it": "Sì, mi bruciano i muscoli."
+   },
+   {
+    "s": "A",
+    "name": "Ири́на",
+    "t": "Не сдава́йся! Ты почти́ дости́г це́ли.",
+    "it": "Non arrenderti! Hai quasi raggiunto l'obiettivo."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Я стара́юсь. Э́то пра́вильная пози́ция?",
+    "it": "Mi impegno. È la posizione giusta?"
+   },
+   {
+    "s": "A",
+    "name": "Ири́на",
+    "t": "Нет, ты де́лаешь э́то непра́вильно. Повтори́.",
+    "it": "No, lo fai in modo sbagliato. Ripeti."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Хорошо́, я повторю́ ме́дленно.",
+    "it": "Va bene, ripeto lentamente."
+   },
+   {
+    "s": "A",
+    "name": "Ири́на",
+    "t": "Отли́чно! Сле́дующее упражне́ние: пять круго́в.",
+    "it": "Ottimo! Il prossimo esercizio: cinque giri."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "А пото́м бассе́йн?",
+    "it": "E poi la piscina?"
+   },
+   {
+    "s": "A",
+    "name": "Ири́на",
+    "t": "Да, пото́м бассе́йн и о́тдых.",
+    "it": "Sì, poi la piscina e il riposo."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Я не сда́мся!",
+   "it": "Non mi arrenderò!"
+  },
+  {
+   "t": "Повтори́те, пожа́луйста.",
+   "it": "Ripeta, per favore."
+  },
+  {
+   "t": "Мне ну́жен переры́в.",
+   "it": "Mi serve una pausa."
+  },
+  {
+   "t": "Говори́те ме́дленно.",
+   "it": "Parli lentamente."
+  },
+  {
+   "t": "Э́то пра́вильно?",
+   "it": "È giusto?"
+  },
+  {
+   "t": "Я хочу́ отдохну́ть.",
+   "it": "Voglio riposarmi."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Non arrenderti!»",
+   "a": "Не сдава́йся!"
+  },
+  {
+   "q": "Traduci: «Ripeta, per favore.»",
+   "a": "Повтори́те, пожа́луйста."
+  },
+  {
+   "q": "Imperfettivo o perfettivo? «Ogni giorno eseguo gli esercizi.»",
+   "a": "Я ка́ждый день выполня́ю упражне́ния."
+  },
+  {
+   "q": "Imperfettivo o perfettivo? «Oggi ho eseguito tutti gli esercizi.»",
+   "a": "Сего́дня я вы́полнил все упражне́ния."
+  },
+  {
+   "q": "Completa: Мне на́до ___. (отдыха́ть / отдохну́ть: «riposarmi un po'»)",
+   "a": "Мне на́до отдохну́ть."
+  },
+  {
+   "q": "Traduci: «Corro tre giri.»",
+   "a": "Я бегу́ три кру́га."
+  },
+  {
+   "q": "Traduci: «La piscina è aperta ogni giorno.»",
+   "a": "Бассе́йн откры́т ка́ждый день."
+  },
+  {
+   "q": "Traduci: «Mi bruciano i muscoli.»",
+   "a": "У меня́ горя́т мы́шцы."
+  }
+ ],
+ "tip": "Le parole ме́дленно (lentamente) e повтори́те (ripeta) sono le più utili quando non capisci un russo che parla veloce. Chiedi pure: «Говори́те ме́дленно, пожа́луйста» e vedrai che tutti lo fanno volentieri."
+}

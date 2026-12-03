@@ -1,0 +1,648 @@
+{
+ "n": 32,
+ "title": "Natura e tempo atmosferico",
+ "intro": "In questa lezione impari le parole della natura e del tempo: animali, mare, montagna, sole, pioggia, neve. Sono perfette per parlare di viaggi e di vacanze. Impari anche a usare кото́рый, il «che» delle frasi più lunghe.",
+ "words": [
+  {
+   "w": "мир",
+   "tr": "mir",
+   "it": "mondo, pace",
+   "pos": "n",
+   "note": "m.; è la stessa parola per «mondo» e «pace»",
+   "ex": "Мир о́чень большо́й.",
+   "ex_it": "Il mondo è molto grande."
+  },
+  {
+   "w": "земля́",
+   "tr": "zimlià",
+   "it": "terra",
+   "pos": "n",
+   "note": "f.; acc. зе́млю",
+   "ex": "Земля́ кру́глая.",
+   "ex_it": "La Terra è rotonda."
+  },
+  {
+   "w": "война́",
+   "tr": "vainà",
+   "it": "guerra",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Никто́ не хо́чет войны́.",
+   "ex_it": "Nessuno vuole la guerra."
+  },
+  {
+   "w": "соба́ка",
+   "tr": "sabàka",
+   "it": "cane",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У нас есть соба́ка.",
+   "ex_it": "Abbiamo un cane."
+  },
+  {
+   "w": "ого́нь",
+   "tr": "agòn'",
+   "it": "fuoco",
+   "pos": "n",
+   "note": "m.; gen. огня́",
+   "ex": "Он разжёг ого́нь.",
+   "ex_it": "Ha acceso il fuoco."
+  },
+  {
+   "w": "звезда́",
+   "tr": "zvizdà",
+   "it": "stella",
+   "pos": "n",
+   "note": "f.; acc. звезду́",
+   "ex": "На не́бе мно́го звёзд.",
+   "ex_it": "In cielo ci sono molte stelle."
+  },
+  {
+   "w": "не́бо",
+   "tr": "nèba",
+   "it": "cielo",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Не́бо ве́чером кра́сное.",
+   "ex_it": "La sera il cielo è rosso."
+  },
+  {
+   "w": "живо́тное",
+   "tr": "zhivòtnaie",
+   "it": "animale",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Каки́е живо́тные живу́т в лесу́?",
+   "ex_it": "Quali animali vivono nel bosco?"
+  },
+  {
+   "w": "гора́",
+   "tr": "garà",
+   "it": "montagna",
+   "pos": "n",
+   "note": "f.; acc. го́ру; pl. го́ры",
+   "ex": "Мы лю́бим го́ры.",
+   "ex_it": "Ci piacciono le montagne."
+  },
+  {
+   "w": "де́рево",
+   "tr": "dèriva",
+   "it": "albero",
+   "pos": "n",
+   "note": "n.; pl. дере́вья",
+   "ex": "Во дворе́ большо́е де́рево.",
+   "ex_it": "Nel cortile c'è un grande albero."
+  },
+  {
+   "w": "во́здух",
+   "tr": "vòzdukh",
+   "it": "aria",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Здесь чи́стый во́здух.",
+   "ex_it": "Qui l'aria è pulita."
+  },
+  {
+   "w": "ка́мень",
+   "tr": "kàmin'",
+   "it": "pietra",
+   "pos": "n",
+   "note": "m.; gen. ка́мня",
+   "ex": "Э́то тяжёлый ка́мень.",
+   "ex_it": "È una pietra pesante."
+  },
+  {
+   "w": "со́лнце",
+   "tr": "sòntse",
+   "it": "sole",
+   "pos": "n",
+   "note": "n.; la «л» non si pronuncia",
+   "ex": "Сего́дня я́ркое со́лнце.",
+   "ex_it": "Oggi c'è un sole splendente."
+  },
+  {
+   "w": "лес",
+   "tr": "les",
+   "it": "bosco",
+   "pos": "n",
+   "note": "m.; в лесу́",
+   "ex": "Мы гуля́ем в лесу́.",
+   "ex_it": "Passeggiamo nel bosco."
+  },
+  {
+   "w": "ло́шадь",
+   "tr": "lòshat'",
+   "it": "cavallo",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то краси́вая ло́шадь.",
+   "ex_it": "È un bel cavallo."
+  },
+  {
+   "w": "мо́ре",
+   "tr": "mòrie",
+   "it": "mare",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Я люблю́ мо́ре.",
+   "ex_it": "Mi piace il mare."
+  },
+  {
+   "w": "дождь",
+   "tr": "dozhd'",
+   "it": "pioggia",
+   "pos": "n",
+   "note": "m.",
+   "ex": "За́втра бу́дет дождь.",
+   "ex_it": "Domani pioverà."
+  },
+  {
+   "w": "река́",
+   "tr": "rikà",
+   "it": "fiume",
+   "pos": "n",
+   "note": "f.; acc. ре́ку",
+   "ex": "Э́та река́ о́чень дли́нная.",
+   "ex_it": "Questo fiume è molto lungo."
+  },
+  {
+   "w": "цвето́к",
+   "tr": "tsvitòk",
+   "it": "fiore",
+   "pos": "n",
+   "note": "m.; pl. цветы́",
+   "ex": "Э́то краси́вый цвето́к.",
+   "ex_it": "È un bel fiore."
+  },
+  {
+   "w": "пти́ца",
+   "tr": "ptìtsa",
+   "it": "uccello",
+   "pos": "n",
+   "note": "f.",
+   "ex": "На де́реве сиди́т пти́ца.",
+   "ex_it": "Sull'albero c'è un uccello."
+  },
+  {
+   "w": "ве́тер",
+   "tr": "vètir",
+   "it": "vento",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Сего́дня си́льный ве́тер.",
+   "ex_it": "Oggi c'è un forte vento."
+  },
+  {
+   "w": "существо́",
+   "tr": "suscistvò",
+   "it": "essere, creatura",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то необы́чное существо́.",
+   "ex_it": "È una creatura insolita."
+  },
+  {
+   "w": "луна́",
+   "tr": "lunà",
+   "it": "luna",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Луна́ сего́дня кру́глая.",
+   "ex_it": "Oggi la luna è piena."
+  },
+  {
+   "w": "приро́да",
+   "tr": "piròda",
+   "it": "natura",
+   "pos": "n",
+   "note": "f.; solo singolare",
+   "ex": "Я люблю́ приро́ду.",
+   "ex_it": "Amo la natura."
+  },
+  {
+   "w": "сад",
+   "tr": "sat",
+   "it": "giardino",
+   "pos": "n",
+   "note": "m.; в саду́",
+   "ex": "У нас большо́й сад.",
+   "ex_it": "Abbiamo un grande giardino."
+  },
+  {
+   "w": "морско́й",
+   "tr": "marskòi",
+   "it": "marino",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Э́то морска́я соль.",
+   "ex_it": "È sale marino."
+  },
+  {
+   "w": "тень",
+   "tr": "ten'",
+   "it": "ombra",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Здесь есть тень.",
+   "ex_it": "Qui c'è ombra."
+  },
+  {
+   "w": "лёд",
+   "tr": "liot",
+   "it": "ghiaccio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "На реке́ лёд.",
+   "ex_it": "Sul fiume c'è il ghiaccio."
+  },
+  {
+   "w": "ю́жный",
+   "tr": "iùzhnyi",
+   "it": "meridionale, del sud",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Мы е́дем на ю́жный бе́рег.",
+   "ex_it": "Andiamo sulla costa meridionale."
+  },
+  {
+   "w": "ко́шка",
+   "tr": "kòshka",
+   "it": "gatto, gatta",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У меня́ до́ма ко́шка.",
+   "ex_it": "Ho un gatto a casa."
+  },
+  {
+   "w": "хо́лодно",
+   "tr": "khòladna",
+   "it": "freddo",
+   "pos": "adv",
+   "note": "avv. impersonale",
+   "ex": "Сего́дня о́чень хо́лодно.",
+   "ex_it": "Oggi fa molto freddo."
+  },
+  {
+   "w": "холо́дный",
+   "tr": "khalòdnyi",
+   "it": "freddo",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Принеси́ холо́дную во́ду.",
+   "ex_it": "Porta dell'acqua fredda."
+  },
+  {
+   "w": "се́верный",
+   "tr": "sèvirnyi",
+   "it": "settentrionale, del nord",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Мы живём в се́верном го́роде.",
+   "ex_it": "Viviamo in una città del nord."
+  },
+  {
+   "w": "кот",
+   "tr": "kot",
+   "it": "gatto maschio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Наш кот спит.",
+   "ex_it": "Il nostro gatto dorme."
+  },
+  {
+   "w": "бе́рег",
+   "tr": "bèrik",
+   "it": "riva, costa",
+   "pos": "n",
+   "note": "m.; на берегу́",
+   "ex": "Мы отдыха́ем на берегу́.",
+   "ex_it": "Ci riposiamo sulla riva."
+  },
+  {
+   "w": "пёс",
+   "tr": "pios",
+   "it": "cane",
+   "pos": "n",
+   "note": "m.; colloquiale",
+   "ex": "Мой пёс о́чень до́брый.",
+   "ex_it": "Il mio cane è molto buono."
+  },
+  {
+   "w": "се́вер",
+   "tr": "sèvir",
+   "it": "nord",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мы е́дем на се́вер.",
+   "ex_it": "Andiamo verso nord."
+  },
+  {
+   "w": "волна́",
+   "tr": "valnà",
+   "it": "onda",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Больша́я волна́!",
+   "ex_it": "Che grande onda!"
+  },
+  {
+   "w": "фе́рма",
+   "tr": "fèrma",
+   "it": "fattoria",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У них небольша́я фе́рма.",
+   "ex_it": "Hanno una piccola fattoria."
+  },
+  {
+   "w": "океа́н",
+   "tr": "akiàn",
+   "it": "oceano",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Океа́н о́чень глубо́кий.",
+   "ex_it": "L'oceano è molto profondo."
+  },
+  {
+   "w": "о́зеро",
+   "tr": "òzira",
+   "it": "lago",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Мы пла́ваем в о́зере.",
+   "ex_it": "Nuotiamo nel lago."
+  },
+  {
+   "w": "пого́да",
+   "tr": "pagòda",
+   "it": "tempo meteorologico",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Кака́я сего́дня пого́да?",
+   "ex_it": "Che tempo fa oggi?"
+  },
+  {
+   "w": "юг",
+   "tr": "iuk",
+   "it": "sud",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мы е́дем на юг.",
+   "ex_it": "Andiamo verso sud."
+  },
+  {
+   "w": "высота́",
+   "tr": "vysatà",
+   "it": "altezza",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Кака́я высота́ э́той горы́?",
+   "ex_it": "Quanto è alta questa montagna?"
+  },
+  {
+   "w": "трава́",
+   "tr": "travà",
+   "it": "erba",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Трава́ зелёная.",
+   "ex_it": "L'erba è verde."
+  },
+  {
+   "w": "зверь",
+   "tr": "zver'",
+   "it": "belva, animale selvatico",
+   "pos": "n",
+   "note": "m.",
+   "ex": "В лесу́ живёт большо́й зверь.",
+   "ex_it": "Nel bosco vive un grosso animale selvatico."
+  },
+  {
+   "w": "ро́за",
+   "tr": "ròza",
+   "it": "rosa",
+   "pos": "n",
+   "note": "f.; il fiore",
+   "ex": "Я дарю́ ей ро́зы.",
+   "ex_it": "Le regalo delle rose."
+  },
+  {
+   "w": "снег",
+   "tr": "snek",
+   "it": "neve",
+   "pos": "n",
+   "note": "m.; gen. сне́га",
+   "ex": "Зимо́й мно́го сне́га.",
+   "ex_it": "In inverno c'è molta neve."
+  },
+  {
+   "w": "тёплый",
+   "tr": "tiòplyi",
+   "it": "caldo, tiepido",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Сего́дня тёплая пого́да.",
+   "ex_it": "Oggi il tempo è mite."
+  },
+  {
+   "w": "жа́ркий",
+   "tr": "zhàrkii",
+   "it": "molto caldo",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "В Ита́лии ле́том жа́ркая пого́да.",
+   "ex_it": "In Italia d'estate fa molto caldo."
+  }
+ ],
+ "grammar": {
+  "title": "Il pronome relativo кото́рый",
+  "text": [
+   "Кото́рый significa «che», «il quale», «la quale». Serve per aggiungere una frase a un nome: Э́то соба́ка, кото́рая живёт во дворе́. Come un aggettivo, кото́рый concorda con il nome a cui si riferisce: m. кото́рый, f. кото́рая, n. кото́рое, plurale кото́рые.",
+   "Il caso, invece, dipende dal suo ruolo nella frase nuova. Se è soggetto resta al nominativo; se c'è una preposizione, cambia: Э́то друг, с кото́рым я хожу́ в зал.",
+   "Prima di кото́рый ci vuole sempre una virgola, e una seconda virgola se la frase continua dopo."
+  ],
+  "table": {
+   "head": [
+    "Genere",
+    "Forma",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "maschile",
+     "кото́рый",
+     "челове́к, кото́рый рабо́тает"
+    ],
+    [
+     "femminile",
+     "кото́рая",
+     "соба́ка, кото́рая живёт"
+    ],
+    [
+     "neutro",
+     "кото́рое",
+     "мо́ре, кото́рое ты ви́дишь"
+    ],
+    [
+     "plurale",
+     "кото́рые",
+     "го́ры, кото́рые я люблю́"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Э́то челове́к, кото́рый рабо́тает в за́ле.",
+    "it": "È la persona che lavora in palestra."
+   },
+   {
+    "t": "Э́то соба́ка, кото́рая живёт во дворе́.",
+    "it": "È il cane che vive nel cortile."
+   },
+   {
+    "t": "Э́то мо́ре, кото́рое ты ви́дишь.",
+    "it": "È il mare che vedi."
+   },
+   {
+    "t": "Э́то го́ры, кото́рые я люблю́.",
+    "it": "Sono le montagne che amo."
+   },
+   {
+    "t": "Э́то друг, с кото́рым я хожу́ в зал.",
+    "it": "È l'amico con cui vado in palestra."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Una gita al lago",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Мари́на",
+    "t": "Кири́лл, кака́я за́втра пого́да?",
+    "it": "Kirill, che tempo farà domani?"
+   },
+   {
+    "s": "B",
+    "name": "Кири́лл",
+    "t": "Говоря́т, бу́дет тепло́ и со́лнечно.",
+    "it": "Dicono che farà caldo e ci sarà il sole."
+   },
+   {
+    "s": "A",
+    "name": "Мари́на",
+    "t": "Отли́чно! Мо́жет, пое́дем на о́зеро?",
+    "it": "Bene! Magari andiamo al lago?"
+   },
+   {
+    "s": "B",
+    "name": "Кири́лл",
+    "t": "Хоро́шая иде́я. А не бу́дет дождя́?",
+    "it": "Buona idea. Ma non pioverà?"
+   },
+   {
+    "s": "A",
+    "name": "Мари́на",
+    "t": "Нет, ве́тра то́же почти́ нет.",
+    "it": "No, e non c'è quasi vento."
+   },
+   {
+    "s": "B",
+    "name": "Кири́лл",
+    "t": "Тогда́ возьмём соба́ку.",
+    "it": "Allora portiamo il cane."
+   },
+   {
+    "s": "A",
+    "name": "Мари́на",
+    "t": "Обяза́тельно! Она́ лю́бит во́ду.",
+    "it": "Certo! Le piace l'acqua."
+   },
+   {
+    "s": "B",
+    "name": "Кири́лл",
+    "t": "Возьмём та́кже ку́ртки. Ве́чером хо́лодно.",
+    "it": "Prendiamo anche le giacche. La sera fa freddo."
+   },
+   {
+    "s": "A",
+    "name": "Мари́на",
+    "t": "Да, у о́зера всегда́ прохла́дно.",
+    "it": "Sì, vicino al lago è sempre fresco."
+   },
+   {
+    "s": "B",
+    "name": "Кири́лл",
+    "t": "Выезжа́ем в во́семь?",
+    "it": "Partiamo alle otto?"
+   },
+   {
+    "s": "A",
+    "name": "Мари́на",
+    "t": "Договори́лись!",
+    "it": "D'accordo!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Кака́я сего́дня пого́да?",
+   "it": "Che tempo fa oggi?"
+  },
+  {
+   "t": "Сего́дня хо́лодно.",
+   "it": "Oggi fa freddo."
+  },
+  {
+   "t": "Идёт дождь.",
+   "it": "Piove."
+  },
+  {
+   "t": "Идёт снег.",
+   "it": "Nevica."
+  },
+  {
+   "t": "Све́тит со́лнце.",
+   "it": "C'è il sole."
+  },
+  {
+   "t": "Како́й краси́вый вид!",
+   "it": "Che bella vista!"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Che tempo fa oggi?»",
+   "a": "Кака́я сего́дня пого́да?"
+  },
+  {
+   "q": "Traduci: «Oggi fa molto freddo.»",
+   "a": "Сего́дня о́чень хо́лодно."
+  },
+  {
+   "q": "Completa con кото́рый: Э́то соба́ка, ___ живёт во дворе́. (кото́рый / кото́рая)",
+   "a": "кото́рая"
+  },
+  {
+   "q": "Traduci: «Amo la natura.»",
+   "a": "Я люблю́ приро́ду."
+  },
+  {
+   "q": "Completa: Э́то го́ры, ___ я люблю́. (кото́рый / кото́рые)",
+   "a": "кото́рые"
+  },
+  {
+   "q": "Traduci: «Nel bosco vive un grosso animale selvatico.»",
+   "a": "В лесу́ живёт большо́й зверь."
+  },
+  {
+   "q": "Scegli: Мы гуля́ем ___ лесу́. (в / на)",
+   "a": "в"
+  },
+  {
+   "q": "Traduci: «Domani pioverà.»",
+   "a": "За́втра бу́дет дождь."
+  }
+ ],
+ "tip": "In russo ci sono più parole per «cane» e «gatto»: соба́ка e ко́шка sono le forme normali, mentre пёс e кот indicano il maschio (кот = gatto maschio). Il verbo «piove» si dice идёт дождь, letteralmente «la pioggia va»: lo stesso vale per идёт снег."
+}

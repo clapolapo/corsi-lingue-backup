@@ -1,0 +1,609 @@
+{
+ "n": 29,
+ "title": "Problemi e società",
+ "intro": "In questa lezione impari 50 parole su problemi, pericoli e società: emergenze, regole, sicurezza. Impari anche il futuro semplice, per parlare di quello che succederà e fare promesse. Ti serve per chiedere aiuto e organizzarti quando qualcosa va storto.",
+ "words": [
+  {
+   "w": "el problema",
+   "it": "problema",
+   "pos": "n",
+   "note": "m. Maschile nonostante la «a» finale",
+   "ex": "Tenemos un problema con el agua.",
+   "ex_it": "Abbiamo un problema con l'acqua."
+  },
+  {
+   "w": "la guerra",
+   "it": "guerra",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Nadie quiere una guerra.",
+   "ex_it": "Nessuno vuole una guerra."
+  },
+  {
+   "w": "salvar",
+   "it": "salvare",
+   "pos": "v",
+   "note": "salvarse = salvarsi",
+   "ex": "El socorrista salvó a un niño.",
+   "ex_it": "Il bagnino ha salvato un bambino."
+  },
+  {
+   "w": "perdido",
+   "it": "perso, smarrito",
+   "pos": "adj",
+   "note": "f. perdida",
+   "ex": "Estoy perdido, ¿me ayudas?",
+   "ex_it": "Mi sono perso, mi aiuti?"
+  },
+  {
+   "w": "el asunto",
+   "it": "questione, faccenda",
+   "pos": "n",
+   "note": "m. Anche l'oggetto di un'email",
+   "ex": "Es un asunto muy serio.",
+   "ex_it": "È una questione molto seria."
+  },
+  {
+   "w": "romper",
+   "it": "rompere",
+   "pos": "v",
+   "note": "Participio irregolare: roto",
+   "ex": "Mi hijo rompió la ventana.",
+   "ex_it": "Mio figlio ha rotto la finestra."
+  },
+  {
+   "w": "la seguridad",
+   "it": "sicurezza",
+   "pos": "n",
+   "note": "f. «La seguridad social» = la previdenza sociale",
+   "ex": "La seguridad es lo primero.",
+   "ex_it": "La sicurezza viene prima di tutto."
+  },
+  {
+   "w": "el derecho",
+   "it": "diritto",
+   "pos": "n",
+   "note": "m. Come aggettivo significa anche «destro» o «dritto»",
+   "ex": "Todos tenemos derecho a descansar.",
+   "ex_it": "Tutti abbiamo diritto a riposare."
+  },
+  {
+   "w": "el rey",
+   "it": "re",
+   "pos": "n",
+   "note": "m. Femminile: la reina",
+   "ex": "El rey habla hoy en televisión.",
+   "ex_it": "Il re parla oggi in televisione."
+  },
+  {
+   "w": "la paz",
+   "it": "pace",
+   "pos": "n",
+   "note": "f. Plurale: paces",
+   "ex": "Queremos vivir en paz.",
+   "ex_it": "Vogliamo vivere in pace."
+  },
+  {
+   "w": "el daño",
+   "it": "danno, male",
+   "pos": "n",
+   "note": "m. «Hacer daño» = far male",
+   "ex": "El granizo hizo mucho daño.",
+   "ex_it": "La grandine ha fatto molti danni."
+  },
+  {
+   "w": "el presidente",
+   "it": "presidente",
+   "pos": "n",
+   "note": "m. Femminile: la presidenta",
+   "ex": "El presidente llega mañana.",
+   "ex_it": "Il presidente arriva domani."
+  },
+  {
+   "w": "proteger",
+   "it": "proteggere",
+   "pos": "v",
+   "note": "irregolare: protejo (g → j davanti a o)",
+   "ex": "Hay que proteger a los niños.",
+   "ex_it": "Bisogna proteggere i bambini."
+  },
+  {
+   "w": "destruir",
+   "it": "distruggere",
+   "pos": "v",
+   "note": "irregolare: destruyo, destruyes",
+   "ex": "La tormenta destruyó la casa.",
+   "ex_it": "Il temporale ha distrutto la casa."
+  },
+  {
+   "w": "la situación",
+   "it": "situazione",
+   "pos": "n",
+   "note": "f. Plurale: situaciones",
+   "ex": "La situación es complicada.",
+   "ex_it": "La situazione è complicata."
+  },
+  {
+   "w": "pelear",
+   "it": "litigare, combattere",
+   "pos": "v",
+   "note": "peleas = litigi tra ragazzi",
+   "ex": "Los niños pelean por un juguete.",
+   "ex_it": "I bambini litigano per un giocattolo."
+  },
+  {
+   "w": "peligroso",
+   "it": "pericoloso",
+   "pos": "adj",
+   "note": "f. peligrosa",
+   "ex": "Esta calle es peligrosa de noche.",
+   "ex_it": "Questa strada è pericolosa di notte."
+  },
+  {
+   "w": "el gobierno",
+   "it": "governo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "El gobierno anuncia nuevas medidas.",
+   "ex_it": "Il governo annuncia nuove misure."
+  },
+  {
+   "w": "el peligro",
+   "it": "pericolo",
+   "pos": "n",
+   "note": "m. «Estar en peligro» = essere in pericolo",
+   "ex": "Hay peligro de incendio.",
+   "ex_it": "C'è pericolo di incendio."
+  },
+  {
+   "w": "la libertad",
+   "it": "libertà",
+   "pos": "n",
+   "note": "f. Plurale: libertades",
+   "ex": "La libertad es muy importante.",
+   "ex_it": "La libertà è molto importante."
+  },
+  {
+   "w": "el juez",
+   "it": "giudice",
+   "pos": "n",
+   "note": "m. Femminile: la jueza",
+   "ex": "El juez decide mañana.",
+   "ex_it": "Il giudice decide domani."
+  },
+  {
+   "w": "el juicio",
+   "it": "processo, giudizio",
+   "pos": "n",
+   "note": "m. «Perder el juicio» = perdere la ragione",
+   "ex": "El juicio empieza el lunes.",
+   "ex_it": "Il processo inizia lunedì."
+  },
+  {
+   "w": "el ladrón",
+   "it": "ladro",
+   "pos": "n",
+   "note": "m. Femminile: la ladrona",
+   "ex": "Un ladrón entró en la tienda.",
+   "ex_it": "Un ladro è entrato nel negozio."
+  },
+  {
+   "w": "la trampa",
+   "it": "trappola, imbroglio",
+   "pos": "n",
+   "note": "f. «Hacer trampa» = barare",
+   "ex": "Cuidado, es una trampa.",
+   "ex_it": "Attenzione, è una trappola."
+  },
+  {
+   "w": "la emergencia",
+   "it": "emergenza",
+   "pos": "n",
+   "note": "f. Plurale: emergencias",
+   "ex": "Llama al teléfono de emergencias.",
+   "ex_it": "Chiama il numero delle emergenze."
+  },
+  {
+   "w": "grave",
+   "it": "grave",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "El accidente fue muy grave.",
+   "ex_it": "L'incidente è stato molto grave."
+  },
+  {
+   "w": "el robo",
+   "it": "furto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Hubo un robo en el barrio.",
+   "ex_it": "C'è stato un furto nel quartiere."
+  },
+  {
+   "w": "la amenaza",
+   "it": "minaccia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "La amenaza fue una broma.",
+   "ex_it": "La minaccia era uno scherzo."
+  },
+  {
+   "w": "el desastre",
+   "it": "disastro",
+   "pos": "n",
+   "note": "m. Maschile nonostante la «e» finale",
+   "ex": "Este examen es un desastre.",
+   "ex_it": "Questo esame è un disastro."
+  },
+  {
+   "w": "amenazar",
+   "it": "minacciare",
+   "pos": "v",
+   "note": "—",
+   "ex": "No me amenaces, por favor.",
+   "ex_it": "Non minacciarmi, per favore."
+  },
+  {
+   "w": "la excusa",
+   "it": "scusa, pretesto",
+   "pos": "n",
+   "note": "f. «Pedir disculpas» = chiedere scusa",
+   "ex": "No me des excusas.",
+   "ex_it": "Non darmi scuse."
+  },
+  {
+   "w": "el lío",
+   "it": "pasticcio, guaio",
+   "pos": "n",
+   "note": "m. «Estar metido en un lío» = essere nei guai",
+   "ex": "Estoy metido en un lío.",
+   "ex_it": "Sono nei guai."
+  },
+  {
+   "w": "la protección",
+   "it": "protezione",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Necesitamos más protección.",
+   "ex_it": "Ci serve più protezione."
+  },
+  {
+   "w": "ilegal",
+   "it": "illegale",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Es ilegal aparcar aquí.",
+   "ex_it": "È illegale parcheggiare qui."
+  },
+  {
+   "w": "la violencia",
+   "it": "violenza",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Digo no a la violencia.",
+   "ex_it": "Dico no alla violenza."
+  },
+  {
+   "w": "la desgracia",
+   "it": "sfortuna, disgrazia",
+   "pos": "n",
+   "note": "f. Plurale: desgracias",
+   "ex": "Fue una gran desgracia.",
+   "ex_it": "È stata una grande disgrazia."
+  },
+  {
+   "w": "la alarma",
+   "it": "allarme, sveglia",
+   "pos": "n",
+   "note": "f. Anche la sveglia del telefono",
+   "ex": "La alarma suena a las siete.",
+   "ex_it": "La sveglia suona alle sette."
+  },
+  {
+   "w": "la alerta",
+   "it": "allerta",
+   "pos": "n",
+   "note": "f. «Estar alerta» = essere in guardia",
+   "ex": "Hay alerta por lluvias.",
+   "ex_it": "C'è allerta per piogge."
+  },
+  {
+   "w": "violento",
+   "it": "violento",
+   "pos": "adj",
+   "note": "f. violenta",
+   "ex": "Es un juego muy violento.",
+   "ex_it": "È un gioco molto violento."
+  },
+  {
+   "w": "la crisis",
+   "it": "crisi",
+   "pos": "n",
+   "note": "f. Invariabile al plurale: las crisis",
+   "ex": "Hay una crisis económica.",
+   "ex_it": "C'è una crisi economica."
+  },
+  {
+   "w": "el incidente",
+   "it": "incidente, episodio",
+   "pos": "n",
+   "note": "m. L'incidente stradale è «el accidente»",
+   "ex": "Hubo un pequeño incidente.",
+   "ex_it": "C'è stato un piccolo incidente."
+  },
+  {
+   "w": "el castigo",
+   "it": "punizione",
+   "pos": "n",
+   "note": "m.",
+   "ex": "El castigo fue justo.",
+   "ex_it": "La punizione è stata giusta."
+  },
+  {
+   "w": "urgente",
+   "it": "urgente",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Es un asunto urgente.",
+   "ex_it": "È una questione urgente."
+  },
+  {
+   "w": "el socorro",
+   "it": "aiuto, soccorso",
+   "pos": "n",
+   "note": "m. «¡Socorro!» = aiuto!",
+   "ex": "¡Socorro! ¡Llamen a una ambulancia!",
+   "ex_it": "Aiuto! Chiamate un'ambulanza!"
+  },
+  {
+   "w": "dañar",
+   "it": "danneggiare",
+   "pos": "v",
+   "note": "—",
+   "ex": "El agua puede dañar el móvil.",
+   "ex_it": "L'acqua può danneggiare il cellulare."
+  },
+  {
+   "w": "la queja",
+   "it": "reclamo, lamentela",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Tengo una queja sobre el servicio.",
+   "ex_it": "Ho un reclamo sul servizio."
+  },
+  {
+   "w": "el rescate",
+   "it": "salvataggio, soccorso",
+   "pos": "n",
+   "note": "m. Anche «riscatto»",
+   "ex": "El rescate duró dos horas.",
+   "ex_it": "Il soccorso è durato due ore."
+  },
+  {
+   "w": "el pánico",
+   "it": "panico",
+   "pos": "n",
+   "note": "m.",
+   "ex": "No hay que tener pánico.",
+   "ex_it": "Non bisogna avere panico."
+  },
+  {
+   "w": "rescatar",
+   "it": "salvare, trarre in salvo",
+   "pos": "v",
+   "note": "—",
+   "ex": "Los bomberos rescataron al gato.",
+   "ex_it": "I vigili del fuoco hanno salvato il gatto."
+  },
+  {
+   "w": "quejarse",
+   "it": "lamentarsi",
+   "pos": "v",
+   "note": "Si usa sempre con «se»: me quejo, te quejas",
+   "ex": "Siempre te quejas del calor.",
+   "ex_it": "Ti lamenti sempre del caldo."
+  }
+ ],
+ "grammar": {
+  "title": "Il futuro semplice",
+  "text": [
+   "Il futuro semplice si forma aggiungendo le desinenze all'infinito intero. Le desinenze sono le stesse per -ar, -er e -ir: -é, -ás, -á, -emos, -éis, -án. Quindi: hablaré, comerás, vivirá. Sono tutte accentate tranne «-emos».",
+   "Alcuni verbi molto usati hanno la radice irregolare, ma le desinenze sono sempre le stesse: tener → tendré, poder → podré, venir → vendré, salir → saldré, hacer → haré, decir → diré, querer → querré, saber → sabré, poner → pondré, haber → habrá.",
+   "Come in italiano, il futuro esprime previsioni e promesse. Ma nel parlato spagnolo si preferisce «ir a + infinito» per i piani vicini: «Voy a salir» (sto per uscire). Il futuro semplice si usa anche per supposizioni: «¿Dónde estará?» (chissà dove sarà)."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "hablar",
+    "tener",
+    "hacer"
+   ],
+   "rows": [
+    [
+     "yo",
+     "hablaré",
+     "tendré",
+     "haré"
+    ],
+    [
+     "tú",
+     "hablarás",
+     "tendrás",
+     "harás"
+    ],
+    [
+     "él / ella",
+     "hablará",
+     "tendrá",
+     "hará"
+    ],
+    [
+     "nosotros",
+     "hablaremos",
+     "tendremos",
+     "haremos"
+    ],
+    [
+     "vosotros",
+     "hablaréis",
+     "tendréis",
+     "haréis"
+    ],
+    [
+     "ellos",
+     "hablarán",
+     "tendrán",
+     "harán"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Mañana llamaré al médico.",
+    "it": "Domani chiamerò il medico."
+   },
+   {
+    "t": "Mis amigos vendrán a las ocho.",
+    "it": "I miei amici verranno alle otto."
+   },
+   {
+    "t": "¿Qué harás el sábado?",
+    "it": "Che cosa farai sabato?"
+   },
+   {
+    "t": "No podré ir al gimnasio hoy.",
+    "it": "Oggi non potrò andare in palestra."
+   },
+   {
+    "t": "Será una semana muy larga.",
+    "it": "Sarà una settimana molto lunga."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Una piccola emergenza",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Beatriz",
+    "t": "Alberto, tenemos un problema. La puerta del gimnasio está rota.",
+    "it": "Alberto, abbiamo un problema. La porta della palestra è rotta."
+   },
+   {
+    "s": "B",
+    "name": "Alberto",
+    "t": "¿Cómo? ¿Fue un robo?",
+    "it": "Come? È stato un furto?"
+   },
+   {
+    "s": "A",
+    "name": "Beatriz",
+    "t": "No lo sé. Llamaré a la policía ahora mismo.",
+    "it": "Non lo so. Chiamo subito la polizia."
+   },
+   {
+    "s": "B",
+    "name": "Alberto",
+    "t": "Es muy grave. Mientras tanto, ¿estás en peligro?",
+    "it": "È molto grave. Intanto, sei in pericolo?"
+   },
+   {
+    "s": "A",
+    "name": "Beatriz",
+    "t": "No, estoy tranquila. No hay nadie dentro.",
+    "it": "No, sono tranquilla. Dentro non c'è nessuno."
+   },
+   {
+    "s": "B",
+    "name": "Alberto",
+    "t": "Perfecto. Yo iré en media hora y revisaremos todo juntos.",
+    "it": "Perfetto. Io verrò tra mezz'ora e controlleremo tutto insieme."
+   },
+   {
+    "s": "A",
+    "name": "Beatriz",
+    "t": "Gracias. Tendremos que cambiar la cerradura también.",
+    "it": "Grazie. Dovremo cambiare anche la serratura."
+   },
+   {
+    "s": "B",
+    "name": "Alberto",
+    "t": "No te preocupes. El seguro pagará el daño.",
+    "it": "Non ti preoccupare. L'assicurazione pagherà il danno."
+   },
+   {
+    "s": "A",
+    "name": "Beatriz",
+    "t": "Espero que sí. No quiero otro lío esta semana.",
+    "it": "Spero di sì. Non voglio altri guai questa settimana."
+   },
+   {
+    "s": "B",
+    "name": "Alberto",
+    "t": "Todo saldrá bien. Hasta ahora.",
+    "it": "Andrà tutto bene. A tra poco."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "¡Socorro!",
+   "it": "Aiuto!"
+  },
+  {
+   "t": "Llama a la policía.",
+   "it": "Chiama la polizia."
+  },
+  {
+   "t": "Es una emergencia.",
+   "it": "È un'emergenza."
+  },
+  {
+   "t": "¿Qué ha pasado?",
+   "it": "Che cosa è successo?"
+  },
+  {
+   "t": "Todo saldrá bien.",
+   "it": "Andrà tutto bene."
+  },
+  {
+   "t": "Necesito ayuda urgente.",
+   "it": "Ho bisogno di aiuto urgente."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Domani chiamerò il medico.»",
+   "a": "Mañana llamaré al médico."
+  },
+  {
+   "q": "Completa con il futuro di «tener»: Nosotros ___ tiempo mañana.",
+   "a": "tendremos"
+  },
+  {
+   "q": "Completa con il futuro di «hacer»: ¿Qué ___ tú este fin de semana?",
+   "a": "harás"
+  },
+  {
+   "q": "Scegli la forma giusta: Ellos (vendran / vendrán) a las ocho.",
+   "a": "vendrán"
+  },
+  {
+   "q": "Traduci: «Non potrò venire oggi.»",
+   "a": "No podré venir hoy."
+  },
+  {
+   "q": "Completa con il futuro di «ser»: Mañana ___ un gran día.",
+   "a": "será"
+  },
+  {
+   "q": "Traduci: «Hanno rotto la finestra.»",
+   "a": "Han roto la ventana."
+  },
+  {
+   "q": "Traduci: «Il tuo problema è urgente.»",
+   "a": "Tu problema es urgente."
+  }
+ ],
+ "tip": "Il numero unico di emergenza in Spagna e in tutta Europa è il 112: se serve aiuto, chiama quello. Per chiedere aiuto basta dire «¡Socorro!» o «¡Ayuda!». Impara le desinenze del futuro come una piccola canzone: -é, -ás, -á, -emos, -éis, -án."
+}

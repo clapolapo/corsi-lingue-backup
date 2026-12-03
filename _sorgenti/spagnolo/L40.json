@@ -1,0 +1,607 @@
+{
+ "n": 40,
+ "title": "Avverbi e aggettivi utili",
+ "intro": "In questa lezione impari 50 tra avverbi e aggettivi utili, soprattutto quelli in -mente, che servono per descrivere come si fa qualcosa. Alla fine c'è un ripasso dei tempi verbali in una tabella unica, per vedere in un colpo solo quanto hai imparato. È la lezione che chiude il percorso.",
+ "words": [
+  {
+   "w": "enseguida",
+   "it": "subito",
+   "pos": "adv",
+   "note": "anche en seguida; si scrive in una parola",
+   "ex": "Ahora mismo voy, enseguida.",
+   "ex_it": "Arrivo subito, un attimo."
+  },
+  {
+   "w": "temprano",
+   "it": "presto",
+   "pos": "adv",
+   "note": "contrario: tarde",
+   "ex": "Me levanto muy temprano.",
+   "ex_it": "Mi alzo molto presto."
+  },
+  {
+   "w": "definitivamente",
+   "it": "definitivamente",
+   "pos": "adv",
+   "note": "FALSO AMICO parziale: spesso vuol dire \"decisamente\"",
+   "ex": "Definitivamente no voy a ir.",
+   "ex_it": "Decisamente non ci vado."
+  },
+  {
+   "w": "acaso",
+   "it": "per caso, forse",
+   "pos": "adv",
+   "note": "¿acaso...? = forse che...?; por si acaso = per sicurezza",
+   "ex": "¿Acaso no lo sabías?",
+   "ex_it": "Forse non lo sapevi?"
+  },
+  {
+   "w": "seguramente",
+   "it": "sicuramente, probabilmente",
+   "pos": "adv",
+   "note": "più debole di sicuramente: spesso = probabilmente",
+   "ex": "Seguramente llueva mañana.",
+   "ex_it": "Probabilmente domani piove."
+  },
+  {
+   "w": "suficientemente",
+   "it": "abbastanza",
+   "pos": "adv",
+   "note": "si usa dopo l'aggettivo",
+   "ex": "Es suficientemente grande para correr.",
+   "ex_it": "È abbastanza grande per correre."
+  },
+  {
+   "w": "despacio",
+   "it": "piano, lentamente",
+   "pos": "adv",
+   "note": "si usa senza -mente",
+   "ex": "Habla más despacio, por favor.",
+   "ex_it": "Parla più piano, per favore."
+  },
+  {
+   "w": "directamente",
+   "it": "direttamente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Voy directamente a casa.",
+   "ex_it": "Vado direttamente a casa."
+  },
+  {
+   "w": "últimamente",
+   "it": "ultimamente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Últimamente duermo muy poco.",
+   "ex_it": "Ultimamente dormo molto poco."
+  },
+  {
+   "w": "perfectamente",
+   "it": "perfettamente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Te entiendo perfectamente.",
+   "ex_it": "Ti capisco perfettamente."
+  },
+  {
+   "w": "normalmente",
+   "it": "normalmente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Normalmente ceno a las nueve.",
+   "ex_it": "Normalmente ceno alle nove."
+  },
+  {
+   "w": "deprisa",
+   "it": "in fretta",
+   "pos": "adv",
+   "note": "anche de prisa; contrario: despacio",
+   "ex": "No corras tan deprisa.",
+   "ex_it": "Non correre così in fretta."
+  },
+  {
+   "w": "recién",
+   "it": "appena",
+   "pos": "adv",
+   "note": "in Spagna si usa recién + participio: recién llegado",
+   "ex": "Estoy recién levantado.",
+   "ex_it": "Mi sono appena alzato."
+  },
+  {
+   "w": "rápidamente",
+   "it": "rapidamente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Come rápidamente y salgo.",
+   "ex_it": "Mangio rapidamente ed esco."
+  },
+  {
+   "w": "personalmente",
+   "it": "personalmente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Personalmente, prefiero el yoga.",
+   "ex_it": "Personalmente, preferisco lo yoga."
+  },
+  {
+   "w": "básicamente",
+   "it": "fondamentalmente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Básicamente, trabajo de lunes a viernes.",
+   "ex_it": "In sostanza, lavoro dal lunedì al venerdì."
+  },
+  {
+   "w": "ciertamente",
+   "it": "certamente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Ciertamente, es una buena idea.",
+   "ex_it": "Certamente, è una buona idea."
+  },
+  {
+   "w": "anteriormente",
+   "it": "in precedenza",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Anteriormente trabajaba en un banco.",
+   "ex_it": "In precedenza lavoravo in una banca."
+  },
+  {
+   "w": "fácilmente",
+   "it": "facilmente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Lo encuentras fácilmente en el mapa.",
+   "ex_it": "Lo trovi facilmente sulla mappa."
+  },
+  {
+   "w": "precisamente",
+   "it": "precisamente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Precisamente por eso te llamo.",
+   "ex_it": "Proprio per questo ti chiamo."
+  },
+  {
+   "w": "nocturno",
+   "it": "notturno",
+   "pos": "adj",
+   "note": "femminile: nocturna",
+   "ex": "Trabajo en el turno nocturno.",
+   "ex_it": "Lavoro nel turno di notte."
+  },
+  {
+   "w": "fabuloso",
+   "it": "favoloso",
+   "pos": "adj",
+   "note": "femminile: fabulosa",
+   "ex": "Tienes un gimnasio fabuloso.",
+   "ex_it": "Hai una palestra favolosa."
+  },
+  {
+   "w": "harto",
+   "it": "stufo",
+   "pos": "adj",
+   "note": "femminile: harta; estar harto de = essere stufo di",
+   "ex": "Estoy harto del ruido.",
+   "ex_it": "Sono stufo del rumore."
+  },
+  {
+   "w": "nuevamente",
+   "it": "di nuovo",
+   "pos": "adv",
+   "note": "avverbio in -mente; sinonimo di otra vez",
+   "ex": "Lo intento nuevamente mañana.",
+   "ex_it": "Ci riprovo domani."
+  },
+  {
+   "w": "valioso",
+   "it": "prezioso",
+   "pos": "adj",
+   "note": "femminile: valiosa",
+   "ex": "Tu consejo es muy valioso.",
+   "ex_it": "Il tuo consiglio è molto prezioso."
+  },
+  {
+   "w": "absurdo",
+   "it": "assurdo",
+   "pos": "adj",
+   "note": "femminile: absurda",
+   "ex": "Es un precio absurdo.",
+   "ex_it": "È un prezzo assurdo."
+  },
+  {
+   "w": "físico",
+   "it": "fisico",
+   "pos": "adj",
+   "note": "femminile: física",
+   "ex": "Tu estado físico es excelente.",
+   "ex_it": "La tua condizione fisica è eccellente."
+  },
+  {
+   "w": "decente",
+   "it": "decente",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Es un hotel decente y barato.",
+   "ex_it": "È un albergo decente ed economico."
+  },
+  {
+   "w": "literalmente",
+   "it": "letteralmente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Literalmente no tengo tiempo.",
+   "ex_it": "Letteralmente non ho tempo."
+  },
+  {
+   "w": "negativo",
+   "it": "negativo",
+   "pos": "adj",
+   "note": "femminile: negativa",
+   "ex": "El resultado es negativo.",
+   "ex_it": "Il risultato è negativo."
+  },
+  {
+   "w": "honestamente",
+   "it": "onestamente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Honestamente, no me gusta.",
+   "ex_it": "Onestamente, non mi piace."
+  },
+  {
+   "w": "voluntario",
+   "it": "volontario",
+   "pos": "adj",
+   "note": "femminile: voluntaria; el voluntario = il volontario",
+   "ex": "Trabajo de voluntario en el club.",
+   "ex_it": "Lavoro come volontario nel club."
+  },
+  {
+   "w": "sensible",
+   "it": "sensibile",
+   "pos": "adj",
+   "note": "invariabile; FALSO AMICO: sensato = sensato (non sensible)",
+   "ex": "Mi piel es muy sensible.",
+   "ex_it": "La mia pelle è molto sensibile."
+  },
+  {
+   "w": "eterno",
+   "it": "eterno",
+   "pos": "adj",
+   "note": "femminile: eterna",
+   "ex": "La espera fue eterna.",
+   "ex_it": "L'attesa è stata eterna."
+  },
+  {
+   "w": "femenino",
+   "it": "femminile",
+   "pos": "adj",
+   "note": "femminile: femenina",
+   "ex": "Hay un vestuario femenino aparte.",
+   "ex_it": "C'è uno spogliatoio femminile separato."
+  },
+  {
+   "w": "recientemente",
+   "it": "di recente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Recientemente cambié de trabajo.",
+   "ex_it": "Di recente ho cambiato lavoro."
+  },
+  {
+   "w": "alegre",
+   "it": "allegro",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Mi hermana es muy alegre.",
+   "ex_it": "Mia sorella è molto allegra."
+  },
+  {
+   "w": "solitario",
+   "it": "solitario",
+   "pos": "adj",
+   "note": "femminile: solitaria",
+   "ex": "Prefiero correr en lugares solitarios.",
+   "ex_it": "Preferisco correre in posti solitari."
+  },
+  {
+   "w": "prácticamente",
+   "it": "praticamente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Prácticamente termino ahora.",
+   "ex_it": "Praticamente finisco adesso."
+  },
+  {
+   "w": "furioso",
+   "it": "furioso",
+   "pos": "adj",
+   "note": "femminile: furiosa",
+   "ex": "Mi jefe está furioso hoy.",
+   "ex_it": "Il mio capo è furioso oggi."
+  },
+  {
+   "w": "delicado",
+   "it": "delicato",
+   "pos": "adj",
+   "note": "femminile: delicada",
+   "ex": "Es un tema muy delicado.",
+   "ex_it": "È un tema molto delicato."
+  },
+  {
+   "w": "cerebral",
+   "it": "cerebrale",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Es un trabajo muy cerebral.",
+   "ex_it": "È un lavoro molto cerebrale."
+  },
+  {
+   "w": "igualmente",
+   "it": "ugualmente, altrettanto",
+   "pos": "adv",
+   "note": "se ti dicono \"buen viaje\" rispondi igualmente = altrettanto",
+   "ex": "Igualmente, que tengas buen día.",
+   "ex_it": "Altrettanto, buona giornata."
+  },
+  {
+   "w": "razonable",
+   "it": "ragionevole",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Es un precio razonable.",
+   "ex_it": "È un prezzo ragionevole."
+  },
+  {
+   "w": "posiblemente",
+   "it": "forse, possibilmente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Posiblemente llegue tarde hoy.",
+   "ex_it": "Forse arrivo tardi oggi."
+  },
+  {
+   "w": "musical",
+   "it": "musicale",
+   "pos": "adj",
+   "note": "invariabile; el musical = lo spettacolo",
+   "ex": "Tengo un gusto musical muy variado.",
+   "ex_it": "Ho un gusto musicale molto vario."
+  },
+  {
+   "w": "ideal",
+   "it": "ideale",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Este horario es ideal para mí.",
+   "ex_it": "Questo orario è ideale per me."
+  },
+  {
+   "w": "pendiente",
+   "it": "in sospeso, pendente",
+   "pos": "adj",
+   "note": "invariabile; el pendiente = orecchino; la pendiente = salita",
+   "ex": "Tengo un tema pendiente contigo.",
+   "ex_it": "Ho una questione in sospeso con te."
+  },
+  {
+   "w": "naturalmente",
+   "it": "naturalmente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Naturalmente, estoy de acuerdo.",
+   "ex_it": "Naturalmente, sono d'accordo."
+  },
+  {
+   "w": "sinceramente",
+   "it": "sinceramente",
+   "pos": "adv",
+   "note": "avverbio in -mente",
+   "ex": "Sinceramente, no lo sé.",
+   "ex_it": "Sinceramente, non lo so."
+  }
+ ],
+ "grammar": {
+  "title": "Ripasso: i tempi verbali in una tabella",
+  "text": [
+   "Ecco i tempi più importanti per parlare in modo semplice. Presente: azioni di adesso e abitudini. Pretérito perfecto (he hablado): cose fatte da poco o in un periodo non finito. Pretérito indefinido (hablé): azioni finite nel passato. Imperfecto (hablaba): abitudini e descrizioni nel passato.",
+   "Per il futuro si usa ir a + infinito (voy a hablar) oppure il futuro semplice (hablaré). Per i desideri e i dubbi si usa il congiuntivo presente: quiero que hables.",
+   "Gli avverbi in -mente si formano aggiungendo -mente alla forma femminile dell'aggettivo: rápida → rápidamente, fácil → fácilmente. Se ne usi due di seguito, -mente va solo sul secondo: clara y concisamente."
+  ],
+  "table": {
+   "head": [
+    "Tempo",
+    "hablar",
+    "Quando"
+   ],
+   "rows": [
+    [
+     "Presente",
+     "hablo",
+     "adesso, abitudini"
+    ],
+    [
+     "Pretérito perfecto",
+     "he hablado",
+     "poco fa, esperienza"
+    ],
+    [
+     "Pretérito indefinido",
+     "hablé",
+     "azione finita"
+    ],
+    [
+     "Imperfecto",
+     "hablaba",
+     "abitudine nel passato"
+    ],
+    [
+     "Futuro (ir a)",
+     "voy a hablar",
+     "piani vicini"
+    ],
+    [
+     "Futuro semplice",
+     "hablaré",
+     "previsioni"
+    ],
+    [
+     "Congiuntivo presente",
+     "hable",
+     "desideri, dubbi"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Normalmente desayuno a las ocho.",
+    "it": "Normalmente faccio colazione alle otto."
+   },
+   {
+    "t": "Ayer entrené muy temprano.",
+    "it": "Ieri mi sono allenato molto presto."
+   },
+   {
+    "t": "Mañana voy a correr despacio.",
+    "it": "Domani vado a correre piano."
+   },
+   {
+    "t": "Quiero que hables más claramente.",
+    "it": "Voglio che tu parli più chiaramente."
+   },
+   {
+    "t": "He terminado el curso recientemente.",
+    "it": "Ho finito il corso di recente."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Fin del curso",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Pablo, ¿cómo te sientes al terminar el curso?",
+    "it": "Pablo, come ti senti a finire il corso?"
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Honestamente, muy contento. Hablo más rápidamente que antes.",
+    "it": "Onestamente, molto contento. Parlo più rapidamente di prima."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Es verdad. Últimamente te entiendo perfectamente.",
+    "it": "È vero. Ultimamente ti capisco perfettamente."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Gracias. Normalmente estudio temprano, antes de abrir el gimnasio.",
+    "it": "Grazie. Normalmente studio presto, prima di aprire la palestra."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Eso es muy valioso. ¿Qué vas a hacer ahora?",
+    "it": "Questo è molto prezioso. Cosa farai adesso?"
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Definitivamente voy a viajar a España este verano.",
+    "it": "Decisamente andrò in Spagna quest'estate."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¡Qué idea fabulosa! ¿Tienes algo pendiente antes de ir?",
+    "it": "Che idea favolosa! Hai qualcosa in sospeso prima di andare?"
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Solo comprar el billete. Posiblemente salga en julio.",
+    "it": "Solo comprare il biglietto. Forse parto a luglio."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Seguramente lo vas a hacer todo bien. Ánimo.",
+    "it": "Sicuramente farai tutto bene. Forza."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Igualmente, Lucía. Gracias por todo.",
+    "it": "Altrettanto, Lucía. Grazie di tutto."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Honestamente, no lo sé.",
+   "it": "Onestamente, non lo so."
+  },
+  {
+   "t": "Habla más despacio, por favor.",
+   "it": "Parla più piano, per favore."
+  },
+  {
+   "t": "Voy enseguida.",
+   "it": "Arrivo subito."
+  },
+  {
+   "t": "Normalmente me levanto temprano.",
+   "it": "Normalmente mi alzo presto."
+  },
+  {
+   "t": "Igualmente.",
+   "it": "Altrettanto."
+  },
+  {
+   "t": "Por si acaso.",
+   "it": "Per sicurezza."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Parla più piano.»",
+   "a": "Habla más despacio."
+  },
+  {
+   "q": "Traduci: «Arrivo subito.»",
+   "a": "Voy enseguida."
+  },
+  {
+   "q": "Forma l'avverbio da «rápida»:",
+   "a": "rápidamente"
+  },
+  {
+   "q": "Traduci: «Normalmente mi alzo presto.»",
+   "a": "Normalmente me levanto temprano."
+  },
+  {
+   "q": "Traduci: «Altrettanto!»",
+   "a": "¡Igualmente!"
+  },
+  {
+   "q": "Completa: Hoy voy a correr ___. (piano)",
+   "a": "despacio"
+  },
+  {
+   "q": "Traduci: «Ho una questione in sospeso.»",
+   "a": "Tengo un tema pendiente."
+  },
+  {
+   "q": "Completa: Ayer yo ___ (entrenar) temprano.",
+   "a": "entrené"
+  }
+ ],
+ "tip": "Hai finito le 40 lezioni: ora l'unica cosa che conta è parlare ogni giorno, anche pochi minuti. Prova a descrivere a voce alta cosa fai in palestra, usando almeno un avverbio in -mente per frase."
+}

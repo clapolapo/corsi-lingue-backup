@@ -1,0 +1,609 @@
+{
+ "n": 28,
+ "title": "Tempo libero e amore",
+ "intro": "In questa lezione impari 50 parole su tempo libero, feste, musica e amore. Impari anche l'imperativo negativo, per dire «non fare» in modo corretto. Ti serve per organizzare un'uscita, invitare un amico e dare avvertimenti gentili.",
+ "words": [
+  {
+   "w": "el amigo",
+   "it": "amico",
+   "pos": "n",
+   "note": "m. Femminile: la amiga",
+   "ex": "Mi mejor amigo vive en Valencia.",
+   "ex_it": "Il mio migliore amico vive a Valencia."
+  },
+  {
+   "w": "casarse",
+   "it": "sposarsi",
+   "pos": "v",
+   "note": "Si usa con «con»: casarse con alguien",
+   "ex": "Mis padres se casaron en mayo.",
+   "ex_it": "I miei genitori si sono sposati a maggio."
+  },
+  {
+   "w": "la película",
+   "it": "film",
+   "pos": "n",
+   "note": "f. Anche «la peli» in modo colloquiale",
+   "ex": "Vamos a ver una película esta noche.",
+   "ex_it": "Stasera guardiamo un film."
+  },
+  {
+   "w": "unir",
+   "it": "unire",
+   "pos": "v",
+   "note": "unirse = unirsi",
+   "ex": "Esta música une a la gente.",
+   "ex_it": "Questa musica unisce la gente."
+  },
+  {
+   "w": "la música",
+   "it": "musica",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Me gusta escuchar música cuando entreno.",
+   "ex_it": "Mi piace ascoltare musica quando mi alleno."
+  },
+  {
+   "w": "la relación",
+   "it": "relazione, rapporto",
+   "pos": "n",
+   "note": "f. Plurale: relaciones",
+   "ex": "Tenemos una buena relación.",
+   "ex_it": "Abbiamo un buon rapporto."
+  },
+  {
+   "w": "cantar",
+   "it": "cantare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Mi hija canta muy bien.",
+   "ex_it": "Mia figlia canta molto bene."
+  },
+  {
+   "w": "bailar",
+   "it": "ballare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Vamos a bailar el sábado.",
+   "ex_it": "Sabato andiamo a ballare."
+  },
+  {
+   "w": "la canción",
+   "it": "canzone",
+   "pos": "n",
+   "note": "f. Plurale: canciones",
+   "ex": "Esta canción me encanta.",
+   "ex_it": "Questa canzone mi piace tantissimo."
+  },
+  {
+   "w": "la novia",
+   "it": "fidanzata, sposa",
+   "pos": "n",
+   "note": "f. Maschile: el novio",
+   "ex": "Mi novia trabaja en el gimnasio.",
+   "ex_it": "La mia fidanzata lavora in palestra."
+  },
+  {
+   "w": "la compañía",
+   "it": "compagnia",
+   "pos": "n",
+   "note": "f. «Hacer compañía» = fare compagnia. Anche «azienda»",
+   "ex": "Gracias por tu compañía.",
+   "ex_it": "Grazie della tua compagnia."
+  },
+  {
+   "w": "el regalo",
+   "it": "regalo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Te traigo un regalo.",
+   "ex_it": "Ti porto un regalo."
+  },
+  {
+   "w": "el novio",
+   "it": "fidanzato, sposo",
+   "pos": "n",
+   "note": "m. Al plurale «los novios» = gli sposi",
+   "ex": "Su novio es muy simpático.",
+   "ex_it": "Il suo fidanzato è molto simpatico."
+  },
+  {
+   "w": "la boda",
+   "it": "nozze, matrimonio",
+   "pos": "n",
+   "note": "f. La cerimonia; la vita di coppia è «el matrimonio»",
+   "ex": "La boda es en junio.",
+   "ex_it": "Il matrimonio è a giugno."
+  },
+  {
+   "w": "extrañar",
+   "it": "sentire la mancanza, mancare",
+   "pos": "v",
+   "note": "In America Latina: «extrañar» = mancare. In Spagna si usa di più «echar de menos»",
+   "ex": "Te extraño mucho.",
+   "ex_it": "Mi manchi molto."
+  },
+  {
+   "w": "reunir",
+   "it": "riunire",
+   "pos": "v",
+   "note": "reunirse = riunirsi",
+   "ex": "Vamos a reunir a todos los amigos.",
+   "ex_it": "Riuniremo tutti gli amici."
+  },
+  {
+   "w": "el club",
+   "it": "club",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Soy socio de un club de tenis.",
+   "ex_it": "Sono socio di un club di tennis."
+  },
+  {
+   "w": "engañar",
+   "it": "ingannare",
+   "pos": "v",
+   "note": "—",
+   "ex": "No me engañes, por favor.",
+   "ex_it": "Non ingannarmi, per favore."
+  },
+  {
+   "w": "besar",
+   "it": "baciare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Ella besa a su hijo.",
+   "ex_it": "Lei bacia suo figlio."
+  },
+  {
+   "w": "el matrimonio",
+   "it": "matrimonio, coppia sposata",
+   "pos": "n",
+   "note": "m. Indica anche la coppia di sposi",
+   "ex": "Mis vecinos son un matrimonio joven.",
+   "ex_it": "I miei vicini sono una giovane coppia sposata."
+  },
+  {
+   "w": "compartir",
+   "it": "condividere",
+   "pos": "v",
+   "note": "—",
+   "ex": "Me gusta compartir mi comida.",
+   "ex_it": "Mi piace condividere il mio cibo."
+  },
+  {
+   "w": "el baile",
+   "it": "ballo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "El baile empieza a las diez.",
+   "ex_it": "Il ballo inizia alle dieci."
+  },
+  {
+   "w": "enamorado",
+   "it": "innamorato",
+   "pos": "adj",
+   "note": "f. enamorada. «Estar enamorado de» = essere innamorato di",
+   "ex": "Está muy enamorado de su novia.",
+   "ex_it": "È molto innamorato della sua fidanzata."
+  },
+  {
+   "w": "el encuentro",
+   "it": "incontro",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Fue un encuentro muy agradable.",
+   "ex_it": "È stato un incontro molto piacevole."
+  },
+  {
+   "w": "divertir",
+   "it": "divertire",
+   "pos": "v",
+   "note": "divertirse = divertirsi. Irregolare: me divierto",
+   "ex": "Me divierto mucho con mis amigos.",
+   "ex_it": "Mi diverto molto con i miei amici."
+  },
+  {
+   "w": "la pareja",
+   "it": "coppia, partner",
+   "pos": "n",
+   "note": "f. Anche «il partner»: mi pareja",
+   "ex": "Mi pareja y yo salimos esta noche.",
+   "ex_it": "Io e il mio partner usciamo stasera."
+  },
+  {
+   "w": "el beso",
+   "it": "bacio",
+   "pos": "n",
+   "note": "m. In Spagna ci si saluta con due baci",
+   "ex": "Dame un beso.",
+   "ex_it": "Dammi un bacio."
+  },
+  {
+   "w": "soñar",
+   "it": "sognare",
+   "pos": "v",
+   "note": "irregolare: sueño, sueñas, sueña",
+   "ex": "Sueño con viajar por el mundo.",
+   "ex_it": "Sogno di viaggiare per il mondo."
+  },
+  {
+   "w": "el amante",
+   "it": "amante",
+   "pos": "n",
+   "note": "m. e f.",
+   "ex": "Es un amante de la música.",
+   "ex_it": "È un amante della musica."
+  },
+  {
+   "w": "el disco",
+   "it": "disco",
+   "pos": "n",
+   "note": "m. Anche «discoteca» in modo colloquiale",
+   "ex": "Compré un disco de vinilo.",
+   "ex_it": "Ho comprato un disco in vinile."
+  },
+  {
+   "w": "el espectáculo",
+   "it": "spettacolo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "El espectáculo empieza a las ocho.",
+   "ex_it": "Lo spettacolo inizia alle otto."
+  },
+  {
+   "w": "la magia",
+   "it": "magia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Me encanta la magia.",
+   "ex_it": "Mi piace la magia."
+  },
+  {
+   "w": "el escenario",
+   "it": "palcoscenico, scenario",
+   "pos": "n",
+   "note": "m.",
+   "ex": "El cantante sale al escenario.",
+   "ex_it": "Il cantante sale sul palco."
+  },
+  {
+   "w": "apostar",
+   "it": "scommettere",
+   "pos": "v",
+   "note": "irregolare: apuesto, apuestas",
+   "ex": "Apuesto a que ganamos.",
+   "ex_it": "Scommetto che vinciamo."
+  },
+  {
+   "w": "la diversión",
+   "it": "divertimento",
+   "pos": "n",
+   "note": "f.",
+   "ex": "¡Que tengas mucha diversión!",
+   "ex_it": "Che tu ti possa divertire molto!"
+  },
+  {
+   "w": "enamorar",
+   "it": "far innamorare",
+   "pos": "v",
+   "note": "enamorarse = innamorarsi",
+   "ex": "Me enamoré de ella en seguida.",
+   "ex_it": "Mi sono innamorato di lei subito."
+  },
+  {
+   "w": "la amistad",
+   "it": "amicizia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "La amistad es muy importante.",
+   "ex_it": "L'amicizia è molto importante."
+  },
+  {
+   "w": "la alegría",
+   "it": "gioia, allegria",
+   "pos": "n",
+   "note": "f.",
+   "ex": "¡Qué alegría verte!",
+   "ex_it": "Che gioia vederti!"
+  },
+  {
+   "w": "la ira",
+   "it": "rabbia, ira",
+   "pos": "n",
+   "note": "f. Più formale di «enfado»",
+   "ex": "No decidas con ira.",
+   "ex_it": "Non decidere con rabbia."
+  },
+  {
+   "w": "el concierto",
+   "it": "concerto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "El concierto es el viernes.",
+   "ex_it": "Il concerto è venerdì."
+  },
+  {
+   "w": "el divorcio",
+   "it": "divorzio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Mis tíos están en proceso de divorcio.",
+   "ex_it": "I miei zii sono in fase di divorzio."
+  },
+  {
+   "w": "el juguete",
+   "it": "giocattolo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "El niño tiene muchos juguetes.",
+   "ex_it": "Il bambino ha molti giocattoli."
+  },
+  {
+   "w": "abrazar",
+   "it": "abbracciare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Quiero abrazar a mi madre.",
+   "ex_it": "Voglio abbracciare mia madre."
+  },
+  {
+   "w": "juntar",
+   "it": "unire, mettere insieme",
+   "pos": "v",
+   "note": "juntarse = ritrovarsi",
+   "ex": "Nos juntamos todos los domingos.",
+   "ex_it": "Ci ritroviamo tutte le domeniche."
+  },
+  {
+   "w": "regalar",
+   "it": "regalare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Voy a regalarle un libro.",
+   "ex_it": "Gli regalerò un libro."
+  },
+  {
+   "w": "el piano",
+   "it": "pianoforte",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Mi hermana toca el piano.",
+   "ex_it": "Mia sorella suona il pianoforte."
+  },
+  {
+   "w": "el bailarín",
+   "it": "ballerino",
+   "pos": "n",
+   "note": "m. Femminile: la bailarina",
+   "ex": "Mi tío es bailarín profesional.",
+   "ex_it": "Mio zio è un ballerino professionista."
+  },
+  {
+   "w": "el abrazo",
+   "it": "abbraccio",
+   "pos": "n",
+   "note": "m. «Un abrazo» chiude le lettere tra amici",
+   "ex": "Te mando un abrazo fuerte.",
+   "ex_it": "Ti mando un forte abbraccio."
+  },
+  {
+   "w": "pescar",
+   "it": "pescare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Mi abuelo pesca en el río.",
+   "ex_it": "Mio nonno pesca nel fiume."
+  },
+  {
+   "w": "la novela",
+   "it": "romanzo",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Estoy leyendo una novela de amor.",
+   "ex_it": "Sto leggendo un romanzo d'amore."
+  }
+ ],
+ "grammar": {
+  "title": "L'imperativo negativo",
+  "text": [
+   "Per dire «non fare qualcosa» l'imperativo cambia: si usa il presente del congiuntivo, preceduto da «no». È uguale per «tú», «usted» e «vosotros», con le terminazioni «scambiate»: i verbi in -ar prendono la -e, quelli in -er e -ir prendono la -a.",
+   "«Tú»: hablar → «no hables»; comer → «no comas»; vivir → «no vivas». «Usted»: «no hable», «no coma». «Vosotros»: «no habléis», «no comáis». Il tu positivo era «habla»: confronta «¡Habla!» e «¡No hables!».",
+   "Con l'imperativo negativo i pronomi vanno PRIMA del verbo: «No me lo digas» (non dirmelo), «No te preocupes» (non preoccuparti). Verbi irregolari frequenti: «no hagas, no digas, no pongas, no vayas, no seas, no tengas, no vengas, no salgas»."
+  ],
+  "table": {
+   "head": [
+    "Infinito",
+    "Positivo (tú)",
+    "Negativo (tú)",
+    "Negativo (vosotros)"
+   ],
+   "rows": [
+    [
+     "hablar",
+     "habla",
+     "no hables",
+     "no habléis"
+    ],
+    [
+     "comer",
+     "come",
+     "no comas",
+     "no comáis"
+    ],
+    [
+     "escribir",
+     "escribe",
+     "no escribas",
+     "no escribáis"
+    ],
+    [
+     "hacer",
+     "haz",
+     "no hagas",
+     "no hagáis"
+    ],
+    [
+     "ir",
+     "ve",
+     "no vayas",
+     "no vayáis"
+    ],
+    [
+     "ser",
+     "sé",
+     "no seas",
+     "no seáis"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "No te preocupes, todo va bien.",
+    "it": "Non ti preoccupare, va tutto bene."
+   },
+   {
+    "t": "No me llames tan tarde.",
+    "it": "Non chiamarmi così tardi."
+   },
+   {
+    "t": "No hagas ruido, el bebé duerme.",
+    "it": "Non fare rumore, il bambino dorme."
+   },
+   {
+    "t": "No seáis tontos, vamos a llegar.",
+    "it": "Non siate sciocchi, arriveremo."
+   },
+   {
+    "t": "No lo digas a nadie.",
+    "it": "Non dirlo a nessuno."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Preparare una festa a sorpresa",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Irene",
+    "t": "Pablo, mañana es el cumpleaños de Clara. ¡Tenemos que preparar una sorpresa!",
+    "it": "Pablo, domani è il compleanno di Clara. Dobbiamo preparare una sorpresa!"
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "¡Qué buena idea! ¿Qué le compramos de regalo?",
+    "it": "Che bell'idea! Che cosa le regaliamo?"
+   },
+   {
+    "s": "A",
+    "name": "Irene",
+    "t": "Un disco de su cantante favorito. No olvides la tarjeta.",
+    "it": "Un disco del suo cantante preferito. Non dimenticare il biglietto."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Vale. ¿Y quién viene a la fiesta?",
+    "it": "Va bene. E chi viene alla festa?"
+   },
+   {
+    "s": "A",
+    "name": "Irene",
+    "t": "Todos sus amigos. Pero no le digas nada, es un secreto.",
+    "it": "Tutti i suoi amici. Ma non dirle niente, è un segreto."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "No te preocupes, no voy a decir ni una palabra.",
+    "it": "Non preoccuparti, non dirò neanche una parola."
+   },
+   {
+    "s": "A",
+    "name": "Irene",
+    "t": "Y no llegues tarde. La fiesta empieza a las ocho.",
+    "it": "E non arrivare tardi. La festa inizia alle otto."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "No te prometo nada, ¡pero voy a llegar a tiempo!",
+    "it": "Non ti prometto niente, ma arriverò in tempo!"
+   },
+   {
+    "s": "A",
+    "name": "Irene",
+    "t": "Y por favor, no pongas la música muy alta.",
+    "it": "E per favore non mettere la musica troppo alta."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Ja, ja. ¡Qué divertido va a ser!",
+    "it": "Ah ah. Che divertente sarà!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "¡No te preocupes!",
+   "it": "Non ti preoccupare!"
+  },
+  {
+   "t": "No me llames tarde.",
+   "it": "Non chiamarmi tardi."
+  },
+  {
+   "t": "¡Feliz cumpleaños!",
+   "it": "Buon compleanno!"
+  },
+  {
+   "t": "Te extraño mucho.",
+   "it": "Mi manchi molto."
+  },
+  {
+   "t": "¿Quieres bailar conmigo?",
+   "it": "Vuoi ballare con me?"
+  },
+  {
+   "t": "Un abrazo muy fuerte.",
+   "it": "Un abbraccio fortissimo."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Non parlare così forte.» (tu)",
+   "a": "No hables tan fuerte."
+  },
+  {
+   "q": "Completa con «comer» (tú, negativo): No ___ tanto.",
+   "a": "comas"
+  },
+  {
+   "q": "Traduci: «Non dimenticare il regalo.» (tu)",
+   "a": "No olvides el regalo."
+  },
+  {
+   "q": "Scegli: No (hagas / haz) ruido, por favor.",
+   "a": "hagas"
+  },
+  {
+   "q": "Completa con «ser» (tú, negativo): No ___ tonto.",
+   "a": "seas"
+  },
+  {
+   "q": "Traduci: «Non dirmelo.» (tu)",
+   "a": "No me lo digas."
+  },
+  {
+   "q": "Completa con «vosotros»: No ___ (llegar) tarde.",
+   "a": "lleguéis"
+  },
+  {
+   "q": "Traduci: «Mi diverto molto con i miei amici.»",
+   "a": "Me divierto mucho con mis amigos."
+  }
+ ],
+ "tip": "In Spagna ci si saluta tra amici con due baci, uno per guancia («dos besos»). Per chiudere una lettera o un messaggio si scrive «un abrazo» (un abbraccio) o «un beso» tra familiari. Il trucco per l'imperativo negativo: pensa al contrario, -ar diventa -es, -er diventa -as."
+}

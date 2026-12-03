@@ -1,0 +1,2001 @@
+lesson	lemma	rank	pos	it
+1	я	1	pron	io
+1	не	2	part	non
+1	ты	3	pron	tu
+1	это	5	pron	questo, è
+1	он	8	pron	lui
+1	мы	10	pron	noi
+1	вы	11	pron	voi, Lei
+1	она	14	pron	lei
+1	они	16	pron	loro
+1	да	18	part	sì
+1	всё	19	pron	tutto
+1	нет	21	part	no
+1	мой	27	pron	mio
+1	этот	29	pron	questo
+1	тот	34	pron	quello
+1	твой	39	pron	tuo
+1	свой	41	pron	proprio
+1	весь	47	pron	tutto
+1	такой	54	pron	tale, così
+1	ваш	66	pron	vostro, Suo
+1	себя	67	pron	se stesso
+1	наш	74	pron	nostro
+1	спасибо	75	phrase	grazie
+1	ничего	85	pron	niente
+1	сам	90	pron	stesso
+1	его/её/их	96	pron	suo, loro
+1	что-то	102	pron	qualcosa
+1	привет	107	inter	ciao
+1	другой	108	pron	altro
+1	тоже	110	adv	anche
+1	ни	121	part	né, nemmeno
+1	пожалуйста	134	phrase	prego, per favore
+1	никто	146	pron	nessuno
+1	кто-то	153	pron	qualcuno
+1	самый	163	pron	il più
+1	каждый	169	pron	ogni
+1	что-нибудь	226	pron	qualcosa
+1	какой-то	235	pron	un certo
+1	никакой	239	pron	nessun
+1	любой	284	pron	qualsiasi
+1	оно	288	pron	esso
+1	кое-что	305	pron	qualcosa
+1	оба	312	pron	entrambi
+1	кто-нибудь	340	pron	qualcuno
+1	некоторый	399	pron	alcuni
+1	остальной	434	pron	restante
+1	всякий	727	pron	ogni, qualsiasi
+1	какой-нибудь	780	pron	un qualche
+1	нечего	908	pron	niente da
+1	нечто	1266	pron	qualcosa
+2	что	4	pron	che, cosa
+2	как	15	adv	come
+2	когда	50	adv	quando
+2	кто	52	pron	chi
+2	здесь	53	adv	qui
+2	который	56	pron	che, quale
+2	почему	69	adv	perché
+2	там	79	adv	là
+2	сейчас	80	adv	adesso
+2	где	83	adv	dove
+2	теперь	91	adv	ora
+2	какой	92	pron	quale, che
+2	ли	104	part	se (domanda)
+2	никогда	115	adv	mai
+2	тогда	119	adv	allora
+2	тут	122	adv	qui
+2	сегодня	137	adv	oggi
+2	сюда	140	adv	qui (verso)
+2	всегда	147	adv	sempre
+2	потом	172	adv	poi
+2	зачем	186	adv	perché, a che scopo
+2	пора	192	adv	è ora
+2	назад	200	adv	indietro, fa
+2	куда	206	adv	dove (verso)
+2	сколько	212	adv	quanto
+2	снова	216	adv	di nuovo
+2	разве	250	part	davvero?
+2	туда	281	adv	là (verso)
+2	завтра	285	adv	domani
+2	отсюда	297	adv	da qui
+2	откуда	348	adv	da dove
+2	скоро	368	adv	presto, tra poco
+2	иногда	424	adv	a volte
+2	вчера	438	adv	ieri
+2	долго	447	adv	a lungo
+2	давно	466	adv	da tanto
+2	вечером	471	adv	di sera
+2	опять	472	adv	di nuovo
+2	сначала	482	adv	prima, all'inizio
+2	ночью	493	adv	di notte
+2	сразу	495	adv	subito
+2	вон	568	part	ecco là
+2	насколько	608	adv	quanto
+2	где-то	672	adv	da qualche parte
+2	неужели	731	part	davvero?
+2	чей	1053	pron	di chi
+2	никуда	1084	adv	da nessuna parte
+2	оттуда	1087	adv	da là
+2	везде	1549	adv	dappertutto
+2	повсюду	1670	adv	ovunque
+3	в	6	prep	in, a
+3	и	7	conj	e
+3	с	12	prep	con
+3	на	13	prep	su, a
+3	у	20	prep	presso, da
+3	но	24	conj	ma
+3	а	25	conj	e, ma
+3	о	26	prep	di, su
+3	если	30	conj	se
+3	за	32	prep	dietro, per
+3	к	36	prep	verso, da
+3	чтобы	37	conj	per, affinché
+3	из	43	prep	da, di
+3	для	48	prep	per
+3	по	55	prep	per, lungo
+3	то	57	pron	quello, allora
+3	от	65	prep	da
+3	или	76	conj	o
+3	чем	84	conj	che, di quanto
+3	до	87	prep	fino a
+3	потому что	88	conj	perché
+3	пока	105	conj	mentre, ciao
+3	значит	143	conj	dunque, significa
+3	без	150	prep	senza
+3	после	159	prep	dopo
+3	через	176	prep	tra, attraverso
+3	под	198	prep	sotto
+3	из-за	202	prep	a causa di
+3	поэтому	211	adv	perciò
+3	про	274	prep	su, riguardo a
+3	перед	277	prep	davanti a
+3	насчёт	306	prep	riguardo a
+3	против	311	prep	contro
+3	итак	320	conj	dunque
+3	при	321	prep	presso, durante
+3	ради	332	prep	per amore di
+3	хотя	342	conj	anche se
+3	над	363	prep	sopra
+3	будто	370	conj	come se
+3	между	376	prep	tra
+3	кроме	454	prep	tranne
+3	чтоб	569	conj	affinché
+3	вокруг	713	prep	intorno
+3	около	732	prep	circa, vicino a
+3	вместо	824	prep	invece di
+3	либо	836	conj	oppure
+3	словно	931	conj	come, quasi
+3	среди	991	prep	tra
+3	благодаря	1126	prep	grazie a
+3	однако	1236	conj	tuttavia
+4	так	23	adv	così
+4	бы	33	part	(condizionale)
+4	же	40	part	ma, appunto
+4	просто	42	adv	semplicemente
+4	ещё	44	adv	ancora
+4	ну	49	part	dunque, beh
+4	хорошо	51	adv	bene
+4	только	58	adv	solo
+4	вот	64	part	ecco
+4	очень	71	adv	molto
+4	уже	72	adv	già
+4	ладно	86	part	va bene, ok
+4	даже	106	part	perfino
+4	конечно	123	adv	certo
+4	можно	148	adv	si può
+4	ведь	170	part	infatti
+4	возможно	178	adv	forse, possibile
+4	слишком	184	adv	troppo
+4	точно	196	adv	esattamente
+4	отлично	232	adv	benissimo
+4	именно	244	part	proprio
+4	лишь	251	part	solo
+4	ага	254	inter	ah, sì
+4	совсем	267	adv	del tutto
+4	действительно	282	adv	davvero
+4	верно	304	adv	giusto, vero
+4	серьёзно	318	adv	seriamente
+4	более	319	adv	più
+4	вообще	323	adv	in generale
+4	нельзя	326	adv	non si può
+4	наверное	327	adv	probabilmente
+4	ясно	351	adv	chiaro
+4	всё равно	365	phrase	comunque
+4	почти	379	adv	quasi
+4	нормально	383	adv	normale, ok
+4	хоть	391	part	almeno
+4	достаточно	396	adv	abbastanza
+4	быстро	397	adv	velocemente
+4	пусть	409	part	che, lascia che
+4	плохо	411	adv	male
+4	вроде	425	part	come, sembra
+4	важно	448	adv	è importante
+4	здорово	456	adv	benissimo, fantastico
+4	также	469	adv	anche
+4	прекрасно	504	adv	benissimo
+4	скорее	515	adv	piuttosto, presto
+4	понятно	545	adv	chiaro, capito
+4	довольно	547	adv	abbastanza
+4	интересно	565	adv	interessante
+4	странно	574	adv	strano
+5	быть	9	v	essere
+5	мочь	17	v	potere
+5	знать	22	v	sapere, conoscere
+5	хотеть	28	v	volere
+5	сказать	31	v	dire (pf)
+5	думать	35	v	pensare
+5	есть	38	v	c'è, mangiare
+5	говорить	45	v	parlare, dire
+5	должен	46	adj	deve, dovere
+5	сделать	59	v	fare (pf)
+5	делать	63	v	fare
+5	видеть	68	v	vedere
+5	давать	78	v	dare
+5	идти	82	v	andare, camminare
+5	найти	97	v	trovare (pf)
+5	пойти	98	v	andare (pf)
+5	дать	103	v	dare (pf)
+5	понимать	111	v	capire
+5	помочь	113	v	aiutare (pf)
+5	смочь	117	v	riuscire (pf)
+5	любить	120	v	amare, piacere
+5	стать	125	v	diventare (pf)
+5	взять	129	v	prendere (pf)
+5	иметь	133	v	avere
+5	понять	142	v	capire (pf)
+5	смотреть	145	v	guardare
+5	посмотреть	151	v	guardare (pf)
+5	слышать	152	v	sentire
+5	собираться	155	v	prepararsi, stare per
+5	нравиться	157	v	piacere
+5	жить	164	v	vivere, abitare
+5	пытаться	165	v	cercare di
+5	получить	166	v	ricevere (pf)
+5	поговорить	167	v	parlare (pf)
+5	увидеть	183	v	vedere (pf)
+5	подумать	213	v	pensare (pf)
+5	ходить	380	v	andare a piedi
+5	брать	421	v	prendere
+5	захотеть	458	v	volere (pf)
+5	понравиться	475	v	piacere (pf)
+5	получиться	487	v	riuscire (pf)
+5	услышать	497	v	sentire (pf)
+5	помогать	500	v	aiutare
+5	становиться	618	v	diventare
+5	получать	664	v	ricevere
+5	попытаться	739	v	provare (pf)
+5	собрать	990	v	raccogliere (pf)
+5	получаться	1048	v	riuscire
+5	находить	1259	v	trovare
+5	собирать	1371	v	raccogliere
+6	просить	171	v	chiedere, pregare
+6	остаться	173	v	restare (pf)
+6	слушать	175	v	ascoltare
+6	узнать	181	v	scoprire (pf)
+6	ждать	193	v	aspettare
+6	оставить	194	v	lasciare (pf)
+6	помнить	203	v	ricordare
+6	подождать	208	v	aspettare (pf)
+6	начать	223	v	iniziare (pf)
+6	забыть	228	v	dimenticare (pf)
+6	прийтись	240	v	toccare, dover
+6	послушать	245	v	ascoltare (pf)
+6	искать	246	v	cercare
+6	решить	249	v	decidere (pf)
+6	считать	260	v	contare, ritenere
+6	звать	262	v	chiamare
+6	показать	286	v	mostrare (pf)
+6	использовать	290	v	usare
+6	хватить	291	v	bastare (pf)
+6	спросить	316	v	chiedere (pf)
+6	принять	331	v	accettare (pf)
+6	закончить	356	v	finire (pf)
+6	оставаться	372	v	restare
+6	сидеть	375	v	stare seduto
+6	открыть	386	v	aprire (pf)
+6	вернуть	388	v	restituire (pf)
+6	проверить	392	v	controllare (pf)
+6	попробовать	398	v	provare (pf)
+6	начинать	403	v	iniziare
+6	отдать	407	v	restituire, dare (pf)
+6	попросить	412	v	chiedere (pf)
+6	следовать	426	v	seguire
+6	перестать	435	v	smettere (pf)
+6	заставить	436	v	costringere (pf)
+6	спрашивать	483	v	chiedere
+6	принимать	532	v	accettare, prendere
+6	хватать	793	v	afferrare, bastare
+6	заставлять	849	v	costringere
+6	узнавать	954	v	scoprire, riconoscere
+6	показывать	960	v	mostrare
+6	оставлять	961	v	lasciare
+6	решать	1081	v	decidere
+6	открывать	1120	v	aprire
+6	забывать	1222	v	dimenticare
+6	запомнить	1261	v	memorizzare (pf)
+6	проверять	1306	v	controllare
+6	отдавать	1777	v	restituire, dare
+6	пробовать	1855	v	provare
+6	выслушать	1877	v	ascoltare tutto (pf)
+6	заканчивать	2195	v	finire
+7	один	60	num	uno
+7	два	138	num	due
+7	первый	154	num	primo
+7	много	158	adv	molto, tanto
+7	немного	180	adv	un po'
+7	три	224	num	tre
+7	несколько	252	pron	alcuni
+7	номер	339	n	numero
+7	пять	408	num	cinque
+7	второй	423	num	secondo
+7	тысяча	510	num	mille
+7	столько	522	adv	tanto
+7	четыре	550	num	quattro
+7	миллион	582	num	milione
+7	шесть	699	num	sei
+7	третий	776	num	terzo
+7	десять	779	num	dieci
+7	мало	818	adv	poco
+7	куча	841	n	mucchio
+7	половина	843	n	metà
+7	семь	981	num	sette
+7	многие	1074	pron	molti
+7	большинство	1085	n	maggioranza
+7	восемь	1193	num	otto
+7	число	1373	n	numero, data
+7	трое	1428	num	in tre
+7	девять	1574	num	nove
+7	плюс	1614	n	più, vantaggio
+7	двадцать	1627	num	venti
+7	метр	1643	n	metro
+7	дважды	1651	adv	due volte
+7	ноль	E	num	zero
+7	одиннадцать	E	num	undici
+7	двенадцать	E	num	dodici
+7	тринадцать	E	num	tredici
+7	четырнадцать	E	num	quattordici
+7	пятнадцать	E	num	quindici
+7	шестнадцать	E	num	sedici
+7	семнадцать	E	num	diciassette
+7	восемнадцать	E	num	diciotto
+7	девятнадцать	E	num	diciannove
+7	тридцать	E	num	trenta
+7	сорок	E	num	quaranta
+7	пятьдесят	E	num	cinquanta
+7	шестьдесят	E	num	sessanta
+7	семьдесят	E	num	settanta
+7	восемьдесят	E	num	ottanta
+7	девяносто	E	num	novanta
+7	сто	E	num	cento
+7	двести	E	num	duecento
+8	время	73	n	tempo, ora
+8	день	89	n	giorno
+8	раз	94	n	volta
+8	год	95	n	anno
+8	ночь	217	n	notte
+8	час	219	n	ora
+8	минута	225	n	minuto
+8	конец	237	n	fine
+8	неделя	247	n	settimana
+8	месяц	307	n	mese
+8	момент	357	n	momento
+8	утро	359	n	mattina
+8	вечер	400	n	sera
+8	начало	451	n	inizio
+8	секунда	484	n	secondo
+8	будущее	641	n	futuro
+8	прошлое	944	n	passato
+8	выходной	994	n	giorno libero
+8	рождество	1002	n	Natale
+8	сезон	1094	n	stagione
+8	сегодняшний	1354	adj	di oggi
+8	лето	1461	n	estate
+8	праздник	1475	n	festa
+8	век	1500	n	secolo
+8	пятница	1573	n	venerdì
+8	суббота	1790	n	sabato
+8	воскресенье	1944	n	domenica
+8	среда	1950	n	mercoledì
+8	март	1980	n	marzo
+8	понедельник	2069	n	lunedì
+8	полчаса	2131	n	mezz'ora
+8	вчерашний	2175	adj	di ieri
+8	дата	2261	n	data
+8	ожидание	2277	n	attesa
+8	вторник	E	n	martedì
+8	четверг	E	n	giovedì
+8	январь	E	n	gennaio
+8	февраль	E	n	febbraio
+8	апрель	E	n	aprile
+8	май	E	n	maggio
+8	июнь	E	n	giugno
+8	июль	E	n	luglio
+8	август	E	n	agosto
+8	сентябрь	E	n	settembre
+8	октябрь	E	n	ottobre
+8	ноябрь	E	n	novembre
+8	декабрь	E	n	dicembre
+8	зима	E	n	inverno
+8	весна	E	n	primavera
+8	осень	E	n	autunno
+9	человек	62	n	persona, uomo
+9	друг	93	n	amico
+9	ребёнок	114	n	bambino
+9	парень	118	n	ragazzo, tizio
+9	отец	127	n	padre
+9	мама	131	n	mamma
+9	женщина	179	n	donna
+9	папа	189	n	papà
+9	имя	204	n	nome
+9	семья	218	n	famiglia
+9	мать	220	n	madre
+9	сын	222	n	figlio
+9	жена	229	n	moglie
+9	девушка	236	n	ragazza
+9	брат	243	n	fratello
+9	ребята	275	n	ragazzi
+9	мужчина	287	n	uomo
+9	сестра	344	n	sorella
+9	муж	350	n	marito
+9	девочка	358	n	bambina
+9	дочь	373	n	figlia
+9	мальчик	377	n	bambino, ragazzo
+9	родитель	429	n	genitore
+9	тип	488	n	tipo
+9	приятель	605	n	amico, conoscente
+9	подруга	704	n	amica
+9	малыш	725	n	piccolo, bimbo
+9	дядя	754	n	zio
+9	знакомый	758	n	conoscente
+9	народ	760	n	popolo, gente
+9	гость	865	n	ospite
+9	бабушка	890	n	nonna
+9	старик	1036	n	vecchio
+9	сосед	1172	n	vicino di casa
+9	вырасти	1214	v	crescere (pf)
+9	расти	1242	v	crescere
+9	дедушка	1248	n	nonno
+9	тётя	1317	n	zia
+9	подружка	1329	n	amichetta, fidanzata
+9	семейный	1356	adj	familiare
+9	детство	1426	n	infanzia
+9	невеста	1511	n	fidanzata, sposa
+9	родный	1593	adj	natale, caro
+9	товарищ	1610	n	compagno
+9	американец	1745	n	americano
+9	фамилия	1778	n	cognome
+9	родственник	1930	n	parente
+9	игрушка	1991	n	giocattolo
+9	родить	2223	v	partorire (pf)
+9	жених	2257	n	fidanzato, sposo
+10	прекратить	437	v	smettere (pf)
+10	называть	439	v	chiamare
+10	оказаться	449	v	risultare, ritrovarsi (pf)
+10	находиться	470	v	trovarsi
+10	привести	474	v	portare (pf)
+10	остановить	490	v	fermare (pf)
+10	представлять	507	v	presentare, immaginare
+10	ответить	509	v	rispondere (pf)
+10	справиться	520	v	cavarsela (pf)
+10	появиться	528	v	comparire (pf)
+10	остановиться	530	v	fermarsi (pf)
+10	отпустить	538	v	lasciar andare (pf)
+10	хотеться	546	v	aver voglia
+10	бывать	548	v	capitare, essere stato
+10	выбрать	552	v	scegliere (pf)
+10	назвать	555	v	chiamare (pf)
+10	заметить	558	v	notare (pf)
+10	представить	562	v	presentare (pf)
+10	изменить	601	v	cambiare (pf)
+10	отвечать	607	v	rispondere
+10	поставить	612	v	mettere (pf)
+10	стоять	619	v	stare in piedi
+10	погодить	636	v	aspettare (pf)
+10	разобраться	639	v	capire, sistemare (pf)
+10	уметь	646	v	saper fare
+10	следить	655	v	seguire, sorvegliare
+10	закончиться	656	v	finire (pf)
+10	понадобиться	669	v	servire (pf)
+10	устроить	671	v	organizzare (pf)
+10	выяснить	678	v	accertare (pf)
+10	взглянуть	682	v	dare un'occhiata (pf)
+10	поступить	684	v	agire, essere ammesso (pf)
+10	измениться	697	v	cambiare (pf)
+10	начаться	709	v	iniziare (pf)
+10	садиться	716	v	sedersi
+10	сесть	717	v	sedersi (pf)
+10	выбирать	1088	v	scegliere
+10	ставить	1137	v	mettere
+10	менять	1338	v	cambiare
+10	начинаться	1365	v	iniziare
+10	устраивать	1422	v	organizzare
+10	появляться	1526	v	comparire
+10	кончиться	1701	v	finire (pf)
+10	справляться	1733	v	cavarsela
+10	разбираться	1820	v	intendersi di
+10	меняться	1911	v	cambiare
+10	оказываться	2047	v	risultare
+10	замечать	2057	v	notare
+10	останавливаться	2114	v	fermarsi
+10	приводить	2271	v	portare
+11	рука	162	n	mano, braccio
+11	голова	256	n	testa
+11	глаз	271	n	occhio
+11	лицо	314	n	viso
+11	кровь	330	n	sangue
+11	тело	343	n	corpo
+11	сердце	355	n	cuore
+11	спать	362	v	dormire
+11	нога	390	n	gamba, piede
+11	сон	572	n	sonno, sogno
+11	мозг	594	n	cervello
+11	боль	624	n	dolore
+11	волосы	730	n	capelli
+11	палец	746	n	dito
+11	больно	747	adv	doloroso
+11	больной	770	adj	malato
+11	устать	809	v	stancarsi (pf)
+11	рот	867	n	bocca
+11	спина	941	n	schiena
+11	проснуться	1025	v	svegliarsi (pf)
+11	нос	1038	n	naso
+11	дышать	1049	v	respirare
+11	взгляд	1102	n	sguardo
+11	зуб	1129	n	dente
+11	ухо	1134	n	orecchio
+11	грудь	1170	n	petto, seno
+11	кость	1204	n	osso
+11	болеть	1221	v	essere malato, far male
+11	кожа	1269	n	pelle
+11	здоровый	1316	adj	sano
+11	здоровье	1324	n	salute
+11	шея	1351	n	collo
+11	голодный	1377	adj	affamato
+11	слух	1382	n	udito, voce
+11	страдать	1396	v	soffrire
+11	колено	1455	n	ginocchio
+11	курить	1468	v	fumare
+11	плечо	1609	n	spalla
+11	зрение	1656	n	vista
+11	сигарета	1847	n	sigaretta
+11	ложиться	1888	v	sdraiarsi
+11	горло	1907	n	gola
+11	живот	1909	n	pancia
+11	губа	2100	n	labbro
+11	разбудить	2125	v	svegliare (pf)
+11	дыхание	2143	n	respiro
+11	рост	2147	n	altezza, crescita
+11	лечь	2164	v	sdraiarsi (pf)
+11	орган	2226	n	organo
+11	просыпаться	2254	v	svegliarsi
+12	доктор	191	n	dottore
+12	умереть	199	v	morire (pf)
+12	смерть	268	n	morte
+12	помощь	279	n	aiuto
+12	спасти	378	v	salvare (pf)
+12	безопасность	549	n	sicurezza
+12	врач	640	n	medico
+12	операция	644	n	operazione
+12	умирать	675	v	morire
+12	состояние	696	n	stato, condizione
+12	осторожный	749	adj	prudente
+12	пациент	838	n	paziente
+12	упасть	892	v	cadere (pf)
+12	опасный	940	adj	pericoloso
+12	лекарство	985	n	medicina
+12	опасность	1082	n	pericolo
+12	угроза	1122	n	minaccia
+12	осторожно	1247	adv	con cautela
+12	болезнь	1252	n	malattia
+12	лаборатория	1328	n	laboratorio
+12	исследование	1330	n	ricerca, esame
+12	ранить	1340	v	ferire
+12	беременный	1401	adj	incinta
+12	средство	1406	n	mezzo, rimedio
+12	медицинский	1413	adj	medico
+12	анализ	1429	n	analisi
+12	таблетка	1436	n	pastiglia
+12	давление	1481	n	pressione
+12	опасно	1509	adv	pericoloso
+12	рана	1559	n	ferita
+12	рак	1592	n	cancro
+12	пострадать	1607	v	soffrire (pf)
+12	срочно	1622	adv	urgentemente
+12	безопасный	1654	adj	sicuro
+12	лечение	1697	n	cura
+12	авария	1722	n	incidente
+12	риск	1727	n	rischio
+12	спасать	1756	v	salvare
+12	травма	1817	n	trauma, infortunio
+12	вред	1832	n	danno
+12	пожар	1859	n	incendio
+12	приступ	2036	n	attacco, crisi
+12	медсестра	2061	n	infermiera
+12	признак	2072	n	segno
+12	отделение	2082	n	reparto, sezione
+12	вирус	2111	n	virus
+12	навредить	2176	v	nuocere (pf)
+12	визит	2177	n	visita
+12	клиника	2199	n	clinica
+12	температура	2301	n	temperatura
+13	вода	385	n	acqua
+13	выпить	477	v	bere (pf)
+13	еда	478	n	cibo
+13	пить	502	v	bere
+13	вино	560	n	vino
+13	кофе	637	n	caffè
+13	ужин	651	n	cena
+13	обед	839	n	pranzo
+13	готовить	906	v	cucinare, preparare
+13	съесть	920	v	mangiare (pf)
+13	пиво	970	n	birra
+13	приготовить	1021	v	preparare (pf)
+13	яйцо	1046	n	uovo
+13	нож	1060	n	coltello
+13	чай	1083	n	tè
+13	ресторан	1157	n	ristorante
+13	вкус	1200	n	gusto
+13	подать	1206	v	servire, presentare (pf)
+13	горячий	1209	adj	caldo (bollente)
+13	поесть	1241	v	mangiare (pf)
+13	кусок	1277	n	pezzo
+13	запах	1313	n	odore
+13	бутылка	1349	n	bottiglia
+13	рыба	1361	n	pesce
+13	пахнуть	1442	v	profumare, puzzare
+13	завтрак	1443	n	colazione
+13	лить	1529	v	versare
+13	свежий	1591	adj	fresco
+13	мясо	1625	n	carne
+13	молоко	1673	n	latte
+13	масло	1772	n	burro, olio
+13	сладкий	1814	adj	dolce
+13	сок	1845	n	succo
+13	пирог	1849	n	torta salata
+13	пицца	1936	n	pizza
+13	вкусно	1956	adv	buono (cibo)
+13	хлеб	2010	n	pane
+13	сыр	2014	n	formaggio
+13	торт	2038	n	torta
+13	столик	2155	n	tavolino
+13	напиток	2220	n	bevanda
+13	кормить	2251	v	nutrire
+13	кафе	2253	n	bar, caffè
+13	подавать	2265	v	servire
+13	фрукт	E	n	frutta
+13	овощ	E	n	verdura
+13	яблоко	E	n	mela
+13	суп	E	n	zuppa
+13	сахар	E	n	zucchero
+13	соль	E	n	sale
+14	дом	109	n	casa
+14	вещь	227	n	cosa, oggetto
+14	дверь	313	n	porta
+14	комната	322	n	stanza
+14	свет	415	n	luce
+14	квартира	604	n	appartamento
+14	ключ	606	n	chiave
+14	штука	666	n	cosa, pezzo
+14	стол	681	n	tavolo
+14	убрать	708	v	togliere, pulire (pf)
+14	стена	738	n	muro, parete
+14	окно	829	n	finestra
+14	убираться	967	v	pulire, andarsene
+14	кровать	1043	n	letto
+14	туалет	1113	n	bagno, toilette
+14	замок	1159	n	castello, serratura
+14	кухня	1171	n	cucina
+14	постель	1176	n	letto
+14	переехать	1212	v	traslocare (pf)
+14	включить	1213	v	accendere (pf)
+14	коробка	1253	n	scatola
+14	крыша	1302	n	tetto
+14	хозяин	1359	n	padrone
+14	ящик	1381	n	cassetto
+14	этаж	1462	n	piano
+14	пол	1467	n	pavimento, sesso
+14	запереть	1471	v	chiudere a chiave (pf)
+14	домашний	1486	adj	casalingo
+14	телевизор	1505	n	televisore
+14	двор	1564	n	cortile
+14	лестница	1644	n	scala
+14	выключить	1663	v	spegnere (pf)
+14	ванная	1681	n	bagno
+14	повесить	1723	v	appendere (pf)
+14	спальня	1791	n	camera da letto
+14	выбросить	1802	v	buttare via (pf)
+14	мусор	1887	n	spazzatura
+14	газ	1891	n	gas
+14	подвал	1997	n	cantina
+14	стул	2067	n	sedia
+14	предмет	2126	n	oggetto
+14	диван	2128	n	divano
+14	кресло	2146	n	poltrona
+14	коридор	2158	n	corridoio
+14	отключить	2178	v	spegnere, staccare (pf)
+14	лифт	2206	n	ascensore
+14	починить	2233	v	riparare (pf)
+14	шкаф	2250	n	armadio
+14	труба	2275	n	tubo
+14	ванна	2276	n	vasca
+15	место	126	n	posto
+15	машина	174	n	auto, macchina
+15	прямо	248	adv	dritto, direttamente
+15	город	270	n	città
+15	дорога	278	n	strada
+15	поехать	292	v	andare (con mezzo) (pf)
+15	сторона	299	n	lato, parte
+15	приехать	349	v	arrivare (con mezzo) (pf)
+15	путь	361	n	via, cammino
+15	ехать	413	v	andare (con mezzo)
+15	рядом	427	adv	vicino
+15	вперёд	457	adv	avanti
+15	уехать	485	v	partire (pf)
+15	улица	494	n	strada
+15	страна	499	n	paese
+15	корабль	540	n	nave
+15	больница	543	n	ospedale
+15	магазин	622	n	negozio
+15	внутри	700	adv	dentro
+15	далеко	712	adv	lontano
+15	самолёт	766	n	aereo
+15	карта	769	n	mappa, carta
+15	центр	786	n	centro
+15	банк	815	n	banca
+15	здание	837	n	edificio
+15	уезжать	877	v	partire
+15	бар	880	n	bar
+15	местный	1050	adj	locale
+15	правительство	1169	n	governo
+15	район	1184	n	quartiere
+15	угол	1243	n	angolo
+15	ездить	1255	v	andare (con mezzo)
+15	автобус	1270	n	autobus
+15	левый	1387	adj	sinistro
+15	приезжать	1445	v	arrivare (con mezzo)
+15	деревня	1447	n	villaggio
+15	зона	1557	n	zona
+15	почта	1568	n	posta
+15	аэропорт	1729	n	aeroporto
+15	мост	1804	n	ponte
+15	парк	1813	n	parco
+15	направление	1869	n	direzione
+15	толпа	1892	n	folla
+15	житель	1982	n	abitante
+15	квартал	2020	n	isolato, trimestre
+15	городской	2030	adj	cittadino
+15	аптека	E	n	farmacia
+15	вокзал	E	n	stazione ferroviaria
+15	метро	E	n	metropolitana
+15	гостиница	E	n	albergo
+16	выход	813	n	uscita
+16	добраться	814	v	arrivare (pf)
+16	отель	855	n	albergo
+16	отправиться	864	v	partire (pf)
+16	документ	883	n	documento
+16	адрес	1014	n	indirizzo
+16	вниз	1022	adv	giù
+16	билет	1058	n	biglietto
+16	остров	1062	n	isola
+16	поезд	1065	n	treno
+16	привезти	1118	v	portare (con mezzo) (pf)
+16	близко	1160	adv	vicino
+16	американский	1179	adj	americano
+16	лодка	1188	n	barca
+16	граница	1227	n	confine
+16	лететь	1268	v	volare
+16	русский	1315	adj	russo
+16	снаружи	1327	adv	fuori
+16	поездка	1363	n	gita, viaggio
+16	возвращение	1399	n	ritorno
+16	внизу	1408	adv	in basso
+16	вверх	1473	adv	su
+16	станция	1479	n	stazione
+16	такси	1482	n	taxi
+16	грузовик	1491	n	camion
+16	наверху	1499	adv	di sopra
+16	путешествие	1513	n	viaggio
+16	внутрь	1515	adv	dentro (verso)
+16	английский	1588	adj	inglese
+16	прибыть	1594	v	arrivare (pf)
+16	автомобиль	1601	n	automobile
+16	наверх	1635	adv	in alto, su
+16	отправляться	1694	v	partire
+16	водитель	1695	n	autista
+16	вход	1705	n	ingresso
+16	лагерь	1741	n	campo
+16	летать	1774	v	volare
+16	отпуск	1789	n	ferie
+16	впереди	1795	adv	davanti
+16	везти	1809	v	trasportare
+16	французский	1827	adj	francese
+16	руль	1840	n	volante
+16	пляж	1903	n	spiaggia
+16	сзади	1977	adv	dietro
+16	позади	1984	adv	dietro
+16	двигатель	2044	n	motore
+16	водить	2062	v	guidare
+16	колесо	2168	n	ruota
+16	китайский	2236	adj	cinese
+16	проехать	2284	v	passare (con mezzo) (pf)
+17	ожидать	761	v	aspettarsi
+17	желать	768	v	desiderare
+17	являться	771	v	essere
+17	означать	773	v	significare
+17	встать	785	v	alzarsi (pf)
+17	создать	790	v	creare (pf)
+17	закрыть	792	v	chiudere (pf)
+17	вспомнить	796	v	ricordare (pf)
+17	позаботиться	807	v	prendersi cura (pf)
+17	отказаться	817	v	rifiutare (pf)
+17	удаться	819	v	riuscire (pf)
+17	пропустить	820	v	saltare, perdere (pf)
+17	благодарить	823	v	ringraziare
+17	обнаружить	830	v	scoprire (pf)
+17	доказать	851	v	dimostrare (pf)
+17	сработать	866	v	funzionare (pf)
+17	лежать	871	v	stare disteso
+17	занять	873	v	occupare (pf)
+17	переживать	895	v	preoccuparsi, vivere
+17	вставать	899	v	alzarsi
+17	действовать	901	v	agire
+17	называться	914	v	chiamarsi
+17	лгать	928	v	mentire
+17	договориться	946	v	mettersi d'accordo (pf)
+17	трогать	955	v	toccare
+17	кричать	964	v	gridare
+17	принадлежать	979	v	appartenere
+17	связаться	984	v	mettersi in contatto (pf)
+17	избавиться	1000	v	sbarazzarsi (pf)
+17	успеть	1010	v	fare in tempo (pf)
+17	касаться	1030	v	toccare, riguardare
+17	убедиться	1034	v	accertarsi (pf)
+17	признать	1068	v	riconoscere (pf)
+17	совершить	1072	v	compiere (pf)
+17	показаться	1106	v	sembrare (pf)
+17	обсудить	1110	v	discutere (pf)
+17	опоздать	1119	v	fare tardi (pf)
+17	позвать	1124	v	chiamare (pf)
+17	наблюдать	1128	v	osservare
+17	приходиться	1136	v	dover, toccare
+17	признаться	1216	v	ammettere (pf)
+17	обсуждать	1392	v	discutere
+17	пережить	1420	v	sopravvivere, vivere (pf)
+17	опаздывать	1693	v	essere in ritardo
+17	отказываться	1721	v	rifiutare
+17	поблагодарить	1764	v	ringraziare (pf)
+17	пожелать	1873	v	augurare (pf)
+17	создавать	1880	v	creare
+17	вспоминать	2137	v	ricordare
+17	закрывать	2268	v	chiudere
+18	стоить	141	v	costare
+18	деньги	156	n	soldi
+18	купить	338	v	comprare (pf)
+18	дорогой	416	adj	caro
+18	счёт	464	n	conto
+18	заплатить	570	v	pagare (pf)
+18	снять	571	v	togliere, affittare (pf)
+18	клиент	625	n	cliente
+18	доллар	627	n	dollaro
+18	подарок	683	n	regalo
+18	платить	710	v	pagare
+18	продать	791	v	vendere (pf)
+18	сделка	825	n	affare
+18	снимать	868	v	togliere, affittare
+18	очередь	927	n	fila, turno
+18	долг	982	n	dovere, debito
+18	бедный	995	adj	povero
+18	цена	1011	n	prezzo
+18	продавать	1047	v	vendere
+18	покупать	1099	v	comprare
+18	богатый	1180	adj	ricco
+18	доставить	1267	v	consegnare (pf)
+18	услуга	1286	n	servizio
+18	заказать	1293	v	ordinare (pf)
+18	тратить	1342	v	spendere
+18	сдать	1360	v	consegnare, affittare (pf)
+18	подарить	1370	v	regalare (pf)
+18	заработать	1551	v	guadagnare (pf)
+18	потратить	1558	v	spendere (pf)
+18	контракт	1608	n	contratto
+18	продажа	1738	n	vendita
+18	чек	1757	n	scontrino
+18	итог	1766	n	risultato, totale
+18	сумма	1863	n	somma
+18	процент	1932	n	percento
+18	рынок	1953	n	mercato
+18	прибыль	1968	n	profitto
+18	зарабатывать	2021	v	guadagnare
+18	доля	2041	n	parte, quota
+18	награда	2056	n	premio
+18	товар	2063	n	merce
+18	заказ	2076	n	ordine
+18	пакет	2098	n	sacchetto, pacco
+18	одолжить	2221	v	prestare (pf)
+18	обмен	2227	n	scambio
+18	продукт	2247	n	prodotto
+18	зарплата	2258	n	stipendio
+18	бесплатный	2287	adj	gratuito
+18	соглашение	2288	n	accordo
+18	открытие	2293	n	apertura
+19	играть	269	v	giocare, suonare
+19	держать	283	v	tenere
+19	игра	333	n	gioco
+19	сила	337	n	forza
+19	бросить	341	v	lanciare, lasciare (pf)
+19	продолжать	402	v	continuare
+19	команда	420	n	squadra
+19	правильно	444	adv	giusto
+19	сильный	455	adj	forte
+19	бежать	505	v	correre
+19	группа	517	n	gruppo
+19	сильно	525	adv	molto, forte
+19	держаться	573	v	tenersi
+19	поймать	587	v	prendere, afferrare (pf)
+19	цель	599	n	obiettivo
+19	выиграть	698	v	vincere (pf)
+19	стараться	782	v	impegnarsi
+19	результат	789	n	risultato
+19	легко	811	adv	facile
+19	удар	832	n	colpo
+19	поднять	834	v	alzare (pf)
+19	форма	860	n	forma
+19	победить	876	v	vincere (pf)
+19	уровень	912	n	livello
+19	постараться	942	v	impegnarsi (pf)
+19	поле	956	n	campo
+19	программа	962	n	programma
+19	тяжело	965	adv	pesante, duro
+19	ударить	976	v	colpire (pf)
+19	бить	978	v	picchiare
+19	бросать	1024	v	lanciare, lasciare
+19	бороться	1076	v	lottare
+19	продолжить	1080	v	continuare (pf)
+19	тест	1095	n	test
+19	сыграть	1301	v	giocare, suonare (pf)
+19	мяч	1579	n	palla
+19	тренер	1685	n	allenatore
+19	бегать	1806	v	correre
+19	поиграть	1837	v	giocare un po' (pf)
+19	поднимать	2035	v	sollevare
+19	вес	2208	n	peso
+19	спортзал	E	n	palestra
+19	тренировка	E	n	allenamento
+19	упражнение	E	n	esercizio
+19	мышца	E	n	muscolo
+19	плавать	E	v	nuotare
+19	абонемент	E	n	abbonamento
+19	спорт	E	n	sport
+19	тренироваться	E	v	allenarsi
+19	похудеть	E	v	dimagrire (pf)
+20	неправильно	1178	adv	sbagliato
+20	попытка	1249	n	tentativo
+20	победа	1260	n	vittoria
+20	правильный	1262	adj	giusto
+20	энергия	1273	n	energia
+20	поддерживать	1274	v	sostenere
+20	проиграть	1281	v	perdere (gioco) (pf)
+20	участвовать	1309	v	partecipare
+20	движение	1335	n	movimento
+20	круг	1336	n	cerchio
+20	зал	1346	n	sala
+20	скорость	1368	n	velocità
+20	повторять	1394	v	ripetere
+20	занятие	1411	n	attività, lezione
+20	слабый	1427	adj	debole
+20	отдохнуть	1484	v	riposarsi (pf)
+20	готовиться	1569	v	prepararsi
+20	предел	1628	n	limite
+20	выполнять	1632	v	eseguire
+20	присесть	1645	v	sedersi un attimo (pf)
+20	пример	1650	n	esempio
+20	достигнуть	1667	v	raggiungere (pf)
+20	позиция	1678	n	posizione
+20	сдаваться	1691	v	arrendersi
+20	выполнить	1707	v	eseguire (pf)
+20	терпеть	1713	v	sopportare
+20	сдаться	1739	v	arrendersi (pf)
+20	повторить	1743	v	ripetere (pf)
+20	поддержать	1752	v	sostenere (pf)
+20	опустить	1755	v	abbassare (pf)
+20	ловить	1763	v	prendere, acchiappare
+20	подготовить	1812	v	preparare (pf)
+20	игрок	1825	n	giocatore
+20	медленно	1828	adv	lentamente
+20	партия	1852	n	partita, partito
+20	перерыв	1858	n	pausa
+20	тянуть	1938	v	tirare
+20	продолжаться	1943	v	continuare
+20	сжечь	1978	v	bruciare (pf)
+20	повредить	1996	v	danneggiare (pf)
+20	футбол	2034	n	calcio
+20	гореть	2042	v	bruciare
+20	прыгать	2090	v	saltare
+20	крепкий	2095	adj	robusto
+20	сосредоточиться	2117	v	concentrarsi (pf)
+20	бассейн	2118	n	piscina
+20	приготовиться	2202	v	prepararsi (pf)
+20	отдых	2245	n	riposo
+20	ряд	2270	n	fila, serie
+20	гонка	2285	n	corsa
+21	работа	124	n	lavoro
+21	работать	136	v	lavorare
+21	заниматься	310	v	occuparsi di
+21	план	345	n	piano
+21	встреча	394	n	incontro
+21	компания	465	n	compagnia, azienda
+21	адвокат	584	n	avvocato
+21	заняться	588	v	occuparsi (pf)
+21	список	633	n	elenco
+21	офис	663	n	ufficio
+21	запись	670	n	registrazione, iscrizione
+21	босс	706	n	capo
+21	учиться	763	v	studiare, imparare
+21	переводчик	835	n	traduttore
+21	бизнес	846	n	affari
+21	служба	874	n	servizio
+21	директор	910	n	direttore
+21	поиск	917	n	ricerca
+21	учитель	929	n	insegnante
+21	контроль	947	n	controllo
+21	отдел	996	n	reparto
+21	уволить	1003	v	licenziare (pf)
+21	компьютер	1026	n	computer
+21	бумага	1045	n	carta
+21	научиться	1069	v	imparare (pf)
+21	управлять	1079	v	gestire, guidare
+21	профессор	1100	n	professore
+21	подписать	1138	v	firmare (pf)
+21	планировать	1156	v	pianificare
+21	установить	1164	v	installare, stabilire (pf)
+21	заключить	1166	v	concludere (pf)
+21	учить	1175	v	insegnare, studiare
+21	партнёр	1182	n	partner
+21	научить	1186	v	insegnare (pf)
+21	рабочий	1198	adj	di lavoro
+21	записать	1207	v	annotare (pf)
+21	условие	1215	n	condizione
+21	успех	1250	n	successo
+21	отчёт	1271	n	rapporto
+21	проект	1284	n	progetto
+21	управление	1285	n	gestione
+21	нанять	1288	v	assumere (pf)
+21	доступ	1291	n	accesso
+21	опыт	1292	n	esperienza
+21	глава	1298	n	capo, capitolo
+21	задание	1299	n	compito
+21	карьера	1375	n	carriera
+21	заявление	1400	n	dichiarazione, domanda
+21	служить	1405	v	servire
+21	добиться	1410	v	ottenere (pf)
+22	утром	496	adv	di mattina
+22	прежде	551	adv	prima
+22	затем	566	adv	poi
+22	ой	575	inter	oh, ahi
+22	однажды	578	adv	una volta
+22	обычно	579	adv	di solito
+22	иначе	585	adv	altrimenti
+22	приятно	591	adv	piacevole
+22	поздно	613	adv	tardi
+22	кстати	628	adv	a proposito
+22	когда-нибудь	635	adv	una volta, mai
+22	ужасно	662	adv	terribilmente
+22	совершенно	665	adv	completamente
+22	честно	686	adv	onestamente
+22	как-то	690	adv	in qualche modo
+22	круто	734	adv	fico
+22	вдруг	737	adv	all'improvviso
+22	трудно	750	adv	difficile
+22	постоянно	755	adv	costantemente
+22	например	757	adv	per esempio
+22	часто	777	adv	spesso
+22	мило	778	adv	carino
+22	полностью	781	adv	completamente
+22	неплохо	795	adv	non male
+22	чуть	798	adv	appena
+22	невозможно	801	adv	impossibile
+22	настолько	826	adv	a tal punto
+22	добро пожаловать	827	phrase	benvenuto
+22	особенно	840	adv	soprattutto
+22	обязательно	850	adv	di sicuro
+22	немедленно	861	adv	immediatamente
+22	наконец	875	adv	finalmente
+22	смешно	885	adv	divertente
+22	абсолютно	886	adv	assolutamente
+22	известно	898	adv	è noto
+22	окей	904	inter	ok
+22	тихо	915	adv	piano, silenzioso
+22	сложно	921	adv	complicato
+22	рано	930	adv	presto
+22	спокойно	935	adv	con calma
+22	намного	963	adv	molto più
+22	вероятно	997	adv	probabilmente
+22	наконец-то	1004	adv	finalmente
+22	неважно	1008	adv	non importa
+22	наверняка	1027	adv	di sicuro
+22	гораздо	1040	adv	molto più
+22	впервые	1042	adv	per la prima volta
+22	никак	1096	adv	in nessun modo
+22	недавно	1097	adv	di recente
+22	невероятно	1107	adv	incredibilmente
+23	чувствовать	214	v	sentire, provare
+23	надеяться	238	v	sperare
+23	бояться	255	v	avere paura
+23	уверенный	276	adj	sicuro
+23	жаль	280	adv	peccato
+23	счастливый	367	adj	felice
+23	волноваться	414	v	preoccuparsi
+23	рад	417	adj	contento
+23	ненавидеть	441	v	odiare
+23	душа	459	n	anima
+23	чувство	461	n	sentimento
+23	беспокоиться	537	v	preoccuparsi
+23	успокоиться	580	v	calmarsi (pf)
+23	скучать	736	v	annoiarsi, mancare
+23	виноватый	772	adj	colpevole
+23	дух	799	n	spirito
+23	смеяться	822	v	ridere
+23	плакать	854	v	piangere
+23	удовольствие	872	n	piacere
+23	желание	894	n	desiderio
+23	счастье	907	n	felicità
+23	свобода	932	n	libertà
+23	мечта	958	n	sogno
+23	страшный	989	adj	spaventoso
+23	надежда	1013	n	speranza
+23	сожалеть	1015	v	rimpiangere
+23	почувствовать	1020	v	sentire (pf)
+23	весело	1039	adv	allegramente
+23	гордиться	1059	v	essere fiero
+23	страх	1098	n	paura
+23	злиться	1114	v	arrabbiarsi
+23	несчастный	1117	adj	infelice
+23	сожаление	1121	n	rimpianto
+23	сюрприз	1132	n	sorpresa
+23	страшно	1152	adv	spaventoso
+23	радость	1154	n	gioia
+23	обожать	1163	v	adorare
+23	напугать	1168	v	spaventare (pf)
+23	мечтать	1187	v	sognare
+23	вина	1226	n	colpa
+23	беспокоить	1232	v	disturbare
+23	волновать	1264	v	preoccupare
+23	расстроить	1278	v	turbare (pf)
+23	чудо	1350	n	miracolo
+23	воспоминание	1355	n	ricordo
+23	интерес	1369	n	interesse
+23	одинокий	1407	adj	solo
+23	воля	1453	n	volontà
+23	пугать	1623	v	spaventare
+23	испугаться	2085	v	spaventarsi (pf)
+24	хороший	61	adj	buono
+24	выглядеть	241	v	avere l'aspetto
+24	вид	242	n	aspetto, vista
+24	добрый	259	adj	gentile, buono
+24	настоящий	300	adj	vero, attuale
+24	живой	360	adj	vivo
+24	похожий	503	adj	simile
+24	молодой	523	adj	giovane
+24	странный	583	adj	strano
+24	спокойный	647	adj	tranquillo
+24	занятый	695	adj	occupato
+24	умный	740	adj	intelligente
+24	высокий	744	adj	alto
+24	старший	794	adj	maggiore
+24	серьёзный	803	adj	serio
+24	глупый	831	adj	stupido
+24	способный	884	adj	capace
+24	сумасшедший	943	adj	pazzo
+24	тихий	957	adj	tranquillo
+24	крутой	971	adj	fico
+24	известный	1019	adj	famoso
+24	возраст	1054	n	età
+24	нормальный	1103	adj	normale
+24	приятный	1123	adj	piacevole
+24	взрослый	1140	adj	adulto
+24	пьяный	1258	adj	ubriaco
+24	детский	1275	adj	infantile
+24	классный	1314	adj	fantastico
+24	юный	1448	adj	giovane
+24	открытый	1449	adj	aperto
+24	личность	1504	n	personalità
+24	способность	1528	n	capacità
+24	младший	1531	adj	minore
+24	злой	1544	adj	cattivo
+24	поведение	1561	n	comportamento
+24	смешной	1576	adj	buffo
+24	вежливый	E	adj	educato, cortese
+24	женский	1584	adj	femminile
+24	благодарный	1597	adj	grato
+24	прямой	1659	adj	diretto, dritto
+24	довольный	1717	adj	soddisfatto
+24	красота	1731	n	bellezza
+24	безумный	1835	adj	pazzo
+24	талант	1875	n	talento
+24	весёлый	1876	adj	allegro
+24	необычный	2004	adj	insolito
+24	забавный	2073	adj	divertente
+24	мужской	2094	adj	maschile
+24	честный	2228	adj	onesto
+24	характер	2295	n	carattere
+25	большой	77	adj	grande
+25	нужный	128	adj	necessario
+25	готовый	190	adj	pronto
+25	маленький	207	adj	piccolo
+25	плохой	215	adj	cattivo, brutto
+25	единственный	303	adj	unico
+25	часть	309	n	parte
+25	далёкий	354	adj	lontano
+25	полный	393	adj	pieno
+25	быстрый	395	adj	veloce
+25	важный	418	adj	importante
+25	отличный	443	adj	ottimo
+25	прекрасный	446	adj	bellissimo
+25	собственный	519	adj	proprio
+25	целый	524	adj	intero
+25	замечательный	554	adj	meraviglioso
+25	камера	556	n	telecamera
+25	мера	561	n	misura
+25	общий	577	adj	comune
+25	ужасный	581	adj	terribile
+25	система	590	n	sistema
+25	правило	610	n	regola
+25	простой	650	adj	semplice
+25	главный	653	adj	principale
+25	личный	657	adj	personale
+25	свободный	667	adj	libero
+25	огромный	673	adj	enorme
+25	небольшой	677	adj	piccolo
+25	великий	718	adj	grande
+25	обычный	765	adj	normale
+25	очевидный	774	adj	ovvio
+25	крайний	787	adj	estremo
+25	долгий	805	adj	lungo
+25	скорый	806	adj	rapido
+25	разный	828	adj	diverso
+25	интересный	916	adj	interessante
+25	знак	938	n	segno
+25	точка	988	n	punto
+25	сигнал	1051	n	segnale
+25	качество	1063	n	qualità
+25	особенный	1066	adj	speciale
+25	линия	1071	n	linea
+25	звук	1112	n	suono
+25	сложный	1116	adj	complesso
+25	пустой	1142	adj	vuoto
+25	закрытый	1148	adj	chiuso
+25	идеальный	1167	adj	ideale
+25	человеческий	1235	adj	umano
+25	реальный	1287	adj	reale
+25	процесс	1334	n	processo
+26	заслуживать	1151	v	meritare
+26	сохранить	1173	v	conservare (pf)
+26	разрешить	1199	v	permettere (pf)
+26	убедить	1210	v	convincere (pf)
+26	поступать	1218	v	agire
+26	хранить	1220	v	conservare
+26	сметь	1225	v	osare
+26	пользоваться	1239	v	usare
+26	задать	1244	v	porre (pf)
+26	нуждаться	1254	v	aver bisogno
+26	помешать	1272	v	disturbare (pf)
+26	молчать	1289	v	tacere
+26	обращаться	1294	v	rivolgersi
+26	выпустить	1297	v	rilasciare (pf)
+26	освободить	1304	v	liberare (pf)
+26	исправить	1310	v	correggere (pf)
+26	требовать	1311	v	esigere
+26	перезвонить	1318	v	richiamare (pf)
+26	скрывать	1321	v	nascondere
+26	общаться	1331	v	comunicare
+26	мешать	1337	v	disturbare
+26	извиниться	1348	v	scusarsi (pf)
+26	возражать	1366	v	obiettare
+26	воспользоваться	1374	v	approfittare (pf)
+26	извиняться	1380	v	scusarsi
+26	предупредить	1383	v	avvisare (pf)
+26	прятаться	1385	v	nascondersi
+26	пустить	1395	v	lasciare entrare (pf)
+26	перевести	1416	v	tradurre (pf)
+26	построить	1423	v	costruire (pf)
+26	контролировать	1425	v	controllare
+26	зависеть	1432	v	dipendere
+26	назначить	1433	v	fissare (pf)
+26	учитывать	1434	v	tenere conto
+26	напоминать	1444	v	ricordare
+26	посадить	1452	v	far sedere, piantare (pf)
+26	умолять	1459	v	supplicare
+26	заслужить	1470	v	meritare (pf)
+26	добавить	1480	v	aggiungere (pf)
+26	привыкнуть	1514	v	abituarsi (pf)
+26	наслаждаться	1546	v	godersi
+26	подтвердить	1552	v	confermare (pf)
+26	спрятать	1580	v	nascondere (pf)
+26	нервничать	1587	v	essere nervoso
+26	допустить	1589	v	ammettere (pf)
+26	побыть	1596	v	stare un po' (pf)
+26	напомнить	1603	v	ricordare (pf)
+26	задавать	1634	v	porre
+26	обратиться	1649	v	rivolgersi (pf)
+26	предупреждать	1882	v	avvisare
+27	новый	161	adj	nuovo
+27	пара	264	n	paio, coppia
+27	старый	371	adj	vecchio
+27	красивый	452	adj	bello
+27	чёрный	533	adj	nero
+27	белый	616	adj	bianco
+27	лёгкий	623	adj	leggero, facile
+27	носить	703	v	portare, indossare
+27	красный	741	adj	rosso
+27	одежда	783	n	vestiti
+27	чистый	858	adj	pulito
+27	костюм	926	n	abito
+27	тяжёлый	1001	adj	pesante
+27	надеть	1012	v	indossare (pf)
+27	платье	1031	n	vestito (donna)
+27	цвет	1035	n	colore
+27	кольцо	1070	n	anello
+27	грязный	1146	adj	sporco
+27	сумка	1228	n	borsa
+27	часы	1296	n	orologio
+27	тёмный	1358	adj	scuro
+27	размер	1390	n	taglia, misura
+27	длинный	1414	adj	lungo
+27	крупный	1518	adj	grande, grosso
+27	карман	1527	n	tasca
+27	зелёный	1534	adj	verde
+27	золотой	1536	adj	dorato, d'oro
+27	модель	1600	n	modello
+27	стиль	1616	n	stile
+27	золото	1646	n	oro
+27	мелкий	1675	adj	piccolo, minuto
+27	рубашка	1676	n	camicia
+27	короткий	1702	adj	corto
+27	голубой	1735	adj	azzurro
+27	материал	1775	n	materiale
+27	симпатичный	1808	adj	simpatico
+27	очки	1884	n	occhiali
+27	синий	1919	adj	blu
+27	шляпа	1952	n	cappello
+27	мешок	2011	n	sacco
+27	зеркало	2053	n	specchio
+27	бельё	2292	n	biancheria
+27	жёлтый	E	adj	giallo
+27	серый	E	adj	grigio
+27	коричневый	E	adj	marrone
+27	розовый	E	adj	rosa
+27	оранжевый	E	adj	arancione
+27	обувь	E	n	scarpe
+27	куртка	E	n	giacca
+27	брюки	E	n	pantaloni
+28	вернуться	135	v	tornare (pf)
+28	прийти	144	v	venire (pf)
+28	уйти	187	v	andare via (pf)
+28	выйти	231	v	uscire (pf)
+28	домой	234	adv	a casa
+28	пройти	266	v	passare (pf)
+28	уходить	273	v	andare via
+28	забрать	328	v	portare via (pf)
+28	вести	329	v	condurre, guidare
+28	принести	336	v	portare (pf)
+28	попасть	401	v	finire, riuscire a entrare
+28	приходить	406	v	venire
+28	выходить	453	v	uscire
+28	возвращаться	481	v	tornare
+28	обратно	595	adv	indietro
+28	зайти	603	v	passare, entrare (pf)
+28	двигаться	609	v	muoversi
+28	достать	631	v	prendere, tirar fuori (pf)
+28	проходить	643	v	passare
+28	положить	649	v	mettere, posare (pf)
+28	войти	652	v	entrare (pf)
+28	подойти	654	v	avvicinarsi (pf)
+28	сходить	668	v	andare un attimo (pf)
+28	заходить	721	v	passare, entrare
+28	подходить	743	v	avvicinarsi, andar bene
+28	сойти	816	v	scendere (pf)
+28	шаг	862	n	passo
+28	вытащить	882	v	tirare fuori (pf)
+28	отвезти	903	v	portare (con mezzo) (pf)
+28	входить	950	v	entrare
+28	отойти	987	v	allontanarsi (pf)
+28	нести	993	v	portare
+28	покинуть	1028	v	lasciare (pf)
+28	забирать	1201	v	portare via
+28	подняться	1372	v	salire (pf)
+28	приносить	1498	v	portare
+28	убежать	1525	v	scappare (pf)
+28	дойти	1532	v	arrivare a piedi (pf)
+28	отвести	1553	v	portare (a piedi) (pf)
+28	перейти	1566	v	attraversare (pf)
+28	спуститься	1631	v	scendere (pf)
+28	подниматься	1750	v	salire
+28	прочь	1780	adv	via
+28	вывести	1831	v	portare fuori (pf)
+28	направляться	1867	v	dirigersi
+28	приближаться	1885	v	avvicinarsi
+28	убегать	2023	v	scappare
+28	покидать	2170	v	lasciare
+28	вынести	2194	v	portare fuori, sopportare (pf)
+28	попасться	2234	v	capitare, farsi beccare (pf)
+29	эй	116	inter	ehi
+29	простить	130	v	perdonare (pf)
+29	рассказать	188	v	raccontare (pf)
+29	извините	195	phrase	scusi
+29	слово	209	n	parola
+29	вопрос	210	n	domanda
+29	позволить	230	v	permettere (pf)
+29	послать	253	v	mandare (pf)
+29	позвонить	258	v	telefonare (pf)
+29	история	302	n	storia
+29	звонить	324	v	telefonare
+29	уверить	346	v	assicurare (pf)
+29	телефон	352	n	telefono
+29	обещать	419	v	promettere
+29	прислать	428	v	inviare (pf)
+29	новость	431	n	notizia
+29	разговаривать	476	v	conversare
+29	связь	492	n	collegamento
+29	здравствуйте	514	phrase	buongiorno
+29	отправить	521	v	inviare (pf)
+29	ответ	527	n	risposta
+29	информация	553	n	informazione
+29	объяснить	559	v	spiegare (pf)
+29	передать	564	v	passare, trasmettere (pf)
+29	рассказывать	567	v	raccontare
+29	алло	576	inter	pronto
+29	сообщение	596	n	messaggio
+29	звучать	598	v	suonare
+29	письмо	617	n	lettera
+29	голос	626	n	voce
+29	перевод	630	n	traduzione
+29	разговор	632	n	conversazione
+29	шутить	634	v	scherzare
+29	звонок	642	n	telefonata
+29	прощение	692	n	perdono
+29	совет	705	n	consiglio
+29	сообщить	711	v	comunicare (pf)
+29	предложить	714	v	proporre (pf)
+29	связать	715	v	legare, collegare (pf)
+29	речь	729	n	discorso
+29	врать	742	v	mentire
+29	предложение	759	n	proposta, frase
+29	предлагать	893	v	proporre
+29	позволять	1093	v	permettere
+29	прощать	1165	v	perdonare
+29	объяснять	1698	v	spiegare
+29	передавать	2092	v	trasmettere, passare
+29	посылать	2127	v	mandare
+29	отправлять	2165	v	inviare
+29	до свидания	E	phrase	arrivederci
+30	язык	847	n	lingua
+30	шутка	848	n	scherzo
+30	молодец	902	n	bravo
+30	значение	1115	n	significato
+30	тема	1189	n	tema
+30	название	1251	n	nome, titolo
+30	госпожа	1256	n	signora
+30	трубка	1320	n	cornetta
+30	миля	1357	n	miglio
+30	вера	1384	n	fede
+30	разрешение	1415	n	permesso
+30	источник	1421	n	fonte
+30	ответственность	1424	n	responsabilità
+30	количество	1435	n	quantità
+30	срок	1439	n	scadenza
+30	начальник	1441	n	capo
+30	код	1446	n	codice
+30	глупость	1451	n	sciocchezza
+30	помощник	1464	n	assistente
+30	коллега	1496	n	collega
+30	безумие	1501	n	follia
+30	деталь	1523	n	dettaglio
+30	университет	1537	n	università
+30	теория	1538	n	teoria
+30	сознание	1547	n	coscienza
+30	сомнение	1554	n	dubbio
+30	сеть	1556	n	rete
+30	фирма	1560	n	ditta
+30	настроение	1571	n	umore
+30	кошмар	1572	n	incubo
+30	польза	1577	n	utilità
+30	неправда	1581	n	falsità
+30	норма	1586	n	norma
+30	ужас	1590	n	orrore
+30	данные	1612	n	dati
+30	клетка	1615	n	gabbia, cella
+30	интернет	1629	n	internet
+30	ерунда	1647	n	sciocchezza
+30	владелец	1672	n	proprietario
+30	совпадение	1680	n	coincidenza
+30	сотрудник	1699	n	dipendente
+30	миссия	1704	n	missione
+30	образец	1719	n	campione, modello
+30	ощущение	1734	n	sensazione
+30	контакт	1746	n	contatto
+30	проверка	1747	n	controllo
+30	наблюдение	1751	n	osservazione
+30	обстоятельство	1760	n	circostanza
+30	разум	1762	n	ragione
+30	ручка	1805	n	penna, maniglia
+31	дело	70	n	affare, faccenda
+31	нужно	81	adv	serve, bisogna
+31	жизнь	99	n	vita
+31	надо	100	adv	bisogna
+31	правда	101	n	verità
+31	бог	112	n	dio
+31	порядок	139	n	ordine
+31	казаться	182	v	sembrare
+31	право	197	n	diritto
+31	похоже	233	adv	sembra
+31	верить	265	v	credere
+31	смысл	334	n	senso
+31	идея	347	n	idea
+31	причина	382	n	causa
+31	поверить	389	v	credere (pf)
+31	шанс	404	n	possibilità
+31	ум	445	n	mente
+31	внимание	460	n	attenzione
+31	полагать	486	v	supporre
+31	решение	506	n	decisione
+31	способ	511	n	modo
+31	честь	535	n	onore
+31	выбор	542	n	scelta
+31	возможность	557	n	possibilità
+31	мысль	586	n	pensiero
+31	согласный	589	adj	d'accordo
+31	придумать	719	v	inventare (pf)
+31	согласиться	722	v	accettare (pf)
+31	повод	723	n	motivo
+31	удача	726	n	fortuna
+31	существовать	752	v	esistere
+31	правый	762	adj	giusto, destro
+31	повезти	767	v	essere fortunato (pf)
+31	понятие	802	n	concetto
+31	секрет	808	n	segreto
+31	власть	905	n	potere
+31	мнение	913	n	opinione
+31	факт	918	n	fatto
+31	сомневаться	934	v	dubitare
+31	разница	945	n	differenza
+31	главное	952	n	l'essenziale
+31	по-моему	953	adv	secondo me
+31	судьба	977	n	destino
+31	память	999	n	memoria
+31	действие	1009	n	azione
+31	зло	1101	n	male
+31	вариант	1131	n	opzione
+31	тайна	1237	n	mistero
+31	ход	1257	n	mossa, corso
+31	общество	1280	n	società
+32	мир	201	n	mondo, pace
+32	земля	374	n	terra
+32	война	463	n	guerra
+32	собака	621	n	cane
+32	огонь	728	n	fuoco
+32	звезда	853	n	stella
+32	небо	869	n	cielo
+32	животное	922	n	animale
+32	гора	936	n	montagna
+32	дерево	966	n	albero
+32	воздух	973	n	aria
+32	камень	1018	n	pietra
+32	солнце	1041	n	sole
+32	лес	1057	n	bosco
+32	лошадь	1155	n	cavallo
+32	море	1158	n	mare
+32	дождь	1403	n	pioggia
+32	река	1430	n	fiume
+32	цветок	1450	n	fiore
+32	птица	1493	n	uccello
+32	ветер	1519	n	vento
+32	существо	1545	n	essere
+32	луна	1570	n	luna
+32	природа	1585	n	natura
+32	сад	1641	n	giardino
+32	морской	1687	adj	marino
+32	тень	1709	n	ombra
+32	лёд	1736	n	ghiaccio
+32	южный	1816	adj	meridionale
+32	кошка	1824	n	gatto
+32	холодно	1833	adv	freddo
+32	холодный	1838	adj	freddo
+32	северный	1844	adj	settentrionale
+32	кот	1870	n	gatto (maschio)
+32	берег	1923	n	riva
+32	пёс	1942	n	cane
+32	север	1960	n	nord
+32	волна	1987	n	onda
+32	ферма	1992	n	fattoria
+32	океан	2019	n	oceano
+32	озеро	2135	n	lago
+32	погода	2151	n	tempo (meteo)
+32	юг	2182	n	sud
+32	высота	2246	n	altezza
+32	трава	2262	n	erba
+32	зверь	2274	n	belva
+32	роза	2296	n	rosa
+32	снег	E	n	neve
+32	тёплый	E	adj	caldo (mite)
+32	жаркий	E	adj	molto caldo
+33	школа	296	n	scuola
+33	написать	384	v	scrivere (pf)
+33	провести	405	v	trascorrere (pf)
+33	книга	440	n	libro
+33	вечеринка	480	n	festa
+33	фильм	498	n	film
+33	читать	513	v	leggere
+33	писать	526	v	scrivere
+33	песня	592	n	canzone
+33	курс	593	n	corso
+33	проводить	638	v	trascorrere
+33	музыка	694	n	musica
+33	класс	702	n	classe
+33	фотография	735	n	foto
+33	шоу	745	n	spettacolo
+33	клуб	797	n	club
+33	роль	900	n	ruolo
+33	петь	924	v	cantare
+33	танцевать	1007	v	ballare
+33	урок	1032	n	lezione
+33	сцена	1092	n	scena
+33	газета	1111	n	giornale
+33	событие	1195	n	evento
+33	картина	1224	n	quadro
+33	роман	1283	n	romanzo
+33	танец	1300	n	ballo
+33	видео	1308	n	video
+33	кино	1332	n	cinema
+33	прочитать	1352	v	leggere (pf)
+33	угадать	1362	v	indovinare (pf)
+33	искусство	1460	n	arte
+33	журнал	1522	n	rivista
+33	статья	1548	n	articolo
+33	сериал	1640	n	serie TV
+33	радио	1712	n	radio
+33	школьный	1724	adj	scolastico
+33	страница	1781	n	pagina
+33	прочесть	1792	v	leggere (pf)
+33	канал	1794	n	canale
+33	представление	1839	n	spettacolo, idea
+33	участие	1843	n	partecipazione
+33	выступать	1856	v	esibirsi
+33	сценарий	1866	n	sceneggiatura
+33	концерт	1933	n	concerto
+33	передача	1945	n	trasmissione
+33	охота	1951	n	caccia
+33	гулять	1995	v	passeggiare
+33	актёр	2075	n	attore
+33	художник	2167	n	artista
+33	автор	2283	n	autore
+34	вместе	205	adv	insieme
+34	милый	298	adj	carino
+34	любовь	315	n	amore
+34	отношение	387	n	rapporto
+34	встретиться	430	v	incontrarsi (pf)
+34	встречаться	433	v	frequentarsi
+34	свидание	450	n	appuntamento
+34	увидеться	489	v	rivedersi (pf)
+34	близкий	491	adj	vicino, intimo
+34	познакомиться	563	v	conoscere, fare conoscenza (pf)
+34	доверять	615	v	fidarsi
+34	рождение	658	n	nascita
+34	любимый	660	adj	preferito
+34	пригласить	688	v	invitare (pf)
+34	свадьба	701	n	matrimonio
+34	встретить	733	v	incontrare (pf)
+34	бывший	753	adj	ex
+34	жениться	896	v	sposarsi (uomo)
+34	заботиться	937	v	prendersi cura
+34	брак	992	n	matrimonio
+34	поздравлять	1073	v	congratularsi
+34	родиться	1109	v	nascere (pf)
+34	относиться	1133	v	trattare, riguardare
+34	замуж	1141	adv	(sposarsi) donna
+34	присоединиться	1240	v	unirsi (pf)
+34	поцелуй	1276	n	bacio
+34	поддержка	1290	n	sostegno
+34	уважение	1303	n	rispetto
+34	верный	1333	adj	fedele
+34	женатый	1339	adj	sposato
+34	ценить	1364	v	apprezzare
+34	видеться	1367	v	vedersi
+34	предать	1477	v	tradire (pf)
+34	встречать	1490	v	incontrare
+34	уважать	1611	v	rispettare
+34	поцеловать	1617	v	baciare (pf)
+34	расстаться	1637	v	lasciarsi (pf)
+34	влюбиться	1796	v	innamorarsi (pf)
+34	пожениться	1801	v	sposarsi (pf)
+34	наедине	1815	adv	da soli
+34	развод	1910	n	divorzio
+34	доверие	1913	n	fiducia
+34	одолжение	1969	n	favore
+34	забота	1988	n	cura
+34	дружба	1990	n	amicizia
+34	приглашать	2032	v	invitare
+34	обещание	2079	n	promessa
+34	вдвоём	2157	adv	in due
+34	приглашение	2203	n	invito
+34	замужем	2235	adv	sposata
+35	убить	132	v	uccidere (pf)
+35	случиться	160	v	succedere (pf)
+35	проблема	177	n	problema
+35	происходить	257	v	accadere
+35	случай	263	n	caso
+35	полиция	293	n	polizia
+35	произойти	301	v	accadere (pf)
+35	потерять	335	v	perdere (pf)
+35	мёртвый	369	adj	morto
+35	убивать	479	v	uccidere
+35	суд	518	n	tribunale
+35	ошибка	529	n	errore
+35	ситуация	614	n	situazione
+35	полицейский	661	n	poliziotto
+35	украсть	679	v	rubare (pf)
+35	пропасть	685	v	sparire (pf)
+35	закон	687	n	legge
+35	вызвать	693	v	chiamare (pf)
+35	сбежать	707	v	scappare (pf)
+35	уничтожить	720	v	distruggere (pf)
+35	исчезнуть	756	v	scomparire (pf)
+35	подозревать	775	v	sospettare
+35	погибнуть	800	v	morire (pf)
+35	терять	959	v	perdere
+35	выжить	980	v	sopravvivere (pf)
+35	сломать	1044	v	rompere (pf)
+35	ошибаться	1056	v	sbagliarsi
+35	ложь	1077	n	bugia
+35	вызывать	1078	v	chiamare, provocare
+35	положение	1139	n	situazione
+35	испортить	1231	v	rovinare (pf)
+35	разрушить	1282	v	distruggere (pf)
+35	неприятность	1326	n	guaio
+35	рисковать	1391	v	rischiare
+35	вызов	1398	n	chiamata, sfida
+35	случаться	1409	v	succedere
+35	угрожать	1458	v	minacciare
+35	беда	1483	n	guaio
+35	ошибиться	1539	v	sbagliare (pf)
+35	потеря	1578	n	perdita
+35	падать	1620	v	cadere
+35	застрять	1630	v	restare bloccato (pf)
+35	драться	1674	v	litigare, picchiarsi
+35	разбить	1754	v	rompere (pf)
+35	насилие	1836	n	violenza
+35	внезапно	1850	adv	all'improvviso
+35	обмануть	1941	v	ingannare (pf)
+35	наказание	2007	n	punizione
+35	убитый	2040	adj	ucciso
+35	обманывать	2273	v	ingannare
+36	поработать	1599	v	lavorare un po' (pf)
+36	причинить	1604	v	causare (pf)
+36	спешить	1605	v	avere fretta
+36	схватить	1613	v	afferrare (pf)
+36	притворяться	1638	v	fingere
+36	предпочитать	1653	v	preferire
+36	болтать	1658	v	chiacchierare
+36	предполагать	1660	v	supporre
+36	приказать	1661	v	ordinare (pf)
+36	дождаться	1666	v	aspettare fino a (pf)
+36	утверждать	1692	v	affermare
+36	винить	1703	v	incolpare
+36	упустить	1708	v	lasciarsi sfuggire (pf)
+36	передумать	1714	v	cambiare idea (pf)
+36	отменить	1715	v	annullare (pf)
+36	потрясать	1718	v	scuotere, sbalordire
+36	интересовать	1744	v	interessare
+36	спорить	1758	v	discutere, litigare
+36	завести	1761	v	avviare, prendere
+36	торопиться	1765	v	affrettarsi
+36	запретить	1773	v	vietare (pf)
+36	улыбаться	1779	v	sorridere
+36	испытывать	1783	v	provare
+36	рассчитывать	1784	v	contare su
+36	задержать	1786	v	trattenere (pf)
+36	пообещать	1819	v	promettere (pf)
+36	изучать	1878	v	studiare
+36	совершать	1886	v	compiere
+36	надоесть	1890	v	stufare (pf)
+36	раскрыть	1898	v	rivelare (pf)
+36	организовать	1905	v	organizzare (pf)
+36	строить	1912	v	costruire
+36	творить	1914	v	creare
+36	потребоваться	1916	v	servire (pf)
+36	догадаться	1925	v	indovinare (pf)
+36	поторопиться	1927	v	affrettarsi (pf)
+36	удивить	1935	v	sorprendere (pf)
+36	предоставить	1947	v	fornire (pf)
+36	поискать	1954	v	cercare un po' (pf)
+36	сменить	1959	v	cambiare (pf)
+36	отстать	1964	v	restare indietro (pf)
+36	объявить	1973	v	annunciare (pf)
+36	возникнуть	1981	v	sorgere (pf)
+36	шевелиться	1993	v	muoversi
+36	поделиться	2003	v	condividere (pf)
+36	обойтись	2017	v	farne a meno (pf)
+36	избежать	2029	v	evitare (pf)
+36	глядеть	2070	v	guardare
+36	определить	2077	v	determinare (pf)
+36	предпочесть	2086	v	preferire (pf)
+37	навсегда	1127	adv	per sempre
+37	вполне	1130	adv	del tutto
+37	определённо	1143	adv	decisamente
+37	всё-таки	1150	part	comunque
+37	лично	1183	adv	personalmente
+37	разумеется	1192	part	naturalmente
+37	видимо	1194	adv	evidentemente
+37	менее	1196	adv	meno
+37	необходимо	1205	adv	necessario
+37	случайно	1229	adv	per caso
+37	выше	1234	adv	più in alto
+37	вовсе	1238	adv	affatto
+37	вау	1295	inter	wow
+37	наверно	1305	adv	probabilmente
+37	вечно	1312	adv	sempre, eternamente
+37	поскольку	1319	conj	dato che
+37	весьма	1322	adv	assai
+37	глупо	1323	adv	stupido
+37	примерно	1343	adv	circa
+37	видно	1376	adv	si vede
+37	забавно	1404	adv	divertente
+37	вряд	1417	part	difficilmente
+37	несмотря	1440	prep	nonostante
+37	кое-кто	1457	pron	qualcuno
+37	пожалуй	1466	part	forse
+37	недостаточно	1489	adv	non abbastanza
+37	когда-то	1497	adv	una volta
+37	едва	1503	adv	appena
+37	спустя	1507	prep	dopo
+37	потрясающе	1563	adv	fantastico
+37	полно	1565	adv	pieno
+37	великолепно	1595	adv	magnificamente
+37	по-прежнему	1598	adv	come prima
+37	вовремя	1602	adv	in tempo
+37	зато	1606	conj	in compenso
+37	согласно	1618	prep	secondo
+37	чисто	1621	adv	puro, pulito
+37	вне	1624	prep	fuori da
+37	супер	1626	adv	super
+37	слегка	1633	adv	leggermente
+37	красиво	1639	adv	bello
+37	практически	1682	adv	praticamente
+37	мимо	1696	prep	accanto, oltre
+37	особо	1720	adv	particolarmente
+37	возле	1730	prep	accanto a
+37	удивительно	1737	adv	sorprendentemente
+37	стыдно	1742	adv	vergogna
+37	явно	1749	adv	chiaramente
+37	столь	1753	adv	così
+37	по-настоящему	1759	adv	davvero
+38	труд	1807	n	fatica, lavoro
+38	устройство	1811	n	dispositivo
+38	шум	1821	n	rumore
+38	задача	1822	n	compito
+38	извинение	1829	n	scusa
+38	смена	1834	n	turno, cambio
+38	ученик	1841	n	allievo
+38	копия	1842	n	copia
+38	версия	1857	n	versione
+38	слеза	1861	n	lacrima
+38	наука	1862	n	scienza
+38	собрание	1864	n	riunione
+38	мастер	1865	n	maestro
+38	реальность	1871	n	realtà
+38	множество	1883	n	moltitudine
+38	крик	1893	n	grido
+38	исключение	1915	n	eccezione
+38	интервью	1928	n	intervista
+38	учёный	1931	n	scienziato
+38	студент	1940	n	studente
+38	реклама	1946	n	pubblicità
+38	записка	1957	n	biglietto, nota
+38	создание	1966	n	creazione
+38	необходимость	1986	n	necessità
+38	файл	1994	n	file
+38	охранник	1998	n	guardia
+38	обязанность	2005	n	dovere
+38	реакция	2006	n	reazione
+38	одиночество	2016	n	solitudine
+38	экзамен	2027	n	esame
+38	край	2033	n	bordo, regione
+38	должность	2037	n	posizione, incarico
+38	степень	2039	n	grado
+38	менеджер	2043	n	manager
+38	работник	2052	n	lavoratore
+38	грязь	2064	n	sporcizia
+38	основание	2068	n	base, motivo
+38	последствие	2083	n	conseguenza
+38	впечатление	2087	n	impressione
+38	присутствие	2091	n	presenza
+38	изменение	2101	n	cambiamento
+38	договор	2162	n	accordo
+38	студия	2163	n	studio
+38	просьба	2169	n	richiesta
+38	эксперт	2179	n	esperto
+38	тревога	2183	n	allarme, ansia
+38	страсть	2188	n	passione
+38	технология	2189	n	tecnologia
+38	признание	2190	n	riconoscimento
+38	объект	2193	n	oggetto
+39	последний	185	adj	ultimo
+39	следующий	289	adj	prossimo
+39	ранний	294	adj	presto, precoce
+39	прошлый	381	adj	passato, scorso
+39	поздний	531	adj	tardi
+39	возможный	1341	adj	possibile
+39	особый	1379	adj	speciale
+39	глубокий	1412	adj	profondo
+39	великолепный	1438	adj	magnifico
+39	задний	1454	adj	posteriore
+39	данный	1494	adj	dato
+39	отвратительный	1535	adj	disgustoso
+39	подходящий	1550	adj	adatto
+39	ночной	1562	adj	notturno
+39	секретный	1575	adj	segreto
+39	необходимый	1642	adj	necessario
+39	чудесный	1662	adj	meraviglioso
+39	частный	1668	adj	privato
+39	внутренний	1683	adj	interno
+39	полезный	1686	adj	utile
+39	трудный	1710	adj	difficile
+39	чужой	1726	adj	altrui, estraneo
+39	по-другому	1771	adv	in altro modo
+39	по-твоему	1785	adv	secondo te
+39	достойный	1787	adj	degno
+39	реально	1797	adv	realmente
+39	специальный	1799	adj	speciale
+39	зря	1803	adv	invano
+39	неплохой	1826	adj	niente male
+39	чудесно	1853	adv	splendidamente
+39	специально	1854	adv	apposta
+39	четвёртый	1868	num	quarto
+39	вновь	1872	adv	di nuovo
+39	лишний	1889	adj	superfluo
+39	во-первых	1939	adv	in primo luogo
+39	ура	1955	inter	evviva
+39	двойной	1970	adj	doppio
+39	глубоко	1976	adv	profondamente
+39	идеально	1985	adv	perfettamente
+39	телефонный	2000	adj	telefonico
+39	определённый	2008	adj	determinato
+39	удивительный	2018	adj	sorprendente
+39	истинный	2026	adj	vero
+39	пятый	2028	num	quinto
+39	классно	2045	adv	fantastico
+39	средний	2046	adj	medio
+39	наоборот	2065	adv	al contrario
+39	обратный	2074	adj	inverso
+39	живо	2081	adv	vivacemente
+39	соединить	2084	v	unire (pf)
+40	постоянный	2088	adj	costante
+40	заменить	2089	v	sostituire (pf)
+40	сбить	2093	v	abbattere (pf)
+40	древний	2097	adj	antico
+40	упоминать	2099	v	menzionare
+40	прежний	2105	adj	precedente
+40	буквально	2107	adv	letteralmente
+40	настаивать	2109	v	insistere
+40	скучно	2110	adv	noioso
+40	солгать	2112	v	mentire (pf)
+40	естественно	2115	adv	naturalmente
+40	ниже	2122	adv	più in basso
+40	ненадолго	2129	adv	per poco
+40	настать	2130	v	arrivare (pf)
+40	невероятный	2142	adj	incredibile
+40	требоваться	2160	v	essere necessario
+40	окончить	2172	v	terminare (pf)
+40	нелегко	2186	adv	non facile
+40	громкий	2191	adj	forte (voce)
+40	принцип	2196	n	principio
+40	волшебный	2204	adj	magico
+40	прожить	2211	v	vivere (pf)
+40	попрощаться	2215	v	salutare (pf)
+40	замолчать	2217	v	tacere (pf)
+40	пространство	2218	n	spazio
+40	жалеть	2219	v	dispiacersi
+40	область	2225	n	ambito, regione
+40	инструмент	2230	n	strumento
+40	гнев	2231	n	rabbia
+40	знание	2238	n	conoscenza
+40	буква	2240	n	lettera (alfabeto)
+40	очередной	2241	adj	prossimo, ennesimo
+40	улыбка	2242	n	sorriso
+40	считаться	2248	v	essere considerato
+40	внимательно	2249	adv	attentamente
+40	давить	2256	v	premere
+40	дно	2263	n	fondo
+40	переговоры	2264	n	trattative
+40	привлечь	2267	v	attirare (pf)
+40	владеть	2272	v	possedere
+40	жаловаться	2279	v	lamentarsi
+40	частый	2282	adj	frequente
+40	победитель	2286	n	vincitore
+40	эмоция	2289	n	emozione
+40	вкусный	2290	adj	gustoso
+40	надолго	2291	adv	per molto
+40	мороженое	2298	n	gelato
+40	отказать	2299	v	rifiutare (pf)
+40	пункт	2300	n	punto
+40	отсутствие	2302	n	assenza

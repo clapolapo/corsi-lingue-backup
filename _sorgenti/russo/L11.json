@@ -1,0 +1,652 @@
+{
+ "n": 11,
+ "title": "Il corpo e il benessere",
+ "intro": "In questa lezione impari le parti del corpo e le parole per parlare di sonno, stanchezza e dolori. Sono utili in palestra con i clienti e dal medico. Impari anche a mettere d'accordo gli aggettivi con i nomi.",
+ "words": [
+  {
+   "w": "рука́",
+   "tr": "rukà",
+   "it": "mano, braccio",
+   "pos": "n",
+   "note": "f.; acc. ру́ку; pl. ру́ки",
+   "ex": "У меня́ боли́т рука́.",
+   "ex_it": "Mi fa male la mano (il braccio)."
+  },
+  {
+   "w": "голова́",
+   "tr": "galavà",
+   "it": "testa",
+   "pos": "n",
+   "note": "f.; acc. го́лову; pl. го́ловы",
+   "ex": "У него́ боли́т голова́.",
+   "ex_it": "Gli fa male la testa."
+  },
+  {
+   "w": "глаз",
+   "tr": "glas",
+   "it": "occhio",
+   "pos": "n",
+   "note": "m.; pl. глаза́",
+   "ex": "У неё голубы́е глаза́.",
+   "ex_it": "Ha gli occhi azzurri."
+  },
+  {
+   "w": "лицо́",
+   "tr": "litsò",
+   "it": "viso",
+   "pos": "n",
+   "note": "n.; pl. ли́ца",
+   "ex": "У него́ до́брое лицо́.",
+   "ex_it": "Ha un viso gentile."
+  },
+  {
+   "w": "кровь",
+   "tr": "krov'",
+   "it": "sangue",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У ма́льчика идёт кровь.",
+   "ex_it": "Al bambino esce sangue."
+  },
+  {
+   "w": "те́ло",
+   "tr": "tèla",
+   "it": "corpo",
+   "pos": "n",
+   "note": "n.; pl. тела́",
+   "ex": "Спорт хоро́ш для те́ла.",
+   "ex_it": "Lo sport fa bene al corpo."
+  },
+  {
+   "w": "се́рдце",
+   "tr": "sèrtse",
+   "it": "cuore",
+   "pos": "n",
+   "note": "n.; la д non si pronuncia",
+   "ex": "У него́ больно́е се́рдце.",
+   "ex_it": "Ha il cuore malato."
+  },
+  {
+   "w": "спать",
+   "tr": "spat'",
+   "it": "dormire",
+   "pos": "v",
+   "note": "impf.; сплю, спишь",
+   "ex": "Мой сын ещё спит.",
+   "ex_it": "Mio figlio dorme ancora."
+  },
+  {
+   "w": "нога́",
+   "tr": "nagà",
+   "it": "gamba, piede",
+   "pos": "n",
+   "note": "f.; acc. но́гу; pl. но́ги",
+   "ex": "У меня́ боли́т нога́.",
+   "ex_it": "Mi fa male la gamba (il piede)."
+  },
+  {
+   "w": "сон",
+   "tr": "son",
+   "it": "sonno, sogno",
+   "pos": "n",
+   "note": "m.; gen. сна",
+   "ex": "Здоро́вый сон о́чень ва́жен.",
+   "ex_it": "Un sonno sano è molto importante."
+  },
+  {
+   "w": "мозг",
+   "tr": "mosk",
+   "it": "cervello",
+   "pos": "n",
+   "note": "m.; gen. мо́зга; в мозге́",
+   "ex": "Спорт поле́зен для мо́зга.",
+   "ex_it": "Lo sport fa bene al cervello."
+  },
+  {
+   "w": "боль",
+   "tr": "bol'",
+   "it": "dolore",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У меня́ си́льная боль в спине́.",
+   "ex_it": "Ho un forte dolore alla schiena."
+  },
+  {
+   "w": "во́лосы",
+   "tr": "vòlasy",
+   "it": "capelli",
+   "pos": "n",
+   "note": "solo plurale",
+   "ex": "У неё дли́нные во́лосы.",
+   "ex_it": "Ha i capelli lunghi."
+  },
+  {
+   "w": "па́лец",
+   "tr": "pàlits",
+   "it": "dito",
+   "pos": "n",
+   "note": "m.; gen. па́льца",
+   "ex": "Я уши́б па́лец.",
+   "ex_it": "Mi sono fatto male al dito."
+  },
+  {
+   "w": "бо́льно",
+   "tr": "bòl'na",
+   "it": "doloroso",
+   "pos": "adv",
+   "note": "мне бо́льно = mi fa male",
+   "ex": "Мне бо́льно ходи́ть.",
+   "ex_it": "Mi fa male camminare."
+  },
+  {
+   "w": "больно́й",
+   "tr": "bal'nòi",
+   "it": "malato",
+   "pos": "adj",
+   "note": "anche come nome: il malato",
+   "ex": "Мой де́душка больно́й.",
+   "ex_it": "Mio nonno è malato."
+  },
+  {
+   "w": "уста́ть",
+   "tr": "ustàt'",
+   "it": "stancarsi",
+   "pos": "v",
+   "note": "pf. (impf. устава́ть); уста́ну, уста́нешь",
+   "ex": "Я о́чень уста́л.",
+   "ex_it": "Sono molto stanco."
+  },
+  {
+   "w": "рот",
+   "tr": "rot",
+   "it": "bocca",
+   "pos": "n",
+   "note": "m.; gen. рта",
+   "ex": "Откро́йте рот, пожа́луйста.",
+   "ex_it": "Apra la bocca, per favore."
+  },
+  {
+   "w": "спина́",
+   "tr": "spinà",
+   "it": "schiena",
+   "pos": "n",
+   "note": "f.; acc. спи́ну",
+   "ex": "Я люблю́ упражне́ния для спины́.",
+   "ex_it": "Mi piacciono gli esercizi per la schiena."
+  },
+  {
+   "w": "просну́ться",
+   "tr": "prasnùt'sia",
+   "it": "svegliarsi",
+   "pos": "v",
+   "note": "pf. (impf. просыпа́ться); просну́сь, проснёшься",
+   "ex": "Я просну́лся в шесть.",
+   "ex_it": "Mi sono svegliato alle sei."
+  },
+  {
+   "w": "нос",
+   "tr": "nos",
+   "it": "naso",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У него́ большо́й нос.",
+   "ex_it": "Ha un naso grande."
+  },
+  {
+   "w": "дыша́ть",
+   "tr": "dyshàt'",
+   "it": "respirare",
+   "pos": "v",
+   "note": "impf.; дышу́, ды́шишь",
+   "ex": "Дыши́те глубоко́, пожа́луйста.",
+   "ex_it": "Respiri profondamente, per favore."
+  },
+  {
+   "w": "взгляд",
+   "tr": "vzgliat",
+   "it": "sguardo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У неё до́брый взгляд.",
+   "ex_it": "Ha uno sguardo gentile."
+  },
+  {
+   "w": "зуб",
+   "tr": "zub",
+   "it": "dente",
+   "pos": "n",
+   "note": "m.; pl. зу́бы",
+   "ex": "У меня́ боли́т зуб.",
+   "ex_it": "Mi fa male un dente."
+  },
+  {
+   "w": "у́хо",
+   "tr": "ùkha",
+   "it": "orecchio",
+   "pos": "n",
+   "note": "n.; pl. у́ши",
+   "ex": "Он пло́хо слы́шит на одно́ у́хо.",
+   "ex_it": "Sente male da un orecchio."
+  },
+  {
+   "w": "грудь",
+   "tr": "grud'",
+   "it": "petto, seno",
+   "pos": "n",
+   "note": "f.; в груди́",
+   "ex": "У меня́ боль в груди́.",
+   "ex_it": "Ho un dolore al petto."
+  },
+  {
+   "w": "кость",
+   "tr": "kost'",
+   "it": "osso",
+   "pos": "n",
+   "note": "f.; pl. ко́сти",
+   "ex": "У соба́ки есть кость.",
+   "ex_it": "Il cane ha un osso."
+  },
+  {
+   "w": "боле́ть",
+   "tr": "balèt'",
+   "it": "essere malato, far male",
+   "pos": "v",
+   "note": "impf.; боле́ю, боле́ешь (essere malato); боли́т, боля́т (far male)",
+   "ex": "Он до́лго боле́л.",
+   "ex_it": "È stato malato a lungo."
+  },
+  {
+   "w": "ко́жа",
+   "tr": "kòzha",
+   "it": "pelle",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У меня́ суха́я ко́жа.",
+   "ex_it": "Ho la pelle secca."
+  },
+  {
+   "w": "здоро́вый",
+   "tr": "zdaròvyi",
+   "it": "sano",
+   "pos": "adj",
+   "note": "",
+   "ex": "Он о́чень здоро́вый челове́к.",
+   "ex_it": "È una persona molto sana."
+  },
+  {
+   "w": "здоро́вье",
+   "tr": "zdaròv'e",
+   "it": "salute",
+   "pos": "n",
+   "note": "n.; Бу́дьте здоро́вы! = Salute! (dopo uno starnuto)",
+   "ex": "Здоро́вье — са́мое гла́вное.",
+   "ex_it": "La salute è la cosa più importante."
+  },
+  {
+   "w": "ше́я",
+   "tr": "shèia",
+   "it": "collo",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Я де́лаю упражне́ния для ше́и.",
+   "ex_it": "Faccio esercizi per il collo."
+  },
+  {
+   "w": "голо́дный",
+   "tr": "galòdnyi",
+   "it": "affamato",
+   "pos": "adj",
+   "note": "",
+   "ex": "Де́ти голо́дные.",
+   "ex_it": "I bambini hanno fame."
+  },
+  {
+   "w": "слух",
+   "tr": "slukh",
+   "it": "udito, voce",
+   "pos": "n",
+   "note": "m.; anche «voce che circola»",
+   "ex": "У него́ хоро́ший слух.",
+   "ex_it": "Ha un buon udito."
+  },
+  {
+   "w": "страда́ть",
+   "tr": "stradàt'",
+   "it": "soffrire",
+   "pos": "v",
+   "note": "impf.; страда́ю, страда́ешь",
+   "ex": "Она́ страда́ет от бо́ли.",
+   "ex_it": "Soffre di dolore."
+  },
+  {
+   "w": "коле́но",
+   "tr": "kalèna",
+   "it": "ginocchio",
+   "pos": "n",
+   "note": "n.; pl. коле́ни",
+   "ex": "Он упа́л и уши́б коле́но.",
+   "ex_it": "È caduto e si è fatto male al ginocchio."
+  },
+  {
+   "w": "кури́ть",
+   "tr": "kurìt'",
+   "it": "fumare",
+   "pos": "v",
+   "note": "impf.; курю́, ку́ришь",
+   "ex": "Здесь нельзя́ кури́ть.",
+   "ex_it": "Qui non si può fumare."
+  },
+  {
+   "w": "плечо́",
+   "tr": "plichò",
+   "it": "spalla",
+   "pos": "n",
+   "note": "n.; pl. пле́чи",
+   "ex": "У тебя́ си́льные пле́чи.",
+   "ex_it": "Hai spalle forti."
+  },
+  {
+   "w": "зре́ние",
+   "tr": "zrènie",
+   "it": "vista",
+   "pos": "n",
+   "note": "n.",
+   "ex": "У него́ плохо́е зре́ние.",
+   "ex_it": "Ha una vista debole."
+  },
+  {
+   "w": "сигаре́та",
+   "tr": "sigarèta",
+   "it": "sigaretta",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Он ку́рит сигаре́ту.",
+   "ex_it": "Fuma una sigaretta."
+  },
+  {
+   "w": "ложи́ться",
+   "tr": "lazhìt'sia",
+   "it": "sdraiarsi",
+   "pos": "v",
+   "note": "impf. (pf. лечь); ложу́сь, ложи́шься; ложи́ться спать = andare a letto",
+   "ex": "Я ложу́сь спать в оди́ннадцать.",
+   "ex_it": "Vado a letto alle undici."
+  },
+  {
+   "w": "го́рло",
+   "tr": "gòrla",
+   "it": "gola",
+   "pos": "n",
+   "note": "n.",
+   "ex": "У меня́ боли́т го́рло.",
+   "ex_it": "Mi fa male la gola."
+  },
+  {
+   "w": "живо́т",
+   "tr": "zhivòt",
+   "it": "pancia",
+   "pos": "n",
+   "note": "m.; gen. живота́",
+   "ex": "У ребёнка боли́т живо́т.",
+   "ex_it": "Al bambino fa male la pancia."
+  },
+  {
+   "w": "губа́",
+   "tr": "gubà",
+   "it": "labbro",
+   "pos": "n",
+   "note": "f.; pl. гу́бы",
+   "ex": "У неё кра́сные гу́бы.",
+   "ex_it": "Ha le labbra rosse."
+  },
+  {
+   "w": "разбуди́ть",
+   "tr": "razbudìt'",
+   "it": "svegliare",
+   "pos": "v",
+   "note": "pf. (impf. буди́ть); разбужу́, разбуди́шь",
+   "ex": "Разбуди́те меня́ в семь, пожа́луйста.",
+   "ex_it": "Mi svegli alle sette, per favore."
+  },
+  {
+   "w": "дыха́ние",
+   "tr": "dykhànie",
+   "it": "respiro",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Спорт трениру́ет дыха́ние.",
+   "ex_it": "Lo sport allena il respiro."
+  },
+  {
+   "w": "рост",
+   "tr": "rost",
+   "it": "altezza, crescita",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Како́й у вас рост?",
+   "ex_it": "Quanto è alto?"
+  },
+  {
+   "w": "лечь",
+   "tr": "lec'",
+   "it": "sdraiarsi",
+   "pos": "v",
+   "note": "pf. (impf. ложи́ться); ля́гу, ля́жешь; passato лёг, легла́",
+   "ex": "Я хочу́ лечь спать ра́но.",
+   "ex_it": "Voglio andare a letto presto."
+  },
+  {
+   "w": "о́рган",
+   "tr": "òrgan",
+   "it": "organo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Се́рдце — ва́жный о́рган.",
+   "ex_it": "Il cuore è un organo importante."
+  },
+  {
+   "w": "просыпа́ться",
+   "tr": "prasypàt'sia",
+   "it": "svegliarsi",
+   "pos": "v",
+   "note": "impf. (pf. просну́ться); просыпа́юсь",
+   "ex": "Я просыпа́юсь в шесть утра́.",
+   "ex_it": "Mi sveglio alle sei del mattino."
+  }
+ ],
+ "grammar": {
+  "title": "Gli aggettivi: accordo al nominativo",
+  "text": [
+   "In russo l'aggettivo concorda con il nome in genere e numero, come in italiano. Il maschile finisce in -ый (o -ой se accentato, o -ий), il femminile in -ая, il neutro in -ое, il plurale in -ые.",
+   "Basta togliere la desinenza e mettere quella giusta: здоро́в-ый челове́к (un uomo sano), здоро́в-ая де́вушка (una ragazza sana), здоро́в-ое се́рдце (un cuore sano), здоро́в-ые де́ти (bambini sani). Non c'è articolo: «una ragazza sana» è solo здоро́вая де́вушка.",
+   "Attenzione: se l'accento cade sulla desinenza, il maschile finisce in -ой, per esempio больно́й. Dopo г, к, х, ж, ш, щ, ч il plurale finisce in -ие (ру́сские, хоро́шие, си́льные resta -ые)."
+  ],
+  "table": {
+   "head": [
+    "Italiano",
+    "masch.",
+    "femm.",
+    "neutro",
+    "plur."
+   ],
+   "rows": [
+    [
+     "sano",
+     "здоро́вый",
+     "здоро́вая",
+     "здоро́вое",
+     "здоро́вые"
+    ],
+    [
+     "affamato",
+     "голо́дный",
+     "голо́дная",
+     "голо́дное",
+     "голо́дные"
+    ],
+    [
+     "malato",
+     "больно́й",
+     "больна́я",
+     "больно́е",
+     "больны́е"
+    ],
+    [
+     "forte",
+     "си́льный",
+     "си́льная",
+     "си́льное",
+     "си́льные"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Он здоро́вый челове́к.",
+    "it": "È un uomo sano."
+   },
+   {
+    "t": "Она́ здоро́вая де́вушка.",
+    "it": "È una ragazza sana."
+   },
+   {
+    "t": "Э́то здоро́вое се́рдце.",
+    "it": "Questo è un cuore sano."
+   },
+   {
+    "t": "У нас здоро́вые де́ти.",
+    "it": "I nostri bambini sono sani."
+   },
+   {
+    "t": "Мой оте́ц больно́й.",
+    "it": "Mio padre è malato."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Dolore alla schiena: dal personal trainer",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Мари́я",
+    "t": "Здра́вствуйте, Макси́м. У меня́ боли́т спина́.",
+    "it": "Buongiorno, Maksim. Mi fa male la schiena."
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Здра́вствуйте. Давно́ боли́т?",
+    "it": "Buongiorno. Da quanto le fa male?"
+   },
+   {
+    "s": "A",
+    "name": "Мари́я",
+    "t": "Уже́ неде́лю. Я пло́хо сплю и бы́стро устаю́.",
+    "it": "Da una settimana. Dormo male e mi stanco in fretta."
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Вы мно́го сиди́те на рабо́те?",
+    "it": "Sta molto seduta al lavoro?"
+   },
+   {
+    "s": "A",
+    "name": "Мари́я",
+    "t": "Да, я весь день сижу́ у компью́тера.",
+    "it": "Sì, sto tutto il giorno al computer."
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Тогда́ вам ну́жно де́лать упражне́ния для спины́.",
+    "it": "Allora deve fare esercizi per la schiena."
+   },
+   {
+    "s": "A",
+    "name": "Мари́я",
+    "t": "А коле́ни и пле́чи?",
+    "it": "E le ginocchia e le spalle?"
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Их то́же. И пе́йте бо́льше воды́.",
+    "it": "Anche quelle. E beva più acqua."
+   },
+   {
+    "s": "A",
+    "name": "Мари́я",
+    "t": "Хорошо́. А когда́ мы начнём?",
+    "it": "Bene. E quando iniziamo?"
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Пря́мо сейча́с. Иди́те за мной.",
+    "it": "Subito. Mi segua."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "У меня́ боли́т голова́.",
+   "it": "Mi fa male la testa."
+  },
+  {
+   "t": "Мне бо́льно.",
+   "it": "Mi fa male."
+  },
+  {
+   "t": "Я пло́хо сплю.",
+   "it": "Dormo male."
+  },
+  {
+   "t": "Я о́чень уста́л.",
+   "it": "Sono molto stanco."
+  },
+  {
+   "t": "Здесь нельзя́ кури́ть.",
+   "it": "Qui non si può fumare."
+  },
+  {
+   "t": "Как ва́ше здоро́вье?",
+   "it": "Come sta di salute?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Mi fa male la testa.»",
+   "a": "У меня́ боли́т голова́."
+  },
+  {
+   "q": "Completa con la desinenza giusta: Э́то здоро́в___ се́рдце. (-ый / -ая / -ое)",
+   "a": "Э́то здоро́вое се́рдце."
+  },
+  {
+   "q": "Traduci: «Sono molto stanca.» (parla una donna)",
+   "a": "Я о́чень уста́ла."
+  },
+  {
+   "q": "Completa: Она́ ___ де́вушка. (sana)",
+   "a": "Она́ здоро́вая де́вушка."
+  },
+  {
+   "q": "Traduci: «Qui non si può fumare.»",
+   "a": "Здесь нельзя́ кури́ть."
+  },
+  {
+   "q": "Scegli la forma giusta: У него́ больш___ нос. (-ой / -ая / -ое)",
+   "a": "У него́ большо́й нос."
+  },
+  {
+   "q": "Traduci: «Mi sveglio alle sei.»",
+   "a": "Я просыпа́юсь в шесть."
+  },
+  {
+   "q": "Traduci: «Apra la bocca.»",
+   "a": "Откро́йте рот."
+  }
+ ],
+ "tip": "Dopo uno starnuto i russi dicono «Бу́дьте здоро́вы!» (Salute!). Per dire che qualcosa fa male si usa боли́т con у меня́: у меня́ боли́т голова́ significa letteralmente «presso di me fa male la testa»."
+}

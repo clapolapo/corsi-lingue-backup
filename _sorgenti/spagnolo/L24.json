@@ -1,0 +1,587 @@
+{
+ "n": 24,
+ "title": "Descrivere le cose",
+ "intro": "In questa lezione impari 50 parole per descrivere le cose: nuovo, facile, difficile, utile. Impari anche a distinguere «por» e «para», due piccole parole che in italiano diventano quasi sempre «per». Ti servono per chiedere, spiegare e ordinare quello che ti serve.",
+ "words": [
+  {
+   "w": "la cosa",
+   "it": "cosa",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Tengo muchas cosas que hacer.",
+   "ex_it": "Ho molte cose da fare."
+  },
+  {
+   "w": "nuevo",
+   "it": "nuovo",
+   "pos": "adj",
+   "note": "f. nueva",
+   "ex": "Mi gimnasio tiene máquinas nuevas.",
+   "ex_it": "La mia palestra ha macchine nuove."
+  },
+  {
+   "w": "la forma",
+   "it": "forma, modo",
+   "pos": "n",
+   "note": "f. «De esta forma» = in questo modo",
+   "ex": "Esta es una buena forma de aprender.",
+   "ex_it": "Questo è un buon modo di imparare."
+  },
+  {
+   "w": "rápido",
+   "it": "veloce, rapido",
+   "pos": "adj",
+   "note": "f. rápida. Come avverbio: «rápido» o «rápidamente»",
+   "ex": "El tren es muy rápido.",
+   "ex_it": "Il treno è molto veloce."
+  },
+  {
+   "w": "importante",
+   "it": "importante",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Es importante beber agua.",
+   "ex_it": "È importante bere acqua."
+  },
+  {
+   "w": "difícil",
+   "it": "difficile",
+   "pos": "adj",
+   "note": "invariabile. Plurale: difíciles",
+   "ex": "El examen fue muy difícil.",
+   "ex_it": "L'esame è stato molto difficile."
+  },
+  {
+   "w": "igual",
+   "it": "uguale",
+   "pos": "adj",
+   "note": "invariabile. «Me da igual» = mi è indifferente",
+   "ex": "Los dos relojes son iguales.",
+   "ex_it": "I due orologi sono uguali."
+  },
+  {
+   "w": "largo",
+   "it": "lungo",
+   "pos": "adj",
+   "note": "f. larga. FALSO AMICO: non significa «largo», che è «ancho»",
+   "ex": "El camino es muy largo.",
+   "ex_it": "La strada è molto lunga."
+  },
+  {
+   "w": "posible",
+   "it": "possibile",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "¿Es posible pagar con tarjeta?",
+   "ex_it": "È possibile pagare con la carta?"
+  },
+  {
+   "w": "fácil",
+   "it": "facile",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Este ejercicio es muy fácil.",
+   "ex_it": "Questo esercizio è molto facile."
+  },
+  {
+   "w": "diferente",
+   "it": "diverso, differente",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Mi hermano es muy diferente a mí.",
+   "ex_it": "Mio fratello è molto diverso da me."
+  },
+  {
+   "w": "real",
+   "it": "reale, vero",
+   "pos": "adj",
+   "note": "invariabile. Significa anche «regale»",
+   "ex": "Es una historia real.",
+   "ex_it": "È una storia vera."
+  },
+  {
+   "w": "duro",
+   "it": "duro",
+   "pos": "adj",
+   "note": "f. dura",
+   "ex": "El trabajo es muy duro.",
+   "ex_it": "Il lavoro è molto duro."
+  },
+  {
+   "w": "verdadero",
+   "it": "vero",
+   "pos": "adj",
+   "note": "f. verdadera",
+   "ex": "Tu amistad es verdadera.",
+   "ex_it": "La tua amicizia è vera."
+  },
+  {
+   "w": "necesario",
+   "it": "necessario",
+   "pos": "adj",
+   "note": "f. necesaria",
+   "ex": "Es necesario descansar un poco.",
+   "ex_it": "È necessario riposare un po'."
+  },
+  {
+   "w": "imposible",
+   "it": "impossibile",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Es imposible llegar a tiempo.",
+   "ex_it": "È impossibile arrivare in tempo."
+  },
+  {
+   "w": "antiguo",
+   "it": "antico",
+   "pos": "adj",
+   "note": "f. antigua",
+   "ex": "Vivimos en una casa antigua.",
+   "ex_it": "Viviamo in una casa antica."
+  },
+  {
+   "w": "lleno",
+   "it": "pieno",
+   "pos": "adj",
+   "note": "f. llena",
+   "ex": "El gimnasio está lleno hoy.",
+   "ex_it": "La palestra oggi è piena."
+  },
+  {
+   "w": "simple",
+   "it": "semplice",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "La receta es muy simple.",
+   "ex_it": "La ricetta è molto semplice."
+  },
+  {
+   "w": "falso",
+   "it": "falso",
+   "pos": "adj",
+   "note": "f. falsa",
+   "ex": "Ese billete es falso.",
+   "ex_it": "Quella banconota è falsa."
+  },
+  {
+   "w": "privado",
+   "it": "privato",
+   "pos": "adj",
+   "note": "f. privada",
+   "ex": "Tengo un despacho privado.",
+   "ex_it": "Ho un ufficio privato."
+  },
+  {
+   "w": "principal",
+   "it": "principale",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "La puerta principal está cerrada.",
+   "ex_it": "La porta principale è chiusa."
+  },
+  {
+   "w": "completo",
+   "it": "completo",
+   "pos": "adj",
+   "note": "f. completa. Anche «tutto esaurito»",
+   "ex": "El hotel está completo.",
+   "ex_it": "L'albergo è al completo."
+  },
+  {
+   "w": "profundo",
+   "it": "profondo",
+   "pos": "adj",
+   "note": "f. profunda",
+   "ex": "El lago es muy profundo.",
+   "ex_it": "Il lago è molto profondo."
+  },
+  {
+   "w": "vacío",
+   "it": "vuoto",
+   "pos": "adj",
+   "note": "f. vacía",
+   "ex": "La botella está vacía.",
+   "ex_it": "La bottiglia è vuota."
+  },
+  {
+   "w": "distinto",
+   "it": "diverso, distinto",
+   "pos": "adj",
+   "note": "f. distinta",
+   "ex": "Cada persona es distinta.",
+   "ex_it": "Ogni persona è diversa."
+  },
+  {
+   "w": "natural",
+   "it": "naturale",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Es un producto natural.",
+   "ex_it": "È un prodotto naturale."
+  },
+  {
+   "w": "corto",
+   "it": "corto",
+   "pos": "adj",
+   "note": "f. corta",
+   "ex": "Mi pantalón es muy corto.",
+   "ex_it": "I miei pantaloni sono molto corti."
+  },
+  {
+   "w": "entero",
+   "it": "intero",
+   "pos": "adj",
+   "note": "f. entera",
+   "ex": "Me comí la pizza entera.",
+   "ex_it": "Ho mangiato la pizza intera."
+  },
+  {
+   "w": "inútil",
+   "it": "inutile",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Es inútil discutir ahora.",
+   "ex_it": "È inutile discutere adesso."
+  },
+  {
+   "w": "cercano",
+   "it": "vicino",
+   "pos": "adj",
+   "note": "f. cercana. Non è «cerca», che è avverbio",
+   "ex": "Mi trabajo está en un pueblo cercano.",
+   "ex_it": "Il mio lavoro è in un paese vicino."
+  },
+  {
+   "w": "el material",
+   "it": "materiale",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Compramos material para el gimnasio.",
+   "ex_it": "Compriamo materiale per la palestra."
+  },
+  {
+   "w": "parecido",
+   "it": "simile",
+   "pos": "adj",
+   "note": "f. parecida. «Parecerse a» = somigliare a",
+   "ex": "Tu coche es parecido al mío.",
+   "ex_it": "La tua macchina è simile alla mia."
+  },
+  {
+   "w": "original",
+   "it": "originale",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Es un regalo muy original.",
+   "ex_it": "È un regalo molto originale."
+  },
+  {
+   "w": "sencillo",
+   "it": "semplice",
+   "pos": "adj",
+   "note": "f. sencilla. Come «simple», ma più usato per persone e cose modeste",
+   "ex": "Es una persona muy sencilla.",
+   "ex_it": "È una persona molto semplice."
+  },
+  {
+   "w": "el objeto",
+   "it": "oggetto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "¿Qué es ese objeto?",
+   "ex_it": "Che cos'è quell'oggetto?"
+  },
+  {
+   "w": "el tamaño",
+   "it": "dimensione, taglia",
+   "pos": "n",
+   "note": "m. «¿Qué tamaño?» = di che misura?",
+   "ex": "El tamaño es perfecto.",
+   "ex_it": "La dimensione è perfetta."
+  },
+  {
+   "w": "lento",
+   "it": "lento",
+   "pos": "adj",
+   "note": "f. lenta",
+   "ex": "Mi ordenador es muy lento.",
+   "ex_it": "Il mio computer è molto lento."
+  },
+  {
+   "w": "útil",
+   "it": "utile",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Este libro es muy útil.",
+   "ex_it": "Questo libro è molto utile."
+  },
+  {
+   "w": "molesto",
+   "it": "fastidioso",
+   "pos": "adj",
+   "note": "f. molesta",
+   "ex": "El ruido es muy molesto.",
+   "ex_it": "Il rumore è molto fastidioso."
+  },
+  {
+   "w": "la risa",
+   "it": "risata",
+   "pos": "n",
+   "note": "f. «Me da risa» = mi fa ridere",
+   "ex": "Su risa es muy contagiosa.",
+   "ex_it": "La sua risata è molto contagiosa."
+  },
+  {
+   "w": "emocionar",
+   "it": "emozionare",
+   "pos": "v",
+   "note": "emocionarse = emozionarsi",
+   "ex": "Esta canción me emociona.",
+   "ex_it": "Questa canzone mi emoziona."
+  },
+  {
+   "w": "suave",
+   "it": "morbido, delicato",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "La toalla es muy suave.",
+   "ex_it": "L'asciugamano è molto morbido."
+  },
+  {
+   "w": "seco",
+   "it": "asciutto, secco",
+   "pos": "adj",
+   "note": "f. seca",
+   "ex": "La ropa ya está seca.",
+   "ex_it": "I vestiti sono già asciutti."
+  },
+  {
+   "w": "extraordinario",
+   "it": "straordinario",
+   "pos": "adj",
+   "note": "f. extraordinaria",
+   "ex": "Fue un partido extraordinario.",
+   "ex_it": "È stata una partita straordinaria."
+  },
+  {
+   "w": "moderno",
+   "it": "moderno",
+   "pos": "adj",
+   "note": "f. moderna",
+   "ex": "Es un edificio muy moderno.",
+   "ex_it": "È un edificio molto moderno."
+  },
+  {
+   "w": "eléctrico",
+   "it": "elettrico",
+   "pos": "adj",
+   "note": "f. eléctrica",
+   "ex": "Tengo una bicicleta eléctrica.",
+   "ex_it": "Ho una bicicletta elettrica."
+  },
+  {
+   "w": "típico",
+   "it": "tipico",
+   "pos": "adj",
+   "note": "f. típica",
+   "ex": "Es un plato típico de España.",
+   "ex_it": "È un piatto tipico della Spagna."
+  },
+  {
+   "w": "complejo",
+   "it": "complesso",
+   "pos": "adj",
+   "note": "f. compleja. Come nome: «un complejo deportivo» = un centro sportivo",
+   "ex": "Es un problema muy complejo.",
+   "ex_it": "È un problema molto complesso."
+  },
+  {
+   "w": "similar",
+   "it": "simile",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Tengo un teléfono similar.",
+   "ex_it": "Ho un telefono simile."
+  }
+ ],
+ "grammar": {
+  "title": "Por o para?",
+  "text": [
+   "«Por» e «para» in italiano si traducono spesso con «per», ed è il dubbio più classico dello spagnolo. Per orientarti, pensa a due idee: «para» guarda avanti, verso uno scopo o una destinazione; «por» guarda indietro, alla causa, o indica il passaggio.",
+   "Usa «para» per: scopo («para aprender»), destinatario («un regalo para ti»), destinazione («el tren para Madrid»), scadenza («para el lunes»).",
+   "Usa «por» per: causa o motivo («por el trabajo»), luogo di passaggio («por la calle»), scambio o prezzo («gracias por todo»), durata e frequenza («dos veces por semana»), mezzo («por teléfono»)."
+  ],
+  "table": {
+   "head": [
+    "Para (scopo, meta)",
+    "Por (causa, passaggio)"
+   ],
+   "rows": [
+    [
+     "Estudio para aprender.",
+     "Estoy aquí por trabajo."
+    ],
+    [
+     "Es un regalo para ti.",
+     "Gracias por tu ayuda."
+    ],
+    [
+     "Salgo para Madrid.",
+     "Paso por Madrid."
+    ],
+    [
+     "Lo necesito para el lunes.",
+     "Entreno tres veces por semana."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Este libro es para ti.",
+    "it": "Questo libro è per te."
+   },
+   {
+    "t": "Trabajo mucho por mi familia.",
+    "it": "Lavoro molto per la mia famiglia."
+   },
+   {
+    "t": "Es importante para mí.",
+    "it": "È importante per me."
+   },
+   {
+    "t": "Hablamos por teléfono.",
+    "it": "Parliamo al telefono."
+   },
+   {
+    "t": "Corro por el parque cada mañana.",
+    "it": "Corro nel parco ogni mattina."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Al telefono, un ordine urgente",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Rosa",
+    "t": "Hola, Javier. ¿Es posible tener el material para el lunes?",
+    "it": "Ciao, Javier. È possibile avere il materiale per lunedì?"
+   },
+   {
+    "s": "B",
+    "name": "Javier",
+    "t": "Hola, Rosa. Es difícil, pero no imposible.",
+    "it": "Ciao, Rosa. È difficile, ma non impossibile."
+   },
+   {
+    "s": "A",
+    "name": "Rosa",
+    "t": "Es muy importante. El gimnasio nuevo abre esta semana.",
+    "it": "È molto importante. La palestra nuova apre questa settimana."
+   },
+   {
+    "s": "B",
+    "name": "Javier",
+    "t": "Entiendo. ¿Qué tamaño necesita?",
+    "it": "Capisco. Che dimensione le serve?"
+   },
+   {
+    "s": "A",
+    "name": "Rosa",
+    "t": "Las colchonetas deben ser grandes y suaves.",
+    "it": "I tappetini devono essere grandi e morbidi."
+   },
+   {
+    "s": "B",
+    "name": "Javier",
+    "t": "Tengo unas muy buenas. Son cortas pero muy útiles.",
+    "it": "Ne ho di molto buone. Sono corte ma molto utili."
+   },
+   {
+    "s": "A",
+    "name": "Rosa",
+    "t": "Perfecto. ¿Puedo pagar por transferencia?",
+    "it": "Perfetto. Posso pagare con bonifico?"
+   },
+   {
+    "s": "B",
+    "name": "Javier",
+    "t": "Claro. Y el envío es gratis para clientes como usted.",
+    "it": "Certo. E la spedizione è gratuita per clienti come lei."
+   },
+   {
+    "s": "A",
+    "name": "Rosa",
+    "t": "Fantástico. Gracias por todo, Javier.",
+    "it": "Fantastico. Grazie di tutto, Javier."
+   },
+   {
+    "s": "B",
+    "name": "Javier",
+    "t": "De nada. Lo preparo por la mañana.",
+    "it": "Prego. Lo preparo domattina."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "¿Para qué sirve esto?",
+   "it": "A che cosa serve questo?"
+  },
+  {
+   "t": "Es muy útil para mí.",
+   "it": "È molto utile per me."
+  },
+  {
+   "t": "Es fácil y rápido.",
+   "it": "È facile e veloce."
+  },
+  {
+   "t": "Me da igual.",
+   "it": "Per me è lo stesso."
+  },
+  {
+   "t": "Gracias por todo.",
+   "it": "Grazie di tutto."
+  },
+  {
+   "t": "Lo necesito para mañana.",
+   "it": "Mi serve per domani."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Completa con por o para: Este regalo es ___ ti.",
+   "a": "para"
+  },
+  {
+   "q": "Completa con por o para: Gracias ___ tu ayuda.",
+   "a": "por"
+  },
+  {
+   "q": "Traduci: «Ho bisogno del materiale per lunedì.»",
+   "a": "Necesito el material para el lunes."
+  },
+  {
+   "q": "Completa con por o para: Entreno tres veces ___ semana.",
+   "a": "por"
+  },
+  {
+   "q": "Traduci: «La palestra è piena oggi.»",
+   "a": "El gimnasio está lleno hoy."
+  },
+  {
+   "q": "Scegli: Salgo (por / para) Madrid mañana.",
+   "a": "para"
+  },
+  {
+   "q": "Traduci: «È impossibile arrivare in tempo.»",
+   "a": "Es imposible llegar a tiempo."
+  },
+  {
+   "q": "Completa con «lungo»: El camino es muy ___.",
+   "a": "largo"
+  }
+ ],
+ "tip": "Un trucco per scegliere tra «por» e «para»: se puoi dire «a causa di» o «attraverso», usa «por»; se puoi dire «allo scopo di» o «destinato a», usa «para». Fai attenzione al falso amico «largo»: significa lungo, mentre l'italiano «largo» si dice «ancho»."
+}

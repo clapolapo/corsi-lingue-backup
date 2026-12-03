@@ -1,0 +1,593 @@
+{
+ "n": 37,
+ "title": "Parole utili 5",
+ "intro": "In questa lezione impari 50 nomi utili per descrivere luoghi, azioni e idee. Vedrai anche i pronomi relativi que, quien, donde e lo que, che servono per unire due frasi e parlare in modo più fluido. Con questi strumenti puoi dire \"la persona che\" o \"il posto dove\".",
+ "words": [
+  {
+   "w": "la lágrima",
+   "it": "lacrima",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Una lágrima cae por su cara.",
+   "ex_it": "Una lacrima le scende sul viso."
+  },
+  {
+   "w": "el orgullo",
+   "it": "orgoglio",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Siento mucho orgullo por mi hija.",
+   "ex_it": "Provo molto orgoglio per mia figlia."
+  },
+  {
+   "w": "el muro",
+   "it": "muro",
+   "pos": "n",
+   "note": "maschile; muro = esterno, pared = parete interna",
+   "ex": "El muro del jardín es muy alto.",
+   "ex_it": "Il muro del giardino è molto alto."
+  },
+  {
+   "w": "el recurso",
+   "it": "risorsa, ricorso",
+   "pos": "n",
+   "note": "maschile; recursos humanos = risorse umane",
+   "ex": "No tenemos recursos para eso.",
+   "ex_it": "Non abbiamo risorse per questo."
+  },
+  {
+   "w": "la casualidad",
+   "it": "caso, coincidenza",
+   "pos": "n",
+   "note": "femminile; por casualidad = per caso",
+   "ex": "Nos vimos por casualidad en el bar.",
+   "ex_it": "Ci siamo visti per caso al bar."
+  },
+  {
+   "w": "la cruz",
+   "it": "croce",
+   "pos": "n",
+   "note": "femminile; plurale: las cruces",
+   "ex": "La cruz roja es un símbolo de ayuda.",
+   "ex_it": "La croce rossa è un simbolo di aiuto."
+  },
+  {
+   "w": "el trozo",
+   "it": "pezzo",
+   "pos": "n",
+   "note": "maschile; sinonimo di pedazo",
+   "ex": "Quiero un trozo de queso.",
+   "ex_it": "Voglio un pezzo di formaggio."
+  },
+  {
+   "w": "la costumbre",
+   "it": "usanza, abitudine",
+   "pos": "n",
+   "note": "femminile; FALSO AMICO: costume (da bagno) = bañador",
+   "ex": "Tengo la costumbre de correr al amanecer.",
+   "ex_it": "Ho l'abitudine di correre all'alba."
+  },
+  {
+   "w": "el amanecer",
+   "it": "alba",
+   "pos": "n",
+   "note": "maschile; anche verbo: amanece = fa giorno",
+   "ex": "Salimos a correr al amanecer.",
+   "ex_it": "Usciamo a correre all'alba."
+  },
+  {
+   "w": "la reacción",
+   "it": "reazione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Su reacción fue muy rápida.",
+   "ex_it": "La sua reazione è stata molto rapida."
+  },
+  {
+   "w": "el ensayo",
+   "it": "prova, saggio",
+   "pos": "n",
+   "note": "maschile; ensayo general = prova generale",
+   "ex": "Hoy hay ensayo a las siete.",
+   "ex_it": "Oggi c'è la prova alle sette."
+  },
+  {
+   "w": "el subtítulo",
+   "it": "sottotitolo",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Pon subtítulos en español, por favor.",
+   "ex_it": "Metti i sottotitoli in spagnolo, per favore."
+  },
+  {
+   "w": "la despedida",
+   "it": "addio, saluto di congedo",
+   "pos": "n",
+   "note": "femminile; despedida de soltero = addio al celibato",
+   "ex": "La despedida fue muy emotiva.",
+   "ex_it": "L'addio è stato molto commovente."
+  },
+  {
+   "w": "el transporte",
+   "it": "trasporto",
+   "pos": "n",
+   "note": "maschile; transporte público = mezzi pubblici",
+   "ex": "El transporte público llega al gimnasio.",
+   "ex_it": "I mezzi pubblici arrivano in palestra."
+  },
+  {
+   "w": "la docena",
+   "it": "dozzina",
+   "pos": "n",
+   "note": "femminile; una docena de huevos",
+   "ex": "Compro una docena de huevos.",
+   "ex_it": "Compro una dozzina di uova."
+  },
+  {
+   "w": "la demanda",
+   "it": "richiesta, domanda, causa",
+   "pos": "n",
+   "note": "femminile; FALSO AMICO: domanda = pregunta",
+   "ex": "La demanda de clases de yoga sube.",
+   "ex_it": "La richiesta di lezioni di yoga cresce."
+  },
+  {
+   "w": "la guía",
+   "it": "guida",
+   "pos": "n",
+   "note": "femminile se è il libro; el guía = la persona",
+   "ex": "Necesito una guía de la ciudad.",
+   "ex_it": "Mi serve una guida della città."
+  },
+  {
+   "w": "la instrucción",
+   "it": "istruzione",
+   "pos": "n",
+   "note": "femminile; instrucciones = istruzioni",
+   "ex": "Lee las instrucciones antes de empezar.",
+   "ex_it": "Leggi le istruzioni prima di cominciare."
+  },
+  {
+   "w": "el robot",
+   "it": "robot",
+   "pos": "n",
+   "note": "maschile; plurale: los robots",
+   "ex": "Un robot limpia mi casa.",
+   "ex_it": "Un robot pulisce la mia casa."
+  },
+  {
+   "w": "la medianoche",
+   "it": "mezzanotte",
+   "pos": "n",
+   "note": "femminile; anche a medianoche",
+   "ex": "La fiesta termina a medianoche.",
+   "ex_it": "La festa finisce a mezzanotte."
+  },
+  {
+   "w": "la colina",
+   "it": "collina",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Subimos la colina andando.",
+   "ex_it": "Saliamo la collina a piedi."
+  },
+  {
+   "w": "la clínica",
+   "it": "clinica",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La clínica abre a las ocho.",
+   "ex_it": "La clinica apre alle otto."
+  },
+  {
+   "w": "el ambiente",
+   "it": "ambiente, atmosfera",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El ambiente en el gimnasio es genial.",
+   "ex_it": "L'ambiente in palestra è fantastico."
+  },
+  {
+   "w": "el cierre",
+   "it": "chiusura",
+   "pos": "n",
+   "note": "maschile; cierre = anche cerniera",
+   "ex": "El cierre es a las diez.",
+   "ex_it": "La chiusura è alle dieci."
+  },
+  {
+   "w": "la reputación",
+   "it": "reputazione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Este gimnasio tiene buena reputación.",
+   "ex_it": "Questa palestra ha una buona reputazione."
+  },
+  {
+   "w": "el capítulo",
+   "it": "capitolo",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Leo un capítulo cada noche.",
+   "ex_it": "Leggo un capitolo ogni sera."
+  },
+  {
+   "w": "la junta",
+   "it": "riunione, consiglio",
+   "pos": "n",
+   "note": "femminile; también \"la junta\" = giunta",
+   "ex": "La junta es a las cuatro.",
+   "ex_it": "La riunione è alle quattro."
+  },
+  {
+   "w": "el túnel",
+   "it": "tunnel",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El túnel está lleno de coches.",
+   "ex_it": "Il tunnel è pieno di auto."
+  },
+  {
+   "w": "la bandera",
+   "it": "bandiera",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La bandera es roja y amarilla.",
+   "ex_it": "La bandiera è rossa e gialla."
+  },
+  {
+   "w": "el territorio",
+   "it": "territorio",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Este es territorio de los socios.",
+   "ex_it": "Questo è territorio dei soci."
+  },
+  {
+   "w": "el ave",
+   "it": "uccello",
+   "pos": "n",
+   "note": "femminile ma con el: el ave; las aves",
+   "ex": "Un ave canta en el árbol.",
+   "ex_it": "Un uccello canta sull'albero."
+  },
+  {
+   "w": "la superficie",
+   "it": "superficie",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La superficie del suelo es lisa.",
+   "ex_it": "La superficie del pavimento è liscia."
+  },
+  {
+   "w": "la terapia",
+   "it": "terapia",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La terapia me ayuda mucho.",
+   "ex_it": "La terapia mi aiuta molto."
+  },
+  {
+   "w": "la actuación",
+   "it": "prestazione, esibizione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Su actuación fue muy buena.",
+   "ex_it": "La sua esibizione è stata molto buona."
+  },
+  {
+   "w": "el almacén",
+   "it": "magazzino",
+   "pos": "n",
+   "note": "maschile; in alcuni paesi: negozio di alimentari",
+   "ex": "El almacén está detrás de la recepción.",
+   "ex_it": "Il magazzino è dietro la reception."
+  },
+  {
+   "w": "la leyenda",
+   "it": "leggenda",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Es una leyenda muy antigua.",
+   "ex_it": "È una leggenda molto antica."
+  },
+  {
+   "w": "el signo",
+   "it": "segno",
+   "pos": "n",
+   "note": "maschile; signo del zodiaco = segno zodiacale",
+   "ex": "¿De qué signo eres?",
+   "ex_it": "Di che segno sei?"
+  },
+  {
+   "w": "la punta",
+   "it": "punta",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La punta del lápiz está rota.",
+   "ex_it": "La punta della matita è rotta."
+  },
+  {
+   "w": "el refugio",
+   "it": "rifugio",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Dormimos en un refugio de montaña.",
+   "ex_it": "Dormiamo in un rifugio di montagna."
+  },
+  {
+   "w": "el grano",
+   "it": "chicco, brufolo",
+   "pos": "n",
+   "note": "maschile; FALSO AMICO: grano = cereale: trigo",
+   "ex": "Tengo un grano en la frente.",
+   "ex_it": "Ho un brufolo sulla fronte."
+  },
+  {
+   "w": "la raza",
+   "it": "razza",
+   "pos": "n",
+   "note": "femminile; di cani, gatti",
+   "ex": "Mi perro es de raza grande.",
+   "ex_it": "Il mio cane è di razza grande."
+  },
+  {
+   "w": "el conejo",
+   "it": "coniglio",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El conejo come zanahorias.",
+   "ex_it": "Il coniglio mangia carote."
+  },
+  {
+   "w": "la división",
+   "it": "divisione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Hacemos una división en dos grupos.",
+   "ex_it": "Facciamo una divisione in due gruppi."
+  },
+  {
+   "w": "el encanto",
+   "it": "fascino",
+   "pos": "n",
+   "note": "maschile; encantado = piacere",
+   "ex": "El pueblo tiene mucho encanto.",
+   "ex_it": "Il paese ha molto fascino."
+  },
+  {
+   "w": "el asco",
+   "it": "disgusto",
+   "pos": "n",
+   "note": "maschile; ¡qué asco! = che schifo",
+   "ex": "¡Qué asco, está sucio!",
+   "ex_it": "Che schifo, è sporco!"
+  },
+  {
+   "w": "el tono",
+   "it": "tono",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Habla en un tono más bajo.",
+   "ex_it": "Parla con un tono più basso."
+  },
+  {
+   "w": "el depósito",
+   "it": "deposito, serbatoio",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El depósito de gasolina está lleno.",
+   "ex_it": "Il serbatoio della benzina è pieno."
+  },
+  {
+   "w": "la grabación",
+   "it": "registrazione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La grabación empieza en cinco minutos.",
+   "ex_it": "La registrazione inizia tra cinque minuti."
+  },
+  {
+   "w": "la norma",
+   "it": "norma, regola",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Es una norma de seguridad.",
+   "ex_it": "È una norma di sicurezza."
+  },
+  {
+   "w": "la fantasía",
+   "it": "fantasia",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Tienes mucha fantasía para cocinar.",
+   "ex_it": "Hai molta fantasia in cucina."
+  }
+ ],
+ "grammar": {
+  "title": "I relativi: que, quien, donde, lo que",
+  "text": [
+   "Que è il relativo più usato e vale \"che\" sia per persone che per cose: el libro que leo, la mujer que conozco. Non cambia mai, né per genere né per numero.",
+   "Quien si usa per le persone, soprattutto dopo una preposizione: la persona con quien hablo. Donde indica il luogo: la casa donde vivo. Lo que significa \"ciò che\": no entiendo lo que dices.",
+   "Per dire \"il quale\" si usa el que, la que, los que, las que: la chica con la que trabajo. L'articolo concorda con il nome a cui si riferisce."
+  ],
+  "table": {
+   "head": [
+    "Relativo",
+    "Uso",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "que",
+     "che (persone e cose)",
+     "El libro que leo es bueno."
+    ],
+    [
+     "quien",
+     "chi, a cui (persona)",
+     "La chica con quien hablo."
+    ],
+    [
+     "donde",
+     "dove",
+     "La casa donde vivo."
+    ],
+    [
+     "lo que",
+     "ciò che",
+     "No entiendo lo que dices."
+    ],
+    [
+     "el / la que",
+     "il quale",
+     "La chica con la que trabajo."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "El gimnasio donde entreno es nuevo.",
+    "it": "La palestra dove mi alleno è nuova."
+   },
+   {
+    "t": "No entiendo lo que dices.",
+    "it": "Non capisco quello che dici."
+   },
+   {
+    "t": "La chica que vive aquí es médica.",
+    "it": "La ragazza che vive qui è medico."
+   },
+   {
+    "t": "El amigo con quien viajo es italiano.",
+    "it": "L'amico con cui viaggio è italiano."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Una visita guiada",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Buenos días. Soy Lucía, la guía que les acompaña hoy.",
+    "it": "Buongiorno. Sono Lucía, la guida che vi accompagna oggi."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Encantado. ¿Dónde empieza la visita?",
+    "it": "Piacere. Dove inizia la visita?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "En el museo donde vive la historia de la ciudad.",
+    "it": "Nel museo dove vive la storia della città."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Perfecto. Lo que me interesa es la leyenda del castillo.",
+    "it": "Perfetto. Quello che mi interessa è la leggenda del castello."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Esa leyenda tiene mucho encanto. Después subimos a la colina.",
+    "it": "Quella leggenda ha molto fascino. Dopo saliamo sulla collina."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "¿Hay transporte público hasta allí?",
+    "it": "Ci sono mezzi pubblici fin lì?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Sí, pero la visita es a pie. La ruta que haremos es corta.",
+    "it": "Sì, ma la visita è a piedi. Il percorso che faremo è breve."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Perfecto. Mis amigos, con quienes viajo, son muy curiosos.",
+    "it": "Perfetto. I miei amici, con cui viaggio, sono molto curiosi."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Mejor. Las visitas con curiosidad son las que más disfruto.",
+    "it": "Meglio. Le visite con curiosità sono quelle che apprezzo di più."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Gracias por la explicación, Lucía. Empezamos.",
+    "it": "Grazie per la spiegazione, Lucía. Cominciamo."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "No entiendo lo que dices.",
+   "it": "Non capisco quello che dici."
+  },
+  {
+   "t": "Es el sitio donde nací.",
+   "it": "È il posto dove sono nato."
+  },
+  {
+   "t": "La persona con quien hablo.",
+   "it": "La persona con cui parlo."
+  },
+  {
+   "t": "Eso es lo que quiero.",
+   "it": "È quello che voglio."
+  },
+  {
+   "t": "Por casualidad, ¿tienes hora?",
+   "it": "Per caso, hai l'ora?"
+  },
+  {
+   "t": "¿Qué quieres decir con eso?",
+   "it": "Cosa vuoi dire con questo?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Non capisco quello che dici.»",
+   "a": "No entiendo lo que dices."
+  },
+  {
+   "q": "Completa: El libro ___ leo es bueno. (che)",
+   "a": "que"
+  },
+  {
+   "q": "Completa: La casa ___ vivo es pequeña. (dove)",
+   "a": "donde"
+  },
+  {
+   "q": "Traduci: «La persona con cui parlo.»",
+   "a": "La persona con quien hablo."
+  },
+  {
+   "q": "Completa: Esto es ___ que quiero. (ciò)",
+   "a": "lo"
+  },
+  {
+   "q": "Traduci: «Una dozzina di uova.»",
+   "a": "Una docena de huevos."
+  },
+  {
+   "q": "Traduci: «Per caso.»",
+   "a": "Por casualidad."
+  },
+  {
+   "q": "Completa: La chica con ___ trabajo es italiana. (la quale)",
+   "a": "la que"
+  }
+ ],
+ "tip": "In spagnolo ¡qué asco! e ¡qué locura! sono esclamazioni comuni, ma qué asco vuol dire \"che schifo\", non \"che sensazione sgradevole\". Usale con gli amici: nelle situazioni formali conviene essere più neutri."
+}

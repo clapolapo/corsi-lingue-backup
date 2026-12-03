@@ -1,0 +1,602 @@
+{
+ "n": 20,
+ "title": "Sport e palestra 2",
+ "intro": "Impari i verbi dell'allenamento e del recupero: saltare, riposare, resistere, migliorare. Impari anche il passato semplice «pretérito indefinido» per raccontare ciò che hai fatto ieri. Ti serve per parlare con clienti e colleghi di palestra.",
+ "words": [
+  {
+   "w": "saltar",
+   "it": "saltare",
+   "pos": "v",
+   "note": "",
+   "ex": "Los niños saltan en el parque.",
+   "ex_it": "I bambini saltano nel parco."
+  },
+  {
+   "w": "la pelea",
+   "it": "combattimento, rissa",
+   "pos": "n",
+   "note": "anche \"litigio\"",
+   "ex": "Hubo una pelea en el partido.",
+   "ex_it": "C'è stata una rissa durante la partita."
+  },
+  {
+   "w": "descansar",
+   "it": "riposare",
+   "pos": "v",
+   "note": "",
+   "ex": "Necesito descansar un poco.",
+   "ex_it": "Ho bisogno di riposare un po'."
+  },
+  {
+   "w": "el golpe",
+   "it": "colpo",
+   "pos": "n",
+   "note": "",
+   "ex": "Recibió un golpe en el hombro.",
+   "ex_it": "Ha ricevuto un colpo alla spalla."
+  },
+  {
+   "w": "cumplir",
+   "it": "rispettare, compiere",
+   "pos": "v",
+   "note": "cumplir años = compiere gli anni",
+   "ex": "Hay que cumplir las normas.",
+   "ex_it": "Bisogna rispettare le regole."
+  },
+  {
+   "w": "sufrir",
+   "it": "soffrire",
+   "pos": "v",
+   "note": "",
+   "ex": "No quiero sufrir en el entrenamiento.",
+   "ex_it": "Non voglio soffrire durante l'allenamento."
+  },
+  {
+   "w": "respirar",
+   "it": "respirare",
+   "pos": "v",
+   "note": "",
+   "ex": "Respira por la nariz, por favor.",
+   "ex_it": "Respira dal naso, per favore."
+  },
+  {
+   "w": "pesar",
+   "it": "pesare",
+   "pos": "v",
+   "note": "",
+   "ex": "Esta barra pesa veinte kilos.",
+   "ex_it": "Questo bilanciere pesa venti chili."
+  },
+  {
+   "w": "aguantar",
+   "it": "sopportare, resistere",
+   "pos": "v",
+   "note": "",
+   "ex": "No puedo aguantar más.",
+   "ex_it": "Non ce la faccio più."
+  },
+  {
+   "w": "el objetivo",
+   "it": "obiettivo",
+   "pos": "n",
+   "note": "",
+   "ex": "Mi objetivo es correr diez kilómetros.",
+   "ex_it": "Il mio obiettivo è correre dieci chilometri."
+  },
+  {
+   "w": "soportar",
+   "it": "sopportare",
+   "pos": "v",
+   "note": "",
+   "ex": "No soporto el calor.",
+   "ex_it": "Non sopporto il caldo."
+  },
+  {
+   "w": "gordo",
+   "it": "grasso",
+   "pos": "adj",
+   "note": "per le persone può offendere, meglio evitarlo",
+   "ex": "Mi perro está un poco gordo.",
+   "ex_it": "Il mio cane è un po' grasso."
+  },
+  {
+   "w": "repetir",
+   "it": "ripetere",
+   "pos": "v",
+   "note": "irregolare: repito, repites, repite",
+   "ex": "Repetimos el ejercicio tres veces.",
+   "ex_it": "Ripetiamo l'esercizio tre volte."
+  },
+  {
+   "w": "herido",
+   "it": "ferito",
+   "pos": "adj",
+   "note": "femminile: herida",
+   "ex": "El jugador está herido.",
+   "ex_it": "Il giocatore è ferito."
+  },
+  {
+   "w": "la enfermedad",
+   "it": "malattia",
+   "pos": "n",
+   "note": "",
+   "ex": "La enfermedad no es grave.",
+   "ex_it": "La malattia non è grave."
+  },
+  {
+   "w": "cargar",
+   "it": "caricare",
+   "pos": "v",
+   "note": "",
+   "ex": "Voy a cargar la barra con más peso.",
+   "ex_it": "Carico il bilanciere con più peso."
+  },
+  {
+   "w": "la defensa",
+   "it": "difesa",
+   "pos": "n",
+   "note": "",
+   "ex": "La defensa del equipo es fuerte.",
+   "ex_it": "La difesa della squadra è forte."
+  },
+  {
+   "w": "la presión",
+   "it": "pressione",
+   "pos": "n",
+   "note": "",
+   "ex": "Tengo la presión alta.",
+   "ex_it": "Ho la pressione alta."
+  },
+  {
+   "w": "enfermar",
+   "it": "ammalarsi",
+   "pos": "v",
+   "note": "in uso: enfermarse",
+   "ex": "Con el frío es fácil enfermar.",
+   "ex_it": "Con il freddo è facile ammalarsi."
+  },
+  {
+   "w": "rendir",
+   "it": "rendere",
+   "pos": "v",
+   "note": "irregolare: rindo, rindes",
+   "ex": "Rindo más por la mañana.",
+   "ex_it": "Rendo di più la mattina."
+  },
+  {
+   "w": "lanzar",
+   "it": "lanciare",
+   "pos": "v",
+   "note": "",
+   "ex": "Lanza la pelota con fuerza.",
+   "ex_it": "Lancia la palla con forza."
+  },
+  {
+   "w": "superar",
+   "it": "superare",
+   "pos": "v",
+   "note": "",
+   "ex": "Quiero superar mi marca.",
+   "ex_it": "Voglio superare il mio record."
+  },
+  {
+   "w": "la lucha",
+   "it": "lotta",
+   "pos": "n",
+   "note": "",
+   "ex": "La lucha libre es un deporte.",
+   "ex_it": "La lotta libera è uno sport."
+  },
+  {
+   "w": "defender",
+   "it": "difendere",
+   "pos": "v",
+   "note": "irregolare: defiendo, defiendes",
+   "ex": "Mi equipo defiende bien.",
+   "ex_it": "La mia squadra difende bene."
+  },
+  {
+   "w": "el enfermero",
+   "it": "infermiere",
+   "pos": "n",
+   "note": "femminile: la enfermera",
+   "ex": "El enfermero ayuda al paciente.",
+   "ex_it": "L'infermiere aiuta il paziente."
+  },
+  {
+   "w": "completar",
+   "it": "completare",
+   "pos": "v",
+   "note": "",
+   "ex": "Quiero completar este programa.",
+   "ex_it": "Voglio completare questo programma."
+  },
+  {
+   "w": "la medicina",
+   "it": "medicina",
+   "pos": "n",
+   "note": "",
+   "ex": "Tomo una medicina para el dolor.",
+   "ex_it": "Prendo una medicina per il dolore."
+  },
+  {
+   "w": "mejorar",
+   "it": "migliorare",
+   "pos": "v",
+   "note": "",
+   "ex": "Quiero mejorar mi técnica.",
+   "ex_it": "Voglio migliorare la mia tecnica."
+  },
+  {
+   "w": "el descanso",
+   "it": "riposo, pausa",
+   "pos": "n",
+   "note": "",
+   "ex": "El descanso dura cinco minutos.",
+   "ex_it": "La pausa dura cinque minuti."
+  },
+  {
+   "w": "la meta",
+   "it": "traguardo, obiettivo",
+   "pos": "n",
+   "note": "",
+   "ex": "La meta está a cien metros.",
+   "ex_it": "Il traguardo è a cento metri."
+  },
+  {
+   "w": "empujar",
+   "it": "spingere",
+   "pos": "v",
+   "note": "",
+   "ex": "Empuja la puerta con fuerza.",
+   "ex_it": "Spingi la porta con forza."
+  },
+  {
+   "w": "el esfuerzo",
+   "it": "sforzo",
+   "pos": "n",
+   "note": "",
+   "ex": "Hay que hacer un esfuerzo.",
+   "ex_it": "Bisogna fare uno sforzo."
+  },
+  {
+   "w": "entrenar",
+   "it": "allenare, allenarsi",
+   "pos": "v",
+   "note": "",
+   "ex": "Entreno cuatro días por semana.",
+   "ex_it": "Mi alleno quattro giorni a settimana."
+  },
+  {
+   "w": "curar",
+   "it": "curare",
+   "pos": "v",
+   "note": "",
+   "ex": "El médico cura la herida.",
+   "ex_it": "Il medico cura la ferita."
+  },
+  {
+   "w": "la cuerda",
+   "it": "corda",
+   "pos": "n",
+   "note": "",
+   "ex": "Salto a la cuerda cada mañana.",
+   "ex_it": "Salto la corda ogni mattina."
+  },
+  {
+   "w": "concentrar",
+   "it": "concentrare",
+   "pos": "v",
+   "note": "in uso: concentrarse",
+   "ex": "Me concentro en la respiración.",
+   "ex_it": "Mi concentro sul respiro."
+  },
+  {
+   "w": "practicar",
+   "it": "praticare, esercitarsi",
+   "pos": "v",
+   "note": "",
+   "ex": "Practico yoga los martes.",
+   "ex_it": "Pratico yoga il martedì."
+  },
+  {
+   "w": "resistir",
+   "it": "resistere",
+   "pos": "v",
+   "note": "",
+   "ex": "Puedo resistir una hora más.",
+   "ex_it": "Posso resistere un'ora in più."
+  },
+  {
+   "w": "sostener",
+   "it": "sostenere, reggere",
+   "pos": "v",
+   "note": "irregolare come tener: sostengo",
+   "ex": "Sostengo la barra con las dos manos.",
+   "ex_it": "Reggo il bilanciere con due mani."
+  },
+  {
+   "w": "el combate",
+   "it": "combattimento",
+   "pos": "n",
+   "note": "",
+   "ex": "El combate empieza a las nueve.",
+   "ex_it": "Il combattimento inizia alle nove."
+  },
+  {
+   "w": "apretar",
+   "it": "stringere, premere",
+   "pos": "v",
+   "note": "irregolare: aprieto, aprietas",
+   "ex": "Aprieta los dientes y sigue.",
+   "ex_it": "Stringi i denti e continua."
+  },
+  {
+   "w": "aumentar",
+   "it": "aumentare",
+   "pos": "v",
+   "note": "",
+   "ex": "Voy a aumentar el peso.",
+   "ex_it": "Aumento il peso."
+  },
+  {
+   "w": "nadar",
+   "it": "nuotare",
+   "pos": "v",
+   "note": "",
+   "ex": "Nado en la piscina cada martes.",
+   "ex_it": "Nuoto in piscina ogni martedì."
+  },
+  {
+   "w": "la actividad",
+   "it": "attività",
+   "pos": "n",
+   "note": "",
+   "ex": "La actividad empieza a las seis.",
+   "ex_it": "L'attività inizia alle sei."
+  },
+  {
+   "w": "reducir",
+   "it": "ridurre",
+   "pos": "v",
+   "note": "irregolare: reduzco, reduces",
+   "ex": "Quiero reducir el azúcar.",
+   "ex_it": "Voglio ridurre lo zucchero."
+  },
+  {
+   "w": "la práctica",
+   "it": "pratica, allenamento",
+   "pos": "n",
+   "note": "",
+   "ex": "La práctica hace al maestro.",
+   "ex_it": "La pratica rende maestri."
+  },
+  {
+   "w": "activo",
+   "it": "attivo",
+   "pos": "adj",
+   "note": "femminile: activa",
+   "ex": "Mi abuelo es muy activo.",
+   "ex_it": "Mio nonno è molto attivo."
+  },
+  {
+   "w": "la técnica",
+   "it": "tecnica",
+   "pos": "n",
+   "note": "",
+   "ex": "Su técnica es perfecta.",
+   "ex_it": "La sua tecnica è perfetta."
+  },
+  {
+   "w": "ejecutar",
+   "it": "eseguire",
+   "pos": "v",
+   "note": "",
+   "ex": "Hay que ejecutar bien el ejercicio.",
+   "ex_it": "Bisogna eseguire bene l'esercizio."
+  },
+  {
+   "w": "sano",
+   "it": "sano",
+   "pos": "adj",
+   "note": "femminile: sana",
+   "ex": "Quiero una vida sana.",
+   "ex_it": "Voglio una vita sana."
+  }
+ ],
+ "grammar": {
+  "title": "Il pretérito indefinido regolare",
+  "text": [
+   "Il pretérito indefinido si usa per un'azione finita in un momento passato preciso: ayer, el lunes, la semana pasada, hace dos años. È come il passato remoto o il passato prossimo italiano: «Ayer comí pizza» = «Ieri ho mangiato la pizza».",
+   "I verbi in -ar hanno una serie di terminazioni, quelli in -er e -ir ne condividono un'altra. Attenzione agli accenti: con yo e con él, ella, usted cambia il senso (hablo = parlo, habló = ha parlato).",
+   "Si usa quando c'è un tempo preciso e finito. Se il tempo non è finito (hoy, esta semana) in Spagna si usa spesso il pretérito perfecto."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "hablar",
+    "comer / vivir"
+   ],
+   "rows": [
+    [
+     "yo",
+     "hablé",
+     "comí / viví"
+    ],
+    [
+     "tú",
+     "hablaste",
+     "comiste / viviste"
+    ],
+    [
+     "él, ella, usted",
+     "habló",
+     "comió / vivió"
+    ],
+    [
+     "nosotros",
+     "hablamos",
+     "comimos / vivimos"
+    ],
+    [
+     "vosotros",
+     "hablasteis",
+     "comisteis / vivisteis"
+    ],
+    [
+     "ellos, ustedes",
+     "hablaron",
+     "comieron / vivieron"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Ayer entrené dos horas.",
+    "it": "Ieri mi sono allenato due ore."
+   },
+   {
+    "t": "El lunes comí pasta con mi madre.",
+    "it": "Lunedì ho mangiato pasta con mia madre."
+   },
+   {
+    "t": "Mi socio habló con el cliente.",
+    "it": "Il mio socio ha parlato con il cliente."
+   },
+   {
+    "t": "El año pasado vivimos en Madrid.",
+    "it": "L'anno scorso abbiamo vissuto a Madrid."
+   },
+   {
+    "t": "¿Cuándo llegaron ustedes?",
+    "it": "Quando siete arrivati?"
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Dopo l'allenamento",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Hola, Carlos. ¿Qué tal el entrenamiento de ayer?",
+    "it": "Ciao, Carlos. Com'è andato l'allenamento di ieri?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Muy bien. Entrené dos horas y corrí diez kilómetros.",
+    "it": "Molto bene. Mi sono allenato due ore e ho corso dieci chilometri."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¡Qué fuerte! ¿Y descansaste después?",
+    "it": "Che forte! E hai riposato dopo?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Sí, descansé quince minutos y bebí mucha agua.",
+    "it": "Sì, ho riposato quindici minuti e ho bevuto molta acqua."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿Y hoy cómo te sientes?",
+    "it": "E oggi come ti senti?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Me duelen un poco las piernas, pero estoy activo.",
+    "it": "Mi fanno un po' male le gambe, ma sono attivo."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Es normal. Aguantaste mucho ayer.",
+    "it": "È normale. Ieri hai resistito molto."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Sí, mi objetivo es mejorar mi técnica.",
+    "it": "Sì, il mio obiettivo è migliorare la mia tecnica."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Pues hoy descansa y mañana repites el ejercicio.",
+    "it": "Allora oggi riposa e domani ripeti l'esercizio."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Buena idea. Gracias por el consejo.",
+    "it": "Buona idea. Grazie del consiglio."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Ayer entrené dos horas.",
+   "it": "Ieri mi sono allenato due ore."
+  },
+  {
+   "t": "Necesito descansar.",
+   "it": "Ho bisogno di riposare."
+  },
+  {
+   "t": "¡Un poco más, tú puedes!",
+   "it": "Ancora un po', ce la fai!"
+  },
+  {
+   "t": "Respira despacio.",
+   "it": "Respira lentamente."
+  },
+  {
+   "t": "Mi objetivo es mejorar.",
+   "it": "Il mio obiettivo è migliorare."
+  },
+  {
+   "t": "Bebe mucha agua.",
+   "it": "Bevi molta acqua."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Ieri ho mangiato pizza.»",
+   "a": "Ayer comí pizza."
+  },
+  {
+   "q": "Completa: «Mi socio ___ con el cliente.» (hablar)",
+   "a": "Mi socio habló con el cliente."
+  },
+  {
+   "q": "Traduci: «Ieri ci siamo allenati due ore.»",
+   "a": "Ayer entrenamos dos horas."
+  },
+  {
+   "q": "Scegli: «Ellos (comió / comieron) en el restaurante.»",
+   "a": "Ellos comieron en el restaurante."
+  },
+  {
+   "q": "Completa: «Tú ___ mucho ayer.» (correr)",
+   "a": "Tú corriste mucho ayer."
+  },
+  {
+   "q": "Traduci: «Ho bisogno di riposare.»",
+   "a": "Necesito descansar."
+  },
+  {
+   "q": "Traduci: «Voglio migliorare la mia tecnica.»",
+   "a": "Quiero mejorar mi técnica."
+  },
+  {
+   "q": "Traduci: «L'anno scorso abbiamo vissuto a Madrid.»",
+   "a": "El año pasado vivimos en Madrid."
+  }
+ ],
+ "tip": "Per ricordare le terminazioni del pretérito indefinido ripeti ogni giorno tre frasi su ieri, ad esempio «Ayer trabajé, comí y descansé». In Spagna si dice «¡Ánimo!» e «¡Tú puedes!» per incoraggiare chi si allena."
+}

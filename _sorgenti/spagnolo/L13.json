@@ -1,0 +1,609 @@
+{
+ "n": 13,
+ "title": "Viaggiare",
+ "intro": "Impari le parole per viaggiare: treno, aereo, valigia, biglietto, passaporto e le nazionalità. Impari anche i verbi che cambiano la vocale della radice, come «poder» o «pedir». Sono indispensabili in viaggio.",
+ "words": [
+  {
+   "w": "la vuelta",
+   "it": "giro, ritorno",
+   "pos": "n",
+   "note": "anche \"ritorno\": billete de ida y vuelta = andata e ritorno",
+   "ex": "Damos una vuelta por el centro.",
+   "ex_it": "Facciamo un giro in centro."
+  },
+  {
+   "w": "andar",
+   "it": "camminare, andare",
+   "pos": "v",
+   "note": "irregolare al passato; molto usato in Spagna",
+   "ex": "Me gusta andar por la playa.",
+   "ex_it": "Mi piace camminare sulla spiaggia."
+  },
+  {
+   "w": "el paso",
+   "it": "passo",
+   "pos": "n",
+   "note": "",
+   "ex": "Da un paso más, ya casi llegamos.",
+   "ex_it": "Fai ancora un passo, siamo quasi arrivati."
+  },
+  {
+   "w": "parar",
+   "it": "fermare, fermarsi",
+   "pos": "v",
+   "note": "",
+   "ex": "¿Puede parar aquí, por favor?",
+   "ex_it": "Può fermarsi qui, per favore?"
+  },
+  {
+   "w": "el cambio",
+   "it": "cambio",
+   "pos": "n",
+   "note": "",
+   "ex": "¿Dónde puedo hacer el cambio de dinero?",
+   "ex_it": "Dove posso cambiare i soldi?"
+  },
+  {
+   "w": "el viaje",
+   "it": "viaggio",
+   "pos": "n",
+   "note": "",
+   "ex": "Mañana empieza nuestro viaje.",
+   "ex_it": "Domani inizia il nostro viaggio."
+  },
+  {
+   "w": "bajar",
+   "it": "scendere",
+   "pos": "v",
+   "note": "",
+   "ex": "Vamos a bajar en la próxima parada.",
+   "ex_it": "Scendiamo alla prossima fermata."
+  },
+  {
+   "w": "escapar",
+   "it": "scappare",
+   "pos": "v",
+   "note": "",
+   "ex": "El gato quiere escapar por la ventana.",
+   "ex_it": "Il gatto vuole scappare dalla finestra."
+  },
+  {
+   "w": "volar",
+   "it": "volare",
+   "pos": "v",
+   "note": "irregolare: vuelo, vuelas, vuela",
+   "ex": "Mañana vuelo a Roma.",
+   "ex_it": "Domani volo a Roma."
+  },
+  {
+   "w": "caminar",
+   "it": "camminare",
+   "pos": "v",
+   "note": "",
+   "ex": "Camino media hora cada día.",
+   "ex_it": "Cammino mezz'ora ogni giorno."
+  },
+  {
+   "w": "el barco",
+   "it": "nave, barca",
+   "pos": "n",
+   "note": "",
+   "ex": "El barco sale a las nueve.",
+   "ex_it": "La nave parte alle nove."
+  },
+  {
+   "w": "recoger",
+   "it": "raccogliere, ritirare",
+   "pos": "v",
+   "note": "",
+   "ex": "Voy a recoger las maletas.",
+   "ex_it": "Vado a ritirare le valigie."
+  },
+  {
+   "w": "el avión",
+   "it": "aereo",
+   "pos": "n",
+   "note": "",
+   "ex": "El avión llega a las diez.",
+   "ex_it": "L'aereo arriva alle dieci."
+  },
+  {
+   "w": "entregar",
+   "it": "consegnare",
+   "pos": "v",
+   "note": "",
+   "ex": "Hay que entregar el pasaporte.",
+   "ex_it": "Bisogna consegnare il passaporto."
+  },
+  {
+   "w": "mandar",
+   "it": "mandare, inviare",
+   "pos": "v",
+   "note": "",
+   "ex": "Te mando la foto del hotel.",
+   "ex_it": "Ti mando la foto dell'albergo."
+  },
+  {
+   "w": "el tren",
+   "it": "treno",
+   "pos": "n",
+   "note": "",
+   "ex": "El tren de Sevilla sale ahora.",
+   "ex_it": "Il treno per Siviglia parte adesso."
+  },
+  {
+   "w": "huir",
+   "it": "fuggire",
+   "pos": "v",
+   "note": "irregolare: huyo, huyes, huye",
+   "ex": "Los turistas huyen del calor.",
+   "ex_it": "I turisti fuggono dal caldo."
+  },
+  {
+   "w": "el mar",
+   "it": "mare",
+   "pos": "n",
+   "note": "di solito maschile: el mar",
+   "ex": "Vivimos cerca del mar.",
+   "ex_it": "Viviamo vicino al mare."
+  },
+  {
+   "w": "la entrada",
+   "it": "ingresso, biglietto d'ingresso",
+   "pos": "n",
+   "note": "",
+   "ex": "¿Cuánto cuesta la entrada?",
+   "ex_it": "Quanto costa il biglietto d'ingresso?"
+  },
+  {
+   "w": "inglés",
+   "it": "inglese",
+   "pos": "adj",
+   "note": "femminile: inglesa",
+   "ex": "Mi jefe habla inglés muy bien.",
+   "ex_it": "Il mio capo parla molto bene inglese."
+  },
+  {
+   "w": "viajar",
+   "it": "viaggiare",
+   "pos": "v",
+   "note": "",
+   "ex": "Me gusta viajar en tren.",
+   "ex_it": "Mi piace viaggiare in treno."
+  },
+  {
+   "w": "el destino",
+   "it": "destinazione, destino",
+   "pos": "n",
+   "note": "",
+   "ex": "Nuestro destino es Barcelona.",
+   "ex_it": "La nostra destinazione è Barcellona."
+  },
+  {
+   "w": "la visita",
+   "it": "visita",
+   "pos": "n",
+   "note": "",
+   "ex": "La visita al museo dura una hora.",
+   "ex_it": "La visita al museo dura un'ora."
+  },
+  {
+   "w": "la salida",
+   "it": "uscita, partenza",
+   "pos": "n",
+   "note": "",
+   "ex": "La salida está a la derecha.",
+   "ex_it": "L'uscita è a destra."
+  },
+  {
+   "w": "visitar",
+   "it": "visitare",
+   "pos": "v",
+   "note": "",
+   "ex": "Queremos visitar Granada.",
+   "ex_it": "Vogliamo visitare Granada."
+  },
+  {
+   "w": "francés",
+   "it": "francese",
+   "pos": "adj",
+   "note": "femminile: francesa",
+   "ex": "Mi vecina es francesa.",
+   "ex_it": "La mia vicina è francese."
+  },
+  {
+   "w": "la isla",
+   "it": "isola",
+   "pos": "n",
+   "note": "",
+   "ex": "Pasamos las vacaciones en una isla.",
+   "ex_it": "Passiamo le vacanze su un'isola."
+  },
+  {
+   "w": "alemán",
+   "it": "tedesco",
+   "pos": "adj",
+   "note": "femminile: alemana",
+   "ex": "Mi socio es alemán.",
+   "ex_it": "Il mio socio è tedesco."
+  },
+  {
+   "w": "el vuelo",
+   "it": "volo",
+   "pos": "n",
+   "note": "",
+   "ex": "El vuelo sale con retraso.",
+   "ex_it": "Il volo parte in ritardo."
+  },
+  {
+   "w": "americano",
+   "it": "americano",
+   "pos": "adj",
+   "note": "femminile: americana",
+   "ex": "Mi entrenador es americano.",
+   "ex_it": "Il mio allenatore è americano."
+  },
+  {
+   "w": "la montaña",
+   "it": "montagna",
+   "pos": "n",
+   "note": "",
+   "ex": "Subimos a la montaña en verano.",
+   "ex_it": "Saliamo in montagna d'estate."
+  },
+  {
+   "w": "la playa",
+   "it": "spiaggia",
+   "pos": "n",
+   "note": "",
+   "ex": "Hoy vamos a la playa.",
+   "ex_it": "Oggi andiamo in spiaggia."
+  },
+  {
+   "w": "nacional",
+   "it": "nazionale",
+   "pos": "adj",
+   "note": "vale per maschile e femminile",
+   "ex": "Es un vuelo nacional.",
+   "ex_it": "È un volo nazionale."
+  },
+  {
+   "w": "el paseo",
+   "it": "passeggiata",
+   "pos": "n",
+   "note": "",
+   "ex": "Damos un paseo después de comer.",
+   "ex_it": "Facciamo una passeggiata dopo mangiato."
+  },
+  {
+   "w": "la costa",
+   "it": "costa",
+   "pos": "n",
+   "note": "",
+   "ex": "La costa es muy bonita.",
+   "ex_it": "La costa è molto bella."
+  },
+  {
+   "w": "el extranjero",
+   "it": "straniero, estero",
+   "pos": "n",
+   "note": "",
+   "ex": "Mi hermana vive en el extranjero.",
+   "ex_it": "Mia sorella vive all'estero."
+  },
+  {
+   "w": "la lengua",
+   "it": "lingua",
+   "pos": "n",
+   "note": "anche la lingua del corpo",
+   "ex": "Quiero aprender una lengua nueva.",
+   "ex_it": "Voglio imparare una lingua nuova."
+  },
+  {
+   "w": "la aventura",
+   "it": "avventura",
+   "pos": "n",
+   "note": "",
+   "ex": "El viaje fue una gran aventura.",
+   "ex_it": "Il viaggio è stato una grande avventura."
+  },
+  {
+   "w": "el piloto",
+   "it": "pilota",
+   "pos": "n",
+   "note": "",
+   "ex": "El piloto habla con los pasajeros.",
+   "ex_it": "Il pilota parla con i passeggeri."
+  },
+  {
+   "w": "la maleta",
+   "it": "valigia",
+   "pos": "n",
+   "note": "",
+   "ex": "Mi maleta pesa mucho.",
+   "ex_it": "La mia valigia pesa molto."
+  },
+  {
+   "w": "la moneda",
+   "it": "moneta, valuta",
+   "pos": "n",
+   "note": "anche la moneta spicciola",
+   "ex": "¿Qué moneda usan en este país?",
+   "ex_it": "Che moneta usano in questo paese?"
+  },
+  {
+   "w": "el billete",
+   "it": "biglietto",
+   "pos": "n",
+   "note": "in America Latina: el boleto",
+   "ex": "Quiero un billete para Madrid.",
+   "ex_it": "Vorrei un biglietto per Madrid."
+  },
+  {
+   "w": "la frontera",
+   "it": "frontiera, confine",
+   "pos": "n",
+   "note": "",
+   "ex": "La frontera está a diez kilómetros.",
+   "ex_it": "Il confine è a dieci chilometri."
+  },
+  {
+   "w": "italiano",
+   "it": "italiano",
+   "pos": "adj",
+   "note": "femminile: italiana",
+   "ex": "Soy italiano y hablo poco español.",
+   "ex_it": "Sono italiano e parlo poco spagnolo."
+  },
+  {
+   "w": "español",
+   "it": "spagnolo",
+   "pos": "adj",
+   "note": "femminile: española",
+   "ex": "Mi profesora es española.",
+   "ex_it": "La mia insegnante è spagnola."
+  },
+  {
+   "w": "internacional",
+   "it": "internazionale",
+   "pos": "adj",
+   "note": "vale per maschile e femminile",
+   "ex": "Es un vuelo internacional.",
+   "ex_it": "È un volo internazionale."
+  },
+  {
+   "w": "el pasajero",
+   "it": "passeggero",
+   "pos": "n",
+   "note": "femminile: la pasajera",
+   "ex": "Los pasajeros esperan en la puerta.",
+   "ex_it": "I passeggeri aspettano al cancello."
+  },
+  {
+   "w": "pasear",
+   "it": "passeggiare",
+   "pos": "v",
+   "note": "",
+   "ex": "Me gusta pasear por la ciudad.",
+   "ex_it": "Mi piace passeggiare per la città."
+  },
+  {
+   "w": "el boleto",
+   "it": "biglietto",
+   "pos": "n",
+   "note": "in Spagna si dice di più \"billete\"",
+   "ex": "¿Dónde compro el boleto?",
+   "ex_it": "Dove compro il biglietto?"
+  },
+  {
+   "w": "el pasaporte",
+   "it": "passaporto",
+   "pos": "n",
+   "note": "",
+   "ex": "Necesito mi pasaporte.",
+   "ex_it": "Mi serve il mio passaporto."
+  }
+ ],
+ "grammar": {
+  "title": "Verbi con dittongo (e→ie, o→ue, e→i)",
+  "text": [
+   "Alcuni verbi cambiano la vocale della radice quando è accentata: e→ie (querer: quiero), o→ue (poder: puedo), e→i (pedir: pido). Il cambio avviene con yo, tú, él e ellos, ma non con nosotros e vosotros.",
+   "Per ricordarlo si dice che è una «scarpa»: le forme nosotros e vosotros restano regolari, come nell'infinito. Esempio: «volar → vuelo, vuelas, vuela, volamos, voláis, vuelan».",
+   "Anche in italiano succede qualcosa di simile: «noi usciamo, io esco». Impara i verbi più comuni come blocchi: querer, poder, volver, pedir, empezar, dormir."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "querer (e→ie)",
+    "poder (o→ue)",
+    "pedir (e→i)"
+   ],
+   "rows": [
+    [
+     "yo",
+     "quiero",
+     "puedo",
+     "pido"
+    ],
+    [
+     "tú",
+     "quieres",
+     "puedes",
+     "pides"
+    ],
+    [
+     "él, ella, usted",
+     "quiere",
+     "puede",
+     "pide"
+    ],
+    [
+     "nosotros",
+     "queremos",
+     "podemos",
+     "pedimos"
+    ],
+    [
+     "vosotros",
+     "queréis",
+     "podéis",
+     "pedís"
+    ],
+    [
+     "ellos, ustedes",
+     "quieren",
+     "pueden",
+     "piden"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Quiero un billete para Sevilla.",
+    "it": "Vorrei un biglietto per Siviglia."
+   },
+   {
+    "t": "¿Puedes ayudarme con la maleta?",
+    "it": "Puoi aiutarmi con la valigia?"
+   },
+   {
+    "t": "Pedimos agua en el avión.",
+    "it": "Chiediamo acqua in aereo."
+   },
+   {
+    "t": "El vuelo empieza a las ocho.",
+    "it": "Il volo inizia alle otto."
+   },
+   {
+    "t": "Vuelvo a casa el domingo.",
+    "it": "Torno a casa domenica."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "In aeroporto",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Buenos días. Quiero facturar esta maleta.",
+    "it": "Buongiorno. Vorrei fare il check-in di questa valigia."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Claro. ¿Me da su pasaporte y su billete?",
+    "it": "Certo. Mi dà il suo passaporto e il suo biglietto?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Aquí tiene. Mi vuelo es a Roma.",
+    "it": "Ecco. Il mio volo è per Roma."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Perfecto. La salida es la puerta doce.",
+    "it": "Perfetto. L'uscita è il cancello dodici."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿A qué hora empieza el embarque?",
+    "it": "A che ora inizia l'imbarco?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "A las diez y media. El vuelo sale a las once.",
+    "it": "Alle dieci e mezza. Il volo parte alle undici."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿Puedo llevar esta bolsa en la mano?",
+    "it": "Posso portare questa borsa a mano?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Sí, puede. Pero la maleta pesa mucho.",
+    "it": "Sì, può. Ma la valigia pesa molto."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Entonces pago el cambio de peso.",
+    "it": "Allora pago la differenza di peso."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "No hace falta, está bien. ¡Buen viaje!",
+    "it": "Non serve, va bene. Buon viaggio!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Quiero un billete de ida y vuelta.",
+   "it": "Vorrei un biglietto di andata e ritorno."
+  },
+  {
+   "t": "¿A qué hora sale el tren?",
+   "it": "A che ora parte il treno?"
+  },
+  {
+   "t": "¿Dónde está la salida?",
+   "it": "Dov'è l'uscita?"
+  },
+  {
+   "t": "He perdido mi maleta.",
+   "it": "Ho perso la mia valigia."
+  },
+  {
+   "t": "¿Puede repetir, por favor?",
+   "it": "Può ripetere, per favore?"
+  },
+  {
+   "t": "Hablo un poco de español.",
+   "it": "Parlo un po' di spagnolo."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Vorrei un biglietto per Madrid.»",
+   "a": "Quiero un billete para Madrid."
+  },
+  {
+   "q": "Completa: «¿___ ayudarme?» (tu, poder)",
+   "a": "¿Puedes ayudarme?"
+  },
+  {
+   "q": "Scegli: «Nosotros (pedimos / pidemos) agua.»",
+   "a": "Nosotros pedimos agua."
+  },
+  {
+   "q": "Traduci: «Il mio volo parte alle otto.»",
+   "a": "Mi vuelo sale a las ocho."
+  },
+  {
+   "q": "Completa: «Mañana ___ a Roma.» (io, volar)",
+   "a": "Mañana vuelo a Roma."
+  },
+  {
+   "q": "Traduci: «Dov'è il mio passaporto?»",
+   "a": "¿Dónde está mi pasaporte?"
+  },
+  {
+   "q": "Traduci: «Mia sorella è francese.»",
+   "a": "Mi hermana es francesa."
+  },
+  {
+   "q": "Completa: «Ellos ___ a casa el domingo.» (volver)",
+   "a": "Ellos vuelven a casa el domingo."
+  }
+ ],
+ "tip": "In Spagna si dice «billete» per il biglietto del treno o dell'aereo, mentre in America Latina si usa «boleto». Per i treni ad alta velocità, AVE, conviene prenotare con anticipo."
+}

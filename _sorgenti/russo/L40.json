@@ -1,0 +1,665 @@
+{
+ "n": 40,
+ "title": "Parole utili 2",
+ "intro": "In questa lezione impari 50 parole utili per fare un colloquio di lavoro e per parlare di tutti i giorni: «costante», «insistere», «principio», «strumento», «gelato». Impari anche i sei casi russi in una tabella riassuntiva, un ripasso importante di tutto il corso. Ti serve per consolidare le basi.",
+ "words": [
+  {
+   "w": "постоя́нный",
+   "tr": "pastaiànnyi",
+   "it": "costante, permanente",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "У меня́ постоя́нная рабо́та.",
+   "ex_it": "Ho un lavoro fisso."
+  },
+  {
+   "w": "замени́ть",
+   "tr": "zaminìt'",
+   "it": "sostituire",
+   "pos": "v",
+   "note": "pf. (impf. заменя́ть); я заменю́, ты заме́нишь",
+   "ex": "Ты мо́жешь замени́ть меня́?",
+   "ex_it": "Puoi sostituirmi?"
+  },
+  {
+   "w": "сбить",
+   "tr": "zbit'",
+   "it": "abbattere, far cadere",
+   "pos": "v",
+   "note": "pf. (impf. сбива́ть); я собью́, ты собьёшь",
+   "ex": "Ве́тер сбил мою́ ша́пку.",
+   "ex_it": "Il vento ha fatto cadere il mio cappello."
+  },
+  {
+   "w": "дре́вний",
+   "tr": "drèvnii",
+   "it": "antico",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Рим дре́вний го́род.",
+   "ex_it": "Roma è una città antica."
+  },
+  {
+   "w": "упомина́ть",
+   "tr": "upaminàt'",
+   "it": "menzionare",
+   "pos": "v",
+   "note": "impf. (pf. упомяну́ть); я упомина́ю",
+   "ex": "Он не упомина́л об э́том.",
+   "ex_it": "Non ne ha parlato."
+  },
+  {
+   "w": "пре́жний",
+   "tr": "prèzhnii",
+   "it": "precedente, di prima",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Он верну́лся на пре́жнее ме́сто.",
+   "ex_it": "È tornato al posto di prima."
+  },
+  {
+   "w": "буква́льно",
+   "tr": "bukvàl'na",
+   "it": "letteralmente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Я буква́льно ничего́ не понима́ю.",
+   "ex_it": "Non capisco letteralmente niente."
+  },
+  {
+   "w": "наста́ивать",
+   "tr": "nastàivat'",
+   "it": "insistere",
+   "pos": "v",
+   "note": "impf. (pf. настоя́ть); я наста́иваю",
+   "ex": "Врач наста́ивает на о́тдыхе.",
+   "ex_it": "Il medico insiste sul riposo."
+  },
+  {
+   "w": "ску́чно",
+   "tr": "skùcna",
+   "it": "noioso, (mi) annoio",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Мне здесь ску́чно.",
+   "ex_it": "Qui mi annoio."
+  },
+  {
+   "w": "солга́ть",
+   "tr": "salgàt'",
+   "it": "mentire",
+   "pos": "v",
+   "note": "pf. (impf. лгать); я солгу́, ты солжёшь; passato солга́л",
+   "ex": "Он солга́л нам.",
+   "ex_it": "Ci ha mentito."
+  },
+  {
+   "w": "есте́ственно",
+   "tr": "istèstvinna",
+   "it": "naturalmente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Есте́ственно, я согла́сен.",
+   "ex_it": "Naturalmente sono d'accordo."
+  },
+  {
+   "w": "ни́же",
+   "tr": "nìzhi",
+   "it": "più in basso",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Положи́ су́мку ни́же.",
+   "ex_it": "Metti la borsa più in basso."
+  },
+  {
+   "w": "ненадо́лго",
+   "tr": "ninadòlga",
+   "it": "per poco tempo",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Я ухожу́ ненадо́лго.",
+   "ex_it": "Esco per poco."
+  },
+  {
+   "w": "наста́ть",
+   "tr": "nastàt'",
+   "it": "arrivare, giungere (di un momento)",
+   "pos": "v",
+   "note": "pf.; наста́нет",
+   "ex": "Наста́ла зима́.",
+   "ex_it": "È arrivato l'inverno."
+  },
+  {
+   "w": "невероя́тный",
+   "tr": "niviraiàtnyi",
+   "it": "incredibile",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Э́то невероя́тная исто́рия.",
+   "ex_it": "È una storia incredibile."
+  },
+  {
+   "w": "тре́боваться",
+   "tr": "trèbavatsa",
+   "it": "essere necessario, servire",
+   "pos": "v",
+   "note": "impf. (pf. потре́боваться); тре́буется",
+   "ex": "Тре́буется администра́тор в спортза́л.",
+   "ex_it": "Si cerca un amministratore per la palestra."
+  },
+  {
+   "w": "око́нчить",
+   "tr": "akòncit'",
+   "it": "terminare, finire",
+   "pos": "v",
+   "note": "pf.; я око́нчу, ты око́нчишь",
+   "ex": "Он око́нчил университе́т.",
+   "ex_it": "Ha finito l'università."
+  },
+  {
+   "w": "нелегко́",
+   "tr": "nilikkò",
+   "it": "non facile",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Мне нелегко́ встава́ть ра́но.",
+   "ex_it": "Non è facile per me alzarmi presto."
+  },
+  {
+   "w": "гро́мкий",
+   "tr": "gròmkii",
+   "it": "forte, a voce alta",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "У него́ гро́мкий го́лос.",
+   "ex_it": "Ha una voce forte."
+  },
+  {
+   "w": "при́нцип",
+   "tr": "prìntsip",
+   "it": "principio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то вопро́с при́нципа.",
+   "ex_it": "È una questione di principio."
+  },
+  {
+   "w": "волше́бный",
+   "tr": "valshèbnyi",
+   "it": "magico",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Э́то волше́бное сло́во.",
+   "ex_it": "È una parola magica."
+  },
+  {
+   "w": "прожи́ть",
+   "tr": "prazhìt'",
+   "it": "vivere (per un certo tempo)",
+   "pos": "v",
+   "note": "pf.; я проживу́, ты проживёшь",
+   "ex": "Он про́жил здесь де́сять лет.",
+   "ex_it": "Ha vissuto qui dieci anni."
+  },
+  {
+   "w": "попроща́ться",
+   "tr": "paprasciàtsa",
+   "it": "salutare, congedarsi",
+   "pos": "v",
+   "note": "pf.; я попроща́юсь",
+   "ex": "Я хочу́ попроща́ться с дру́гом.",
+   "ex_it": "Voglio salutare un amico."
+  },
+  {
+   "w": "замолча́ть",
+   "tr": "zamalciàt'",
+   "it": "tacere, smettere di parlare",
+   "pos": "v",
+   "note": "pf.; я замолчу́, ты замолчи́шь",
+   "ex": "Он вдруг замолча́л.",
+   "ex_it": "Ha smesso di parlare all'improvviso."
+  },
+  {
+   "w": "простра́нство",
+   "tr": "prastrànstva",
+   "it": "spazio",
+   "pos": "n",
+   "note": "n.",
+   "ex": "В за́ле мно́го простра́нства.",
+   "ex_it": "In sala c'è molto spazio."
+  },
+  {
+   "w": "жале́ть",
+   "tr": "zhalèt'",
+   "it": "dispiacersi, rimpiangere",
+   "pos": "v",
+   "note": "impf.; я жале́ю",
+   "ex": "Я не жале́ю об э́том.",
+   "ex_it": "Non ne sono pentito."
+  },
+  {
+   "w": "о́бласть",
+   "tr": "òblast'",
+   "it": "ambito, regione",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Он рабо́тает в о́бласти спо́рта.",
+   "ex_it": "Lavora nell'ambito dello sport."
+  },
+  {
+   "w": "инструме́нт",
+   "tr": "instrumènt",
+   "it": "strumento",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то хоро́ший инструме́нт.",
+   "ex_it": "È un buon strumento."
+  },
+  {
+   "w": "гнев",
+   "tr": "gnef",
+   "it": "rabbia",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Он не мог сдержа́ть гнев.",
+   "ex_it": "Non riusciva a trattenere la rabbia."
+  },
+  {
+   "w": "зна́ние",
+   "tr": "znànie",
+   "it": "conoscenza",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Зна́ние — си́ла.",
+   "ex_it": "La conoscenza è potere."
+  },
+  {
+   "w": "бу́ква",
+   "tr": "bùkva",
+   "it": "lettera (dell'alfabeto)",
+   "pos": "n",
+   "note": "f.",
+   "ex": "В ру́сском алфави́те три́дцать три бу́квы.",
+   "ex_it": "L'alfabeto russo ha trentatré lettere."
+  },
+  {
+   "w": "очередно́й",
+   "tr": "acerednòi",
+   "it": "prossimo, ennesimo",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Наста́л очередно́й понеде́льник.",
+   "ex_it": "È arrivato un altro lunedì."
+  },
+  {
+   "w": "улы́бка",
+   "tr": "ulýpka",
+   "it": "sorriso",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У неё краси́вая улы́бка.",
+   "ex_it": "Ha un bel sorriso."
+  },
+  {
+   "w": "счита́ться",
+   "tr": "scitàtsa",
+   "it": "essere considerato",
+   "pos": "v",
+   "note": "impf.; я счита́юсь",
+   "ex": "Э́то счита́ется норма́льным.",
+   "ex_it": "È considerato normale."
+  },
+  {
+   "w": "внима́тельно",
+   "tr": "vnimàtil'na",
+   "it": "attentamente",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Слу́шай внима́тельно!",
+   "ex_it": "Ascolta attentamente!"
+  },
+  {
+   "w": "дави́ть",
+   "tr": "davìt'",
+   "it": "premere, schiacciare",
+   "pos": "v",
+   "note": "impf.; я давлю́, ты да́вишь",
+   "ex": "Не дави́ на кно́пку.",
+   "ex_it": "Non premere il pulsante."
+  },
+  {
+   "w": "дно",
+   "tr": "dno",
+   "it": "fondo",
+   "pos": "n",
+   "note": "n.; gen. дна",
+   "ex": "На дне мо́ря мно́го ры́бы.",
+   "ex_it": "Sul fondo del mare ci sono molti pesci."
+  },
+  {
+   "w": "перегово́ры",
+   "tr": "pirigavòry",
+   "it": "trattative, negoziati",
+   "pos": "n",
+   "note": "n. pl.",
+   "ex": "Перегово́ры иду́т уже́ час.",
+   "ex_it": "Le trattative vanno avanti da un'ora."
+  },
+  {
+   "w": "привле́чь",
+   "tr": "privlèc'",
+   "it": "attirare",
+   "pos": "v",
+   "note": "pf.; я привлеку́, ты привлечёшь; passato привлёк, привлекла́",
+   "ex": "Э́то привлекло́ моё внима́ние.",
+   "ex_it": "Questo ha attirato la mia attenzione."
+  },
+  {
+   "w": "владе́ть",
+   "tr": "vladèt'",
+   "it": "possedere, padroneggiare",
+   "pos": "v",
+   "note": "impf.; я владе́ю",
+   "ex": "Он владе́ет тремя́ языка́ми.",
+   "ex_it": "Padroneggia tre lingue."
+  },
+  {
+   "w": "жа́ловаться",
+   "tr": "zhàlavatsa",
+   "it": "lamentarsi",
+   "pos": "v",
+   "note": "impf. (pf. пожа́ловаться); я жа́луюсь",
+   "ex": "Не на что жа́ловаться.",
+   "ex_it": "Non c'è di che lamentarsi."
+  },
+  {
+   "w": "ча́стый",
+   "tr": "ciàstyi",
+   "it": "frequente",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Э́то ча́стая оши́бка.",
+   "ex_it": "È un errore frequente."
+  },
+  {
+   "w": "победи́тель",
+   "tr": "pabidìtil'",
+   "it": "vincitore",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Победи́тель получи́л приз.",
+   "ex_it": "Il vincitore ha ricevuto un premio."
+  },
+  {
+   "w": "эмо́ция",
+   "tr": "emòtsiia",
+   "it": "emozione",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Я не люблю́ скрыва́ть эмо́ции.",
+   "ex_it": "Non mi piace nascondere le emozioni."
+  },
+  {
+   "w": "вку́сный",
+   "tr": "fkùsnyi",
+   "it": "gustoso, buono",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Э́то о́чень вку́сный обе́д.",
+   "ex_it": "È un pranzo molto buono."
+  },
+  {
+   "w": "надо́лго",
+   "tr": "nadòlga",
+   "it": "per molto tempo",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Я уезжа́ю надо́лго.",
+   "ex_it": "Parto per molto tempo."
+  },
+  {
+   "w": "моро́женое",
+   "tr": "maròzhinai",
+   "it": "gelato",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Я люблю́ моро́женое.",
+   "ex_it": "Mi piace il gelato."
+  },
+  {
+   "w": "отказа́ть",
+   "tr": "atkazàt'",
+   "it": "rifiutare",
+   "pos": "v",
+   "note": "pf. (impf. отка́зывать); я откажу́, ты отка́жешь",
+   "ex": "Мне отказа́ли в ви́зе.",
+   "ex_it": "Mi hanno rifiutato il visto."
+  },
+  {
+   "w": "пункт",
+   "tr": "punkt",
+   "it": "punto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то пе́рвый пункт на́шего пла́на.",
+   "ex_it": "È il primo punto del nostro piano."
+  },
+  {
+   "w": "отсу́тствие",
+   "tr": "atsùtstvie",
+   "it": "assenza, mancanza",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Из-за отсу́тствия вре́мени мы спеши́м.",
+   "ex_it": "A causa della mancanza di tempo abbiamo fretta."
+  }
+ ],
+ "grammar": {
+  "title": "Ripasso: i sei casi in una tabella",
+  "text": [
+   "In russo i sostantivi cambiano finale secondo la funzione nella frase. I casi sono sei, e ciascuno risponde a una domanda.",
+   "Qui sotto vedi la parola кни́га («libro») in tutti i casi. Non imparare a memoria tutto: ricorda le domande e le preposizioni più frequenti.",
+   "Il nominativo è la forma del vocabolario; il genitivo si usa per «di» e dopo нет; il dativo per «a»; l'accusativo per l'oggetto diretto; lo strumentale per «con» e per lo strumento; il prepositivo dopo в, на, о."
+  ],
+  "table": {
+   "head": [
+    "Caso",
+    "Domanda",
+    "Esempio (кни́га)",
+    "Uso principale"
+   ],
+   "rows": [
+    [
+     "Nominativo",
+     "кто? что?",
+     "кни́га",
+     "soggetto"
+    ],
+    [
+     "Genitivo",
+     "кого́? чего́?",
+     "кни́ги",
+     "di, нет, у"
+    ],
+    [
+     "Dativo",
+     "кому́? чему́?",
+     "кни́ге",
+     "a (indirizzo), помога́ть"
+    ],
+    [
+     "Accusativo",
+     "кого́? что?",
+     "кни́гу",
+     "oggetto diretto"
+    ],
+    [
+     "Strumentale",
+     "кем? чем?",
+     "кни́гой",
+     "con, strumento"
+    ],
+    [
+     "Prepositivo",
+     "о ком? о чём?",
+     "о кни́ге",
+     "в, на, о"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Э́то моя́ кни́га.",
+    "it": "Questo è il mio libro."
+   },
+   {
+    "t": "У меня́ нет кни́ги.",
+    "it": "Non ho il libro."
+   },
+   {
+    "t": "Я чита́ю кни́гу.",
+    "it": "Leggo un libro."
+   },
+   {
+    "t": "Я пишу́ ру́чкой.",
+    "it": "Scrivo con la penna."
+   },
+   {
+    "t": "Мы говори́м о кни́ге.",
+    "it": "Parliamo del libro."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Un colloquio di lavoro",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Мари́я",
+    "t": "Здра́вствуйте! Я чита́ла объявле́ние: тре́буется администра́тор.",
+    "it": "Buongiorno! Ho letto l'annuncio: cercasi amministratore."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Да, здра́вствуйте. Расскажи́те о себе́.",
+    "it": "Sì, buongiorno. Mi parli di sé."
+   },
+   {
+    "s": "A",
+    "name": "Мари́я",
+    "t": "Я око́нчила университе́т и три го́да рабо́тала в клу́бе.",
+    "it": "Ho finito l'università e per tre anni ho lavorato in un club."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "У вас есть о́пыт перегово́ров?",
+    "it": "Ha esperienza di trattative?"
+   },
+   {
+    "s": "A",
+    "name": "Мари́я",
+    "t": "Да, я легко́ нахожу́ о́бщий язы́к с людьми́.",
+    "it": "Sì, trovo facilmente un linguaggio comune con la gente."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Вам нужна́ постоя́нная рабо́та?",
+    "it": "Le serve un lavoro fisso?"
+   },
+   {
+    "s": "A",
+    "name": "Мари́я",
+    "t": "Да, постоя́нная рабо́та для меня́ важна́.",
+    "it": "Sì, un lavoro fisso per me è importante."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Хорошо́. У нас оди́н при́нцип: внима́тельно слу́шать клие́нтов.",
+    "it": "Bene. Abbiamo un solo principio: ascoltare attentamente i clienti."
+   },
+   {
+    "s": "A",
+    "name": "Мари́я",
+    "t": "Я согла́сна. Для меня́ э́то есте́ственно.",
+    "it": "Sono d'accordo. Per me è naturale."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Отли́чно! Вы мо́жете нача́ть в понеде́льник?",
+    "it": "Ottimo! Può iniziare lunedì?"
+   },
+   {
+    "s": "A",
+    "name": "Мари́я",
+    "t": "Коне́чно! Спаси́бо! Вы не пожале́ете!",
+    "it": "Certo! Grazie! Non se ne pentirà!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Тре́буется администра́тор.",
+   "it": "Cercasi amministratore."
+  },
+  {
+   "t": "Мне здесь ску́чно.",
+   "it": "Qui mi annoio."
+  },
+  {
+   "t": "Я уезжа́ю ненадо́лго.",
+   "it": "Parto per poco tempo."
+  },
+  {
+   "t": "Слу́шай внима́тельно!",
+   "it": "Ascolta attentamente!"
+  },
+  {
+   "t": "Э́то невероя́тно!",
+   "it": "È incredibile!"
+  },
+  {
+   "t": "Я владе́ю италья́нским и ру́сским.",
+   "it": "Padroneggio l'italiano e il russo."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Cercasi amministratore.»",
+   "a": "Тре́буется администра́тор."
+  },
+  {
+   "q": "Traduci: «Ho un lavoro fisso.»",
+   "a": "У меня́ постоя́нная рабо́та."
+  },
+  {
+   "q": "Completa con il caso giusto: «Я пишу́ ___.» (con la penna, ру́чка)",
+   "a": "Я пишу́ ру́чкой."
+  },
+  {
+   "q": "Completa con il genitivo: «У меня́ нет ___.» (libro, кни́га)",
+   "a": "У меня́ нет кни́ги."
+  },
+  {
+   "q": "Traduci: «Mi piace il gelato.»",
+   "a": "Я люблю́ моро́женое."
+  },
+  {
+   "q": "Traduci: «Parliamo del libro.»",
+   "a": "Мы говори́м о кни́ге."
+  },
+  {
+   "q": "Traduci: «Ascolta attentamente!»",
+   "a": "Слу́шай внима́тельно!"
+  },
+  {
+   "q": "Traduci: «Non ne sono pentito.»",
+   "a": "Я не жале́ю об э́том."
+  }
+ ],
+ "tip": "Hai finito il corso: complimenti! Per consolidare, rileggi ogni settimana la tabella dei sei casi e prova a costruire una frase per ciascun caso con parole che hai imparato. Parlare ad alta voce ogni giorno, anche solo cinque minuti, vale più di un'ora di studio una volta a settimana."
+}

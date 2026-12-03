@@ -1,0 +1,639 @@
+{
+ "n": 35,
+ "title": "Problemi ed emergenze",
+ "intro": "In questa lezione impari le parole per i piccoli e grandi problemi: perdere qualcosa, un errore, un furto, chiamare aiuto. Impari anche a dire l'ora e la data in russo. Ti serve per chiedere aiuto e spiegare cosa è successo.",
+ "words": [
+  {
+   "w": "уби́ть",
+   "tr": "ubìt'",
+   "it": "uccidere, ammazzare",
+   "pos": "v",
+   "note": "pf. (impf. убива́ть); я убью́, ты убьёшь",
+   "ex": "Э́та жара́ меня́ уби́ла!",
+   "ex_it": "Questo caldo mi ha ammazzato!"
+  },
+  {
+   "w": "случи́ться",
+   "tr": "slucìtsa",
+   "it": "succedere",
+   "pos": "v",
+   "note": "pf. (impf. случа́ться); случи́тся",
+   "ex": "Что случи́лось?",
+   "ex_it": "Cosa è successo?"
+  },
+  {
+   "w": "пробле́ма",
+   "tr": "prablèma",
+   "it": "problema",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У меня́ пробле́ма с маши́ной.",
+   "ex_it": "Ho un problema con la macchina."
+  },
+  {
+   "w": "происходи́ть",
+   "tr": "praiskhadìt'",
+   "it": "accadere",
+   "pos": "v",
+   "note": "impf. (pf. произойти́); происхо́дит",
+   "ex": "Что здесь происхо́дит?",
+   "ex_it": "Cosa succede qui?"
+  },
+  {
+   "w": "слу́чай",
+   "tr": "slùciai",
+   "it": "caso, occasione",
+   "pos": "n",
+   "note": "m.",
+   "ex": "В э́том слу́чае я согла́сен.",
+   "ex_it": "In questo caso sono d'accordo."
+  },
+  {
+   "w": "поли́ция",
+   "tr": "palìtsiia",
+   "it": "polizia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Позвони́те в поли́цию!",
+   "ex_it": "Chiamate la polizia!"
+  },
+  {
+   "w": "произойти́",
+   "tr": "praizaitì",
+   "it": "accadere",
+   "pos": "v",
+   "note": "pf. (impf. происходи́ть); passato произошёл, произошла́, произошло́",
+   "ex": "Что произошло́ вчера́?",
+   "ex_it": "Cosa è successo ieri?"
+  },
+  {
+   "w": "потеря́ть",
+   "tr": "patiriàt'",
+   "it": "perdere",
+   "pos": "v",
+   "note": "pf. (impf. теря́ть); я потеря́ю",
+   "ex": "Я потеря́л ключи́.",
+   "ex_it": "Ho perso le chiavi."
+  },
+  {
+   "w": "мёртвый",
+   "tr": "miòrtvyi",
+   "it": "morto",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Латы́нь мёртвый язы́к.",
+   "ex_it": "Il latino è una lingua morta."
+  },
+  {
+   "w": "убива́ть",
+   "tr": "ubivàt'",
+   "it": "uccidere, distruggere",
+   "pos": "v",
+   "note": "impf. (pf. уби́ть); я убива́ю",
+   "ex": "Стресс убива́ет здоро́вье.",
+   "ex_it": "Lo stress distrugge la salute."
+  },
+  {
+   "w": "суд",
+   "tr": "sut",
+   "it": "tribunale",
+   "pos": "n",
+   "note": "m.; gen. суда́",
+   "ex": "Суд нахо́дится в це́нтре го́рода.",
+   "ex_it": "Il tribunale si trova in centro città."
+  },
+  {
+   "w": "оши́бка",
+   "tr": "ashìpka",
+   "it": "errore",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то моя́ оши́бка.",
+   "ex_it": "È un mio errore."
+  },
+  {
+   "w": "ситуа́ция",
+   "tr": "situàtsiia",
+   "it": "situazione",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Ситуа́ция о́чень сло́жная.",
+   "ex_it": "La situazione è molto complicata."
+  },
+  {
+   "w": "полице́йский",
+   "tr": "palitsèiskii",
+   "it": "poliziotto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Полице́йский помо́г нам.",
+   "ex_it": "Il poliziotto ci ha aiutato."
+  },
+  {
+   "w": "укра́сть",
+   "tr": "ukràst'",
+   "it": "rubare",
+   "pos": "v",
+   "note": "pf. (impf. красть); я украду́, ты украдёшь; passato укра́л",
+   "ex": "У меня́ укра́ли телефо́н.",
+   "ex_it": "Mi hanno rubato il telefono."
+  },
+  {
+   "w": "пропа́сть",
+   "tr": "prapàst'",
+   "it": "sparire, andare perso",
+   "pos": "v",
+   "note": "pf.; я пропаду́, ты пропадёшь; passato пропа́л",
+   "ex": "У меня́ пропа́л кошелёк.",
+   "ex_it": "Mi è sparito il portafoglio."
+  },
+  {
+   "w": "зако́н",
+   "tr": "zakòn",
+   "it": "legge",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то про́тив зако́на.",
+   "ex_it": "È contro la legge."
+  },
+  {
+   "w": "вы́звать",
+   "tr": "výzvat'",
+   "it": "chiamare, convocare",
+   "pos": "v",
+   "note": "pf. (impf. вызыва́ть); я вы́зову, ты вы́зовешь",
+   "ex": "Вы́зовите ско́рую по́мощь!",
+   "ex_it": "Chiamate l'ambulanza!"
+  },
+  {
+   "w": "сбежа́ть",
+   "tr": "zbizhàt'",
+   "it": "scappare",
+   "pos": "v",
+   "note": "pf.; я сбегу́, ты сбежи́шь",
+   "ex": "Соба́ка сбежа́ла из до́ма.",
+   "ex_it": "Il cane è scappato di casa."
+  },
+  {
+   "w": "уничто́жить",
+   "tr": "unictòzhit'",
+   "it": "distruggere",
+   "pos": "v",
+   "note": "pf. (impf. уничтожа́ть); я уничто́жу, ты уничто́жишь",
+   "ex": "Дождь уничто́жил на́ши пла́ны.",
+   "ex_it": "La pioggia ha distrutto i nostri piani."
+  },
+  {
+   "w": "исче́знуть",
+   "tr": "iscèznut'",
+   "it": "scomparire",
+   "pos": "v",
+   "note": "pf.; passato исче́з, исче́зла",
+   "ex": "Мой телефо́н исче́з!",
+   "ex_it": "Il mio telefono è sparito!"
+  },
+  {
+   "w": "подозрева́ть",
+   "tr": "padazrivàt'",
+   "it": "sospettare",
+   "pos": "v",
+   "note": "impf.; я подозрева́ю",
+   "ex": "Я подозрева́ю, что он зна́ет.",
+   "ex_it": "Sospetto che lui lo sappia."
+  },
+  {
+   "w": "поги́бнуть",
+   "tr": "paghìbnut'",
+   "it": "perire, morire",
+   "pos": "v",
+   "note": "pf.; passato поги́б, поги́бла",
+   "ex": "В фи́льме геро́й чуть не поги́б.",
+   "ex_it": "Nel film l'eroe rischia di morire."
+  },
+  {
+   "w": "теря́ть",
+   "tr": "tiriàt'",
+   "it": "perdere",
+   "pos": "v",
+   "note": "impf. (pf. потеря́ть); я теря́ю",
+   "ex": "Не теря́й вре́мя!",
+   "ex_it": "Non perdere tempo!"
+  },
+  {
+   "w": "вы́жить",
+   "tr": "výzhit'",
+   "it": "sopravvivere",
+   "pos": "v",
+   "note": "pf. (impf. выжива́ть); я вы́живу",
+   "ex": "Он вы́жил по́сле ава́рии.",
+   "ex_it": "È sopravvissuto dopo l'incidente."
+  },
+  {
+   "w": "слома́ть",
+   "tr": "slamàt'",
+   "it": "rompere",
+   "pos": "v",
+   "note": "pf. (impf. лома́ть); я слома́ю",
+   "ex": "Я слома́л телефо́н.",
+   "ex_it": "Ho rotto il telefono."
+  },
+  {
+   "w": "ошиба́ться",
+   "tr": "ashibàtsa",
+   "it": "sbagliarsi",
+   "pos": "v",
+   "note": "impf. (pf. ошиби́ться); я ошиба́юсь",
+   "ex": "Все иногда́ ошиба́ются.",
+   "ex_it": "Tutti sbagliano ogni tanto."
+  },
+  {
+   "w": "ложь",
+   "tr": "losh'",
+   "it": "bugia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Ложь — э́то пло́хо.",
+   "ex_it": "La bugia è sbagliata."
+  },
+  {
+   "w": "вызыва́ть",
+   "tr": "vyzyvàt'",
+   "it": "chiamare, provocare",
+   "pos": "v",
+   "note": "impf. (pf. вы́звать); я вызыва́ю",
+   "ex": "Э́то вызыва́ет пробле́мы.",
+   "ex_it": "Questo provoca dei problemi."
+  },
+  {
+   "w": "положе́ние",
+   "tr": "palazhènie",
+   "it": "situazione, posizione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Положе́ние о́чень тру́дное.",
+   "ex_it": "La situazione è molto difficile."
+  },
+  {
+   "w": "испо́ртить",
+   "tr": "ispòrtit'",
+   "it": "rovinare",
+   "pos": "v",
+   "note": "pf. (impf. по́ртить); я испо́рчу, ты испо́ртишь",
+   "ex": "Дождь испо́ртил весь день.",
+   "ex_it": "La pioggia ha rovinato tutta la giornata."
+  },
+  {
+   "w": "разру́шить",
+   "tr": "razrùshit'",
+   "it": "distruggere, demolire",
+   "pos": "v",
+   "note": "pf. (impf. разруша́ть); я разру́шу, ты разру́шишь",
+   "ex": "Ста́рый дом реши́ли разру́шить.",
+   "ex_it": "Hanno deciso di demolire la vecchia casa."
+  },
+  {
+   "w": "неприя́тность",
+   "tr": "nipriiàtnast'",
+   "it": "guaio, seccatura",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У меня́ на рабо́те неприя́тности.",
+   "ex_it": "Ho dei guai al lavoro."
+  },
+  {
+   "w": "рискова́ть",
+   "tr": "riskavàt'",
+   "it": "rischiare",
+   "pos": "v",
+   "note": "impf.; я ри́скую, ты ри́скуешь",
+   "ex": "Я не люблю́ рискова́ть.",
+   "ex_it": "Non mi piace rischiare."
+  },
+  {
+   "w": "вы́зов",
+   "tr": "výzaf",
+   "it": "chiamata, sfida",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то серьёзный вы́зов.",
+   "ex_it": "È una sfida seria."
+  },
+  {
+   "w": "случа́ться",
+   "tr": "sluciàtsa",
+   "it": "succedere",
+   "pos": "v",
+   "note": "impf. (pf. случи́ться); случа́ется",
+   "ex": "Таки́е ве́щи случа́ются.",
+   "ex_it": "Cose così succedono."
+  },
+  {
+   "w": "угрожа́ть",
+   "tr": "ugrazhàt'",
+   "it": "minacciare",
+   "pos": "v",
+   "note": "impf.; я угрожа́ю + dativo",
+   "ex": "Дождь угрожа́ет на́шему пикнику́.",
+   "ex_it": "La pioggia minaccia il nostro picnic."
+  },
+  {
+   "w": "беда́",
+   "tr": "bidà",
+   "it": "guaio, disgrazia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Не беда́, всё бу́дет хорошо́.",
+   "ex_it": "Non è grave, andrà tutto bene."
+  },
+  {
+   "w": "ошиби́ться",
+   "tr": "ashibìtsa",
+   "it": "sbagliare",
+   "pos": "v",
+   "note": "pf. (impf. ошиба́ться); я ошибу́сь, ты ошибёшься",
+   "ex": "Я оши́бся но́мером.",
+   "ex_it": "Ho sbagliato numero."
+  },
+  {
+   "w": "поте́ря",
+   "tr": "patèria",
+   "it": "perdita",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то больша́я поте́ря для кома́нды.",
+   "ex_it": "È una grande perdita per la squadra."
+  },
+  {
+   "w": "па́дать",
+   "tr": "pàdat'",
+   "it": "cadere",
+   "pos": "v",
+   "note": "impf. (pf. упа́сть); я па́даю",
+   "ex": "Он ча́сто па́дает с велосипе́да.",
+   "ex_it": "Cade spesso dalla bicicletta."
+  },
+  {
+   "w": "застря́ть",
+   "tr": "zastriàt'",
+   "it": "restare bloccato",
+   "pos": "v",
+   "note": "pf.; я застря́ну",
+   "ex": "Мы застря́ли в про́бке.",
+   "ex_it": "Siamo rimasti bloccati nel traffico."
+  },
+  {
+   "w": "дра́ться",
+   "tr": "dràtsa",
+   "it": "picchiarsi, litigare",
+   "pos": "v",
+   "note": "impf.; я деру́сь, ты дерёшься",
+   "ex": "Де́ти не должны́ дра́ться.",
+   "ex_it": "I bambini non devono litigare."
+  },
+  {
+   "w": "разби́ть",
+   "tr": "razbìt'",
+   "it": "rompere",
+   "pos": "v",
+   "note": "pf. (impf. разбива́ть); я разобью́, ты разобьёшь",
+   "ex": "Я разби́л таре́лку.",
+   "ex_it": "Ho rotto un piatto."
+  },
+  {
+   "w": "наси́лие",
+   "tr": "nassìlie",
+   "it": "violenza",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Мы про́тив наси́лия.",
+   "ex_it": "Siamo contro la violenza."
+  },
+  {
+   "w": "внеза́пно",
+   "tr": "vnezàpna",
+   "it": "all'improvviso",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Внеза́пно начался́ дождь.",
+   "ex_it": "All'improvviso è cominciata la pioggia."
+  },
+  {
+   "w": "обману́ть",
+   "tr": "abmanùt'",
+   "it": "ingannare",
+   "pos": "v",
+   "note": "pf. (impf. обма́нывать); я обману́, ты обману́шь",
+   "ex": "Меня́ обману́ли в магази́не.",
+   "ex_it": "Mi hanno ingannato in un negozio."
+  },
+  {
+   "w": "наказа́ние",
+   "tr": "nakazànie",
+   "it": "punizione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то справедли́вое наказа́ние.",
+   "ex_it": "È una punizione giusta."
+  },
+  {
+   "w": "уби́тый",
+   "tr": "ubìtyi",
+   "it": "ucciso, distrutto",
+   "pos": "adj",
+   "note": "adj.; participio di уби́ть, in senso colloquiale «malridotto»",
+   "ex": "Э́та маши́на совсе́м уби́тая.",
+   "ex_it": "Questa macchina è proprio malridotta."
+  },
+  {
+   "w": "обма́нывать",
+   "tr": "abmànyvat'",
+   "it": "ingannare",
+   "pos": "v",
+   "note": "impf. (pf. обману́ть); я обма́нываю",
+   "ex": "Не обма́нывай меня́!",
+   "ex_it": "Non ingannarmi!"
+  }
+ ],
+ "grammar": {
+  "title": "Ore e date",
+  "text": [
+   "Per chiedere l'ora si dice «Кото́рый час?» o «Ско́лько вре́мени?». Si risponde con un numero e la parola час: 1 час, 2-4 часа́, da 5 in poi часо́в.",
+   "Per dire «alle cinque» si aggiunge в: «в пять часо́в». Per «all'una» si dice «в час».",
+   "Per le date si usa il numero ordinale neutro più il mese al genitivo: «пе́рвое ма́я» (il primo maggio). Dopo «quando?» tutto va al genitivo: «пе́рвого ма́я»."
+  ],
+  "table": {
+   "head": [
+    "Ora",
+    "Russo",
+    "Italiano"
+   ],
+   "rows": [
+    [
+     "1",
+     "в час",
+     "all'una"
+    ],
+    [
+     "2, 3, 4",
+     "в два часа́",
+     "alle due"
+    ],
+    [
+     "5-12",
+     "в пять часо́в",
+     "alle cinque"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Кото́рый час?",
+    "it": "Che ore sono?"
+   },
+   {
+    "t": "Уро́к в три часа́.",
+    "it": "La lezione è alle tre."
+   },
+   {
+    "t": "Мы встре́тимся в час.",
+    "it": "Ci vediamo all'una."
+   },
+   {
+    "t": "Конце́рт бу́дет пе́рвого ма́я.",
+    "it": "Il concerto sarà il primo maggio."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Ho perso la borsa",
+  "lines": [
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Здра́вствуйте! У меня́ пробле́ма: я потеря́ла су́мку.",
+    "it": "Buongiorno! Ho un problema: ho perso la borsa."
+   },
+   {
+    "s": "B",
+    "name": "Игорь",
+    "t": "Что случи́лось? Расскажи́те, пожа́луйста.",
+    "it": "Cosa è successo? Racconti, per favore."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Я была́ в кафе́. Когда́ я вы́шла, су́мки не бы́ло.",
+    "it": "Ero in un caffè. Quando sono uscita, la borsa non c'era."
+   },
+   {
+    "s": "B",
+    "name": "Игорь",
+    "t": "Мо́жет быть, её укра́ли? Что бы́ло в су́мке?",
+    "it": "Forse l'hanno rubata? Cosa c'era nella borsa?"
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Телефо́н, ключи́ и кошелёк.",
+    "it": "Il telefono, le chiavi e il portafoglio."
+   },
+   {
+    "s": "B",
+    "name": "Игорь",
+    "t": "Когда́ э́то произошло́?",
+    "it": "Quando è successo?"
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Сего́дня в три часа́. Я о́чень волну́юсь.",
+    "it": "Oggi alle tre. Sono molto preoccupata."
+   },
+   {
+    "s": "B",
+    "name": "Игорь",
+    "t": "Не беда́! Мы бу́дем иска́ть. Запиши́те свой но́мер.",
+    "it": "Non è grave! La cercheremo. Scriva il suo numero."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Хорошо́. Вот мой но́мер.",
+    "it": "Va bene. Ecco il mio numero."
+   },
+   {
+    "s": "B",
+    "name": "Игорь",
+    "t": "Спаси́бо. Мы позвони́м вам за́втра.",
+    "it": "Grazie. La chiameremo domani."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Большо́е спаси́бо! До свида́ния.",
+    "it": "Grazie mille! Arrivederci."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Помоги́те, пожа́луйста!",
+   "it": "Aiuto, per favore!"
+  },
+  {
+   "t": "Позвони́те в поли́цию!",
+   "it": "Chiamate la polizia!"
+  },
+  {
+   "t": "Вы́зовите ско́рую по́мощь!",
+   "it": "Chiamate l'ambulanza!"
+  },
+  {
+   "t": "Я потеря́л па́спорт.",
+   "it": "Ho perso il passaporto."
+  },
+  {
+   "t": "Что случи́лось?",
+   "it": "Cosa è successo?"
+  },
+  {
+   "t": "Не волну́йтесь!",
+   "it": "Non si preoccupi!"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Ho perso le chiavi.»",
+   "a": "Я потеря́л ключи́."
+  },
+  {
+   "q": "Traduci: «Cosa è successo?»",
+   "a": "Что случи́лось?"
+  },
+  {
+   "q": "Traduci: «Mi hanno rubato il telefono.»",
+   "a": "У меня́ укра́ли телефо́н."
+  },
+  {
+   "q": "Completa: «Уро́к в ___ часа́.» (tre)",
+   "a": "Уро́к в три часа́."
+  },
+  {
+   "q": "Completa con la parola giusta: «в пять ___» (ore)",
+   "a": "в пять часо́в"
+  },
+  {
+   "q": "Traduci: «Il concerto sarà il primo maggio.»",
+   "a": "Конце́рт бу́дет пе́рвого ма́я."
+  },
+  {
+   "q": "Scegli la forma giusta: «Не ___ вре́мя!» (теря́ть / потеря́ть). Traduci: «Non perdere tempo!»",
+   "a": "Не теря́й вре́мя!"
+  },
+  {
+   "q": "Traduci: «Chiamate l'ambulanza!»",
+   "a": "Вы́зовите ско́рую по́мощь!"
+  }
+ ],
+ "tip": "Il numero unico di emergenza in Russia è 112; si usa anche 101 (pompieri), 102 (polizia) e 103 (ambulanza). Impara bene la frase «Мне нужна́ по́мощь!» (ho bisogno di aiuto): in viaggio può servire."
+}

@@ -1,0 +1,663 @@
+{
+ "n": 12,
+ "title": "Salute e pronto soccorso",
+ "intro": "In questa lezione impari le parole per chiedere aiuto, descrivere un problema di salute e capirti con medici e infermieri. Sono parole che speri di non usare, ma è meglio conoscerle. Impari anche l'accusativo, il caso dell'oggetto.",
+ "words": [
+  {
+   "w": "до́ктор",
+   "tr": "dòktar",
+   "it": "dottore",
+   "pos": "n",
+   "note": "m.; pl. доктора́",
+   "ex": "До́ктор уже́ идёт.",
+   "ex_it": "Il dottore sta già arrivando."
+  },
+  {
+   "w": "умере́ть",
+   "tr": "umirèt'",
+   "it": "morire",
+   "pos": "v",
+   "note": "pf. (impf. умира́ть); умру́, умрёшь; passato у́мер, умерла́",
+   "ex": "Его́ де́душка у́мер в про́шлом году́.",
+   "ex_it": "Suo nonno è morto l'anno scorso."
+  },
+  {
+   "w": "смерть",
+   "tr": "smert'",
+   "it": "morte",
+   "pos": "n",
+   "note": "f.; gen. сме́рти",
+   "ex": "Э́то вопро́с жи́зни и сме́рти.",
+   "ex_it": "È una questione di vita o di morte."
+  },
+  {
+   "w": "по́мощь",
+   "tr": "pòmasc'",
+   "it": "aiuto",
+   "pos": "n",
+   "note": "f.; ско́рая по́мощь = ambulanza",
+   "ex": "Мне нужна́ по́мощь.",
+   "ex_it": "Ho bisogno di aiuto."
+  },
+  {
+   "w": "спасти́",
+   "tr": "spastì",
+   "it": "salvare",
+   "pos": "v",
+   "note": "pf. (impf. спаса́ть); спасу́, спасёшь; passato спас, спасла́",
+   "ex": "Врач спас ему́ жизнь.",
+   "ex_it": "Il medico gli ha salvato la vita."
+  },
+  {
+   "w": "безопа́сность",
+   "tr": "bizapàsnast'",
+   "it": "sicurezza",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Безопа́сность на пе́рвом ме́сте.",
+   "ex_it": "La sicurezza viene prima di tutto."
+  },
+  {
+   "w": "врач",
+   "tr": "vrac",
+   "it": "medico",
+   "pos": "n",
+   "note": "m.; gen. врача́",
+   "ex": "Врач сего́дня принима́ет до пяти́.",
+   "ex_it": "Il medico oggi riceve fino alle cinque."
+  },
+  {
+   "w": "опера́ция",
+   "tr": "apiràtsiia",
+   "it": "operazione",
+   "pos": "n",
+   "note": "f.",
+   "ex": "За́втра у отца́ опера́ция.",
+   "ex_it": "Domani mio padre ha un'operazione."
+  },
+  {
+   "w": "умира́ть",
+   "tr": "umiràt'",
+   "it": "morire",
+   "pos": "v",
+   "note": "impf. (pf. умере́ть); умира́ю, умира́ешь",
+   "ex": "Я умира́ю от уста́лости.",
+   "ex_it": "Muoio di stanchezza."
+  },
+  {
+   "w": "состоя́ние",
+   "tr": "sastaiànie",
+   "it": "stato, condizione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Состоя́ние больно́го ста́ло лу́чше.",
+   "ex_it": "Le condizioni del malato sono migliorate."
+  },
+  {
+   "w": "осторо́жный",
+   "tr": "astaròzhnyi",
+   "it": "prudente",
+   "pos": "adj",
+   "note": "",
+   "ex": "Он о́чень осторо́жный води́тель.",
+   "ex_it": "È un autista molto prudente."
+  },
+  {
+   "w": "пацие́нт",
+   "tr": "patsiènt",
+   "it": "paziente",
+   "pos": "n",
+   "note": "m.; f. пацие́нтка",
+   "ex": "Пацие́нт ждёт в коридо́ре.",
+   "ex_it": "Il paziente aspetta nel corridoio."
+  },
+  {
+   "w": "упа́сть",
+   "tr": "upàst'",
+   "it": "cadere",
+   "pos": "v",
+   "note": "pf. (impf. па́дать); упаду́, упадёшь; passato упа́л",
+   "ex": "Ребёнок упа́л с велосипе́да.",
+   "ex_it": "Il bambino è caduto dalla bicicletta."
+  },
+  {
+   "w": "опа́сный",
+   "tr": "apàsnyi",
+   "it": "pericoloso",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́та доро́га о́чень опа́сная.",
+   "ex_it": "Questa strada è molto pericolosa."
+  },
+  {
+   "w": "лека́рство",
+   "tr": "likàrstva",
+   "it": "medicina",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Вы принима́ете лека́рство?",
+   "ex_it": "Prende delle medicine?"
+  },
+  {
+   "w": "опа́сность",
+   "tr": "apàsnast'",
+   "it": "pericolo",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Здесь нет опа́сности.",
+   "ex_it": "Qui non c'è pericolo."
+  },
+  {
+   "w": "угро́за",
+   "tr": "ugròza",
+   "it": "minaccia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то не угро́за, а про́сьба.",
+   "ex_it": "Non è una minaccia ma una richiesta."
+  },
+  {
+   "w": "осторо́жно",
+   "tr": "astaròzhna",
+   "it": "con cautela",
+   "pos": "adv",
+   "note": "anche «Attenzione!»",
+   "ex": "Осторо́жно, пол мо́крый!",
+   "ex_it": "Attenzione, il pavimento è bagnato!"
+  },
+  {
+   "w": "боле́знь",
+   "tr": "balèzn'",
+   "it": "malattia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́та боле́знь не опа́сна.",
+   "ex_it": "Questa malattia non è pericolosa."
+  },
+  {
+   "w": "лаборато́рия",
+   "tr": "labaratòriia",
+   "it": "laboratorio",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Ана́лизы де́лают в лаборато́рии.",
+   "ex_it": "Le analisi si fanno in laboratorio."
+  },
+  {
+   "w": "иссле́дование",
+   "tr": "islèdavanie",
+   "it": "ricerca, esame",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Вам ну́жно иссле́дование.",
+   "ex_it": "Ha bisogno di un esame."
+  },
+  {
+   "w": "ра́нить",
+   "tr": "ràn'it'",
+   "it": "ferire",
+   "pos": "v",
+   "note": "impf. e pf.; ра́ню, ра́нишь; ра́нен = è ferito",
+   "ex": "Води́тель ра́нен в ру́ку.",
+   "ex_it": "L'autista è ferito a un braccio."
+  },
+  {
+   "w": "бере́менный",
+   "tr": "birèmennyi",
+   "it": "incinta",
+   "pos": "adj",
+   "note": "di solito al femminile: бере́менна",
+   "ex": "Моя́ жена́ бере́менна.",
+   "ex_it": "Mia moglie è incinta."
+  },
+  {
+   "w": "сре́дство",
+   "tr": "srètstva",
+   "it": "mezzo, rimedio",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то хоро́шее сре́дство от бо́ли.",
+   "ex_it": "È un buon rimedio contro il dolore."
+  },
+  {
+   "w": "медици́нский",
+   "tr": "miditsìnskii",
+   "it": "medico",
+   "pos": "adj",
+   "note": "",
+   "ex": "У нас есть медици́нский центр.",
+   "ex_it": "Abbiamo un centro medico."
+  },
+  {
+   "w": "ана́лиз",
+   "tr": "anàlis",
+   "it": "analisi",
+   "pos": "n",
+   "note": "m.; pl. ана́лизы",
+   "ex": "Мне ну́жно сдать ана́лиз кро́ви.",
+   "ex_it": "Devo fare un'analisi del sangue."
+  },
+  {
+   "w": "табле́тка",
+   "tr": "tablètka",
+   "it": "pastiglia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Прими́те табле́тку от головно́й бо́ли.",
+   "ex_it": "Prenda una pastiglia contro il mal di testa."
+  },
+  {
+   "w": "давле́ние",
+   "tr": "davlènie",
+   "it": "pressione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "У меня́ высо́кое давле́ние.",
+   "ex_it": "Ho la pressione alta."
+  },
+  {
+   "w": "опа́сно",
+   "tr": "apàsna",
+   "it": "pericoloso",
+   "pos": "adv",
+   "note": "",
+   "ex": "Здесь опа́сно пла́вать.",
+   "ex_it": "Qui è pericoloso nuotare."
+  },
+  {
+   "w": "ра́на",
+   "tr": "ràna",
+   "it": "ferita",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У него́ глубо́кая ра́на.",
+   "ex_it": "Ha una ferita profonda."
+  },
+  {
+   "w": "рак",
+   "tr": "rak",
+   "it": "cancro",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Рак — серьёзная боле́знь.",
+   "ex_it": "Il cancro è una malattia grave."
+  },
+  {
+   "w": "пострада́ть",
+   "tr": "postradàt'",
+   "it": "soffrire",
+   "pos": "v",
+   "note": "pf.; пострада́ю; anche «rimanere ferito»",
+   "ex": "В ава́рии никто́ не пострада́л.",
+   "ex_it": "Nell'incidente nessuno è rimasto ferito."
+  },
+  {
+   "w": "сро́чно",
+   "tr": "sròcna",
+   "it": "urgentemente",
+   "pos": "adv",
+   "note": "",
+   "ex": "Мне сро́чно ну́жен врач.",
+   "ex_it": "Ho urgente bisogno di un medico."
+  },
+  {
+   "w": "безопа́сный",
+   "tr": "bizapàsnyi",
+   "it": "sicuro",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то безопа́сное ме́сто.",
+   "ex_it": "È un posto sicuro."
+  },
+  {
+   "w": "лече́ние",
+   "tr": "lichènie",
+   "it": "cura",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Лече́ние бу́дет до́лгим.",
+   "ex_it": "La cura sarà lunga."
+  },
+  {
+   "w": "ава́рия",
+   "tr": "avàriia",
+   "it": "incidente",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Вчера́ на доро́ге была́ ава́рия.",
+   "ex_it": "Ieri c'è stato un incidente sulla strada."
+  },
+  {
+   "w": "риск",
+   "tr": "risk",
+   "it": "rischio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то большо́й риск.",
+   "ex_it": "È un grosso rischio."
+  },
+  {
+   "w": "спаса́ть",
+   "tr": "spasàt'",
+   "it": "salvare",
+   "pos": "v",
+   "note": "impf. (pf. спасти́); спаса́ю, спаса́ешь",
+   "ex": "Врачи́ спаса́ют жи́зни.",
+   "ex_it": "I medici salvano vite."
+  },
+  {
+   "w": "тра́вма",
+   "tr": "tràvma",
+   "it": "trauma, infortunio",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У него́ тра́вма ноги́.",
+   "ex_it": "Ha un infortunio alla gamba."
+  },
+  {
+   "w": "вред",
+   "tr": "vrèt",
+   "it": "danno",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Куре́ние — вред для здоро́вья.",
+   "ex_it": "Il fumo fa male alla salute."
+  },
+  {
+   "w": "пожа́р",
+   "tr": "pazhàr",
+   "it": "incendio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "В до́ме пожа́р!",
+   "ex_it": "C'è un incendio in casa!"
+  },
+  {
+   "w": "при́ступ",
+   "tr": "prìstup",
+   "it": "attacco, crisi",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У него́ при́ступ ка́шля.",
+   "ex_it": "Ha un attacco di tosse."
+  },
+  {
+   "w": "медсестра́",
+   "tr": "mitsistrà",
+   "it": "infermiera",
+   "pos": "n",
+   "note": "f.; pl. медсёстры",
+   "ex": "Медсестра́ измеря́ет давле́ние.",
+   "ex_it": "L'infermiera misura la pressione."
+  },
+  {
+   "w": "при́знак",
+   "tr": "prìznak",
+   "it": "segno",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то при́знак уста́лости.",
+   "ex_it": "È un segno di stanchezza."
+  },
+  {
+   "w": "отделе́ние",
+   "tr": "atdilènie",
+   "it": "reparto, sezione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Де́тское отделе́ние на тре́тьем этаже́.",
+   "ex_it": "Il reparto pediatrico è al terzo piano."
+  },
+  {
+   "w": "ви́рус",
+   "tr": "vìrus",
+   "it": "virus",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то но́вый ви́рус.",
+   "ex_it": "È un nuovo virus."
+  },
+  {
+   "w": "навреди́ть",
+   "tr": "navridìt'",
+   "it": "nuocere",
+   "pos": "v",
+   "note": "pf. (impf. вреди́ть); наврежу́, навреди́шь",
+   "ex": "Э́то лека́рство не навреди́т.",
+   "ex_it": "Questa medicina non farà male."
+  },
+  {
+   "w": "визи́т",
+   "tr": "vizìt",
+   "it": "visita",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Визи́т к врачу́ — в пя́тницу.",
+   "ex_it": "La visita dal medico è venerdì."
+  },
+  {
+   "w": "кли́ника",
+   "tr": "klìnika",
+   "it": "clinica",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́та кли́ника о́чень хоро́шая.",
+   "ex_it": "Questa clinica è molto buona."
+  },
+  {
+   "w": "температу́ра",
+   "tr": "timpiratùra",
+   "it": "temperatura",
+   "pos": "n",
+   "note": "f.; anche «febbre»",
+   "ex": "У ребёнка высо́кая температу́ра.",
+   "ex_it": "Il bambino ha la febbre alta."
+  }
+ ],
+ "grammar": {
+  "title": "L'accusativo: il complemento oggetto",
+  "text": [
+   "L'accusativo risponde alla domanda «chi? che cosa?» ed è il caso del complemento oggetto: Я принима́ю табле́тку (prendo una pastiglia). Solo alcune parole cambiano.",
+   "I nomi femminili in -а diventano -у, quelli in -я diventano -ю: табле́тка → табле́тку, семья́ → семью́. I femminili in -ь, i maschili che indicano cose e i neutri non cambiano: ана́лиз, лека́рство, боль.",
+   "Per i maschili che indicano persone o animali l'accusativo è uguale al genitivo: врач → врача́. I pronomi hanno forme proprie: я → меня́, ты → тебя́, он → его́, она́ → её, мы → нас, вы → вас, они́ → их."
+  ],
+  "table": {
+   "head": [
+    "Tipo di nome",
+    "Nominativo",
+    "Accusativo"
+   ],
+   "rows": [
+    [
+     "f. in -а",
+     "табле́тка",
+     "табле́тку"
+    ],
+    [
+     "f. in -я",
+     "семья́",
+     "семью́"
+    ],
+    [
+     "f. in -ь",
+     "боль",
+     "боль"
+    ],
+    [
+     "m. cosa",
+     "ана́лиз",
+     "ана́лиз"
+    ],
+    [
+     "m. persona",
+     "врач",
+     "врача́"
+    ],
+    [
+     "n.",
+     "лека́рство",
+     "лека́рство"
+    ],
+    [
+     "pronome",
+     "я / ты / он",
+     "меня́ / тебя́ / его́"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Я ви́жу врача́.",
+    "it": "Vedo il medico."
+   },
+   {
+    "t": "Я принима́ю табле́тку.",
+    "it": "Prendo una pastiglia."
+   },
+   {
+    "t": "Он зна́ет меня́.",
+    "it": "Mi conosce."
+   },
+   {
+    "t": "Мы лю́бим э́ту кли́нику.",
+    "it": "Ci piace questa clinica."
+   },
+   {
+    "t": "Я зову́ медсестру́.",
+    "it": "Chiamo l'infermiera."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Al pronto soccorso",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Ната́лья",
+    "t": "До́брый день. Что у вас боли́т?",
+    "it": "Buongiorno. Cosa le fa male?"
+   },
+   {
+    "s": "B",
+    "name": "Ви́ктор",
+    "t": "У меня́ си́льная боль в животе́ и высо́кая температу́ра.",
+    "it": "Ho un forte dolore alla pancia e la febbre alta."
+   },
+   {
+    "s": "A",
+    "name": "Ната́лья",
+    "t": "Давно́?",
+    "it": "Da quando?"
+   },
+   {
+    "s": "B",
+    "name": "Ви́ктор",
+    "t": "С утра́. Я ничего́ не ел.",
+    "it": "Dal mattino. Non ho mangiato niente."
+   },
+   {
+    "s": "A",
+    "name": "Ната́лья",
+    "t": "Вы принима́ли лека́рство?",
+    "it": "Ha preso delle medicine?"
+   },
+   {
+    "s": "B",
+    "name": "Ви́ктор",
+    "t": "Да, я при́нял табле́тку, но не помогло́.",
+    "it": "Sì, ho preso una pastiglia, ma non ha aiutato."
+   },
+   {
+    "s": "A",
+    "name": "Ната́лья",
+    "t": "Дава́йте изме́рим температу́ру и давле́ние.",
+    "it": "Misuriamo la temperatura e la pressione."
+   },
+   {
+    "s": "B",
+    "name": "Ви́ктор",
+    "t": "Э́то опа́сно?",
+    "it": "È pericoloso?"
+   },
+   {
+    "s": "A",
+    "name": "Ната́лья",
+    "t": "Не волну́йтесь, э́то не опа́сно. Но ну́жно сде́лать ана́лиз кро́ви.",
+    "it": "Non si preoccupi, non è pericoloso. Ma bisogna fare un'analisi del sangue."
+   },
+   {
+    "s": "B",
+    "name": "Ви́ктор",
+    "t": "А врач ско́ро придёт?",
+    "it": "E il medico arriva presto?"
+   },
+   {
+    "s": "A",
+    "name": "Ната́лья",
+    "t": "Да, врач уже́ идёт. Посиди́те здесь, пожа́луйста.",
+    "it": "Sì, il medico sta arrivando. Si sieda qui, per favore."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Вы́зовите ско́рую по́мощь!",
+   "it": "Chiami l'ambulanza!"
+  },
+  {
+   "t": "Мне нужна́ по́мощь.",
+   "it": "Ho bisogno di aiuto."
+  },
+  {
+   "t": "У меня́ высо́кая температу́ра.",
+   "it": "Ho la febbre alta."
+  },
+  {
+   "t": "Мне ну́жен врач.",
+   "it": "Ho bisogno di un medico."
+  },
+  {
+   "t": "Э́то сро́чно!",
+   "it": "È urgente!"
+  },
+  {
+   "t": "У меня́ аллерги́я.",
+   "it": "Ho un'allergia."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Chiami il medico!»",
+   "a": "Позови́те врача́!"
+  },
+  {
+   "q": "Completa all'accusativo: Я принима́ю ___. (табле́тка)",
+   "a": "Я принима́ю табле́тку."
+  },
+  {
+   "q": "Traduci: «Ho bisogno di aiuto.»",
+   "a": "Мне нужна́ по́мощь."
+  },
+  {
+   "q": "Completa all'accusativo: Я ви́жу ___. (врач)",
+   "a": "Я ви́жу врача́."
+  },
+  {
+   "q": "Scegli la forma giusta: Он зна́ет ___. (я / меня́)",
+   "a": "Он зна́ет меня́."
+  },
+  {
+   "q": "Traduci: «Il bambino ha la febbre alta.»",
+   "a": "У ребёнка высо́кая температу́ра."
+  },
+  {
+   "q": "Traduci: «Qui è pericoloso.»",
+   "a": "Здесь опа́сно."
+  },
+  {
+   "q": "Traduci: «Chiamo l'infermiera.»",
+   "a": "Я зову́ медсестру́."
+  }
+ ],
+ "tip": "In Russia l'ambulanza si chiama ско́рая по́мощь e si chiama al numero 103; il numero unico di emergenza è il 112 (funziona anche dal cellulare). Impara bene la frase «Мне нужна́ по́мощь», può servirti."
+}

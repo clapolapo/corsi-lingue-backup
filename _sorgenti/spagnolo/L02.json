@@ -1,0 +1,598 @@
+{
+ "n": 2,
+ "title": "Fare domande e salutare",
+ "intro": "In questa lezione impari a salutare, ringraziare, chiedere scusa e fare domande. Sono le frasi che userai più spesso con clienti, fornitori e colleghi spagnoli.",
+ "words": [
+  {
+   "w": "no",
+   "it": "no, non",
+   "pos": "adv",
+   "note": "davanti al verbo significa \"non\": no entiendo",
+   "ex": "No, gracias.",
+   "ex_it": "No, grazie."
+  },
+  {
+   "w": "qué",
+   "it": "che cosa, quale",
+   "pos": "inter",
+   "note": "con l'accento nelle domande",
+   "ex": "¿Qué quieres beber?",
+   "ex_it": "Che cosa vuoi bere?"
+  },
+  {
+   "w": "bien",
+   "it": "bene",
+   "pos": "adv",
+   "note": "",
+   "ex": "Hoy me siento muy bien.",
+   "ex_it": "Oggi mi sento molto bene."
+  },
+  {
+   "w": "bueno",
+   "it": "buono, bravo",
+   "pos": "adj",
+   "note": "diventa \"buen\" davanti a un nome maschile: un buen día",
+   "ex": "Este gimnasio es muy bueno.",
+   "ex_it": "Questa palestra è molto buona."
+  },
+  {
+   "w": "cómo",
+   "it": "come",
+   "pos": "inter",
+   "note": "con l'accento nelle domande",
+   "ex": "¿Cómo te llamas?",
+   "ex_it": "Come ti chiami?"
+  },
+  {
+   "w": "gracias",
+   "it": "grazie",
+   "pos": "inter",
+   "note": "si dice anche \"muchas gracias\"",
+   "ex": "Muchas gracias por tu ayuda.",
+   "ex_it": "Grazie mille per il tuo aiuto."
+  },
+  {
+   "w": "porque",
+   "it": "perché",
+   "pos": "conj",
+   "note": "risposta; nella domanda si scrive \"por qué\"",
+   "ex": "No voy porque estoy cansado.",
+   "ex_it": "Non vado perché sono stanco."
+  },
+  {
+   "w": "hola",
+   "it": "ciao",
+   "pos": "inter",
+   "note": "si usa a qualsiasi ora; la h non si pronuncia",
+   "ex": "Hola, ¿qué tal estás?",
+   "ex_it": "Ciao, come stai?"
+  },
+  {
+   "w": "la verdad",
+   "it": "la verità",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Dime la verdad, por favor.",
+   "ex_it": "Dimmi la verità, per favore."
+  },
+  {
+   "w": "quién",
+   "it": "chi",
+   "pos": "inter",
+   "note": "con l'accento; plurale: quiénes",
+   "ex": "¿Quién es ese chico?",
+   "ex_it": "Chi è quel ragazzo?"
+  },
+  {
+   "w": "el señor",
+   "it": "il signore, il signor",
+   "pos": "n",
+   "note": "maschile; abbreviato \"Sr.\"",
+   "ex": "El señor López llega a las nueve.",
+   "ex_it": "Il signor López arriva alle nove."
+  },
+  {
+   "w": "dónde",
+   "it": "dove",
+   "pos": "inter",
+   "note": "con l'accento nelle domande",
+   "ex": "¿Dónde está el baño?",
+   "ex_it": "Dov'è il bagno?"
+  },
+  {
+   "w": "por favor",
+   "it": "per favore",
+   "pos": "phrase",
+   "note": "",
+   "ex": "Un café, por favor.",
+   "ex_it": "Un caffè, per favore."
+  },
+  {
+   "w": "gustar",
+   "it": "piacere",
+   "pos": "v",
+   "note": "\"me gusta\" = mi piace; \"me gustan\" = mi piacciono",
+   "ex": "Me gusta mucho entrenar.",
+   "ex_it": "Mi piace molto allenarmi."
+  },
+  {
+   "w": "Dios",
+   "it": "Dio",
+   "pos": "n",
+   "note": "si scrive con la maiuscola e senza articolo",
+   "ex": "¡Dios mío, qué calor!",
+   "ex_it": "Dio mio, che caldo!"
+  },
+  {
+   "w": "llamar",
+   "it": "chiamare, telefonare",
+   "pos": "v",
+   "note": "\"llamarse\" = chiamarsi: me llamo Ana",
+   "ex": "Te llamo luego, ¿vale?",
+   "ex_it": "Ti chiamo dopo, va bene?"
+  },
+  {
+   "w": "de acuerdo",
+   "it": "d'accordo",
+   "pos": "phrase",
+   "note": "si dice anche \"vale\" in Spagna",
+   "ex": "De acuerdo, nos vemos mañana.",
+   "ex_it": "D'accordo, ci vediamo domani."
+  },
+  {
+   "w": "entender",
+   "it": "capire",
+   "pos": "v",
+   "note": "irregolare: entiendo, entiendes, entiende",
+   "ex": "No entiendo la pregunta.",
+   "ex_it": "Non capisco la domanda."
+  },
+  {
+   "w": "claro",
+   "it": "chiaro, certo",
+   "pos": "adj",
+   "note": "\"¡claro!\" vuol dire \"certo!\"",
+   "ex": "Claro, puedes entrar.",
+   "ex_it": "Certo, puoi entrare."
+  },
+  {
+   "w": "mal",
+   "it": "male",
+   "pos": "adv",
+   "note": "davanti a un nome maschile diventa aggettivo: un mal día",
+   "ex": "Hoy me siento mal.",
+   "ex_it": "Oggi mi sento male."
+  },
+  {
+   "w": "seguro",
+   "it": "sicuro",
+   "pos": "adj",
+   "note": "femminile: segura; anche \"assicurazione\" (el seguro)",
+   "ex": "¿Estás seguro de eso?",
+   "ex_it": "Ne sei sicuro?"
+  },
+  {
+   "w": "el nombre",
+   "it": "il nome",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "¿Cuál es tu nombre?",
+   "ex_it": "Qual è il tuo nome?"
+  },
+  {
+   "w": "preguntar",
+   "it": "chiedere, domandare",
+   "pos": "v",
+   "note": "chiedere una domanda, non un oggetto",
+   "ex": "Quiero preguntar una cosa.",
+   "ex_it": "Voglio chiedere una cosa."
+  },
+  {
+   "w": "cuánto",
+   "it": "quanto",
+   "pos": "inter",
+   "note": "con l'accento; femminile: cuánta; plurale: cuántos",
+   "ex": "¿Cuánto cuesta la matrícula?",
+   "ex_it": "Quanto costa l'iscrizione?"
+  },
+  {
+   "w": "la ayuda",
+   "it": "l'aiuto",
+   "pos": "n",
+   "note": "femminile, ma \"el ayuda\" non si dice: la ayuda",
+   "ex": "Necesito ayuda, por favor.",
+   "ex_it": "Ho bisogno di aiuto, per favore."
+  },
+  {
+   "w": "la pregunta",
+   "it": "la domanda",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Tengo una pregunta.",
+   "ex_it": "Ho una domanda."
+  },
+  {
+   "w": "genial",
+   "it": "fantastico, ottimo",
+   "pos": "adj",
+   "note": "non cambia al femminile; molto usato in Spagna",
+   "ex": "¡Genial, nos vemos mañana!",
+   "ex_it": "Ottimo, ci vediamo domani!"
+  },
+  {
+   "w": "cuál",
+   "it": "quale",
+   "pos": "inter",
+   "note": "con l'accento; plurale: cuáles",
+   "ex": "¿Cuál prefieres?",
+   "ex_it": "Quale preferisci?"
+  },
+  {
+   "w": "adiós",
+   "it": "arrivederci, ciao",
+   "pos": "inter",
+   "note": "con l'accento; per salutare quando si parte",
+   "ex": "Adiós, hasta mañana.",
+   "ex_it": "Arrivederci, a domani."
+  },
+  {
+   "w": "la señora",
+   "it": "la signora",
+   "pos": "n",
+   "note": "femminile; abbreviato \"Sra.\"",
+   "ex": "La señora Pérez está aquí.",
+   "ex_it": "La signora Pérez è qui."
+  },
+  {
+   "w": "la suerte",
+   "it": "la fortuna",
+   "pos": "n",
+   "note": "\"¡suerte!\" = in bocca al lupo",
+   "ex": "¡Mucha suerte en el examen!",
+   "ex_it": "Buona fortuna per l'esame!"
+  },
+  {
+   "w": "el cuidado",
+   "it": "l'attenzione, la cura",
+   "pos": "n",
+   "note": "\"¡cuidado!\" = attenzione!",
+   "ex": "¡Cuidado, el suelo está mojado!",
+   "ex_it": "Attenzione, il pavimento è bagnato!"
+  },
+  {
+   "w": "adelante",
+   "it": "avanti",
+   "pos": "adv",
+   "note": "si dice aprendo la porta: ¡adelante!",
+   "ex": "Adelante, la puerta está abierta.",
+   "ex_it": "Avanti, la porta è aperta."
+  },
+  {
+   "w": "cuándo",
+   "it": "quando",
+   "pos": "inter",
+   "note": "con l'accento nelle domande",
+   "ex": "¿Cuándo empieza la clase?",
+   "ex_it": "Quando comincia la lezione?"
+  },
+  {
+   "w": "perdonar",
+   "it": "perdonare",
+   "pos": "v",
+   "note": "verbo regolare in -ar",
+   "ex": "Te perdono, no pasa nada.",
+   "ex_it": "Ti perdono, non è successo niente."
+  },
+  {
+   "w": "disculpar",
+   "it": "scusare",
+   "pos": "v",
+   "note": "regolare; \"disculpe\" = mi scusi (usted)",
+   "ex": "Disculpe, ¿dónde está la sala?",
+   "ex_it": "Mi scusi, dov'è la sala?"
+  },
+  {
+   "w": "correcto",
+   "it": "corretto",
+   "pos": "adj",
+   "note": "femminile: correcta",
+   "ex": "Tu respuesta es correcta.",
+   "ex_it": "La tua risposta è corretta."
+  },
+  {
+   "w": "perfecto",
+   "it": "perfetto",
+   "pos": "adj",
+   "note": "femminile: perfecta",
+   "ex": "Todo está perfecto.",
+   "ex_it": "Tutto è perfetto."
+  },
+  {
+   "w": "el perdón",
+   "it": "il perdono, la scusa",
+   "pos": "n",
+   "note": "\"¡perdón!\" = scusa!",
+   "ex": "Perdón, no te he visto.",
+   "ex_it": "Scusa, non ti avevo visto."
+  },
+  {
+   "w": "la disculpa",
+   "it": "la scusa",
+   "pos": "n",
+   "note": "femminile; \"pedir disculpas\" = chiedere scusa",
+   "ex": "Te pido disculpas por llegar tarde.",
+   "ex_it": "Ti chiedo scusa per il ritardo."
+  },
+  {
+   "w": "responder",
+   "it": "rispondere",
+   "pos": "v",
+   "note": "regolare in -er",
+   "ex": "¿Puedes responder a mi pregunta?",
+   "ex_it": "Puoi rispondere alla mia domanda?"
+  },
+  {
+   "w": "la respuesta",
+   "it": "la risposta",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "No tengo la respuesta.",
+   "ex_it": "Non ho la risposta."
+  },
+  {
+   "w": "bienvenido",
+   "it": "benvenuto",
+   "pos": "adj",
+   "note": "femminile: bienvenida; plurale: bienvenidos",
+   "ex": "Bienvenido a nuestro gimnasio.",
+   "ex_it": "Benvenuto nella nostra palestra."
+  },
+  {
+   "w": "excelente",
+   "it": "eccellente",
+   "pos": "adj",
+   "note": "non cambia al femminile",
+   "ex": "Tu trabajo es excelente.",
+   "ex_it": "Il tuo lavoro è eccellente."
+  },
+  {
+   "w": "contestar",
+   "it": "rispondere",
+   "pos": "v",
+   "note": "si usa soprattutto per telefono e domande",
+   "ex": "Nadie contesta al teléfono.",
+   "ex_it": "Nessuno risponde al telefono."
+  },
+  {
+   "w": "exacto",
+   "it": "esatto",
+   "pos": "adj",
+   "note": "femminile: exacta",
+   "ex": "Sí, exacto, eso es.",
+   "ex_it": "Sì, esatto, è così."
+  },
+  {
+   "w": "estupendo",
+   "it": "stupendo",
+   "pos": "adj",
+   "note": "femminile: estupenda; molto usato in Spagna",
+   "ex": "Es un día estupendo.",
+   "ex_it": "È una giornata stupenda."
+  },
+  {
+   "w": "el saludo",
+   "it": "il saluto",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Un saludo a tu familia.",
+   "ex_it": "Un saluto alla tua famiglia."
+  },
+  {
+   "w": "saludar",
+   "it": "salutare",
+   "pos": "v",
+   "note": "regolare in -ar",
+   "ex": "Siempre saludo a los clientes.",
+   "ex_it": "Saluto sempre i clienti."
+  },
+  {
+   "w": "sí",
+   "it": "sì",
+   "pos": "adv",
+   "note": "con l'accento; senza accento \"si\" significa \"se\"",
+   "ex": "Sí, tengo tiempo.",
+   "ex_it": "Sì, ho tempo."
+  }
+ ],
+ "grammar": {
+  "title": "Articoli, genere e plurale dei nomi",
+  "text": [
+   "Ogni nome spagnolo è maschile o femminile, come in italiano. L'articolo determinativo è el (maschile) e la (femminile); al plurale los e las. L'articolo indeterminativo è un e una; al plurale unos e unas. Di solito i nomi in -o sono maschili e quelli in -a femminili: el libro, la mesa.",
+   "Fai attenzione alle eccezioni: el día, el mapa e el problema sono maschili anche se finiscono in -a o -ma; la mano è femminile anche se finisce in -o. I nomi in -ción, -dad, -tad sono femminili: la canción, la ciudad. Davanti a una a accentata si dice \"el agua\" ma l'acqua resta femminile: el agua fría.",
+   "Il plurale è semplice: se il nome finisce in vocale aggiungi -s (casa, casas); se finisce in consonante aggiungi -es (ciudad, ciudades); se finisce in -z cambia in -ces (luz, luces). Gli articoli lo e gli italiani non esistono: si usa sempre el e los."
+  ],
+  "table": {
+   "head": [
+    "",
+    "Maschile",
+    "Femminile"
+   ],
+   "rows": [
+    [
+     "Singolare, determinativo",
+     "el gimnasio",
+     "la clase"
+    ],
+    [
+     "Plurale, determinativo",
+     "los gimnasios",
+     "las clases"
+    ],
+    [
+     "Singolare, indeterminativo",
+     "un cliente",
+     "una cliente"
+    ],
+    [
+     "Plurale, indeterminativo",
+     "unos clientes",
+     "unas clientes"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "El gimnasio abre a las ocho.",
+    "it": "La palestra apre alle otto."
+   },
+   {
+    "t": "Las clases son por la mañana.",
+    "it": "Le lezioni sono la mattina."
+   },
+   {
+    "t": "Tengo un hermano y una hermana.",
+    "it": "Ho un fratello e una sorella."
+   },
+   {
+    "t": "Los clientes llegan temprano.",
+    "it": "I clienti arrivano presto."
+   },
+   {
+    "t": "La ciudad es muy grande.",
+    "it": "La città è molto grande."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "All'ingresso della palestra",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Carmen",
+    "t": "¡Hola, buenos días! ¿Cómo está usted?",
+    "it": "Salve, buongiorno! Come sta?"
+   },
+   {
+    "s": "B",
+    "name": "Javier",
+    "t": "Muy bien, gracias. ¿Y usted, señora?",
+    "it": "Molto bene, grazie. E lei, signora?"
+   },
+   {
+    "s": "A",
+    "name": "Carmen",
+    "t": "Bien también. Tengo una pregunta, por favor.",
+    "it": "Bene anch'io. Ho una domanda, per favore."
+   },
+   {
+    "s": "B",
+    "name": "Javier",
+    "t": "Claro, dígame. ¿Qué necesita?",
+    "it": "Certo, mi dica. Di che cosa ha bisogno?"
+   },
+   {
+    "s": "A",
+    "name": "Carmen",
+    "t": "¿Cuánto cuesta la matrícula del gimnasio?",
+    "it": "Quanto costa l'iscrizione alla palestra?"
+   },
+   {
+    "s": "B",
+    "name": "Javier",
+    "t": "Cuesta veinte euros. ¿Quiere apuntarse?",
+    "it": "Costa venti euro. Vuole iscriversi?"
+   },
+   {
+    "s": "A",
+    "name": "Carmen",
+    "t": "Sí, de acuerdo. ¿Cuándo puedo empezar?",
+    "it": "Sì, d'accordo. Quando posso cominciare?"
+   },
+   {
+    "s": "B",
+    "name": "Javier",
+    "t": "Puede empezar hoy mismo. ¿Cuál es su nombre?",
+    "it": "Può cominciare anche oggi. Qual è il suo nome?"
+   },
+   {
+    "s": "A",
+    "name": "Carmen",
+    "t": "Me llamo Carmen. No entiendo bien este formulario.",
+    "it": "Mi chiamo Carmen. Non capisco bene questo modulo."
+   },
+   {
+    "s": "B",
+    "name": "Javier",
+    "t": "No se preocupe, yo le ayudo. Perdone, ¿cómo se escribe?",
+    "it": "Non si preoccupi, la aiuto io. Scusi, come si scrive?"
+   },
+   {
+    "s": "A",
+    "name": "Carmen",
+    "t": "Se escribe C-A-R-M-E-N. Muchas gracias por su ayuda.",
+    "it": "Si scrive C-A-R-M-E-N. Grazie mille per il suo aiuto."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Buenos días, ¿cómo está usted?",
+   "it": "Buongiorno, come sta?"
+  },
+  {
+   "t": "¿Cómo te llamas?",
+   "it": "Come ti chiami?"
+  },
+  {
+   "t": "Perdone, no entiendo.",
+   "it": "Mi scusi, non capisco."
+  },
+  {
+   "t": "¿Puede repetir, por favor?",
+   "it": "Può ripetere, per favore?"
+  },
+  {
+   "t": "¡Muchas gracias por tu ayuda!",
+   "it": "Grazie mille per il tuo aiuto!"
+  },
+  {
+   "t": "Hasta luego, adiós.",
+   "it": "A dopo, arrivederci."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «la palestra»",
+   "a": "el gimnasio"
+  },
+  {
+   "q": "Traduci: «le lezioni»",
+   "a": "las clases"
+  },
+  {
+   "q": "Completa con l'articolo: «___ mano» (la mano)",
+   "a": "la mano"
+  },
+  {
+   "q": "Traduci: «Ho una domanda.»",
+   "a": "Tengo una pregunta."
+  },
+  {
+   "q": "Scrivi il plurale di «la ciudad».",
+   "a": "las ciudades"
+  },
+  {
+   "q": "Traduci: «Dov'è il bagno?»",
+   "a": "¿Dónde está el baño?"
+  },
+  {
+   "q": "Completa: «Gracias por ___ ayuda.» (la tua)",
+   "a": "Gracias por tu ayuda."
+  },
+  {
+   "q": "Traduci: «Non capisco.»",
+   "a": "No entiendo."
+  }
+ ],
+ "tip": "In Spagna \"vale\" è la parola magica per dire \"va bene\", \"ok\", \"d'accordo\": la sentirai ovunque. In America Latina si preferisce \"listo\" o \"de acuerdo\"."
+}

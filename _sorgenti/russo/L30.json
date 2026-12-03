@@ -1,0 +1,638 @@
+{
+ "n": 30,
+ "title": "Nomi utili 1",
+ "intro": "In questa lezione impari 50 nomi utili per il lavoro, la comunicazione e le emozioni. Impari anche a dire «si può», «non si può» e «bisogna», frasi che userai tutti i giorni.",
+ "words": [
+  {
+   "w": "язы́к",
+   "tr": "izýk",
+   "it": "lingua",
+   "pos": "n",
+   "note": "m.; anche: lingua (organo)",
+   "ex": "Я учу́ ру́сский язы́к.",
+   "ex_it": "Studio la lingua russa."
+  },
+  {
+   "w": "шу́тка",
+   "tr": "shùtka",
+   "it": "scherzo",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то хоро́шая шу́тка.",
+   "ex_it": "È un bello scherzo."
+  },
+  {
+   "w": "молоде́ц",
+   "tr": "maladèts",
+   "it": "bravo",
+   "pos": "n",
+   "note": "m.; si dice anche a una donna",
+   "ex": "Молоде́ц, отли́чная рабо́та!",
+   "ex_it": "Bravo, ottimo lavoro!"
+  },
+  {
+   "w": "значе́ние",
+   "tr": "znacènie",
+   "it": "significato",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Како́е значе́ние у э́того сло́ва?",
+   "ex_it": "Che significato ha questa parola?"
+  },
+  {
+   "w": "те́ма",
+   "tr": "tèma",
+   "it": "tema, argomento",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то интере́сная те́ма.",
+   "ex_it": "È un argomento interessante."
+  },
+  {
+   "w": "назва́ние",
+   "tr": "nazvànie",
+   "it": "nome, titolo",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Како́е назва́ние у э́той фи́рмы?",
+   "ex_it": "Come si chiama questa ditta?"
+  },
+  {
+   "w": "госпожа́",
+   "tr": "gaspazhà",
+   "it": "signora",
+   "pos": "n",
+   "note": "f.; formale, raro nel parlato",
+   "ex": "Госпожа́ Ивано́ва, проходи́те.",
+   "ex_it": "Signora Ivanova, prego."
+  },
+  {
+   "w": "тру́бка",
+   "tr": "trùpka",
+   "it": "cornetta",
+   "pos": "n",
+   "note": "f.; anche: pipa",
+   "ex": "Он взял тру́бку.",
+   "ex_it": "Ha preso la cornetta."
+  },
+  {
+   "w": "ми́ля",
+   "tr": "mìlia",
+   "it": "miglio",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то в трёх ми́лях отсю́да.",
+   "ex_it": "È a tre miglia da qui."
+  },
+  {
+   "w": "ве́ра",
+   "tr": "vèra",
+   "it": "fede",
+   "pos": "n",
+   "note": "f.; è anche un nome femminile",
+   "ex": "У неё си́льная ве́ра.",
+   "ex_it": "Ha una fede forte."
+  },
+  {
+   "w": "разреше́ние",
+   "tr": "razrishènie",
+   "it": "permesso",
+   "pos": "n",
+   "note": "n.",
+   "ex": "У меня́ есть разреше́ние.",
+   "ex_it": "Ho il permesso."
+  },
+  {
+   "w": "исто́чник",
+   "tr": "istòcnik",
+   "it": "fonte",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то надёжный исто́чник.",
+   "ex_it": "È una fonte affidabile."
+  },
+  {
+   "w": "отве́тственность",
+   "tr": "atvètstvinnast'",
+   "it": "responsabilità",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то моя́ отве́тственность.",
+   "ex_it": "È una mia responsabilità."
+  },
+  {
+   "w": "коли́чество",
+   "tr": "kalìcistva",
+   "it": "quantità",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Како́е коли́чество воды́ ну́жно?",
+   "ex_it": "Quanta acqua serve?"
+  },
+  {
+   "w": "срок",
+   "tr": "srok",
+   "it": "scadenza, termine",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Како́й срок опла́ты?",
+   "ex_it": "Qual è il termine di pagamento?"
+  },
+  {
+   "w": "нача́льник",
+   "tr": "nacàl'nik",
+   "it": "capo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мой нача́льник сего́дня до́ма.",
+   "ex_it": "Il mio capo oggi è a casa."
+  },
+  {
+   "w": "код",
+   "tr": "kot",
+   "it": "codice",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Введи́те код.",
+   "ex_it": "Inserisca il codice."
+  },
+  {
+   "w": "глу́пость",
+   "tr": "glùpast'",
+   "it": "sciocchezza",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то глу́пость!",
+   "ex_it": "Che sciocchezza!"
+  },
+  {
+   "w": "помо́щник",
+   "tr": "pamòscnik",
+   "it": "assistente",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мне ну́жен помо́щник.",
+   "ex_it": "Mi serve un assistente."
+  },
+  {
+   "w": "колле́га",
+   "tr": "kallèga",
+   "it": "collega",
+   "pos": "n",
+   "note": "m. e f.",
+   "ex": "Мой колле́га ру́сский.",
+   "ex_it": "Il mio collega è russo."
+  },
+  {
+   "w": "безу́мие",
+   "tr": "bizùmie",
+   "it": "follia",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то безу́мие!",
+   "ex_it": "Che follia!"
+  },
+  {
+   "w": "дета́ль",
+   "tr": "ditàl'",
+   "it": "dettaglio",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Ка́ждая дета́ль важна́.",
+   "ex_it": "Ogni dettaglio è importante."
+  },
+  {
+   "w": "университе́т",
+   "tr": "universitèt",
+   "it": "università",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я учи́лся в университе́те.",
+   "ex_it": "Ho studiato all'università."
+  },
+  {
+   "w": "тео́рия",
+   "tr": "tiòria",
+   "it": "teoria",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то то́лько тео́рия.",
+   "ex_it": "È solo teoria."
+  },
+  {
+   "w": "созна́ние",
+   "tr": "saznànie",
+   "it": "coscienza",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Он потеря́л созна́ние.",
+   "ex_it": "Ha perso i sensi."
+  },
+  {
+   "w": "сомне́ние",
+   "tr": "samnènie",
+   "it": "dubbio",
+   "pos": "n",
+   "note": "n.",
+   "ex": "У меня́ нет сомне́ний.",
+   "ex_it": "Non ho dubbi."
+  },
+  {
+   "w": "сеть",
+   "tr": "set'",
+   "it": "rete",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Здесь нет се́ти.",
+   "ex_it": "Qui non c'è rete."
+  },
+  {
+   "w": "фи́рма",
+   "tr": "fìrma",
+   "it": "ditta",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Я рабо́таю в небольшо́й фи́рме.",
+   "ex_it": "Lavoro in una piccola ditta."
+  },
+  {
+   "w": "настрое́ние",
+   "tr": "nastraiènie",
+   "it": "umore",
+   "pos": "n",
+   "note": "n.",
+   "ex": "У меня́ хоро́шее настрое́ние.",
+   "ex_it": "Sono di buon umore."
+  },
+  {
+   "w": "кошма́р",
+   "tr": "kashmàr",
+   "it": "incubo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то про́сто кошма́р!",
+   "ex_it": "È proprio un incubo!"
+  },
+  {
+   "w": "по́льза",
+   "tr": "pòl'za",
+   "it": "utilità, vantaggio",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Спорт — э́то по́льза для здоро́вья.",
+   "ex_it": "Lo sport fa bene alla salute."
+  },
+  {
+   "w": "непра́вда",
+   "tr": "nipràvda",
+   "it": "falsità",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то непра́вда!",
+   "ex_it": "Non è vero!"
+  },
+  {
+   "w": "но́рма",
+   "tr": "nòrma",
+   "it": "norma",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то у нас но́рма.",
+   "ex_it": "Da noi è la norma."
+  },
+  {
+   "w": "у́жас",
+   "tr": "ùzhas",
+   "it": "orrore",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Како́й у́жас!",
+   "ex_it": "Che orrore!"
+  },
+  {
+   "w": "да́нные",
+   "tr": "dànnyie",
+   "it": "dati",
+   "pos": "n",
+   "note": "solo plurale",
+   "ex": "Мои́ да́нные в компью́тере.",
+   "ex_it": "I miei dati sono nel computer."
+  },
+  {
+   "w": "кле́тка",
+   "tr": "klètka",
+   "it": "gabbia, cella",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Пти́ца в кле́тке.",
+   "ex_it": "L'uccello è in gabbia."
+  },
+  {
+   "w": "интерне́т",
+   "tr": "internèt",
+   "it": "internet",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Здесь есть интерне́т?",
+   "ex_it": "Qui c'è internet?"
+  },
+  {
+   "w": "ерунда́",
+   "tr": "irundà",
+   "it": "sciocchezza",
+   "pos": "n",
+   "note": "f.; colloquiale",
+   "ex": "Э́то ерунда́!",
+   "ex_it": "Sono sciocchezze!"
+  },
+  {
+   "w": "владе́лец",
+   "tr": "vladèlits",
+   "it": "proprietario",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я владе́лец спортза́ла.",
+   "ex_it": "Sono il proprietario di una palestra."
+  },
+  {
+   "w": "совпаде́ние",
+   "tr": "safpadènie",
+   "it": "coincidenza",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то про́сто совпаде́ние.",
+   "ex_it": "È solo una coincidenza."
+  },
+  {
+   "w": "сотру́дник",
+   "tr": "satrùdnik",
+   "it": "dipendente, collaboratore",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Он наш сотру́дник.",
+   "ex_it": "È un nostro dipendente."
+  },
+  {
+   "w": "ми́ссия",
+   "tr": "mìssia",
+   "it": "missione",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то на́ша ми́ссия.",
+   "ex_it": "Questa è la nostra missione."
+  },
+  {
+   "w": "образе́ц",
+   "tr": "abrazèts",
+   "it": "campione, modello",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то образе́ц това́ра.",
+   "ex_it": "È un campione del prodotto."
+  },
+  {
+   "w": "ощуще́ние",
+   "tr": "ascuscènie",
+   "it": "sensazione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "У меня́ стра́нное ощуще́ние.",
+   "ex_it": "Ho una strana sensazione."
+  },
+  {
+   "w": "конта́кт",
+   "tr": "kantàkt",
+   "it": "contatto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Оста́вьте ваш конта́кт.",
+   "ex_it": "Lasci il suo contatto."
+  },
+  {
+   "w": "прове́рка",
+   "tr": "pravèrka",
+   "it": "controllo",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Идёт прове́рка.",
+   "ex_it": "È in corso un controllo."
+  },
+  {
+   "w": "наблюде́ние",
+   "tr": "nabliudènie",
+   "it": "osservazione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то на́ше наблюде́ние.",
+   "ex_it": "Questa è la nostra osservazione."
+  },
+  {
+   "w": "обстоя́тельство",
+   "tr": "abstaiàtil'stva",
+   "it": "circostanza",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то необы́чное обстоя́тельство.",
+   "ex_it": "È una circostanza insolita."
+  },
+  {
+   "w": "ра́зум",
+   "tr": "ràzum",
+   "it": "ragione, intelletto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то го́лос ра́зума.",
+   "ex_it": "È la voce della ragione."
+  },
+  {
+   "w": "ру́чка",
+   "tr": "rùcka",
+   "it": "penna, maniglia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У тебя́ есть ру́чка?",
+   "ex_it": "Hai una penna?"
+  }
+ ],
+ "grammar": {
+  "title": "Frasi impersonali: мо́жно, нельзя́, на́до, ну́жно",
+  "text": [
+   "In russo si usano parole speciali per dire «si può», «non si può», «bisogna». Non cambiano mai e dopo di loro metti l'infinito: Мо́жно войти́? = «Si può entrare?».",
+   "Per dire chi deve fare qualcosa, la persona va al dativo: мне на́до (devo), тебе́ ну́жно (devi), нам ну́жно (dobbiamo). Не серve il verbo «essere» nel presente.",
+   "Нельзя́ significa «è vietato» o «non è possibile». На́до e ну́жно sono quasi uguali: на́до è un po' più colloquiale."
+  ],
+  "table": {
+   "head": [
+    "Parola",
+    "Significato",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "мо́жно",
+     "si può",
+     "Мо́жно войти́?"
+    ],
+    [
+     "нельзя́",
+     "non si può",
+     "Здесь нельзя́ бе́гать."
+    ],
+    [
+     "на́до",
+     "bisogna, devo",
+     "Мне на́до идти́."
+    ],
+    [
+     "ну́жно",
+     "bisogna",
+     "Нам ну́жно торопи́ться."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Мо́жно войти́?",
+    "it": "Si può entrare?"
+   },
+   {
+    "t": "Здесь нельзя́ паркова́ться.",
+    "it": "Qui non si può parcheggiare."
+   },
+   {
+    "t": "Мне на́до позвони́ть.",
+    "it": "Devo telefonare."
+   },
+   {
+    "t": "Нам ну́жно торопи́ться.",
+    "it": "Dobbiamo sbrigarci."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "In ufficio",
+  "lines": [
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "До́брое у́тро, Еле́на! Как дела́?",
+    "it": "Buongiorno, Elena! Come va?"
+   },
+   {
+    "s": "A",
+    "name": "Еле́на",
+    "t": "До́брое у́тро! Всё хорошо́, спаси́бо. У нас но́вый сотру́дник.",
+    "it": "Buongiorno! Va tutto bene, grazie. Abbiamo un nuovo dipendente."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Отли́чно! Как его́ зову́т?",
+    "it": "Ottimo! Come si chiama?"
+   },
+   {
+    "s": "A",
+    "name": "Еле́на",
+    "t": "Макси́м. Он ра́ньше рабо́тал в друго́й фи́рме.",
+    "it": "Maksim. Prima lavorava in un'altra ditta."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Ему́ на́до подписа́ть докуме́нты.",
+    "it": "Deve firmare dei documenti."
+   },
+   {
+    "s": "A",
+    "name": "Еле́на",
+    "t": "Да, я подгото́вила все да́нные.",
+    "it": "Sì, ho preparato tutti i dati."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Како́й срок у отчёта?",
+    "it": "Qual è la scadenza del rapporto?"
+   },
+   {
+    "s": "A",
+    "name": "Еле́на",
+    "t": "До пя́тницы. Э́то непро́сто, но мо́жно.",
+    "it": "Fino a venerdì. Non è facile, ma si può."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Молоде́ц! Ты замеча́тельный помо́щник.",
+    "it": "Brava! Sei un'assistente meravigliosa."
+   },
+   {
+    "s": "A",
+    "name": "Еле́на",
+    "t": "Спаси́бо! Э́то моя́ рабо́та.",
+    "it": "Grazie! È il mio lavoro."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Мо́жно?",
+   "it": "Posso? Si può?"
+  },
+  {
+   "t": "Здесь нельзя́ бе́гать.",
+   "it": "Qui non si può correre."
+  },
+  {
+   "t": "Мне на́до поду́мать.",
+   "it": "Devo pensarci."
+  },
+  {
+   "t": "Э́то непра́вда.",
+   "it": "Non è vero."
+  },
+  {
+   "t": "Спаси́бо за по́мощь.",
+   "it": "Grazie dell'aiuto."
+  },
+  {
+   "t": "Э́то не пробле́ма.",
+   "it": "Non è un problema."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Si può entrare?»",
+   "a": "Мо́жно войти́?"
+  },
+  {
+   "q": "Traduci: «Devo telefonare.»",
+   "a": "Мне на́до позвони́ть."
+  },
+  {
+   "q": "Completa: Здесь ___ бе́гать. (non si può)",
+   "a": "нельзя́"
+  },
+  {
+   "q": "Traduci: «Sono il proprietario di una palestra.»",
+   "a": "Я владе́лец спортза́ла."
+  },
+  {
+   "q": "Scegli la forma giusta: ___ ну́жно торопи́ться. (Мы / Нам)",
+   "a": "Нам"
+  },
+  {
+   "q": "Traduci: «Che incubo!»",
+   "a": "Како́й кошма́р!"
+  },
+  {
+   "q": "Completa: У меня́ нет ___. (сомне́ние / сомне́ний)",
+   "a": "сомне́ний"
+  },
+  {
+   "q": "Traduci: «Ha una penna?» (formale)",
+   "a": "У вас есть ру́чка?"
+  }
+ ],
+ "tip": "Parole come у́жас, кошма́р e безу́мие si usano spesso nel parlato come esclamazioni: Како́й кошма́р! significa «che incubo!», ma spesso si dice per una piccola scocciatura. Мо́жно e нельзя́ sono tra le parole più utili che puoi imparare."
+}

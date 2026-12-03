@@ -1,0 +1,608 @@
+{
+ "n": 7,
+ "title": "I numeri",
+ "intro": "In questa lezione impari i numeri da zero a mille, i numeri ordinali e le parole per contare, pagare e dire l'età. Ti servono per prezzi, orari e numeri di telefono.",
+ "words": [
+  {
+   "w": "dos",
+   "it": "due",
+   "pos": "num",
+   "note": "non cambia al femminile: dos clases",
+   "ex": "Tengo dos hermanos.",
+   "ex_it": "Ho due fratelli."
+  },
+  {
+   "w": "primero",
+   "it": "primo",
+   "pos": "num",
+   "note": "femminile: primera; davanti a un nome maschile diventa \"primer\"",
+   "ex": "Es mi primer día aquí.",
+   "ex_it": "È il mio primo giorno qui."
+  },
+  {
+   "w": "tres",
+   "it": "tre",
+   "pos": "num",
+   "note": "",
+   "ex": "Tres cafés, por favor.",
+   "ex_it": "Tre caffè, per favore."
+  },
+  {
+   "w": "último",
+   "it": "ultimo",
+   "pos": "adj",
+   "note": "femminile: última",
+   "ex": "Es la última clase de hoy.",
+   "ex_it": "È l'ultima lezione di oggi."
+  },
+  {
+   "w": "la cuenta",
+   "it": "il conto, il calcolo",
+   "pos": "n",
+   "note": "femminile; \"la cuenta, por favor\" al ristorante",
+   "ex": "La cuenta, por favor.",
+   "ex_it": "Il conto, per favore."
+  },
+  {
+   "w": "segundo",
+   "it": "secondo",
+   "pos": "num",
+   "note": "femminile: segunda; anche \"el segundo\" = il secondo di tempo",
+   "ex": "Vivo en el segundo piso.",
+   "ex_it": "Abito al secondo piano."
+  },
+  {
+   "w": "el punto",
+   "it": "il punto",
+   "pos": "n",
+   "note": "maschile; \"en punto\" = in punto, preciso",
+   "ex": "Son las tres en punto.",
+   "ex_it": "Sono le tre in punto."
+  },
+  {
+   "w": "cinco",
+   "it": "cinque",
+   "pos": "num",
+   "note": "",
+   "ex": "Tengo cinco clases por semana.",
+   "ex_it": "Ho cinque lezioni a settimana."
+  },
+  {
+   "w": "el número",
+   "it": "il numero",
+   "pos": "n",
+   "note": "maschile; non confondere con \"la cifra\"",
+   "ex": "¿Cuál es tu número de teléfono?",
+   "ex_it": "Qual è il tuo numero di telefono?"
+  },
+  {
+   "w": "cuatro",
+   "it": "quattro",
+   "pos": "num",
+   "note": "",
+   "ex": "Somos cuatro en casa.",
+   "ex_it": "In casa siamo in quattro."
+  },
+  {
+   "w": "el final",
+   "it": "la fine",
+   "pos": "n",
+   "note": "maschile; \"al final\" = alla fine",
+   "ex": "Al final llegamos tarde.",
+   "ex_it": "Alla fine arriviamo tardi."
+  },
+  {
+   "w": "próximo",
+   "it": "prossimo",
+   "pos": "adj",
+   "note": "femminile: próxima; con l'accento sulla o",
+   "ex": "La próxima clase es mañana.",
+   "ex_it": "La prossima lezione è domani."
+  },
+  {
+   "w": "el par",
+   "it": "il paio",
+   "pos": "n",
+   "note": "maschile; \"un par de\" = un paio di",
+   "ex": "Necesito un par de zapatillas.",
+   "ex_it": "Ho bisogno di un paio di scarpe da ginnastica."
+  },
+  {
+   "w": "el millón",
+   "it": "il milione",
+   "pos": "num",
+   "note": "maschile; con l'accento; \"un millón de\" + nome",
+   "ex": "Madrid tiene tres millones de habitantes.",
+   "ex_it": "Madrid ha tre milioni di abitanti."
+  },
+  {
+   "w": "mil",
+   "it": "mille",
+   "pos": "num",
+   "note": "non cambia al plurale: dos mil",
+   "ex": "Cuesta mil euros.",
+   "ex_it": "Costa mille euro."
+  },
+  {
+   "w": "seis",
+   "it": "sei",
+   "pos": "num",
+   "note": "",
+   "ex": "Entreno seis días por semana.",
+   "ex_it": "Mi alleno sei giorni a settimana."
+  },
+  {
+   "w": "el cuarto",
+   "it": "il quarto, la stanza",
+   "pos": "n",
+   "note": "\"las tres y cuarto\" = le tre e un quarto; anche \"stanza\" in America Latina",
+   "ex": "Son las tres y cuarto.",
+   "ex_it": "Sono le tre e un quarto."
+  },
+  {
+   "w": "diez",
+   "it": "dieci",
+   "pos": "num",
+   "note": "",
+   "ex": "Llego en diez minutos.",
+   "ex_it": "Arrivo tra dieci minuti."
+  },
+  {
+   "w": "siguiente",
+   "it": "seguente",
+   "pos": "adj",
+   "note": "non cambia al femminile",
+   "ex": "El siguiente, por favor.",
+   "ex_it": "Il prossimo, per favore."
+  },
+  {
+   "w": "la mitad",
+   "it": "la metà",
+   "pos": "n",
+   "note": "femminile; \"a mitad de precio\" = a metà prezzo",
+   "ex": "Corro la mitad del camino.",
+   "ex_it": "Corro metà del percorso."
+  },
+  {
+   "w": "siete",
+   "it": "sette",
+   "pos": "num",
+   "note": "",
+   "ex": "La clase empieza a las siete.",
+   "ex_it": "La lezione comincia alle sette."
+  },
+  {
+   "w": "ocho",
+   "it": "otto",
+   "pos": "num",
+   "note": "",
+   "ex": "Duermo ocho horas.",
+   "ex_it": "Dormo otto ore."
+  },
+  {
+   "w": "tercero",
+   "it": "terzo",
+   "pos": "num",
+   "note": "davanti a un nome maschile diventa \"tercer\"; femminile: tercera",
+   "ex": "Es el tercer día seguido.",
+   "ex_it": "È il terzo giorno di fila."
+  },
+  {
+   "w": "doble",
+   "it": "doppio",
+   "pos": "adj",
+   "note": "non cambia al femminile",
+   "ex": "Quiero un café doble.",
+   "ex_it": "Voglio un caffè doppio."
+  },
+  {
+   "w": "ciento",
+   "it": "cento",
+   "pos": "num",
+   "note": "si usa prima di un altro numero: ciento veinte",
+   "ex": "Hay ciento veinte clientes.",
+   "ex_it": "Ci sono centoventi clienti."
+  },
+  {
+   "w": "nueve",
+   "it": "nove",
+   "pos": "num",
+   "note": "",
+   "ex": "Salgo de casa a las nueve.",
+   "ex_it": "Esco di casa alle nove."
+  },
+  {
+   "w": "la cantidad",
+   "it": "la quantità",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Bebo una gran cantidad de agua.",
+   "ex_it": "Bevo una grande quantità d'acqua."
+  },
+  {
+   "w": "el total",
+   "it": "il totale",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El total son veinte euros.",
+   "ex_it": "Il totale sono venti euro."
+  },
+  {
+   "w": "el kilómetro",
+   "it": "il chilometro",
+   "pos": "n",
+   "note": "maschile; si dice anche \"kilo\" per il peso",
+   "ex": "Corro cinco kilómetros cada día.",
+   "ex_it": "Corro cinque chilometri ogni giorno."
+  },
+  {
+   "w": "cien",
+   "it": "cento",
+   "pos": "num",
+   "note": "si usa da solo o davanti a \"mil\"",
+   "ex": "Cien euros al mes.",
+   "ex_it": "Cento euro al mese."
+  },
+  {
+   "w": "la medida",
+   "it": "la misura",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "¿Qué medida de zapatos usas?",
+   "ex_it": "Che numero di scarpe porti?"
+  },
+  {
+   "w": "cero",
+   "it": "zero",
+   "pos": "num",
+   "note": "maschile",
+   "ex": "Hace cero grados.",
+   "ex_it": "Ci sono zero gradi."
+  },
+  {
+   "w": "veinte",
+   "it": "venti",
+   "pos": "num",
+   "note": "",
+   "ex": "Tengo veinte alumnos.",
+   "ex_it": "Ho venti allievi."
+  },
+  {
+   "w": "doce",
+   "it": "dodici",
+   "pos": "num",
+   "note": "",
+   "ex": "Son las doce en punto.",
+   "ex_it": "Sono le dodici in punto."
+  },
+  {
+   "w": "treinta",
+   "it": "trenta",
+   "pos": "num",
+   "note": "",
+   "ex": "Cuesta treinta euros al mes.",
+   "ex_it": "Costa trenta euro al mese."
+  },
+  {
+   "w": "quince",
+   "it": "quindici",
+   "pos": "num",
+   "note": "",
+   "ex": "Entreno quince minutos.",
+   "ex_it": "Mi alleno quindici minuti."
+  },
+  {
+   "w": "cincuenta",
+   "it": "cinquanta",
+   "pos": "num",
+   "note": "",
+   "ex": "Pago cincuenta euros al mes.",
+   "ex_it": "Pago cinquanta euro al mese."
+  },
+  {
+   "w": "once",
+   "it": "undici",
+   "pos": "num",
+   "note": "",
+   "ex": "Vengo a las once.",
+   "ex_it": "Vengo alle undici."
+  },
+  {
+   "w": "catorce",
+   "it": "quattordici",
+   "pos": "num",
+   "note": "",
+   "ex": "Tengo catorce clientes hoy.",
+   "ex_it": "Oggi ho quattordici clienti."
+  },
+  {
+   "w": "cuarenta",
+   "it": "quaranta",
+   "pos": "num",
+   "note": "",
+   "ex": "Tengo cuarenta años.",
+   "ex_it": "Ho quarant'anni."
+  },
+  {
+   "w": "diecinueve",
+   "it": "diciannove",
+   "pos": "num",
+   "note": "si scrive in una parola da 16 a 19; da 31 in poi in tre parole",
+   "ex": "Mi hijo tiene diecinueve años.",
+   "ex_it": "Mio figlio ha diciannove anni."
+  },
+  {
+   "w": "dieciocho",
+   "it": "diciotto",
+   "pos": "num",
+   "note": "in una parola sola",
+   "ex": "Hay dieciocho clientes en la sala.",
+   "ex_it": "Ci sono diciotto clienti nella sala."
+  },
+  {
+   "w": "diecisiete",
+   "it": "diciassette",
+   "pos": "num",
+   "note": "",
+   "ex": "Somos diecisiete en clase.",
+   "ex_it": "Siamo diciassette in classe."
+  },
+  {
+   "w": "dieciséis",
+   "it": "sedici",
+   "pos": "num",
+   "note": "con l'accento sulla é",
+   "ex": "Tengo dieciséis euros.",
+   "ex_it": "Ho sedici euro."
+  },
+  {
+   "w": "noventa",
+   "it": "novanta",
+   "pos": "num",
+   "note": "",
+   "ex": "Pesa noventa kilos.",
+   "ex_it": "Pesa novanta chili."
+  },
+  {
+   "w": "ochenta",
+   "it": "ottanta",
+   "pos": "num",
+   "note": "",
+   "ex": "Mi abuelo tiene ochenta años.",
+   "ex_it": "Mio nonno ha ottant'anni."
+  },
+  {
+   "w": "quinientos",
+   "it": "cinquecento",
+   "pos": "num",
+   "note": "femminile: quinientas; cambia con il nome",
+   "ex": "Cuesta quinientos euros.",
+   "ex_it": "Costa cinquecento euro."
+  },
+  {
+   "w": "sesenta",
+   "it": "sessanta",
+   "pos": "num",
+   "note": "",
+   "ex": "Un minuto tiene sesenta segundos.",
+   "ex_it": "Un minuto ha sessanta secondi."
+  },
+  {
+   "w": "setenta",
+   "it": "settanta",
+   "pos": "num",
+   "note": "",
+   "ex": "Mi madre tiene setenta años.",
+   "ex_it": "Mia madre ha settant'anni."
+  },
+  {
+   "w": "trece",
+   "it": "tredici",
+   "pos": "num",
+   "note": "",
+   "ex": "Hoy es el día trece.",
+   "ex_it": "Oggi è il tredici."
+  }
+ ],
+ "grammar": {
+  "title": "Il presente dei verbi in -er e -ir",
+  "text": [
+   "I verbi in -er e in -ir si coniugano quasi allo stesso modo. Togli -er o -ir e aggiungi: -o, -es, -e, -emos / -imos, -éis / -ís, -en. Cambiano solo nosotros e vosotros: \"comemos / vivimos\", \"coméis / vivís\".",
+   "Alcuni verbi cambiano la vocale della radice, come in lezione 6: poder (puedo), volver (vuelvo), pedir (pido), dormir (duermo). Le desinenze restano quelle normali.",
+   "Ricorda anche i numeri: dopo il 30 si scrivono in tre parole (treinta y uno, cuarenta y dos...). Il numero 1 diventa \"un\" davanti a un nome maschile (un euro) e \"una\" davanti a un nome femminile (una clase). Per 100 si dice \"cien\" da solo, \"ciento\" davanti ad altri numeri."
+  ],
+  "table": {
+   "head": [
+    "Verbo",
+    "comer (-er)",
+    "vivir (-ir)"
+   ],
+   "rows": [
+    [
+     "yo",
+     "como",
+     "vivo"
+    ],
+    [
+     "tú",
+     "comes",
+     "vives"
+    ],
+    [
+     "él / ella / usted",
+     "come",
+     "vive"
+    ],
+    [
+     "nosotros",
+     "comemos",
+     "vivimos"
+    ],
+    [
+     "vosotros",
+     "coméis",
+     "vivís"
+    ],
+    [
+     "ellos / ellas / ustedes",
+     "comen",
+     "viven"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Como en casa y bebo mucha agua.",
+    "it": "Mangio a casa e bevo molta acqua."
+   },
+   {
+    "t": "Vivimos en Madrid desde hace diez años.",
+    "it": "Viviamo a Madrid da dieci anni."
+   },
+   {
+    "t": "¿Vosotros leéis el periódico?",
+    "it": "Voi leggete il giornale?"
+   },
+   {
+    "t": "Escribo cinco mensajes cada día.",
+    "it": "Scrivo cinque messaggi ogni giorno."
+   },
+   {
+    "t": "Ellos reciben veinte euros al mes.",
+    "it": "Loro ricevono venti euro al mese."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Prezzi e abbonamento",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Beatriz",
+    "t": "Buenas tardes. ¿Cuánto cuesta el abono mensual?",
+    "it": "Buonasera. Quanto costa l'abbonamento mensile?"
+   },
+   {
+    "s": "B",
+    "name": "Raúl",
+    "t": "Treinta euros al mes, o cuarenta con las clases de grupo.",
+    "it": "Trenta euro al mese, o quaranta con i corsi di gruppo."
+   },
+   {
+    "s": "A",
+    "name": "Beatriz",
+    "t": "¿Y el abono para dos personas?",
+    "it": "E l'abbonamento per due persone?"
+   },
+   {
+    "s": "B",
+    "name": "Raúl",
+    "t": "Cincuenta y cinco euros en total.",
+    "it": "Cinquantacinque euro in totale."
+   },
+   {
+    "s": "A",
+    "name": "Beatriz",
+    "t": "¿Cuántas clases hay por semana?",
+    "it": "Quante lezioni ci sono a settimana?"
+   },
+   {
+    "s": "B",
+    "name": "Raúl",
+    "t": "Hay diez clases de grupo, desde las siete de la mañana.",
+    "it": "Ci sono dieci lezioni di gruppo, a partire dalle sette del mattino."
+   },
+   {
+    "s": "A",
+    "name": "Beatriz",
+    "t": "Perfecto. ¿Cuál es el siguiente paso?",
+    "it": "Perfetto. Qual è il passo successivo?"
+   },
+   {
+    "s": "B",
+    "name": "Raúl",
+    "t": "Necesito su nombre y un número de teléfono.",
+    "it": "Mi servono il suo nome e un numero di telefono."
+   },
+   {
+    "s": "A",
+    "name": "Beatriz",
+    "t": "Es el seiscientos doce, treinta y cuatro, cincuenta y cinco, setenta y uno.",
+    "it": "È il seicentododici, trentaquattro, cinquantacinque, settantuno."
+   },
+   {
+    "s": "B",
+    "name": "Raúl",
+    "t": "Muchas gracias. Puede empezar mañana mismo.",
+    "it": "Grazie mille. Può cominciare già domani."
+   },
+   {
+    "s": "A",
+    "name": "Beatriz",
+    "t": "Genial. Mi primera clase es a las nueve en punto.",
+    "it": "Ottimo. La mia prima lezione è alle nove in punto."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "¿Cuánto cuesta?",
+   "it": "Quanto costa?"
+  },
+  {
+   "t": "Son veinte euros en total.",
+   "it": "Sono venti euro in totale."
+  },
+  {
+   "t": "¿Cuál es tu número de teléfono?",
+   "it": "Qual è il tuo numero di telefono?"
+  },
+  {
+   "t": "La cuenta, por favor.",
+   "it": "Il conto, per favore."
+  },
+  {
+   "t": "Son las tres en punto.",
+   "it": "Sono le tre in punto."
+  },
+  {
+   "t": "Tengo treinta años.",
+   "it": "Ho trent'anni."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Mangio a casa.»",
+   "a": "Como en casa."
+  },
+  {
+   "q": "Completa: «Nosotros ___ en Madrid.» (vivere)",
+   "a": "Nosotros vivimos en Madrid."
+  },
+  {
+   "q": "Scrivi in lettere: 15",
+   "a": "quince"
+  },
+  {
+   "q": "Traduci: «Ho quarant'anni.»",
+   "a": "Tengo cuarenta años."
+  },
+  {
+   "q": "Scegli: «Vosotros (coméis / comen) a las dos.»",
+   "a": "Vosotros coméis a las dos."
+  },
+  {
+   "q": "Scrivi in lettere: 100 euro",
+   "a": "cien euros"
+  },
+  {
+   "q": "Traduci: «Che cosa leggi?» (tu)",
+   "a": "¿Qué lees?"
+  },
+  {
+   "q": "Completa: «Ellos ___ mensajes.» (ricevere)",
+   "a": "Ellos reciben mensajes."
+  }
+ ],
+ "tip": "In Spagna i numeri di telefono si dicono spesso a coppie di cifre: 612 34 55 71 si legge \"seiscientos doce, treinta y cuatro, cincuenta y cinco, setenta y uno\". Esercitati a leggerli ad alta voce."
+}

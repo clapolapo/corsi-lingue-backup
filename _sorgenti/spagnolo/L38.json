@@ -1,0 +1,597 @@
+{
+ "n": 38,
+ "title": "Parole utili 6",
+ "intro": "In questa lezione impari 50 nomi utili, tra salute, tecnologia, oggetti e tradizioni. Vedrai anche gli indefiniti e i negativi: algo e nada, alguien e nadie, siempre e nunca. Ti servono per rispondere \"niente\", \"nessuno\", \"mai\" con la grammatica giusta.",
+ "words": [
+  {
+   "w": "la invitación",
+   "it": "invito",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Recibí una invitación para la boda.",
+   "ex_it": "Ho ricevuto un invito per il matrimonio."
+  },
+  {
+   "w": "la ceremonia",
+   "it": "cerimonia",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La ceremonia empieza a las doce.",
+   "ex_it": "La cerimonia inizia alle dodici."
+  },
+  {
+   "w": "la masa",
+   "it": "massa, impasto",
+   "pos": "n",
+   "note": "femminile; masa muscular = massa muscolare",
+   "ex": "Quiero ganar masa muscular.",
+   "ex_it": "Voglio aumentare la massa muscolare."
+  },
+  {
+   "w": "el expediente",
+   "it": "fascicolo, pratica",
+   "pos": "n",
+   "note": "maschile; expediente académico = libretto universitario",
+   "ex": "Busco tu expediente en el archivo.",
+   "ex_it": "Cerco la tua pratica nell'archivio."
+  },
+  {
+   "w": "el arreglo",
+   "it": "accomodamento, riparazione",
+   "pos": "n",
+   "note": "maschile; arreglo = anche accordo",
+   "ex": "Este arreglo de la moto es caro.",
+   "ex_it": "Questa riparazione della moto è cara."
+  },
+  {
+   "w": "el aprecio",
+   "it": "stima, apprezzamento",
+   "pos": "n",
+   "note": "maschile; tener aprecio = voler bene",
+   "ex": "Le tengo mucho aprecio a mi vecino.",
+   "ex_it": "Ho molta stima del mio vicino."
+  },
+  {
+   "w": "el condado",
+   "it": "contea",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Vivo en un condado muy pequeño.",
+   "ex_it": "Vivo in una contea molto piccola."
+  },
+  {
+   "w": "la física",
+   "it": "fisica",
+   "pos": "n",
+   "note": "femminile; el físico = il fisico (persona)",
+   "ex": "Me gusta la física desde niño.",
+   "ex_it": "Mi piace la fisica fin da piccolo."
+  },
+  {
+   "w": "la fiebre",
+   "it": "febbre",
+   "pos": "n",
+   "note": "femminile; tener fiebre = avere la febbre",
+   "ex": "Tengo fiebre y me duele la cabeza.",
+   "ex_it": "Ho la febbre e mi fa male la testa."
+  },
+  {
+   "w": "la función",
+   "it": "funzione, spettacolo",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Esta función no sirve para nada.",
+   "ex_it": "Questa funzione non serve a niente."
+  },
+  {
+   "w": "la temperatura",
+   "it": "temperatura",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La temperatura es de veinte grados.",
+   "ex_it": "La temperatura è di venti gradi."
+  },
+  {
+   "w": "el salto",
+   "it": "salto",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Hago diez saltos con la cuerda.",
+   "ex_it": "Faccio dieci salti con la corda."
+  },
+  {
+   "w": "la revolución",
+   "it": "rivoluzione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La revolución industrial cambió todo.",
+   "ex_it": "La rivoluzione industriale ha cambiato tutto."
+  },
+  {
+   "w": "la partida",
+   "it": "partita, partenza",
+   "pos": "n",
+   "note": "femminile; partido = partita sportiva",
+   "ex": "La partida de cartas dura una hora.",
+   "ex_it": "La partita a carte dura un'ora."
+  },
+  {
+   "w": "la flor",
+   "it": "fiore",
+   "pos": "n",
+   "note": "femminile; plurale: las flores",
+   "ex": "Le regalo una flor a mi madre.",
+   "ex_it": "Regalo un fiore a mia madre."
+  },
+  {
+   "w": "la batería",
+   "it": "batteria",
+   "pos": "n",
+   "note": "femminile; anche la batteria musicale",
+   "ex": "Mi móvil no tiene batería.",
+   "ex_it": "Il mio cellulare non ha batteria."
+  },
+  {
+   "w": "la crema",
+   "it": "crema",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Uso una crema solar cada día.",
+   "ex_it": "Uso una crema solare ogni giorno."
+  },
+  {
+   "w": "la mancha",
+   "it": "macchia",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Tengo una mancha en la camisa.",
+   "ex_it": "Ho una macchia sulla camicia."
+  },
+  {
+   "w": "el procedimiento",
+   "it": "procedimento",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El procedimiento es muy simple.",
+   "ex_it": "Il procedimento è molto semplice."
+  },
+  {
+   "w": "el instante",
+   "it": "istante",
+   "pos": "n",
+   "note": "maschile; al instante = subito",
+   "ex": "Espera un instante, por favor.",
+   "ex_it": "Aspetta un istante, per favore."
+  },
+  {
+   "w": "la onda",
+   "it": "onda",
+   "pos": "n",
+   "note": "femminile; hacer olas = fare onde (ola)",
+   "ex": "Una onda de calor llega esta semana.",
+   "ex_it": "Un'ondata di caldo arriva questa settimana."
+  },
+  {
+   "w": "el dispositivo",
+   "it": "dispositivo",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Este dispositivo mide el pulso.",
+   "ex_it": "Questo dispositivo misura il battito."
+  },
+  {
+   "w": "el elemento",
+   "it": "elemento",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El agua es un elemento esencial.",
+   "ex_it": "L'acqua è un elemento essenziale."
+  },
+  {
+   "w": "el alcance",
+   "it": "portata, raggio",
+   "pos": "n",
+   "note": "maschile; al alcance = a portata di mano",
+   "ex": "Mantén las medicinas fuera del alcance.",
+   "ex_it": "Tieni le medicine fuori portata."
+  },
+  {
+   "w": "la flota",
+   "it": "flotta",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La flota de autobuses es nueva.",
+   "ex_it": "La flotta di autobus è nuova."
+  },
+  {
+   "w": "el tatuaje",
+   "it": "tatuaggio",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Tiene un tatuaje en el brazo.",
+   "ex_it": "Ha un tatuaggio sul braccio."
+  },
+  {
+   "w": "el instinto",
+   "it": "istinto",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Confío en mi instinto.",
+   "ex_it": "Mi fido del mio istinto."
+  },
+  {
+   "w": "la lata",
+   "it": "lattina, scatola",
+   "pos": "n",
+   "note": "femminile; dar la lata = scocciare",
+   "ex": "Compro una lata de atún.",
+   "ex_it": "Compro una scatoletta di tonno."
+  },
+  {
+   "w": "la imaginación",
+   "it": "immaginazione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Los niños tienen mucha imaginación.",
+   "ex_it": "I bambini hanno molta immaginazione."
+  },
+  {
+   "w": "el diseño",
+   "it": "design, progetto",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Me gusta el diseño de tu casa.",
+   "ex_it": "Mi piace il design della tua casa."
+  },
+  {
+   "w": "la tradición",
+   "it": "tradizione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Es una tradición muy antigua.",
+   "ex_it": "È una tradizione molto antica."
+  },
+  {
+   "w": "el tubo",
+   "it": "tubo",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El tubo del baño pierde agua.",
+   "ex_it": "Il tubo del bagno perde acqua."
+  },
+  {
+   "w": "la tensión",
+   "it": "pressione, tensione",
+   "pos": "n",
+   "note": "femminile; tensión = anche pressione sanguigna",
+   "ex": "Tengo la tensión un poco alta.",
+   "ex_it": "Ho la pressione un po' alta."
+  },
+  {
+   "w": "el pulso",
+   "it": "battito, polso",
+   "pos": "n",
+   "note": "maschile; tomar el pulso = misurare il battito",
+   "ex": "Mi pulso sube cuando corro.",
+   "ex_it": "Il mio battito sale quando corro."
+  },
+  {
+   "w": "la gallina",
+   "it": "gallina",
+   "pos": "n",
+   "note": "femminile; tener gallina = fare il codardo",
+   "ex": "La gallina pone un huevo cada día.",
+   "ex_it": "La gallina fa un uovo ogni giorno."
+  },
+  {
+   "w": "la lanza",
+   "it": "lancia",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Es una lanza de madera.",
+   "ex_it": "È una lancia di legno."
+  },
+  {
+   "w": "el borde",
+   "it": "bordo, margine",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "No te acerques al borde.",
+   "ex_it": "Non avvicinarti al bordo."
+  },
+  {
+   "w": "el combustible",
+   "it": "combustibile",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El combustible está muy caro.",
+   "ex_it": "Il carburante è molto caro."
+  },
+  {
+   "w": "la caída",
+   "it": "caduta",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Tuvo una caída en la escalera.",
+   "ex_it": "Ha avuto una caduta sulle scale."
+  },
+  {
+   "w": "el escape",
+   "it": "fuga, scarico",
+   "pos": "n",
+   "note": "maschile; escape = anche scarico dell'auto",
+   "ex": "Hay un escape de gas en la cocina.",
+   "ex_it": "C'è una perdita di gas in cucina."
+  },
+  {
+   "w": "el aliento",
+   "it": "fiato, respiro",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Me quedo sin aliento al correr.",
+   "ex_it": "Resto senza fiato quando corro."
+  },
+  {
+   "w": "el productor",
+   "it": "produttore",
+   "pos": "n",
+   "note": "femminile: la productora",
+   "ex": "El productor llega mañana.",
+   "ex_it": "Il produttore arriva domani."
+  },
+  {
+   "w": "la construcción",
+   "it": "costruzione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La construcción del edificio dura un año.",
+   "ex_it": "La costruzione dell'edificio dura un anno."
+  },
+  {
+   "w": "el ánimo",
+   "it": "morale, umore",
+   "pos": "n",
+   "note": "maschile; ¡ánimo! = forza!, coraggio!",
+   "ex": "¡Ánimo, tú puedes hacerlo!",
+   "ex_it": "Forza, puoi farcela!"
+  },
+  {
+   "w": "la cabaña",
+   "it": "capanna",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Pasamos el fin de semana en una cabaña.",
+   "ex_it": "Passiamo il fine settimana in una capanna."
+  },
+  {
+   "w": "el perfil",
+   "it": "profilo",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Mira mi perfil en la red.",
+   "ex_it": "Guarda il mio profilo in rete."
+  },
+  {
+   "w": "el cartel",
+   "it": "cartello, manifesto",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Hay un cartel en la puerta.",
+   "ex_it": "C'è un cartello sulla porta."
+  },
+  {
+   "w": "la molestia",
+   "it": "fastidio, disturbo",
+   "pos": "n",
+   "note": "femminile; perdona la molestia = scusa il disturbo",
+   "ex": "Perdone la molestia, ¿tiene hora?",
+   "ex_it": "Scusi il disturbo, ha l'ora?"
+  },
+  {
+   "w": "la frecuencia",
+   "it": "frequenza",
+   "pos": "n",
+   "note": "femminile; con frecuencia = spesso",
+   "ex": "Voy al gimnasio con frecuencia.",
+   "ex_it": "Vado in palestra con frequenza."
+  },
+  {
+   "w": "la célula",
+   "it": "cellula",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Una célula es muy pequeña.",
+   "ex_it": "Una cellula è molto piccola."
+  }
+ ],
+ "grammar": {
+  "title": "Indefiniti e negativi: algo/nada, alguien/nadie, siempre/nunca",
+  "text": [
+   "Gli indefiniti sono algo (qualcosa), alguien (qualcuno), siempre (sempre), también (anche). I negativi sono nada (niente), nadie (nessuno), nunca (mai), tampoco (neanche).",
+   "In spagnolo, se il negativo sta dopo il verbo, si mette no davanti al verbo, come in italiano: no veo a nadie, no quiero nada, no voy nunca. Se il negativo sta prima del verbo, non si mette no: nunca voy, nadie viene.",
+   "Alguno e ninguno (qualche, nessuno) cambiano al femminile e al plurale: alguna vez, ninguna persona. Davanti a un nome maschile singolare diventano algún e ningún."
+  ],
+  "table": {
+   "head": [
+    "Affermativo",
+    "Negativo",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "algo",
+     "nada",
+     "No quiero nada."
+    ],
+    [
+     "alguien",
+     "nadie",
+     "No hay nadie aquí."
+    ],
+    [
+     "siempre",
+     "nunca",
+     "Nunca llego tarde."
+    ],
+    [
+     "también",
+     "tampoco",
+     "Yo tampoco voy."
+    ],
+    [
+     "algún",
+     "ningún",
+     "No tengo ningún problema."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "No hay nadie en el vestuario.",
+    "it": "Non c'è nessuno nello spogliatoio."
+   },
+   {
+    "t": "Nunca llego tarde al gimnasio.",
+    "it": "Non arrivo mai tardi in palestra."
+   },
+   {
+    "t": "¿Quieres algo de beber?",
+    "it": "Vuoi qualcosa da bere?"
+   },
+   {
+    "t": "Yo tampoco tengo tiempo.",
+    "it": "Neanch'io ho tempo."
+   },
+   {
+    "t": "No veo a nadie aquí.",
+    "it": "Non vedo nessuno qui."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Un día difícil",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Pablo, ¿estás bien? Tienes mala cara.",
+    "it": "Pablo, stai bene? Hai una brutta cera."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "No mucho. Tengo fiebre y me duele la cabeza.",
+    "it": "Non molto. Ho la febbre e mi fa male la testa."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿Tomaste algo? Una pastilla, un té caliente...",
+    "it": "Hai preso qualcosa? Una pastiglia, un tè caldo..."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "No, no he tomado nada. Nunca me pongo enfermo.",
+    "it": "No, non ho preso niente. Non mi ammalo mai."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Pues ve a la clínica. ¿Hay alguien que te pueda llevar?",
+    "it": "Allora vai in clinica. C'è qualcuno che ti possa portare?"
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "No, no hay nadie en casa hoy.",
+    "it": "No, oggi non c'è nessuno a casa."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Yo te llevo. Siempre tengo la batería del coche cargada.",
+    "it": "Ti porto io. Ho sempre la batteria dell'auto carica."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Gracias. No quiero molestar a nadie.",
+    "it": "Grazie. Non voglio disturbare nessuno."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "No es ninguna molestia. Ánimo, seguro que no es grave.",
+    "it": "Non è nessun disturbo. Forza, sono sicura che non è grave."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Gracias, Lucía. Eres siempre muy amable.",
+    "it": "Grazie, Lucía. Sei sempre molto gentile."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "No hay nadie.",
+   "it": "Non c'è nessuno."
+  },
+  {
+   "t": "No pasa nada.",
+   "it": "Non c'è problema."
+  },
+  {
+   "t": "Nunca he estado allí.",
+   "it": "Non ci sono mai stato."
+  },
+  {
+   "t": "Yo tampoco.",
+   "it": "Neanch'io."
+  },
+  {
+   "t": "¿Tienes algo de tiempo?",
+   "it": "Hai un po' di tempo?"
+  },
+  {
+   "t": "Siempre llego pronto.",
+   "it": "Arrivo sempre presto."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Non c'è nessuno.»",
+   "a": "No hay nadie."
+  },
+  {
+   "q": "Completa: No quiero ___. (niente)",
+   "a": "nada"
+  },
+  {
+   "q": "Completa: ___ llego tarde. (mai)",
+   "a": "Nunca"
+  },
+  {
+   "q": "Traduci: «Neanch'io.»",
+   "a": "Yo tampoco."
+  },
+  {
+   "q": "Traduci: «Ho la febbre.»",
+   "a": "Tengo fiebre."
+  },
+  {
+   "q": "Completa: ¿Hay ___ en casa? (qualcuno)",
+   "a": "alguien"
+  },
+  {
+   "q": "Traduci: «Non vedo nessuno.»",
+   "a": "No veo a nadie."
+  },
+  {
+   "q": "Scegli: No tengo (algún / ningún) problema.",
+   "a": "No tengo ningún problema."
+  }
+ ],
+ "tip": "Quando senti \"¡Ánimo!\" in palestra, vuol dire \"forza, coraggio!\". È una parola breve che si dice anche a chi è in difficoltà. Usarla ti farà sembrare molto naturale."
+}

@@ -1,0 +1,618 @@
+{
+ "n": 1,
+ "title": "Io, tu e gli altri",
+ "intro": "In questa lezione impari i pronomi e le piccole parole che usi in ogni frase: io, tu, noi, tutto, niente, molto, poco. Imparerai anche la differenza tra tú e usted, importantissima per parlare con i clienti.",
+ "words": [
+  {
+   "w": "el",
+   "it": "il, lo",
+   "pos": "art",
+   "note": "articolo maschile singolare; femminile: la",
+   "ex": "El gimnasio abre a las ocho.",
+   "ex_it": "La palestra apre alle otto."
+  },
+  {
+   "w": "él",
+   "it": "lui",
+   "pos": "pron",
+   "note": "con l'accento; senza accento \"el\" è l'articolo",
+   "ex": "Él trabaja en el gimnasio.",
+   "ex_it": "Lui lavora in palestra."
+  },
+  {
+   "w": "uno",
+   "it": "uno, un",
+   "pos": "art",
+   "note": "davanti a un nome maschile diventa \"un\"",
+   "ex": "Tengo un hermano y una hermana.",
+   "ex_it": "Ho un fratello e una sorella."
+  },
+  {
+   "w": "yo",
+   "it": "io",
+   "pos": "pron",
+   "note": "",
+   "ex": "Yo soy el dueño del gimnasio.",
+   "ex_it": "Io sono il proprietario della palestra."
+  },
+  {
+   "w": "tú",
+   "it": "tu",
+   "pos": "pron",
+   "note": "con l'accento; confidenziale, per amici e coetanei",
+   "ex": "¿Tú vienes mañana al gimnasio?",
+   "ex_it": "Tu vieni domani in palestra?"
+  },
+  {
+   "w": "este",
+   "it": "questo",
+   "pos": "pron",
+   "note": "femminile: esta; vicino a chi parla",
+   "ex": "Este ejercicio es muy fácil.",
+   "ex_it": "Questo esercizio è molto facile."
+  },
+  {
+   "w": "ese",
+   "it": "quello",
+   "pos": "pron",
+   "note": "femminile: esa; vicino a chi ascolta",
+   "ex": "Ese cliente viene todos los días.",
+   "ex_it": "Quel cliente viene tutti i giorni."
+  },
+  {
+   "w": "mi",
+   "it": "mio, mia",
+   "pos": "adj",
+   "note": "plurale: mis; non vuole l'articolo",
+   "ex": "Mi hermano es entrenador.",
+   "ex_it": "Mio fratello è allenatore."
+  },
+  {
+   "w": "su",
+   "it": "suo, loro",
+   "pos": "adj",
+   "note": "vale anche per \"Lei\" formale e per \"loro\"",
+   "ex": "Su hija estudia en Madrid.",
+   "ex_it": "Sua figlia studia a Madrid."
+  },
+  {
+   "w": "todo",
+   "it": "tutto",
+   "pos": "pron",
+   "note": "femminile: toda; plurale: todos, todas",
+   "ex": "Trabajo todo el día.",
+   "ex_it": "Lavoro tutto il giorno."
+  },
+  {
+   "w": "mucho",
+   "it": "molto",
+   "pos": "adv",
+   "note": "davanti a un nome concorda: mucha agua, muchos amigos",
+   "ex": "Hoy tengo mucho trabajo.",
+   "ex_it": "Oggi ho molto lavoro."
+  },
+  {
+   "w": "tu",
+   "it": "tuo, tua",
+   "pos": "adj",
+   "note": "senza accento; plurale: tus",
+   "ex": "Tu mochila está aquí.",
+   "ex_it": "Il tuo zaino è qui."
+  },
+  {
+   "w": "más",
+   "it": "più",
+   "pos": "adv",
+   "note": "con l'accento",
+   "ex": "Quiero más agua, por favor.",
+   "ex_it": "Voglio più acqua, per favore."
+  },
+  {
+   "w": "algo",
+   "it": "qualcosa",
+   "pos": "pron",
+   "note": "",
+   "ex": "¿Quieres algo de beber?",
+   "ex_it": "Vuoi qualcosa da bere?"
+  },
+  {
+   "w": "nada",
+   "it": "niente",
+   "pos": "pron",
+   "note": "con un verbo si dice \"no ... nada\"",
+   "ex": "No quiero nada, gracias.",
+   "ex_it": "Non voglio niente, grazie."
+  },
+  {
+   "w": "otro",
+   "it": "altro",
+   "pos": "adj",
+   "note": "femminile: otra; \"un otro\" non esiste: si dice \"otro\"",
+   "ex": "Quiero otro café.",
+   "ex_it": "Voglio un altro caffè."
+  },
+  {
+   "w": "solo",
+   "it": "solo",
+   "pos": "adj",
+   "note": "plurale: solos; come avverbio anche \"solamente\"",
+   "ex": "Vivo solo en esta ciudad.",
+   "ex_it": "Vivo da solo in questa città."
+  },
+  {
+   "w": "nuestro",
+   "it": "nostro",
+   "pos": "adj",
+   "note": "femminile: nuestra; plurale: nuestros, nuestras",
+   "ex": "Nuestro gimnasio es grande.",
+   "ex_it": "La nostra palestra è grande."
+  },
+  {
+   "w": "alguno",
+   "it": "qualche, qualcuno",
+   "pos": "adj",
+   "note": "davanti a un nome maschile diventa \"algún\"",
+   "ex": "¿Tienes algún problema?",
+   "ex_it": "Hai qualche problema?"
+  },
+  {
+   "w": "tan",
+   "it": "così, tanto",
+   "pos": "adv",
+   "note": "davanti ad aggettivi e avverbi",
+   "ex": "Tu casa es tan bonita.",
+   "ex_it": "La tua casa è così bella."
+  },
+  {
+   "w": "mismo",
+   "it": "stesso",
+   "pos": "adj",
+   "note": "femminile: misma",
+   "ex": "Tenemos el mismo entrenador.",
+   "ex_it": "Abbiamo lo stesso allenatore."
+  },
+  {
+   "w": "alguien",
+   "it": "qualcuno",
+   "pos": "pron",
+   "note": "non cambia mai",
+   "ex": "¿Hay alguien en la sala?",
+   "ex_it": "C'è qualcuno nella sala?"
+  },
+  {
+   "w": "poco",
+   "it": "poco",
+   "pos": "adv",
+   "note": "femminile: poca; plurale: pocos, pocas",
+   "ex": "Tengo poco tiempo hoy.",
+   "ex_it": "Oggi ho poco tempo."
+  },
+  {
+   "w": "nadie",
+   "it": "nessuno",
+   "pos": "pron",
+   "note": "con un verbo si dice \"no ... nadie\"",
+   "ex": "No hay nadie en casa.",
+   "ex_it": "Non c'è nessuno in casa."
+  },
+  {
+   "w": "tal",
+   "it": "tale",
+   "pos": "adj",
+   "note": "si usa soprattutto in \"tal vez\" e \"qué tal\"",
+   "ex": "¿Qué tal estás?",
+   "ex_it": "Come stai?"
+  },
+  {
+   "w": "menos",
+   "it": "meno",
+   "pos": "adv",
+   "note": "",
+   "ex": "Hoy hay menos gente.",
+   "ex_it": "Oggi c'è meno gente."
+  },
+  {
+   "w": "ninguno",
+   "it": "nessuno",
+   "pos": "adj",
+   "note": "davanti a un nome maschile diventa \"ningún\"",
+   "ex": "No tengo ningún problema.",
+   "ex_it": "Non ho nessun problema."
+  },
+  {
+   "w": "tanto",
+   "it": "tanto",
+   "pos": "adv",
+   "note": "femminile: tanta; davanti ad aggettivi si usa \"tan\"",
+   "ex": "No hables tanto.",
+   "ex_it": "Non parlare tanto."
+  },
+  {
+   "w": "cierto",
+   "it": "certo, vero",
+   "pos": "adj",
+   "note": "femminile: cierta",
+   "ex": "Es cierto, tienes razón.",
+   "ex_it": "È vero, hai ragione."
+  },
+  {
+   "w": "cada",
+   "it": "ogni",
+   "pos": "adj",
+   "note": "non cambia mai, né al plurale né al femminile",
+   "ex": "Entreno cada día.",
+   "ex_it": "Mi alleno ogni giorno."
+  },
+  {
+   "w": "demasiado",
+   "it": "troppo",
+   "pos": "adv",
+   "note": "come aggettivo: demasiada, demasiados",
+   "ex": "Hay demasiada gente hoy.",
+   "ex_it": "Oggi c'è troppa gente."
+  },
+  {
+   "w": "único",
+   "it": "unico, solo",
+   "pos": "adj",
+   "note": "femminile: única",
+   "ex": "Eres mi único cliente hoy.",
+   "ex_it": "Sei il mio unico cliente oggi."
+  },
+  {
+   "w": "cualquiera",
+   "it": "qualsiasi, chiunque",
+   "pos": "pron",
+   "note": "davanti a un nome diventa \"cualquier\"",
+   "ex": "Cualquier día es bueno.",
+   "ex_it": "Qualsiasi giorno va bene."
+  },
+  {
+   "w": "casi",
+   "it": "quasi",
+   "pos": "adv",
+   "note": "",
+   "ex": "Casi todos vienen en coche.",
+   "ex_it": "Quasi tutti vengono in macchina."
+  },
+  {
+   "w": "propio",
+   "it": "proprio",
+   "pos": "adj",
+   "note": "femminile: propia",
+   "ex": "Tengo mi propio coche.",
+   "ex_it": "Ho la mia macchina."
+  },
+  {
+   "w": "suficiente",
+   "it": "sufficiente, abbastanza",
+   "pos": "adj",
+   "note": "non cambia al femminile",
+   "ex": "Tengo suficiente tiempo.",
+   "ex_it": "Ho abbastanza tempo."
+  },
+  {
+   "w": "bastante",
+   "it": "abbastanza",
+   "pos": "adv",
+   "note": "come aggettivo: bastantes, per esempio \"bastantes clientes\"",
+   "ex": "Hoy hace bastante frío.",
+   "ex_it": "Oggi fa abbastanza freddo."
+  },
+  {
+   "w": "aquel",
+   "it": "quello là",
+   "pos": "pron",
+   "note": "femminile: aquella; per ciò che è lontano",
+   "ex": "Aquel edificio es muy viejo.",
+   "ex_it": "Quell'edificio laggiù è molto vecchio."
+  },
+  {
+   "w": "vuestro",
+   "it": "vostro",
+   "pos": "adj",
+   "note": "femminile: vuestra; solo in Spagna, in America Latina si dice \"su\"",
+   "ex": "Vuestro entrenador es muy simpático.",
+   "ex_it": "Il vostro allenatore è molto simpatico."
+  },
+  {
+   "w": "ambos",
+   "it": "entrambi",
+   "pos": "adj",
+   "note": "femminile: ambas",
+   "ex": "Ambos trabajan en el gimnasio.",
+   "ex_it": "Entrambi lavorano in palestra."
+  },
+  {
+   "w": "suyo",
+   "it": "suo, di lui, di lei",
+   "pos": "pron",
+   "note": "forma lunga: \"el libro es suyo\"; femminile: suya",
+   "ex": "Esta mochila es suya.",
+   "ex_it": "Questo zaino è suo."
+  },
+  {
+   "w": "demás",
+   "it": "gli altri, il resto",
+   "pos": "pron",
+   "note": "si usa con l'articolo: los demás",
+   "ex": "Los demás llegan tarde.",
+   "ex_it": "Gli altri arrivano tardi."
+  },
+  {
+   "w": "tuyo",
+   "it": "tuo, di te",
+   "pos": "pron",
+   "note": "forma lunga: \"es tuyo\"; femminile: tuya",
+   "ex": "Este café es tuyo.",
+   "ex_it": "Questo caffè è tuo."
+  },
+  {
+   "w": "la mayoría",
+   "it": "la maggioranza",
+   "pos": "n",
+   "note": "femminile; seguito da \"de\": la mayoría de los clientes",
+   "ex": "La mayoría de mis clientes son jóvenes.",
+   "ex_it": "La maggior parte dei miei clienti è giovane."
+  },
+  {
+   "w": "varios",
+   "it": "vari, diversi",
+   "pos": "adj",
+   "note": "femminile: varias; si usa solo al plurale",
+   "ex": "Tengo varios clientes nuevos.",
+   "ex_it": "Ho diversi clienti nuovi."
+  },
+  {
+   "w": "nosotros",
+   "it": "noi",
+   "pos": "pron",
+   "note": "femminile: nosotras",
+   "ex": "Nosotros entrenamos por la mañana.",
+   "ex_it": "Noi ci alleniamo la mattina."
+  },
+  {
+   "w": "ella",
+   "it": "lei",
+   "pos": "pron",
+   "note": "per una donna, non per \"Lei\" formale",
+   "ex": "Ella es mi mujer.",
+   "ex_it": "Lei è mia moglie."
+  },
+  {
+   "w": "ellos",
+   "it": "loro",
+   "pos": "pron",
+   "note": "femminile: ellas",
+   "ex": "Ellos viven cerca del gimnasio.",
+   "ex_it": "Loro vivono vicino alla palestra."
+  },
+  {
+   "w": "usted",
+   "it": "Lei, lei formale",
+   "pos": "pron",
+   "note": "si scrive anche \"Ud.\"; si usa con il verbo alla terza persona",
+   "ex": "¿Usted es el señor García?",
+   "ex_it": "Lei è il signor García?"
+  },
+  {
+   "w": "vosotros",
+   "it": "voi",
+   "pos": "pron",
+   "note": "femminile: vosotras; solo in Spagna, in America Latina si dice \"ustedes\"",
+   "ex": "Vosotros sois mis mejores clientes.",
+   "ex_it": "Voi siete i miei migliori clienti."
+  }
+ ],
+ "grammar": {
+  "title": "Pronomi soggetto; tú e usted",
+  "text": [
+   "I pronomi soggetto sono yo, tú, él, ella, nosotros, vosotros, ellos. Come in italiano, di solito si omettono: il verbo basta a dire chi parla. Si dice \"Soy Marco\", non \"Yo soy Marco\". Il pronome si aggiunge solo per dare enfasi o chiarire.",
+   "Per rivolgersi a una persona ci sono due forme. Tú è confidenziale: amici, famiglia, colleghi, clienti giovani. Usted è formale, come il nostro \"Lei\": persone anziane, sconosciute, clienti importanti. Usted vuole il verbo alla terza persona singolare, come in italiano.",
+   "Al plurale, in Spagna si usa vosotros per più persone con cui si dà del tu e ustedes per il formale. In America Latina si usa sempre ustedes, anche tra amici. Attenzione: él con l'accento è \"lui\", el senza accento è l'articolo \"il\"."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "Spagnolo",
+    "Italiano"
+   ],
+   "rows": [
+    [
+     "1ª singolare",
+     "yo",
+     "io"
+    ],
+    [
+     "2ª singolare",
+     "tú",
+     "tu"
+    ],
+    [
+     "3ª singolare",
+     "él / ella",
+     "lui / lei"
+    ],
+    [
+     "Formale singolare",
+     "usted",
+     "Lei"
+    ],
+    [
+     "1ª plurale",
+     "nosotros / nosotras",
+     "noi"
+    ],
+    [
+     "2ª plurale",
+     "vosotros / vosotras",
+     "voi"
+    ],
+    [
+     "3ª plurale",
+     "ellos / ellas",
+     "loro"
+    ],
+    [
+     "Formale plurale",
+     "ustedes",
+     "Loro, voi (America Latina)"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Yo soy el dueño del gimnasio.",
+    "it": "Io sono il proprietario della palestra."
+   },
+   {
+    "t": "¿Tú trabajas aquí?",
+    "it": "Tu lavori qui?"
+   },
+   {
+    "t": "Usted es muy amable, señora.",
+    "it": "Lei è molto gentile, signora."
+   },
+   {
+    "t": "Nosotros vivimos cerca.",
+    "it": "Noi abitiamo vicino."
+   },
+   {
+    "t": "Vosotros sois mis clientes nuevos.",
+    "it": "Voi siete i miei nuovi clienti."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "In palestra, nuovi iscritti",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Hola, buenos días. ¿Usted es el dueño del gimnasio?",
+    "it": "Buongiorno. Lei è il proprietario della palestra?"
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Sí, soy yo. ¿En qué puedo ayudarla?",
+    "it": "Sì, sono io. Come posso aiutarla?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Quiero apuntarme. Mi hermano y yo queremos entrenar.",
+    "it": "Voglio iscrivermi. Io e mio fratello vogliamo allenarci."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Muy bien. ¿Vosotros vivís cerca de aquí?",
+    "it": "Molto bene. Voi abitate vicino a qui?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Sí, nuestra casa está muy cerca.",
+    "it": "Sì, la nostra casa è molto vicina."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Perfecto. ¿Tú has hecho deporte antes?",
+    "it": "Perfetto. Tu hai già fatto sport prima?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Yo sí, un poco. Él no hace nada.",
+    "it": "Io sì, un po'. Lui non fa niente."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "No importa. Todos empiezan así.",
+    "it": "Non importa. Tutti cominciano così."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿Tenéis suficiente tiempo cada semana?",
+    "it": "Avete abbastanza tempo ogni settimana?"
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Sí, casi todos los días.",
+    "it": "Sì, quasi tutti i giorni."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Genial. Entonces os explico los precios.",
+    "it": "Ottimo. Allora vi spiego i prezzi."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Yo soy Marco, mucho gusto.",
+   "it": "Io sono Marco, piacere."
+  },
+  {
+   "t": "¿Y tú? ¿Cómo te llamas?",
+   "it": "E tu? Come ti chiami?"
+  },
+  {
+   "t": "¿Usted es de aquí?",
+   "it": "Lei è di qui?"
+  },
+  {
+   "t": "Nosotros somos italianos.",
+   "it": "Noi siamo italiani."
+  },
+  {
+   "t": "No tengo nada, gracias.",
+   "it": "Non ho niente, grazie."
+  },
+  {
+   "t": "Los demás llegan luego.",
+   "it": "Gli altri arrivano dopo."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Io sono italiano.»",
+   "a": "Yo soy italiano."
+  },
+  {
+   "q": "Completa: «___ son mis clientes.» (loro)",
+   "a": "Ellos son mis clientes."
+  },
+  {
+   "q": "Scegli: a un signore anziano dai del «tú» o di «usted»?",
+   "a": "Usted"
+  },
+  {
+   "q": "Traduci: «Voi siete amici.» (Spagna)",
+   "a": "Vosotros sois amigos."
+  },
+  {
+   "q": "Completa: «No hay ___ en la sala.» (nessuno)",
+   "a": "No hay nadie en la sala."
+  },
+  {
+   "q": "Traduci: «Tutto il giorno.»",
+   "a": "Todo el día."
+  },
+  {
+   "q": "Scegli la forma giusta: «Tengo (algún / alguno) problema.»",
+   "a": "Tengo algún problema."
+  },
+  {
+   "q": "Traduci: «La maggior parte dei clienti è giovane.»",
+   "a": "La mayoría de los clientes son jóvenes."
+  }
+ ],
+ "tip": "In Spagna con gli sconosciuti e i clienti più anziani si usa spesso usted, ma con i giovani e in palestra ci si dà quasi sempre del tú. Se hai dubbi, parti con usted: nessuno si offende."
+}

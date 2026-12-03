@@ -1,0 +1,639 @@
+{
+ "n": 33,
+ "title": "Tempo libero",
+ "intro": "In questa lezione impari le parole del tempo libero: cinema, musica, libri, concerti e spettacoli. Impari anche il condizionale con бы, utile per dire «vorrei» e per fare proposte gentili. Così puoi parlare di hobby e invitare qualcuno a uscire.",
+ "words": [
+  {
+   "w": "шко́ла",
+   "tr": "shkòla",
+   "it": "scuola",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Моя́ шко́ла недалеко́ от до́ма.",
+   "ex_it": "La mia scuola è vicino a casa."
+  },
+  {
+   "w": "написа́ть",
+   "tr": "napissàt'",
+   "it": "scrivere",
+   "pos": "v",
+   "note": "pf. (impf. писа́ть); я напишу́, ты напи́шешь",
+   "ex": "Напиши́ мне сего́дня ве́чером.",
+   "ex_it": "Scrivimi stasera."
+  },
+  {
+   "w": "провести́",
+   "tr": "pravistì",
+   "it": "trascorrere, passare",
+   "pos": "v",
+   "note": "pf. (impf. проводи́ть); я проведу́, ты проведёшь",
+   "ex": "Мы провели́ о́тпуск в Ита́лии.",
+   "ex_it": "Abbiamo passato le ferie in Italia."
+  },
+  {
+   "w": "кни́га",
+   "tr": "knìga",
+   "it": "libro",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то о́чень интере́сная кни́га.",
+   "ex_it": "È un libro molto interessante."
+  },
+  {
+   "w": "вечери́нка",
+   "tr": "vicirìnka",
+   "it": "festa",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Мы идём на вечери́нку в суббо́ту.",
+   "ex_it": "Sabato andiamo a una festa."
+  },
+  {
+   "w": "фильм",
+   "tr": "fil'm",
+   "it": "film",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мы смо́трим но́вый фильм.",
+   "ex_it": "Stiamo guardando un film nuovo."
+  },
+  {
+   "w": "чита́ть",
+   "tr": "citàt'",
+   "it": "leggere",
+   "pos": "v",
+   "note": "impf. (pf. прочита́ть); я чита́ю, ты чита́ешь",
+   "ex": "Я чита́ю газе́ту у́тром.",
+   "ex_it": "Leggo il giornale la mattina."
+  },
+  {
+   "w": "писа́ть",
+   "tr": "pissàt'",
+   "it": "scrivere",
+   "pos": "v",
+   "note": "impf. (pf. написа́ть); я пишу́, ты пи́шешь",
+   "ex": "Он пи́шет письмо́ дру́гу.",
+   "ex_it": "Scrive una lettera a un amico."
+  },
+  {
+   "w": "пе́сня",
+   "tr": "pèsnia",
+   "it": "canzone",
+   "pos": "n",
+   "note": "f.; pl. пе́сни",
+   "ex": "Э́то моя́ люби́мая пе́сня.",
+   "ex_it": "È la mia canzone preferita."
+  },
+  {
+   "w": "курс",
+   "tr": "kurs",
+   "it": "corso",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́тот курс о́чень поле́зный.",
+   "ex_it": "Questo corso è molto utile."
+  },
+  {
+   "w": "проводи́ть",
+   "tr": "pravadìt'",
+   "it": "trascorrere, passare",
+   "pos": "v",
+   "note": "impf. (pf. провести́); я провожу́, ты прово́дишь",
+   "ex": "Я провожу́ выходны́е до́ма.",
+   "ex_it": "Passo il fine settimana a casa."
+  },
+  {
+   "w": "му́зыка",
+   "tr": "mùzyka",
+   "it": "musica",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Я слу́шаю му́зыку в спортза́ле.",
+   "ex_it": "Ascolto musica in palestra."
+  },
+  {
+   "w": "класс",
+   "tr": "klass",
+   "it": "classe",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мой сын у́чится в пе́рвом кла́ссе.",
+   "ex_it": "Mio figlio frequenta la prima elementare."
+  },
+  {
+   "w": "фотогра́фия",
+   "tr": "fatagràfiia",
+   "it": "foto, fotografia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "На э́той фотогра́фии мы все вме́сте.",
+   "ex_it": "In questa foto siamo tutti insieme."
+  },
+  {
+   "w": "шо́у",
+   "tr": "shòu",
+   "it": "spettacolo, show",
+   "pos": "n",
+   "note": "n.; indeclinabile",
+   "ex": "Э́то шо́у идёт два часа́.",
+   "ex_it": "Questo spettacolo dura due ore."
+  },
+  {
+   "w": "клуб",
+   "tr": "klup",
+   "it": "club",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я хожу́ в спорти́вный клуб.",
+   "ex_it": "Vado in un club sportivo."
+  },
+  {
+   "w": "роль",
+   "tr": "rol'",
+   "it": "ruolo, parte",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́та роль о́чень тру́дная.",
+   "ex_it": "Questa parte è molto difficile."
+  },
+  {
+   "w": "петь",
+   "tr": "pet'",
+   "it": "cantare",
+   "pos": "v",
+   "note": "impf. (pf. спеть); я пою́, ты поёшь",
+   "ex": "Она́ лю́бит петь в ду́ше.",
+   "ex_it": "Le piace cantare sotto la doccia."
+  },
+  {
+   "w": "танцева́ть",
+   "tr": "tantsivàt'",
+   "it": "ballare",
+   "pos": "v",
+   "note": "impf.; я танцу́ю, ты танцу́ешь",
+   "ex": "Мы лю́бим танцева́ть са́льсу.",
+   "ex_it": "Ci piace ballare la salsa."
+  },
+  {
+   "w": "уро́к",
+   "tr": "uròk",
+   "it": "lezione",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Уро́к начина́ется в де́вять часо́в.",
+   "ex_it": "La lezione inizia alle nove."
+  },
+  {
+   "w": "сце́на",
+   "tr": "stsèna",
+   "it": "scena, palcoscenico",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Арти́ст выхо́дит на сце́ну.",
+   "ex_it": "L'artista sale sul palco."
+  },
+  {
+   "w": "газе́та",
+   "tr": "gazèta",
+   "it": "giornale",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Оте́ц чита́ет газе́ту за за́втраком.",
+   "ex_it": "Mio padre legge il giornale a colazione."
+  },
+  {
+   "w": "собы́тие",
+   "tr": "sabýtie",
+   "it": "evento",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то гла́вное собы́тие го́да.",
+   "ex_it": "È l'evento principale dell'anno."
+  },
+  {
+   "w": "карти́на",
+   "tr": "kartìna",
+   "it": "quadro, dipinto",
+   "pos": "n",
+   "note": "f.",
+   "ex": "На стене́ виси́т краси́вая карти́на.",
+   "ex_it": "Sul muro c'è un bel quadro."
+  },
+  {
+   "w": "рома́н",
+   "tr": "ramàn",
+   "it": "romanzo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я чита́ю дли́нный рома́н.",
+   "ex_it": "Sto leggendo un romanzo lungo."
+  },
+  {
+   "w": "та́нец",
+   "tr": "tànits",
+   "it": "ballo, danza",
+   "pos": "n",
+   "note": "m.; gen. та́нца",
+   "ex": "Како́й твой люби́мый та́нец?",
+   "ex_it": "Qual è il tuo ballo preferito?"
+  },
+  {
+   "w": "ви́део",
+   "tr": "vìdia",
+   "it": "video",
+   "pos": "n",
+   "note": "n.; indeclinabile",
+   "ex": "Я смотрю́ ви́део на телефо́не.",
+   "ex_it": "Guardo un video sul telefono."
+  },
+  {
+   "w": "кино́",
+   "tr": "kinò",
+   "it": "cinema",
+   "pos": "n",
+   "note": "n.; indeclinabile",
+   "ex": "Сего́дня ве́чером мы идём в кино́.",
+   "ex_it": "Stasera andiamo al cinema."
+  },
+  {
+   "w": "прочита́ть",
+   "tr": "pracitàt'",
+   "it": "leggere fino in fondo",
+   "pos": "v",
+   "note": "pf. (impf. чита́ть); я прочита́ю",
+   "ex": "Я прочита́л э́ту кни́гу за неде́лю.",
+   "ex_it": "Ho letto questo libro in una settimana."
+  },
+  {
+   "w": "угада́ть",
+   "tr": "ugadàt'",
+   "it": "indovinare",
+   "pos": "v",
+   "note": "pf. (impf. уга́дывать); я угада́ю",
+   "ex": "Ты не смо́жешь угада́ть, где я был!",
+   "ex_it": "Non riuscirai a indovinare dove sono stato!"
+  },
+  {
+   "w": "иску́сство",
+   "tr": "iskùsstva",
+   "it": "arte",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Я люблю́ совреме́нное иску́сство.",
+   "ex_it": "Mi piace l'arte moderna."
+  },
+  {
+   "w": "журна́л",
+   "tr": "zhurnàl",
+   "it": "rivista",
+   "pos": "n",
+   "note": "m.",
+   "ex": "В приёмной лежи́т журна́л.",
+   "ex_it": "Nella sala d'attesa c'è una rivista."
+  },
+  {
+   "w": "статья́",
+   "tr": "statià",
+   "it": "articolo",
+   "pos": "n",
+   "note": "f.; acc. статью́",
+   "ex": "Я прочита́л интере́сную статью́.",
+   "ex_it": "Ho letto un articolo interessante."
+  },
+  {
+   "w": "сериа́л",
+   "tr": "siriàl",
+   "it": "serie TV",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мы смо́трим но́вый сериа́л.",
+   "ex_it": "Stiamo guardando una nuova serie TV."
+  },
+  {
+   "w": "ра́дио",
+   "tr": "ràdia",
+   "it": "radio",
+   "pos": "n",
+   "note": "n.; indeclinabile",
+   "ex": "В маши́не я слу́шаю ра́дио.",
+   "ex_it": "In macchina ascolto la radio."
+  },
+  {
+   "w": "шко́льный",
+   "tr": "shkòl'nyi",
+   "it": "scolastico, di scuola",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Он мой шко́льный друг.",
+   "ex_it": "È un mio amico di scuola."
+  },
+  {
+   "w": "страни́ца",
+   "tr": "stranìtsa",
+   "it": "pagina",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Откро́йте кни́гу на пя́той страни́це.",
+   "ex_it": "Aprite il libro a pagina cinque."
+  },
+  {
+   "w": "проче́сть",
+   "tr": "pracèst'",
+   "it": "leggere fino in fondo",
+   "pos": "v",
+   "note": "pf.; я прочту́, ты прочтёшь; più formale di прочита́ть",
+   "ex": "Прочти́те э́то, пожа́луйста.",
+   "ex_it": "Legga questo, per favore."
+  },
+  {
+   "w": "кана́л",
+   "tr": "kanàl",
+   "it": "canale",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то мой люби́мый кана́л.",
+   "ex_it": "È il mio canale preferito."
+  },
+  {
+   "w": "представле́ние",
+   "tr": "pritstavlènie",
+   "it": "spettacolo, idea",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Представле́ние начина́ется в семь часо́в.",
+   "ex_it": "Lo spettacolo inizia alle sette."
+  },
+  {
+   "w": "уча́стие",
+   "tr": "uciàstie",
+   "it": "partecipazione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Я принима́ю уча́стие в соревнова́нии.",
+   "ex_it": "Partecipo alla gara."
+  },
+  {
+   "w": "выступа́ть",
+   "tr": "vystupàt'",
+   "it": "esibirsi, intervenire",
+   "pos": "v",
+   "note": "impf. (pf. вы́ступить); я выступа́ю",
+   "ex": "Она́ ча́сто выступа́ет на сце́не.",
+   "ex_it": "Si esibisce spesso sul palco."
+  },
+  {
+   "w": "сцена́рий",
+   "tr": "stsinàrii",
+   "it": "sceneggiatura",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Он пи́шет сцена́рий для фи́льма.",
+   "ex_it": "Scrive la sceneggiatura di un film."
+  },
+  {
+   "w": "конце́рт",
+   "tr": "kantsèrt",
+   "it": "concerto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "За́втра мы идём на конце́рт.",
+   "ex_it": "Domani andiamo a un concerto."
+  },
+  {
+   "w": "переда́ча",
+   "tr": "piridàcia",
+   "it": "trasmissione, programma",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́та переда́ча идёт по телеви́зору.",
+   "ex_it": "Questo programma va in televisione."
+  },
+  {
+   "w": "охо́та",
+   "tr": "akhòta",
+   "it": "caccia",
+   "pos": "n",
+   "note": "f.; attenzione: охо́та è anche «voglia»",
+   "ex": "Мой дед лю́бит охо́ту и рыба́лку.",
+   "ex_it": "Mio nonno ama la caccia e la pesca."
+  },
+  {
+   "w": "гуля́ть",
+   "tr": "guliàt'",
+   "it": "passeggiare",
+   "pos": "v",
+   "note": "impf.; я гуля́ю, ты гуля́ешь",
+   "ex": "По выходны́м мы гуля́ем в па́рке.",
+   "ex_it": "Nel fine settimana passeggiamo nel parco."
+  },
+  {
+   "w": "актёр",
+   "tr": "aktiòr",
+   "it": "attore",
+   "pos": "n",
+   "note": "m.; f. актри́са",
+   "ex": "Э́тот актёр о́чень изве́стный.",
+   "ex_it": "Questo attore è molto famoso."
+  },
+  {
+   "w": "худо́жник",
+   "tr": "khudòzhnik",
+   "it": "artista, pittore",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мой брат худо́жник.",
+   "ex_it": "Mio fratello è un artista."
+  },
+  {
+   "w": "а́втор",
+   "tr": "àftar",
+   "it": "autore",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Кто а́втор э́той кни́ги?",
+   "ex_it": "Chi è l'autore di questo libro?"
+  }
+ ],
+ "grammar": {
+  "title": "Il condizionale con бы",
+  "text": [
+   "Il condizionale russo è facile: si usa il passato del verbo più la particella бы. Non ci sono desinenze speciali da imparare.",
+   "Il verbo concorda come al passato: хоте́л бы (maschile), хоте́ла бы (femminile), хоте́ли бы (plurale). Nel modo «я хоте́л бы» significa «vorrei».",
+   "La particella бы di solito sta dopo il verbo o dopo la parola più importante della frase. Per le ipotesi si usa е́сли бы («se») e бы nella frase principale."
+  ],
+  "table": {
+   "head": [
+    "Chi parla",
+    "Russo",
+    "Italiano"
+   ],
+   "rows": [
+    [
+     "Io (uomo)",
+     "Я хоте́л бы сходи́ть.",
+     "Vorrei andare."
+    ],
+    [
+     "Io (donna)",
+     "Я хоте́ла бы сходи́ть.",
+     "Vorrei andare."
+    ],
+    [
+     "Noi",
+     "Мы хоте́ли бы сходи́ть.",
+     "Vorremmo andare."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Я хоте́л бы сходи́ть в кино́.",
+    "it": "Vorrei andare al cinema."
+   },
+   {
+    "t": "Мы бы с удово́льствием потанцева́ли.",
+    "it": "Balleremmo volentieri."
+   },
+   {
+    "t": "Е́сли бы у меня́ бы́ло вре́мя, я бы чита́л бо́льше.",
+    "it": "Se avessi tempo, leggerei di più."
+   },
+   {
+    "t": "Вы не могли́ бы помо́чь мне?",
+    "it": "Potrebbe aiutarmi?"
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Che facciamo sabato?",
+  "lines": [
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Приве́т, Макси́м! Что ты де́лаешь в суббо́ту?",
+    "it": "Ciao, Massimo! Cosa fai sabato?"
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Пока́ ничего́. А что?",
+    "it": "Per ora niente. Perché?"
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Я бы хоте́ла сходи́ть в кино́. Идёт но́вый фильм.",
+    "it": "Vorrei andare al cinema. C'è un film nuovo."
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Како́й фильм? О чём он?",
+    "it": "Che film? Di cosa parla?"
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Э́то коме́дия. Говоря́т, актёры там о́чень хорошо́ игра́ют.",
+    "it": "È una commedia. Dicono che gli attori recitino molto bene."
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Хорошо́. А пото́м мы бы могли́ погуля́ть в па́рке.",
+    "it": "Va bene. E poi potremmo fare una passeggiata nel parco."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Отли́чно! Я люблю́ гуля́ть ве́чером.",
+    "it": "Ottimo! Mi piace passeggiare la sera."
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "А ве́чером идём на конце́рт? Игра́ет на́ша люби́мая гру́ппа.",
+    "it": "E la sera andiamo a un concerto? Suona il nostro gruppo preferito."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Хорошо́, но биле́ты, наве́рное, дороги́е.",
+    "it": "Va bene, ma i biglietti saranno cari."
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Я куплю́ их за́втра. Не волну́йся!",
+    "it": "Li comprerò domani. Non preoccuparti!"
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Спаси́бо! Тогда́ до суббо́ты!",
+    "it": "Grazie! Allora a sabato!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Что идёт в кино́?",
+   "it": "Cosa danno al cinema?"
+  },
+  {
+   "t": "Я бы хоте́л сходи́ть на конце́рт.",
+   "it": "Vorrei andare a un concerto."
+  },
+  {
+   "t": "Мне нра́вится э́та му́зыка.",
+   "it": "Mi piace questa musica."
+  },
+  {
+   "t": "Что ты чита́ешь э́той неде́лей?",
+   "it": "Cosa stai leggendo questa settimana?"
+  },
+  {
+   "t": "Хо́чешь сходи́ть на вечери́нку?",
+   "it": "Vuoi venire a una festa?"
+  },
+  {
+   "t": "Как ты прово́дишь свобо́дное вре́мя?",
+   "it": "Come passi il tempo libero?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Vorrei andare al cinema.» (uomo che parla)",
+   "a": "Я хоте́л бы сходи́ть в кино́."
+  },
+  {
+   "q": "Completa con la forma giusta: «Я ___ бы чита́ть.» (donna che parla, хоте́ть)",
+   "a": "Я хоте́ла бы чита́ть."
+  },
+  {
+   "q": "Traduci: «Sto leggendo un romanzo.»",
+   "a": "Я чита́ю рома́н."
+  },
+  {
+   "q": "Completa: «Мы ___ на конце́рт.» (andiamo, идти́)",
+   "a": "Мы идём на конце́рт."
+  },
+  {
+   "q": "Scegli tra чита́ть e прочита́ть: «Ho letto il libro fino in fondo.»",
+   "a": "Я прочита́л кни́гу."
+  },
+  {
+   "q": "Traduci: «Se avessi tempo, andrei al concerto.»",
+   "a": "Е́сли бы у меня́ бы́ло вре́мя, я бы пошёл на конце́рт."
+  },
+  {
+   "q": "Traduci: «Qual è la tua canzone preferita?»",
+   "a": "Кака́я твоя́ люби́мая пе́сня?"
+  },
+  {
+   "q": "Traduci: «Domani c'è un film nuovo.»",
+   "a": "За́втра идёт но́вый фильм."
+  }
+ ],
+ "tip": "In Russia «танцева́ть» e «петь» in compagnia sono molto comuni: il караоке-бар è un classico per una serata tra amici. Per memorizzare le coppie di verbi, ripeti sempre insieme чита́ть e прочита́ть (imperfettivo e perfettivo)."
+}

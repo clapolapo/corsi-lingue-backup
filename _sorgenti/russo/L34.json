@@ -1,0 +1,639 @@
+{
+ "n": 34,
+ "title": "Relazioni e amore",
+ "intro": "In questa lezione impari le parole delle relazioni: amicizia, innamoramento, appuntamenti, matrimonio e fiducia. Impari anche a usare i verbi che vogliono un caso preciso, come помога́ть, ждать e боя́ться. Ti serve per parlare di persone vicine a te e per fare inviti.",
+ "words": [
+  {
+   "w": "вме́сте",
+   "tr": "vmèsti",
+   "it": "insieme",
+   "pos": "adv",
+   "note": "",
+   "ex": "Мы живём вме́сте.",
+   "ex_it": "Viviamo insieme."
+  },
+  {
+   "w": "ми́лый",
+   "tr": "mìlyi",
+   "it": "carino, caro",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Он о́чень ми́лый челове́к.",
+   "ex_it": "È una persona molto carina."
+  },
+  {
+   "w": "любо́вь",
+   "tr": "liubòf'",
+   "it": "amore",
+   "pos": "n",
+   "note": "f.; gen. любви́",
+   "ex": "Он ве́рит в любо́вь.",
+   "ex_it": "Crede nell'amore."
+  },
+  {
+   "w": "отноше́ние",
+   "tr": "atnashènie",
+   "it": "rapporto, atteggiamento",
+   "pos": "n",
+   "note": "n.; spesso al plurale отноше́ния",
+   "ex": "У нас хоро́шие отноше́ния.",
+   "ex_it": "Abbiamo un buon rapporto."
+  },
+  {
+   "w": "встре́титься",
+   "tr": "fstrètitsa",
+   "it": "incontrarsi",
+   "pos": "v",
+   "note": "pf. (impf. встреча́ться); я встре́чусь, ты встре́тишься",
+   "ex": "Дава́й встре́тимся за́втра в семь.",
+   "ex_it": "Incontriamoci domani alle sette."
+  },
+  {
+   "w": "встреча́ться",
+   "tr": "fstriciàtsa",
+   "it": "incontrarsi, frequentarsi",
+   "pos": "v",
+   "note": "impf. (pf. встре́титься); я встреча́юсь",
+   "ex": "Они́ встреча́ются уже́ год.",
+   "ex_it": "Stanno insieme da un anno."
+  },
+  {
+   "w": "свида́ние",
+   "tr": "svidànie",
+   "it": "appuntamento",
+   "pos": "n",
+   "note": "n.",
+   "ex": "У меня́ сего́дня свида́ние.",
+   "ex_it": "Oggi ho un appuntamento."
+  },
+  {
+   "w": "уви́деться",
+   "tr": "uvìditsa",
+   "it": "rivedersi",
+   "pos": "v",
+   "note": "pf. (impf. ви́деться); я уви́жусь, ты уви́дишься",
+   "ex": "Мы уви́димся в понеде́льник.",
+   "ex_it": "Ci vediamo lunedì."
+  },
+  {
+   "w": "бли́зкий",
+   "tr": "blìskii",
+   "it": "vicino, intimo",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Э́то мой бли́зкий друг.",
+   "ex_it": "È un mio caro amico."
+  },
+  {
+   "w": "познако́миться",
+   "tr": "paznakòmitsa",
+   "it": "fare conoscenza, conoscersi",
+   "pos": "v",
+   "note": "pf. (impf. знако́миться); я познако́млюсь",
+   "ex": "Я хочу́ познако́миться с ва́ми.",
+   "ex_it": "Vorrei fare la sua conoscenza."
+  },
+  {
+   "w": "доверя́ть",
+   "tr": "daviriàt'",
+   "it": "fidarsi di",
+   "pos": "v",
+   "note": "impf.; я доверя́ю + dativo",
+   "ex": "Я доверя́ю своему́ тре́неру.",
+   "ex_it": "Mi fido del mio allenatore."
+  },
+  {
+   "w": "рожде́ние",
+   "tr": "razhdènie",
+   "it": "nascita",
+   "pos": "n",
+   "note": "n.; день рожде́ния = compleanno",
+   "ex": "У меня́ сего́дня день рожде́ния.",
+   "ex_it": "Oggi è il mio compleanno."
+  },
+  {
+   "w": "люби́мый",
+   "tr": "liubìmyi",
+   "it": "preferito, amato",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Э́то мой люби́мый спорт.",
+   "ex_it": "È il mio sport preferito."
+  },
+  {
+   "w": "пригласи́ть",
+   "tr": "priglassìt'",
+   "it": "invitare",
+   "pos": "v",
+   "note": "pf. (impf. приглаша́ть); я приглашу́, ты пригласи́шь",
+   "ex": "Я приглашу́ тебя́ на у́жин.",
+   "ex_it": "Ti inviterò a cena."
+  },
+  {
+   "w": "сва́дьба",
+   "tr": "svàd'ba",
+   "it": "matrimonio, nozze",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Их сва́дьба в ию́не.",
+   "ex_it": "Il loro matrimonio è a giugno."
+  },
+  {
+   "w": "встре́тить",
+   "tr": "fstrètit'",
+   "it": "incontrare",
+   "pos": "v",
+   "note": "pf. (impf. встреча́ть); я встре́чу, ты встре́тишь",
+   "ex": "Вчера́ я встре́тил ста́рого дру́га.",
+   "ex_it": "Ieri ho incontrato un vecchio amico."
+  },
+  {
+   "w": "бы́вший",
+   "tr": "býfshii",
+   "it": "ex, ex-, precedente",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Э́то мой бы́вший нача́льник.",
+   "ex_it": "È il mio ex capo."
+  },
+  {
+   "w": "жени́ться",
+   "tr": "zhinìtsa",
+   "it": "sposarsi (detto di un uomo)",
+   "pos": "v",
+   "note": "impf. e pf.; я женю́сь, ты жени́шься",
+   "ex": "Он хо́чет жени́ться в ма́е.",
+   "ex_it": "Vuole sposarsi a maggio."
+  },
+  {
+   "w": "забо́титься",
+   "tr": "zabòtitsa",
+   "it": "prendersi cura di",
+   "pos": "v",
+   "note": "impf. (pf. позабо́титься); я забо́чусь, ты забо́тишься; con о + prepositivo",
+   "ex": "Она́ забо́тится о ма́ме.",
+   "ex_it": "Si prende cura della mamma."
+  },
+  {
+   "w": "брак",
+   "tr": "brak",
+   "it": "matrimonio, anche «difetto»",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Они́ в бра́ке уже́ пять лет.",
+   "ex_it": "Sono sposati da cinque anni."
+  },
+  {
+   "w": "поздравля́ть",
+   "tr": "pazdravliàt'",
+   "it": "congratularsi, fare gli auguri",
+   "pos": "v",
+   "note": "impf. (pf. поздра́вить); я поздравля́ю",
+   "ex": "Я поздравля́ю вас с сва́дьбой!",
+   "ex_it": "Congratulazioni per il matrimonio!"
+  },
+  {
+   "w": "роди́ться",
+   "tr": "radìtsa",
+   "it": "nascere",
+   "pos": "v",
+   "note": "pf.; я рожу́сь, ты роди́шься; passato роди́лся",
+   "ex": "Я роди́лся в Ита́лии.",
+   "ex_it": "Sono nato in Italia."
+  },
+  {
+   "w": "относи́ться",
+   "tr": "atnassìtsa",
+   "it": "trattare, riguardare",
+   "pos": "v",
+   "note": "impf. (pf. отнести́сь); я отношу́сь, ты отно́сишься; con к + dativo",
+   "ex": "Он хорошо́ отно́сится к лю́дям.",
+   "ex_it": "Tratta bene le persone."
+  },
+  {
+   "w": "за́муж",
+   "tr": "zàmush",
+   "it": "sposarsi (detto di una donna)",
+   "pos": "adv",
+   "note": "adv.; выходи́ть за́муж",
+   "ex": "Она́ вы́шла за́муж в ма́е.",
+   "ex_it": "Si è sposata a maggio."
+  },
+  {
+   "w": "присоедини́ться",
+   "tr": "prissaidinìtsa",
+   "it": "unirsi, aggiungersi",
+   "pos": "v",
+   "note": "pf. (impf. присоединя́ться); я присоединю́сь",
+   "ex": "Хо́чешь присоедини́ться к нам?",
+   "ex_it": "Vuoi unirti a noi?"
+  },
+  {
+   "w": "поцелу́й",
+   "tr": "patsilùi",
+   "it": "bacio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Он посла́л ей поцелу́й.",
+   "ex_it": "Le ha mandato un bacio."
+  },
+  {
+   "w": "подде́ржка",
+   "tr": "paddèrshka",
+   "it": "sostegno",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Мне нужна́ ва́ша подде́ржка.",
+   "ex_it": "Ho bisogno del suo sostegno."
+  },
+  {
+   "w": "уваже́ние",
+   "tr": "uvazhènie",
+   "it": "rispetto",
+   "pos": "n",
+   "note": "n.",
+   "ex": "В семье́ ва́жно уваже́ние.",
+   "ex_it": "In famiglia il rispetto è importante."
+  },
+  {
+   "w": "ве́рный",
+   "tr": "vèrnyi",
+   "it": "fedele",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Соба́ка — ве́рный друг.",
+   "ex_it": "Il cane è un amico fedele."
+  },
+  {
+   "w": "жена́тый",
+   "tr": "zhinàtyi",
+   "it": "sposato (detto di un uomo)",
+   "pos": "adj",
+   "note": "adj.",
+   "ex": "Он жена́тый челове́к.",
+   "ex_it": "È un uomo sposato."
+  },
+  {
+   "w": "цени́ть",
+   "tr": "tsinìt'",
+   "it": "apprezzare",
+   "pos": "v",
+   "note": "impf.; я ценю́, ты це́нишь",
+   "ex": "Я ценю́ твою́ по́мощь.",
+   "ex_it": "Apprezzo il tuo aiuto."
+  },
+  {
+   "w": "ви́деться",
+   "tr": "vìditsa",
+   "it": "vedersi",
+   "pos": "v",
+   "note": "impf. (pf. уви́деться); я вижу́сь, ты ви́дишься",
+   "ex": "Мы ре́дко ви́димся.",
+   "ex_it": "Ci vediamo raramente."
+  },
+  {
+   "w": "преда́ть",
+   "tr": "pridàt'",
+   "it": "tradire",
+   "pos": "v",
+   "note": "pf.; я предам, ты предашь; passato пре́дал, предала́",
+   "ex": "Он пре́дал свои́х друзе́й.",
+   "ex_it": "Ha tradito i suoi amici."
+  },
+  {
+   "w": "встреча́ть",
+   "tr": "fstriciàt'",
+   "it": "incontrare, accogliere",
+   "pos": "v",
+   "note": "impf. (pf. встре́тить); я встреча́ю",
+   "ex": "Я встреча́ю дру́га в аэропорту́.",
+   "ex_it": "Aspetto un amico all'aeroporto."
+  },
+  {
+   "w": "уважа́ть",
+   "tr": "uvazhàt'",
+   "it": "rispettare",
+   "pos": "v",
+   "note": "impf.; я уважа́ю, ты уважа́ешь",
+   "ex": "Мы уважа́ем на́шего тре́нера.",
+   "ex_it": "Rispettiamo il nostro allenatore."
+  },
+  {
+   "w": "поцелова́ть",
+   "tr": "patsilavàt'",
+   "it": "baciare",
+   "pos": "v",
+   "note": "pf. (impf. целова́ть); я поцелу́ю, ты поцелу́ешь",
+   "ex": "Он поцелова́л её в щёку.",
+   "ex_it": "L'ha baciata sulla guancia."
+  },
+  {
+   "w": "расста́ться",
+   "tr": "rasstàtsa",
+   "it": "lasciarsi, separarsi",
+   "pos": "v",
+   "note": "pf. (impf. расстава́ться); я расста́нусь; passato расста́лся",
+   "ex": "Они́ расста́лись год наза́д.",
+   "ex_it": "Si sono lasciati un anno fa."
+  },
+  {
+   "w": "влюби́ться",
+   "tr": "vliubìtsa",
+   "it": "innamorarsi",
+   "pos": "v",
+   "note": "pf.; я влюблю́сь, ты влю́бишься",
+   "ex": "Он влюби́лся в неё.",
+   "ex_it": "Si è innamorato di lei."
+  },
+  {
+   "w": "пожени́ться",
+   "tr": "pazhinìtsa",
+   "it": "sposarsi (di due persone)",
+   "pos": "v",
+   "note": "pf.; мы пожени́мся",
+   "ex": "Они́ пожени́лись ле́том.",
+   "ex_it": "Si sono sposati in estate."
+  },
+  {
+   "w": "наедине́",
+   "tr": "naidinè",
+   "it": "da soli, in privato",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Мне на́до поговори́ть с ва́ми наедине́.",
+   "ex_it": "Devo parlarle in privato."
+  },
+  {
+   "w": "разво́д",
+   "tr": "razvòt",
+   "it": "divorzio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Разво́д — э́то тру́дно.",
+   "ex_it": "Il divorzio è difficile."
+  },
+  {
+   "w": "дове́рие",
+   "tr": "davèrie",
+   "it": "fiducia",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Дове́рие о́чень ва́жно.",
+   "ex_it": "La fiducia è molto importante."
+  },
+  {
+   "w": "одолже́ние",
+   "tr": "adalzhènie",
+   "it": "favore",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Сде́лай мне одолже́ние.",
+   "ex_it": "Fammi un favore."
+  },
+  {
+   "w": "забо́та",
+   "tr": "zabòta",
+   "it": "cura, premura",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Спаси́бо за твою́ забо́ту.",
+   "ex_it": "Grazie per la tua premura."
+  },
+  {
+   "w": "дру́жба",
+   "tr": "drùzhba",
+   "it": "amicizia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "На́ша дру́жба о́чень кре́пкая.",
+   "ex_it": "La nostra amicizia è molto solida."
+  },
+  {
+   "w": "приглаша́ть",
+   "tr": "priglashàt'",
+   "it": "invitare",
+   "pos": "v",
+   "note": "impf. (pf. пригласи́ть); я приглаша́ю",
+   "ex": "Мы ча́сто приглаша́ем госте́й.",
+   "ex_it": "Invitiamo spesso degli ospiti."
+  },
+  {
+   "w": "обеща́ние",
+   "tr": "abisciànie",
+   "it": "promessa",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Он всегда́ выполня́ет обеща́ние.",
+   "ex_it": "Mantiene sempre la promessa."
+  },
+  {
+   "w": "вдвоём",
+   "tr": "vdvaiòm",
+   "it": "in due",
+   "pos": "adv",
+   "note": "adv.",
+   "ex": "Мы у́жинаем вдвоём.",
+   "ex_it": "Ceniamo in due."
+  },
+  {
+   "w": "приглаше́ние",
+   "tr": "priglashènie",
+   "it": "invito",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Спаси́бо за приглаше́ние!",
+   "ex_it": "Grazie per l'invito!"
+  },
+  {
+   "w": "за́мужем",
+   "tr": "zàmuzhim",
+   "it": "sposata",
+   "pos": "adv",
+   "note": "adv.; solo per le donne",
+   "ex": "Она́ за́мужем за италья́нцем.",
+   "ex_it": "È sposata con un italiano."
+  }
+ ],
+ "grammar": {
+  "title": "Verbi e casi: помога́ть, ждать, боя́ться",
+  "text": [
+   "Alcuni verbi russi vogliono un caso preciso, che non sempre coincide con l'italiano. Conviene impararli insieme al verbo.",
+   "помога́ть (aiutare) vuole il dativo: «помога́ть кому́?». ждать (aspettare) vuole l'accusativo per le persone e le cose concrete: «ждать кого́?». боя́ться (avere paura) vuole il genitivo: «боя́ться кого́? чего́?».",
+   "In italiano «aiuto mio fratello» non ha preposizione, in russo sì un caso: «я помога́ю бра́ту» (dativo di брат)."
+  ],
+  "table": {
+   "head": [
+    "Verbo",
+    "Caso",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "помога́ть",
+     "dativo (кому́?)",
+     "Я помога́ю бра́ту."
+    ],
+    [
+     "ждать",
+     "accusativo (кого́? что?)",
+     "Я жду дру́га."
+    ],
+    [
+     "боя́ться",
+     "genitivo (кого́? чего́?)",
+     "Она́ бои́тся соба́ки."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Я помога́ю бра́ту.",
+    "it": "Aiuto mio fratello."
+   },
+   {
+    "t": "Мы ждём авто́бус.",
+    "it": "Aspettiamo l'autobus."
+   },
+   {
+    "t": "Он бои́тся высоты́.",
+    "it": "Ha paura dell'altezza."
+   },
+   {
+    "t": "Помоги́ мне, пожа́луйста!",
+    "it": "Aiutami, per favore!"
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Una foto e qualche confidenza",
+  "lines": [
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Ива́н, кто э́то на фотогра́фии?",
+    "it": "Ivan, chi è questo nella foto?"
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Э́то моя́ бы́вшая жена́. Мы расста́лись год наза́д.",
+    "it": "È la mia ex moglie. Ci siamo lasciati un anno fa."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Мне жаль. Ты её до́лго люби́л?",
+    "it": "Mi dispiace. L'hai amata a lungo?"
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Мы пять лет бы́ли вме́сте. Тепе́рь у нас хоро́шие отноше́ния.",
+    "it": "Siamo stati insieme cinque anni. Ora abbiamo un buon rapporto."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Э́то здо́рово! Я уважа́ю таки́х люде́й.",
+    "it": "Che bello! Rispetto queste persone."
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "А ты за́мужем?",
+    "it": "E tu sei sposata?"
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Нет, но у меня́ есть друг. Мы встреча́емся уже́ год.",
+    "it": "No, ma ho un ragazzo. Stiamo insieme da un anno."
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Вы хоти́те пожени́ться?",
+    "it": "Volete sposarvi?"
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Мы ещё не реши́ли. Для нас ва́жно дове́рие.",
+    "it": "Non abbiamo ancora deciso. Per noi la fiducia è importante."
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Ты права́. Приглаша́й его́ к нам в суббо́ту!",
+    "it": "Hai ragione. Invitalo da noi sabato!"
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "С удово́льствием! Спаси́бо за приглаше́ние!",
+    "it": "Con piacere! Grazie per l'invito!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Я хочу́ познако́миться с ва́ми.",
+   "it": "Vorrei fare la sua conoscenza."
+  },
+  {
+   "t": "Поздравля́ю с днём рожде́ния!",
+   "it": "Auguri di buon compleanno!"
+  },
+  {
+   "t": "Спаси́бо за приглаше́ние!",
+   "it": "Grazie per l'invito!"
+  },
+  {
+   "t": "Я тебе́ доверя́ю.",
+   "it": "Mi fido di te."
+  },
+  {
+   "t": "Когда́ мы уви́димся?",
+   "it": "Quando ci vediamo?"
+  },
+  {
+   "t": "Я тебя́ люблю́.",
+   "it": "Ti amo."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Aiuto mio fratello.»",
+   "a": "Я помога́ю бра́ту."
+  },
+  {
+   "q": "Completa con il caso giusto: «Я жду ___.» (amico, друг)",
+   "a": "Я жду дру́га."
+  },
+  {
+   "q": "Completa: «Она́ бои́тся ___.» (cane, соба́ка, genitivo)",
+   "a": "Она́ бои́тся соба́ки."
+  },
+  {
+   "q": "Traduci: «Oggi è il mio compleanno.»",
+   "a": "У меня́ сего́дня день рожде́ния."
+  },
+  {
+   "q": "Traduci: «Vorrei fare la sua conoscenza.»",
+   "a": "Я хочу́ познако́миться с ва́ми."
+  },
+  {
+   "q": "Scegli: «Она́ ___ за́муж» o «Она́ ___»? Traduci: «È sposata.»",
+   "a": "Она́ за́мужем."
+  },
+  {
+   "q": "Traduci: «Grazie per l'invito!»",
+   "a": "Спаси́бо за приглаше́ние!"
+  },
+  {
+   "q": "Traduci: «Si sono lasciati un anno fa.»",
+   "a": "Они́ расста́лись год наза́д."
+  }
+ ],
+ "tip": "In russo per «sposata» si dice за́мужем, per «sposato» жена́т: sono forme diverse per donna e uomo. Con una persona appena conosciuta usa sempre «вы», e passa a «ты» solo quando te lo propone l'altro."
+}

@@ -1,0 +1,587 @@
+{
+ "n": 23,
+ "title": "Colori e vestiti",
+ "intro": "In questa lezione impari 50 parole su colori, vestiti, materiali e accessori. Impari anche a scegliere tra indefinido e imperfetto. Ti servono per fare acquisti, descrivere come sei vestito e raccontare che cosa è successo.",
+ "words": [
+  {
+   "w": "negro",
+   "it": "nero",
+   "pos": "adj",
+   "note": "f. negra",
+   "ex": "Llevo una camiseta negra.",
+   "ex_it": "Porto una maglietta nera."
+  },
+  {
+   "w": "blanco",
+   "it": "bianco",
+   "pos": "adj",
+   "note": "f. blanca",
+   "ex": "Mi coche es blanco.",
+   "ex_it": "La mia macchina è bianca."
+  },
+  {
+   "w": "la ropa",
+   "it": "vestiti, abbigliamento",
+   "pos": "n",
+   "note": "f. Si usa al singolare: «la ropa»",
+   "ex": "Necesito ropa nueva para el gimnasio.",
+   "ex_it": "Mi serve abbigliamento nuovo per la palestra."
+  },
+  {
+   "w": "general",
+   "it": "generale",
+   "pos": "adj",
+   "note": "invariabile. «En general» = in generale",
+   "ex": "En general, me gusta mi trabajo.",
+   "ex_it": "In generale, mi piace il mio lavoro."
+  },
+  {
+   "w": "oficial",
+   "it": "ufficiale",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Esta es la web oficial del club.",
+   "ex_it": "Questo è il sito ufficiale del club."
+  },
+  {
+   "w": "personal",
+   "it": "personale",
+   "pos": "adj",
+   "note": "invariabile. Come nome (el personal) = il personale",
+   "ex": "Es una decisión muy personal.",
+   "ex_it": "È una decisione molto personale."
+  },
+  {
+   "w": "rojo",
+   "it": "rosso",
+   "pos": "adj",
+   "note": "f. roja",
+   "ex": "Me gusta el vestido rojo.",
+   "ex_it": "Mi piace il vestito rosso."
+  },
+  {
+   "w": "capaz",
+   "it": "capace",
+   "pos": "adj",
+   "note": "invariabile. Plurale: capaces",
+   "ex": "Mi hijo es capaz de todo.",
+   "ex_it": "Mio figlio è capace di tutto."
+  },
+  {
+   "w": "el traje",
+   "it": "abito, completo",
+   "pos": "n",
+   "note": "m. Il completo da uomo; «traje de baño» = costume",
+   "ex": "Mi padre lleva traje en la oficina.",
+   "ex_it": "Mio padre porta il completo in ufficio."
+  },
+  {
+   "w": "el vestido",
+   "it": "abito, vestito",
+   "pos": "n",
+   "note": "m. Il vestito da donna",
+   "ex": "Compré un vestido azul.",
+   "ex_it": "Ho comprato un vestito blu."
+  },
+  {
+   "w": "precioso",
+   "it": "bellissimo, prezioso",
+   "pos": "adj",
+   "note": "f. preciosa. Si usa molto per dire «che bello!»",
+   "ex": "Tienes un perro precioso.",
+   "ex_it": "Hai un cane bellissimo."
+  },
+  {
+   "w": "el color",
+   "it": "colore",
+   "pos": "n",
+   "note": "m.",
+   "ex": "¿De qué color es tu bolsa?",
+   "ex_it": "Di che colore è la tua borsa?"
+  },
+  {
+   "w": "preparado",
+   "it": "pronto, preparato",
+   "pos": "adj",
+   "note": "f. preparada",
+   "ex": "La cena está preparada.",
+   "ex_it": "La cena è pronta."
+  },
+  {
+   "w": "el oro",
+   "it": "oro",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Este anillo es de oro.",
+   "ex_it": "Questo anello è d'oro."
+  },
+  {
+   "w": "el zapato",
+   "it": "scarpa",
+   "pos": "n",
+   "note": "m. Per le scarpe sportive: «las zapatillas»",
+   "ex": "Estos zapatos son muy cómodos.",
+   "ex_it": "Queste scarpe sono molto comode."
+  },
+  {
+   "w": "azul",
+   "it": "blu, azzurro",
+   "pos": "adj",
+   "note": "invariabile. Plurale: azules",
+   "ex": "El cielo hoy está azul.",
+   "ex_it": "Oggi il cielo è azzurro."
+  },
+  {
+   "w": "fantástico",
+   "it": "fantastico",
+   "pos": "adj",
+   "note": "f. fantástica",
+   "ex": "Fue un día fantástico.",
+   "ex_it": "È stata una giornata fantastica."
+  },
+  {
+   "w": "oscuro",
+   "it": "scuro",
+   "pos": "adj",
+   "note": "f. oscura",
+   "ex": "El pasillo está muy oscuro.",
+   "ex_it": "Il corridoio è molto buio."
+  },
+  {
+   "w": "borracho",
+   "it": "ubriaco",
+   "pos": "adj",
+   "note": "f. borracha",
+   "ex": "Mi vecino llegó borracho anoche.",
+   "ex_it": "Il mio vicino è arrivato ubriaco ieri sera."
+  },
+  {
+   "w": "brillante",
+   "it": "brillante",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Tiene una idea brillante.",
+   "ex_it": "Ha un'idea brillante."
+  },
+  {
+   "w": "ridículo",
+   "it": "ridicolo",
+   "pos": "adj",
+   "note": "f. ridícula",
+   "ex": "Ese sombrero es ridículo.",
+   "ex_it": "Quel cappello è ridicolo."
+  },
+  {
+   "w": "enorme",
+   "it": "enorme",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Vivimos en una casa enorme.",
+   "ex_it": "Viviamo in una casa enorme."
+  },
+  {
+   "w": "bello",
+   "it": "bello",
+   "pos": "adj",
+   "note": "f. bella. Più letterario di «bonito»",
+   "ex": "Es una historia muy bella.",
+   "ex_it": "È una storia molto bella."
+  },
+  {
+   "w": "absoluto",
+   "it": "assoluto",
+   "pos": "adj",
+   "note": "f. absoluta. «En absoluto» = per niente",
+   "ex": "Tienes mi confianza absoluta.",
+   "ex_it": "Hai la mia fiducia assoluta."
+  },
+  {
+   "w": "el anillo",
+   "it": "anello",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Perdí mi anillo en el gimnasio.",
+   "ex_it": "Ho perso il mio anello in palestra."
+  },
+  {
+   "w": "verde",
+   "it": "verde",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Las hojas son verdes.",
+   "ex_it": "Le foglie sono verdi."
+  },
+  {
+   "w": "el pantalón",
+   "it": "pantaloni",
+   "pos": "n",
+   "note": "m. Si dice anche «los pantalones»",
+   "ex": "Este pantalón es muy largo.",
+   "ex_it": "Questi pantaloni sono molto lunghi."
+  },
+  {
+   "w": "directo",
+   "it": "diretto",
+   "pos": "adj",
+   "note": "f. directa. «Un vuelo directo» = un volo diretto",
+   "ex": "Es un vuelo directo a Madrid.",
+   "ex_it": "È un volo diretto a Madrid."
+  },
+  {
+   "w": "rosa",
+   "it": "rosa",
+   "pos": "adj",
+   "note": "invariabile come colore. Come nome (la rosa) = il fiore",
+   "ex": "Mi hermana lleva una camisa rosa.",
+   "ex_it": "Mia sorella porta una camicia rosa."
+  },
+  {
+   "w": "el sombrero",
+   "it": "cappello",
+   "pos": "n",
+   "note": "m. Con la tesa; il berretto è «la gorra»",
+   "ex": "Lleva un sombrero negro.",
+   "ex_it": "Porta un cappello nero."
+  },
+  {
+   "w": "la camisa",
+   "it": "camicia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Necesito una camisa blanca.",
+   "ex_it": "Mi serve una camicia bianca."
+  },
+  {
+   "w": "el uniforme",
+   "it": "uniforme, divisa",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Los niños llevan uniforme en el colegio.",
+   "ex_it": "I bambini portano la divisa a scuola."
+  },
+  {
+   "w": "el abrigo",
+   "it": "cappotto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Hace frío, ponte el abrigo.",
+   "ex_it": "Fa freddo, mettiti il cappotto."
+  },
+  {
+   "w": "la chaqueta",
+   "it": "giacca",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Tu chaqueta es muy elegante.",
+   "ex_it": "La tua giacca è molto elegante."
+  },
+  {
+   "w": "la moda",
+   "it": "moda",
+   "pos": "n",
+   "note": "f. «Estar de moda» = essere di moda",
+   "ex": "Los zapatos blancos están de moda.",
+   "ex_it": "Le scarpe bianche sono di moda."
+  },
+  {
+   "w": "la madera",
+   "it": "legno",
+   "pos": "n",
+   "note": "f.",
+   "ex": "La mesa es de madera.",
+   "ex_it": "Il tavolo è di legno."
+  },
+  {
+   "w": "amarillo",
+   "it": "giallo",
+   "pos": "adj",
+   "note": "f. amarilla",
+   "ex": "El autobús escolar es amarillo.",
+   "ex_it": "Lo scuolabus è giallo."
+  },
+  {
+   "w": "el cristal",
+   "it": "vetro, cristallo",
+   "pos": "n",
+   "note": "m. «Un vaso de cristal» = un bicchiere di vetro",
+   "ex": "La puerta es de cristal.",
+   "ex_it": "La porta è di vetro."
+  },
+  {
+   "w": "la plata",
+   "it": "argento",
+   "pos": "n",
+   "note": "f. In America Latina significa anche «soldi»",
+   "ex": "Mi madre tiene un collar de plata.",
+   "ex_it": "Mia madre ha una collana d'argento."
+  },
+  {
+   "w": "la joya",
+   "it": "gioiello",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Ella guarda sus joyas en una caja.",
+   "ex_it": "Lei tiene i suoi gioielli in una scatola."
+  },
+  {
+   "w": "la bota",
+   "it": "stivale",
+   "pos": "n",
+   "note": "f. Anche scarpone da montagna",
+   "ex": "Compré botas para la nieve.",
+   "ex_it": "Ho comprato degli stivali per la neve."
+  },
+  {
+   "w": "el cinturón",
+   "it": "cintura, cintura dei pantaloni",
+   "pos": "n",
+   "note": "m. Il «cinturón» è l'accessorio; la vita è «la cintura»",
+   "ex": "Necesito un cinturón negro.",
+   "ex_it": "Mi serve una cintura nera."
+  },
+  {
+   "w": "el metal",
+   "it": "metallo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Esta pesa es de metal.",
+   "ex_it": "Questo peso è di metallo."
+  },
+  {
+   "w": "la máscara",
+   "it": "maschera",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Los niños llevan máscaras en carnaval.",
+   "ex_it": "I bambini portano le maschere a carnevale."
+  },
+  {
+   "w": "el collar",
+   "it": "collana",
+   "pos": "n",
+   "note": "m. Anche il collare del cane",
+   "ex": "Ella lleva un collar precioso.",
+   "ex_it": "Lei porta una collana bellissima."
+  },
+  {
+   "w": "el guante",
+   "it": "guanto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Perdí un guante en la calle.",
+   "ex_it": "Ho perso un guanto in strada."
+  },
+  {
+   "w": "la corona",
+   "it": "corona",
+   "pos": "n",
+   "note": "f.",
+   "ex": "El rey lleva una corona de oro.",
+   "ex_it": "Il re porta una corona d'oro."
+  },
+  {
+   "w": "naranja",
+   "it": "arancione",
+   "pos": "adj",
+   "note": "invariabile come colore. Come nome (la naranja) = il frutto",
+   "ex": "Mi toalla es naranja.",
+   "ex_it": "Il mio asciugamano è arancione."
+  },
+  {
+   "w": "gris",
+   "it": "grigio",
+   "pos": "adj",
+   "note": "invariabile. Plurale: grises",
+   "ex": "El cielo está gris hoy.",
+   "ex_it": "Oggi il cielo è grigio."
+  },
+  {
+   "w": "marrón",
+   "it": "marrone",
+   "pos": "adj",
+   "note": "invariabile. In America Latina anche «café»",
+   "ex": "Mis zapatos son marrones.",
+   "ex_it": "Le mie scarpe sono marroni."
+  }
+ ],
+ "grammar": {
+  "title": "Indefinido o imperfetto?",
+  "text": [
+   "Hai imparato due passati: l'indefinido (hablé, comí) e l'imperfetto (hablaba, comía). La regola è semplice. L'indefinido racconta un'azione conclusa, un fatto preciso: «Ayer compré un abrigo.» L'imperfetto descrive come era la situazione, o un'abitudine: «El abrigo era negro.»",
+   "Pensa a una scena di film: l'imperfetto è lo sfondo («Hacía frío y llovía»), l'indefinido è l'azione che succede («De repente, entré en la tienda»). Come in italiano: «Faceva freddo ed entrai nel negozio».",
+   "Parole che aiutano: con l'indefinido si usano «ayer, anoche, la semana pasada, de repente»; con l'imperfetto «siempre, todos los días, cuando era pequeño, mientras»."
+  ],
+  "table": {
+   "head": [
+    "Indefinido (fatto concluso)",
+    "Imperfetto (descrizione, abitudine)"
+   ],
+   "rows": [
+    [
+     "Ayer compré una chaqueta.",
+     "La chaqueta era roja."
+    ],
+    [
+     "Anoche fui a una fiesta.",
+     "Había mucha gente."
+    ],
+    [
+     "De repente llegó mi hermano.",
+     "Yo estaba en casa."
+    ],
+    [
+     "El lunes llevé un traje.",
+     "Siempre llevaba camisa blanca."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Ayer compré un vestido rojo.",
+    "it": "Ieri ho comprato un vestito rosso."
+   },
+   {
+    "t": "Cuando era niño, llevaba uniforme.",
+    "it": "Da bambino portavo la divisa."
+   },
+   {
+    "t": "Hacía frío y me puse el abrigo.",
+    "it": "Faceva freddo e mi sono messo il cappotto."
+   },
+   {
+    "t": "Entré en la tienda y vi unas botas preciosas.",
+    "it": "Sono entrato nel negozio e ho visto degli stivali bellissimi."
+   },
+   {
+    "t": "Mientras yo buscaba zapatos, mi madre pagaba.",
+    "it": "Mentre io cercavo le scarpe, mia madre pagava."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "In un negozio di vestiti",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Paula",
+    "t": "Buenas tardes. ¿Puedo ayudarle?",
+    "it": "Buonasera. Posso aiutarla?"
+   },
+   {
+    "s": "B",
+    "name": "Andrés",
+    "t": "Sí, busco un traje para una boda. Ayer vi uno en el escaparate.",
+    "it": "Sì, cerco un abito per un matrimonio. Ieri ne ho visto uno in vetrina."
+   },
+   {
+    "s": "A",
+    "name": "Paula",
+    "t": "¿De qué color era?",
+    "it": "Di che colore era?"
+   },
+   {
+    "s": "B",
+    "name": "Andrés",
+    "t": "Era gris oscuro, con una camisa blanca.",
+    "it": "Era grigio scuro, con una camicia bianca."
+   },
+   {
+    "s": "A",
+    "name": "Paula",
+    "t": "Ah, sí, lo tengo. ¿Qué talla usa?",
+    "it": "Ah, sì, ce l'ho. Che taglia porta?"
+   },
+   {
+    "s": "B",
+    "name": "Andrés",
+    "t": "No lo sé. Antes usaba la cuarenta y ocho.",
+    "it": "Non lo so. Prima portavo la quarantotto."
+   },
+   {
+    "s": "A",
+    "name": "Paula",
+    "t": "Pruébese esta chaqueta. Le queda muy elegante.",
+    "it": "Si provi questa giacca. Le sta molto elegante."
+   },
+   {
+    "s": "B",
+    "name": "Andrés",
+    "t": "Me gusta, pero el pantalón es largo.",
+    "it": "Mi piace, ma i pantaloni sono lunghi."
+   },
+   {
+    "s": "A",
+    "name": "Paula",
+    "t": "No hay problema. Lo arreglamos hoy mismo.",
+    "it": "Nessun problema. Lo sistemiamo oggi stesso."
+   },
+   {
+    "s": "B",
+    "name": "Andrés",
+    "t": "Fantástico. Y necesito un cinturón negro también.",
+    "it": "Fantastico. E mi serve anche una cintura nera."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "¿Cuánto cuesta este abrigo?",
+   "it": "Quanto costa questo cappotto?"
+  },
+  {
+   "t": "¿Puedo probármelo?",
+   "it": "Posso provarlo?"
+  },
+  {
+   "t": "¿Lo tiene en otro color?",
+   "it": "Ce l'ha in un altro colore?"
+  },
+  {
+   "t": "Me queda grande.",
+   "it": "Mi sta grande."
+  },
+  {
+   "t": "Me lo llevo.",
+   "it": "Lo prendo."
+  },
+  {
+   "t": "Está de moda.",
+   "it": "È di moda."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Ieri ho comprato una camicia bianca.»",
+   "a": "Ayer compré una camisa blanca."
+  },
+  {
+   "q": "Scegli: Cuando era niño, (llevé / llevaba) uniforme.",
+   "a": "llevaba"
+  },
+  {
+   "q": "Scegli: Anoche (fui / era) a una fiesta.",
+   "a": "fui"
+  },
+  {
+   "q": "Completa con il colore: El cielo es ___. (blu)",
+   "a": "azul"
+  },
+  {
+   "q": "Traduci: «Fa freddo, mettiti il cappotto.»",
+   "a": "Hace frío, ponte el abrigo."
+  },
+  {
+   "q": "Completa: Mi madre tiene un collar de ___. (argento)",
+   "a": "plata"
+  },
+  {
+   "q": "Completa all'indefinido o all'imperfetto: Ayer yo ___ (comprar) unos zapatos.",
+   "a": "compré"
+  },
+  {
+   "q": "Traduci: «Le scarpe sono marroni.»",
+   "a": "Los zapatos son marrones."
+  }
+ ],
+ "tip": "In Spagna i colori concordano con il nome: «una camisa roja», «zapatos negros». Solo azul, verde, gris, rosa e naranja non cambiano al femminile. Per «scarpe da ginnastica» si dice «zapatillas» (de deporte)."
+}

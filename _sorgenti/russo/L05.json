@@ -1,0 +1,659 @@
+{
+ "n": 5,
+ "title": "I verbi indispensabili 1",
+ "intro": "In questa lezione impari i verbi più usati del russo: essere, potere, sapere, volere, dire, fare, vedere, andare. Con questi verbi riesci a dire quasi tutto quello che ti serve ogni giorno, in palestra e fuori.",
+ "words": [
+  {
+   "w": "быть",
+   "tr": "byt'",
+   "it": "essere",
+   "pos": "v",
+   "note": "impf.; futuro: я бу́ду, ты бу́дешь; passato: был, была́, бы́ло, бы́ли",
+   "ex": "За́втра я бу́ду до́ма.",
+   "ex_it": "Domani sarò a casa."
+  },
+  {
+   "w": "мочь",
+   "tr": "moc'",
+   "it": "potere",
+   "pos": "v",
+   "note": "impf. (pf. смочь); я могу́, ты мо́жешь, они́ мо́гут",
+   "ex": "Я могу́ бежа́ть сего́дня.",
+   "ex_it": "Oggi posso correre."
+  },
+  {
+   "w": "знать",
+   "tr": "znat'",
+   "it": "sapere, conoscere",
+   "pos": "v",
+   "note": "impf.; я зна́ю, ты зна́ешь",
+   "ex": "Ты зна́ешь э́того тре́нера?",
+   "ex_it": "Conosci questo allenatore?"
+  },
+  {
+   "w": "хоте́ть",
+   "tr": "khatièt'",
+   "it": "volere",
+   "pos": "v",
+   "note": "impf. (pf. захоте́ть); я хочу́, ты хо́чешь, мы хоти́м, они́ хотя́т",
+   "ex": "Я хочу́ пить.",
+   "ex_it": "Ho sete."
+  },
+  {
+   "w": "сказа́ть",
+   "tr": "skazàt'",
+   "it": "dire",
+   "pos": "v",
+   "note": "pf. (impf. говори́ть); я скажу́, ты ска́жешь",
+   "ex": "Скажи́те, где зал?",
+   "ex_it": "Dica, dov'è la palestra?"
+  },
+  {
+   "w": "ду́мать",
+   "tr": "dùmat'",
+   "it": "pensare",
+   "pos": "v",
+   "note": "impf. (pf. поду́мать); я ду́маю, ты ду́маешь",
+   "ex": "Я ду́маю, э́то хорошо́.",
+   "ex_it": "Penso che sia bene."
+  },
+  {
+   "w": "есть",
+   "tr": "iest'",
+   "it": "c'è, mangiare",
+   "pos": "v",
+   "note": "«C'è, ho» (У меня́ есть) e «mangiare»: я ем, ты ешь, он ест",
+   "ex": "У меня́ есть вре́мя.",
+   "ex_it": "Ho tempo."
+  },
+  {
+   "w": "говори́ть",
+   "tr": "gavarìt'",
+   "it": "parlare, dire",
+   "pos": "v",
+   "note": "impf. (pf. сказа́ть); я говорю́, ты говори́шь",
+   "ex": "Вы говори́те по-италья́нски?",
+   "ex_it": "Parla italiano?"
+  },
+  {
+   "w": "до́лжен",
+   "tr": "dòlzhen",
+   "it": "deve, dovere",
+   "pos": "adj",
+   "note": "Aggettivo breve: должна́ f., должно́ n., должны́ pl.",
+   "ex": "Я до́лжен рабо́тать.",
+   "ex_it": "Devo lavorare."
+  },
+  {
+   "w": "сде́лать",
+   "tr": "zdièlat'",
+   "it": "fare",
+   "pos": "v",
+   "note": "pf. (impf. де́лать); я сде́лаю, ты сде́лаешь",
+   "ex": "Я сде́лаю э́то за́втра.",
+   "ex_it": "Lo farò domani."
+  },
+  {
+   "w": "де́лать",
+   "tr": "dièlat'",
+   "it": "fare",
+   "pos": "v",
+   "note": "impf. (pf. сде́лать); я де́лаю, ты де́лаешь",
+   "ex": "Что ты де́лаешь сего́дня?",
+   "ex_it": "Che fai oggi?"
+  },
+  {
+   "w": "ви́деть",
+   "tr": "vìdit'",
+   "it": "vedere",
+   "pos": "v",
+   "note": "impf. (pf. уви́деть); я ви́жу, ты ви́дишь",
+   "ex": "Я ви́жу тре́нера.",
+   "ex_it": "Vedo l'allenatore."
+  },
+  {
+   "w": "дава́ть",
+   "tr": "davàt'",
+   "it": "dare",
+   "pos": "v",
+   "note": "impf. (pf. дать); я даю́, ты даёшь",
+   "ex": "Он даёт мне сове́т.",
+   "ex_it": "Mi dà un consiglio."
+  },
+  {
+   "w": "идти́",
+   "tr": "ittì",
+   "it": "andare, camminare",
+   "pos": "v",
+   "note": "impf.; я иду́, ты идёшь; a piedi, in una direzione",
+   "ex": "Я иду́ в спортза́л.",
+   "ex_it": "Vado in palestra."
+  },
+  {
+   "w": "найти́",
+   "tr": "naitì",
+   "it": "trovare",
+   "pos": "v",
+   "note": "pf. (impf. находи́ть); я найду́, ты найдёшь",
+   "ex": "Я не могу́ найти́ ключ.",
+   "ex_it": "Non riesco a trovare la chiave."
+  },
+  {
+   "w": "пойти́",
+   "tr": "paitì",
+   "it": "andare (a piedi, una volta)",
+   "pos": "v",
+   "note": "pf. (impf. идти́, ходи́ть); я пойду́, ты пойдёшь",
+   "ex": "Он пошёл в зал.",
+   "ex_it": "È andato in palestra."
+  },
+  {
+   "w": "дать",
+   "tr": "dat'",
+   "it": "dare",
+   "pos": "v",
+   "note": "pf. (impf. дава́ть); я дам, ты дашь, он даст",
+   "ex": "Дай мне воды́.",
+   "ex_it": "Dammi dell'acqua."
+  },
+  {
+   "w": "понима́ть",
+   "tr": "panimàt'",
+   "it": "capire",
+   "pos": "v",
+   "note": "impf. (pf. поня́ть); я понима́ю, ты понима́ешь",
+   "ex": "Я понима́ю по-ру́сски.",
+   "ex_it": "Capisco il russo."
+  },
+  {
+   "w": "помо́чь",
+   "tr": "pamòc'",
+   "it": "aiutare",
+   "pos": "v",
+   "note": "pf. (impf. помога́ть); я помогу́, ты помо́жешь",
+   "ex": "Вы мо́жете мне помо́чь?",
+   "ex_it": "Può aiutarmi?"
+  },
+  {
+   "w": "смочь",
+   "tr": "smoc'",
+   "it": "riuscire, potere",
+   "pos": "v",
+   "note": "pf. (impf. мочь); я смогу́, ты смо́жешь",
+   "ex": "За́втра я смогу́ бежа́ть.",
+   "ex_it": "Domani potrò correre."
+  },
+  {
+   "w": "люби́ть",
+   "tr": "liubìt'",
+   "it": "amare, voler bene",
+   "pos": "v",
+   "note": "impf.; я люблю́, ты лю́бишь",
+   "ex": "Я люблю́ спорт.",
+   "ex_it": "Amo lo sport."
+  },
+  {
+   "w": "стать",
+   "tr": "stat'",
+   "it": "diventare",
+   "pos": "v",
+   "note": "pf. (impf. станови́ться); я ста́ну, ты ста́нешь",
+   "ex": "Он ста́нет тре́нером.",
+   "ex_it": "Diventerà allenatore."
+  },
+  {
+   "w": "взять",
+   "tr": "vziat'",
+   "it": "prendere",
+   "pos": "v",
+   "note": "pf. (impf. брать); я возьму́, ты возьмёшь",
+   "ex": "Я возьму́ э́ту су́мку.",
+   "ex_it": "Prendo questa borsa."
+  },
+  {
+   "w": "име́ть",
+   "tr": "imièt'",
+   "it": "avere",
+   "pos": "v",
+   "note": "impf.; я име́ю; più formale di «у меня́ есть»",
+   "ex": "Он име́ет свой зал.",
+   "ex_it": "Ha una sua palestra."
+  },
+  {
+   "w": "поня́ть",
+   "tr": "paniàt'",
+   "it": "capire",
+   "pos": "v",
+   "note": "pf. (impf. понима́ть)",
+   "ex": "Я не могу́ поня́ть.",
+   "ex_it": "Non riesco a capire."
+  },
+  {
+   "w": "смотре́ть",
+   "tr": "smatrièt'",
+   "it": "guardare",
+   "pos": "v",
+   "note": "impf. (pf. посмотре́ть); я смотрю́, ты смо́тришь",
+   "ex": "Я смотрю́ фильм.",
+   "ex_it": "Guardo un film."
+  },
+  {
+   "w": "посмотре́ть",
+   "tr": "pasmatrièt'",
+   "it": "guardare",
+   "pos": "v",
+   "note": "pf. (impf. смотре́ть); я посмотрю́, ты посмо́тришь",
+   "ex": "Посмотри́ на э́то!",
+   "ex_it": "Guarda questo!"
+  },
+  {
+   "w": "слы́шать",
+   "tr": "slýshat'",
+   "it": "sentire",
+   "pos": "v",
+   "note": "impf. (pf. услы́шать); я слы́шу, ты слы́шишь",
+   "ex": "Я не слы́шу тебя́.",
+   "ex_it": "Non ti sento."
+  },
+  {
+   "w": "собира́ться",
+   "tr": "sabiràtsa",
+   "it": "prepararsi, stare per",
+   "pos": "v",
+   "note": "impf. (pf. собра́ться); я собира́юсь, ты собира́ешься",
+   "ex": "Мы собира́емся в зал.",
+   "ex_it": "Ci stiamo preparando per andare in palestra."
+  },
+  {
+   "w": "нра́виться",
+   "tr": "nràvitsa",
+   "it": "piacere",
+   "pos": "v",
+   "note": "impf. (pf. понра́виться); мне нра́вится, тебе́ нра́вится",
+   "ex": "Мне нра́вится э́тот зал.",
+   "ex_it": "Mi piace questa palestra."
+  },
+  {
+   "w": "жить",
+   "tr": "zhyt'",
+   "it": "vivere, abitare",
+   "pos": "v",
+   "note": "impf.; я живу́, ты живёшь",
+   "ex": "Я живу́ в Мила́не.",
+   "ex_it": "Vivo a Milano."
+  },
+  {
+   "w": "пыта́ться",
+   "tr": "pytàtsa",
+   "it": "cercare di",
+   "pos": "v",
+   "note": "impf. (pf. попыта́ться); я пыта́юсь, ты пыта́ешься",
+   "ex": "Я пыта́юсь бе́гать бы́стро.",
+   "ex_it": "Cerco di correre veloce."
+  },
+  {
+   "w": "получи́ть",
+   "tr": "palucìt'",
+   "it": "ricevere",
+   "pos": "v",
+   "note": "pf. (impf. получа́ть); я получу́, ты полу́чишь",
+   "ex": "Я получи́л сообще́ние.",
+   "ex_it": "Ho ricevuto un messaggio."
+  },
+  {
+   "w": "поговори́ть",
+   "tr": "pagavarìt'",
+   "it": "parlare un po'",
+   "pos": "v",
+   "note": "pf. (impf. говори́ть); я поговорю́, ты поговори́шь",
+   "ex": "Мне ну́жно с тобо́й поговори́ть.",
+   "ex_it": "Devo parlare con te."
+  },
+  {
+   "w": "уви́деть",
+   "tr": "uvìdit'",
+   "it": "vedere",
+   "pos": "v",
+   "note": "pf. (impf. ви́деть); я уви́жу, ты уви́дишь",
+   "ex": "Я уви́жу тебя́ за́втра.",
+   "ex_it": "Ti vedrò domani."
+  },
+  {
+   "w": "поду́мать",
+   "tr": "padùmat'",
+   "it": "pensare un po'",
+   "pos": "v",
+   "note": "pf. (impf. ду́мать); я поду́маю",
+   "ex": "Дай мне поду́мать.",
+   "ex_it": "Lasciami pensare."
+  },
+  {
+   "w": "ходи́ть",
+   "tr": "khadìt'",
+   "it": "andare a piedi, frequentare",
+   "pos": "v",
+   "note": "impf.; я хожу́, ты хо́дишь; per abitudine o avanti e indietro",
+   "ex": "Я хожу́ в зал ка́ждый день.",
+   "ex_it": "Vado in palestra ogni giorno."
+  },
+  {
+   "w": "брать",
+   "tr": "brat'",
+   "it": "prendere",
+   "pos": "v",
+   "note": "impf. (pf. взять); я беру́, ты берёшь",
+   "ex": "Он берёт ключ у тре́нера.",
+   "ex_it": "Prende la chiave dall'allenatore."
+  },
+  {
+   "w": "захоте́ть",
+   "tr": "zakhatièt'",
+   "it": "mettersi a volere",
+   "pos": "v",
+   "note": "pf. (impf. хоте́ть); я захочу́, ты захо́чешь",
+   "ex": "Е́сли захо́чешь, приходи́.",
+   "ex_it": "Se ti verrà voglia, vieni."
+  },
+  {
+   "w": "понра́виться",
+   "tr": "panràvitsa",
+   "it": "piacere",
+   "pos": "v",
+   "note": "pf. (impf. нра́виться); мне понра́вится",
+   "ex": "Мне понра́вился э́тот зал.",
+   "ex_it": "Mi è piaciuta questa palestra."
+  },
+  {
+   "w": "получи́ться",
+   "tr": "palucìtsa",
+   "it": "riuscire",
+   "pos": "v",
+   "note": "pf. (impf. получа́ться); у меня́ полу́чится",
+   "ex": "У меня́ всё полу́чится.",
+   "ex_it": "Mi riuscirà tutto."
+  },
+  {
+   "w": "услы́шать",
+   "tr": "uslýshat'",
+   "it": "sentire",
+   "pos": "v",
+   "note": "pf. (impf. слы́шать); я услы́шу, ты услы́шишь",
+   "ex": "Я услы́шал шум.",
+   "ex_it": "Ho sentito un rumore."
+  },
+  {
+   "w": "помога́ть",
+   "tr": "pamagàt'",
+   "it": "aiutare",
+   "pos": "v",
+   "note": "impf. (pf. помо́чь); я помога́ю, ты помога́ешь",
+   "ex": "Он помога́ет мне ка́ждый день.",
+   "ex_it": "Mi aiuta ogni giorno."
+  },
+  {
+   "w": "станови́ться",
+   "tr": "stanavìtsa",
+   "it": "diventare",
+   "pos": "v",
+   "note": "impf. (pf. стать); я становлю́сь, ты стано́вишься",
+   "ex": "Я становлю́сь сильне́е.",
+   "ex_it": "Divento più forte."
+  },
+  {
+   "w": "получа́ть",
+   "tr": "paluciàt'",
+   "it": "ricevere",
+   "pos": "v",
+   "note": "impf. (pf. получи́ть); я получа́ю, ты получа́ешь",
+   "ex": "Я получа́ю письмо́ ка́ждый день.",
+   "ex_it": "Ricevo una lettera ogni giorno."
+  },
+  {
+   "w": "попыта́ться",
+   "tr": "papytàtsa",
+   "it": "provare",
+   "pos": "v",
+   "note": "pf. (impf. пыта́ться); я попыта́юсь",
+   "ex": "Я попыта́юсь ещё раз.",
+   "ex_it": "Proverò ancora una volta."
+  },
+  {
+   "w": "собра́ть",
+   "tr": "sabràt'",
+   "it": "raccogliere",
+   "pos": "v",
+   "note": "pf. (impf. собира́ть); я соберу́, ты соберёшь",
+   "ex": "Я собра́л все ве́щи.",
+   "ex_it": "Ho raccolto tutte le cose."
+  },
+  {
+   "w": "получа́ться",
+   "tr": "paluciàtsa",
+   "it": "riuscire",
+   "pos": "v",
+   "note": "impf. (pf. получи́ться); получа́ется",
+   "ex": "У меня́ получа́ется хорошо́.",
+   "ex_it": "Mi riesce bene."
+  },
+  {
+   "w": "находи́ть",
+   "tr": "nakhadìt'",
+   "it": "trovare",
+   "pos": "v",
+   "note": "impf. (pf. найти́); я нахожу́, ты нахо́дишь",
+   "ex": "Я всегда́ нахожу́ вре́мя.",
+   "ex_it": "Trovo sempre tempo."
+  },
+  {
+   "w": "собира́ть",
+   "tr": "sabiràt'",
+   "it": "raccogliere",
+   "pos": "v",
+   "note": "impf. (pf. собра́ть); я собира́ю, ты собира́ешь",
+   "ex": "Я собира́ю су́мку для трениро́вки.",
+   "ex_it": "Preparo la borsa per l'allenamento."
+  }
+ ],
+ "grammar": {
+  "title": "Il presente: la seconda coniugazione e i verbi irregolari",
+  "text": [
+   "I verbi in -ить e molti in -еть seguono la seconda coniugazione: говори́ть. Le terminazioni sono -ю, -ишь, -ит, -им, -ите, -ят. Dopo la prima coniugazione della lezione 4, ora hai tutti e due i modelli base.",
+   "Due verbi importantissimi sono irregolari: хоте́ть (volere) e мочь (potere). Vanno imparati a memoria, come in italiano «voglio, vuoi, vuole».",
+   "Quasi ogni verbo ha due aspetti: imperfettivo (azione in corso o abituale) e perfettivo (azione finita, risultato). Per esempio де́лать e сде́лать. Impara sempre le coppie."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "говори́ть",
+    "хоте́ть",
+    "мочь"
+   ],
+   "rows": [
+    [
+     "я",
+     "говорю́",
+     "хочу́",
+     "могу́"
+    ],
+    [
+     "ты",
+     "говори́шь",
+     "хо́чешь",
+     "мо́жешь"
+    ],
+    [
+     "он / она́",
+     "говори́т",
+     "хо́чет",
+     "мо́жет"
+    ],
+    [
+     "мы",
+     "говори́м",
+     "хоти́м",
+     "мо́жем"
+    ],
+    [
+     "вы",
+     "говори́те",
+     "хоти́те",
+     "мо́жете"
+    ],
+    [
+     "они́",
+     "говоря́т",
+     "хотя́т",
+     "мо́гут"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Я говорю́ по-италья́нски.",
+    "it": "Parlo italiano."
+   },
+   {
+    "t": "Ты хо́чешь пить?",
+    "it": "Hai sete?"
+   },
+   {
+    "t": "Он мо́жет бежа́ть бы́стро.",
+    "it": "Può correre veloce."
+   },
+   {
+    "t": "Мы хоти́м отдохну́ть.",
+    "it": "Vogliamo riposare."
+   },
+   {
+    "t": "Они́ говоря́т ме́дленно.",
+    "it": "Parlano lentamente."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Una mano alla macchina",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Ири́на",
+    "t": "Серге́й, ты мо́жешь мне помо́чь?",
+    "it": "Sergej, puoi aiutarmi?"
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Коне́чно. Что ты хо́чешь де́лать?",
+    "it": "Certo. Che cosa vuoi fare?"
+   },
+   {
+    "s": "A",
+    "name": "Ири́на",
+    "t": "Я пыта́юсь бе́гать бы́стро, но не получа́ется.",
+    "it": "Cerco di correre veloce, ma non mi riesce."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Ты начина́ешь сли́шком бы́стро.",
+    "it": "Parti troppo veloce."
+   },
+   {
+    "s": "A",
+    "name": "Ири́на",
+    "t": "Да? Я э́того не понима́ю.",
+    "it": "Davvero? Questo non lo capisco."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Смотри́, я покажу́.",
+    "it": "Guarda, ti faccio vedere."
+   },
+   {
+    "s": "A",
+    "name": "Ири́на",
+    "t": "Тепе́рь я ви́жу и понима́ю.",
+    "it": "Ora vedo e capisco."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Отли́чно! Ты ско́ро ста́нешь бегуно́м.",
+    "it": "Benissimo! Presto diventerai un corridore."
+   },
+   {
+    "s": "A",
+    "name": "Ири́на",
+    "t": "Спаси́бо! Мне нра́вится рабо́тать с тобо́й.",
+    "it": "Grazie! Mi piace lavorare con te."
+   },
+   {
+    "s": "B",
+    "name": "Серге́й",
+    "t": "Мне то́же нра́вится. Приходи́ за́втра!",
+    "it": "Anche a me piace. Vieni domani!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Я не понима́ю.",
+   "it": "Non capisco."
+  },
+  {
+   "t": "Повтори́те, пожа́луйста.",
+   "it": "Ripeta, per favore."
+  },
+  {
+   "t": "Говори́те ме́дленнее, пожа́луйста.",
+   "it": "Parli più lentamente, per favore."
+  },
+  {
+   "t": "Что ты де́лаешь?",
+   "it": "Che fai?"
+  },
+  {
+   "t": "Я хочу́ пить.",
+   "it": "Ho sete."
+  },
+  {
+   "t": "Мне нра́вится!",
+   "it": "Mi piace!"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Voglio bere.»",
+   "a": "Я хочу́ пить."
+  },
+  {
+   "q": "Completa: Он ___ по-ру́сски. (говори́ть)",
+   "a": "Он говори́т по-ру́сски."
+  },
+  {
+   "q": "Completa: Я не ___ тебя́. (слы́шать)",
+   "a": "Я не слы́шу тебя́."
+  },
+  {
+   "q": "Traduci: «Puoi aiutarmi?»",
+   "a": "Ты мо́жешь мне помо́чь?"
+  },
+  {
+   "q": "Scegli la forma: Они́ ___ пить. (хоти́т / хотя́т)",
+   "a": "Они́ хотя́т пить."
+  },
+  {
+   "q": "Traduci: «Mi piace questa palestra.»",
+   "a": "Мне нра́вится э́тот зал."
+  },
+  {
+   "q": "Traduci: «Domani sarò a casa.»",
+   "a": "За́втра я бу́ду до́ма."
+  },
+  {
+   "q": "Completa: Мы ___ в зал ка́ждый день. (ходи́ть)",
+   "a": "Мы хо́дим в зал ка́ждый день."
+  }
+ ],
+ "tip": "Per «andare» il russo ha verbi diversi: идти́ è «andare a piedi adesso, in una direzione», ходи́ть è «andare di solito» o «avanti e indietro». Я иду́ в зал = sto andando in palestra; Я хожу́ в зал = ci vado regolarmente."
+}

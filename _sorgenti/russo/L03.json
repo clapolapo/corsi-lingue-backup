@@ -1,0 +1,657 @@
+{
+ "n": 3,
+ "title": "Preposizioni e congiunzioni",
+ "intro": "In questa lezione impari le piccole parole che legano la frase: in, con, per, da, ma, se, perché. Sono ovunque nel russo parlato: con loro cominci a costruire frasi complete e a spiegare le tue ragioni.",
+ "words": [
+  {
+   "w": "в",
+   "tr": "v",
+   "it": "in, a",
+   "pos": "prep",
+   "note": "Davanti a certi gruppi di consonanti diventa во",
+   "ex": "Я в спортза́ле.",
+   "ex_it": "Sono in palestra."
+  },
+  {
+   "w": "и",
+   "tr": "i",
+   "it": "e",
+   "pos": "conj",
+   "note": "",
+   "ex": "Ты и я идём в зал.",
+   "ex_it": "Tu e io andiamo in palestra."
+  },
+  {
+   "w": "с",
+   "tr": "s",
+   "it": "con",
+   "pos": "prep",
+   "note": "Davanti a certi gruppi di consonanti diventa со",
+   "ex": "Я иду́ с дру́гом.",
+   "ex_it": "Vado con un amico."
+  },
+  {
+   "w": "на",
+   "tr": "na",
+   "it": "su, a",
+   "pos": "prep",
+   "note": "Per eventi e luoghi aperti: на рабо́те",
+   "ex": "Я на рабо́те.",
+   "ex_it": "Sono al lavoro."
+  },
+  {
+   "w": "у",
+   "tr": "u",
+   "it": "presso, da",
+   "pos": "prep",
+   "note": "У меня́ есть = ho",
+   "ex": "У меня́ есть ключ.",
+   "ex_it": "Ho una chiave."
+  },
+  {
+   "w": "но",
+   "tr": "no",
+   "it": "ma",
+   "pos": "conj",
+   "note": "",
+   "ex": "Я уста́л, но иду́ в зал.",
+   "ex_it": "Sono stanco, ma vado in palestra."
+  },
+  {
+   "w": "а",
+   "tr": "a",
+   "it": "e, ma",
+   "pos": "conj",
+   "note": "Contrasto leggero: «e invece»",
+   "ex": "Я до́ма, а ты в за́ле.",
+   "ex_it": "Io sono a casa e tu in palestra."
+  },
+  {
+   "w": "о",
+   "tr": "o",
+   "it": "di, su",
+   "pos": "prep",
+   "note": "Davanti a vocale diventa об",
+   "ex": "Расскажи́ о себе́.",
+   "ex_it": "Parlami di te."
+  },
+  {
+   "w": "е́сли",
+   "tr": "iesli",
+   "it": "se",
+   "pos": "conj",
+   "note": "Condizione reale",
+   "ex": "Е́сли хо́чешь, приходи́.",
+   "ex_it": "Se vuoi, vieni."
+  },
+  {
+   "w": "за",
+   "tr": "za",
+   "it": "dietro, per",
+   "pos": "prep",
+   "note": "Спаси́бо за... = grazie per...",
+   "ex": "Спаси́бо за по́мощь.",
+   "ex_it": "Grazie per l'aiuto."
+  },
+  {
+   "w": "к",
+   "tr": "k",
+   "it": "verso, da",
+   "pos": "prep",
+   "note": "Davanti a certi gruppi di consonanti diventa ко",
+   "ex": "Я иду́ к тре́неру.",
+   "ex_it": "Vado dall'allenatore."
+  },
+  {
+   "w": "что́бы",
+   "tr": "shtòby",
+   "it": "per, affinché",
+   "pos": "conj",
+   "note": "Introduce lo scopo",
+   "ex": "Я иду́ в зал, что́бы бе́гать.",
+   "ex_it": "Vado in palestra per correre."
+  },
+  {
+   "w": "из",
+   "tr": "iz",
+   "it": "da, di",
+   "pos": "prep",
+   "note": "Indica l'origine: из Ита́лии",
+   "ex": "Мой друг из Росси́и.",
+   "ex_it": "Il mio amico è dalla Russia."
+  },
+  {
+   "w": "для",
+   "tr": "dlia",
+   "it": "per",
+   "pos": "prep",
+   "note": "Con il genitivo",
+   "ex": "Э́то пода́рок для тебя́.",
+   "ex_it": "Questo è un regalo per te."
+  },
+  {
+   "w": "по",
+   "tr": "pa",
+   "it": "per, lungo",
+   "pos": "prep",
+   "note": "Il significato dipende dal caso",
+   "ex": "Я иду́ по у́лице.",
+   "ex_it": "Cammino per la strada."
+  },
+  {
+   "w": "то",
+   "tr": "to",
+   "it": "quello, allora",
+   "pos": "pron",
+   "note": "Spesso in е́сли... то...",
+   "ex": "Е́сли хо́чешь, то приходи́.",
+   "ex_it": "Se vuoi, allora vieni."
+  },
+  {
+   "w": "от",
+   "tr": "at",
+   "it": "da",
+   "pos": "prep",
+   "note": "Allontanamento: от до́ма",
+   "ex": "Э́то далеко́ от до́ма.",
+   "ex_it": "È lontano da casa."
+  },
+  {
+   "w": "и́ли",
+   "tr": "ìli",
+   "it": "o",
+   "pos": "conj",
+   "note": "",
+   "ex": "Ты хо́чешь чай и́ли ко́фе?",
+   "ex_it": "Vuoi tè o caffè?"
+  },
+  {
+   "w": "чем",
+   "tr": "cem",
+   "it": "che, di quanto",
+   "pos": "conj",
+   "note": "Secondo termine di paragone",
+   "ex": "Э́то лу́чше, чем вчера́.",
+   "ex_it": "È meglio di ieri."
+  },
+  {
+   "w": "до",
+   "tr": "da",
+   "it": "fino a",
+   "pos": "prep",
+   "note": "Con il genitivo",
+   "ex": "Я рабо́таю до ве́чера.",
+   "ex_it": "Lavoro fino a sera."
+  },
+  {
+   "w": "потому́ что",
+   "tr": "patamù shta",
+   "it": "perché",
+   "pos": "conj",
+   "note": "Risponde a почему́",
+   "ex": "Я до́ма, потому́ что бо́лен.",
+   "ex_it": "Sono a casa perché sono malato."
+  },
+  {
+   "w": "пока́",
+   "tr": "pakà",
+   "it": "mentre, ciao",
+   "pos": "conj",
+   "note": "Informale: anche «ciao» di congedo",
+   "ex": "Пока́ ты бежи́шь, я жду.",
+   "ex_it": "Mentre corri, io aspetto."
+  },
+  {
+   "w": "зна́чит",
+   "tr": "znàcit",
+   "it": "dunque, significa",
+   "pos": "conj",
+   "note": "Dal verbo зна́чить, significare",
+   "ex": "Зна́чит, ты прихо́дишь за́втра.",
+   "ex_it": "Dunque vieni domani."
+  },
+  {
+   "w": "без",
+   "tr": "bies",
+   "it": "senza",
+   "pos": "prep",
+   "note": "Con il genitivo",
+   "ex": "Я без ключа́.",
+   "ex_it": "Sono senza chiave."
+  },
+  {
+   "w": "по́сле",
+   "tr": "pòsli",
+   "it": "dopo",
+   "pos": "prep",
+   "note": "Con il genitivo",
+   "ex": "По́сле рабо́ты я иду́ в зал.",
+   "ex_it": "Dopo il lavoro vado in palestra."
+  },
+  {
+   "w": "че́рез",
+   "tr": "cièris",
+   "it": "tra, attraverso",
+   "pos": "prep",
+   "note": "Nel tempo: че́рез час = tra un'ora",
+   "ex": "Я приду́ че́рез час.",
+   "ex_it": "Arrivo tra un'ora."
+  },
+  {
+   "w": "под",
+   "tr": "pot",
+   "it": "sotto",
+   "pos": "prep",
+   "note": "",
+   "ex": "Су́мка под сту́лом.",
+   "ex_it": "La borsa è sotto la sedia."
+  },
+  {
+   "w": "из-за",
+   "tr": "iz-za",
+   "it": "a causa di",
+   "pos": "prep",
+   "note": "",
+   "ex": "Из-за дождя́ мы до́ма.",
+   "ex_it": "A causa della pioggia siamo a casa."
+  },
+  {
+   "w": "поэ́тому",
+   "tr": "paètamu",
+   "it": "perciò",
+   "pos": "adv",
+   "note": "",
+   "ex": "Я уста́л, поэ́тому до́ма.",
+   "ex_it": "Sono stanco, perciò sono a casa."
+  },
+  {
+   "w": "про",
+   "tr": "pro",
+   "it": "su, riguardo a",
+   "pos": "prep",
+   "note": "Più colloquiale di о",
+   "ex": "Он расска́зывает про зал.",
+   "ex_it": "Racconta della palestra."
+  },
+  {
+   "w": "пе́ред",
+   "tr": "pièriet",
+   "it": "davanti a, prima di",
+   "pos": "prep",
+   "note": "Anche nel tempo: пе́ред трениро́вкой",
+   "ex": "Пе́ред трениро́вкой я пью во́ду.",
+   "ex_it": "Prima dell'allenamento bevo acqua."
+  },
+  {
+   "w": "насчёт",
+   "tr": "nasciòt",
+   "it": "riguardo a",
+   "pos": "prep",
+   "note": "",
+   "ex": "Что ты ду́маешь насчёт э́того?",
+   "ex_it": "Che ne pensi di questo?"
+  },
+  {
+   "w": "про́тив",
+   "tr": "pròtif",
+   "it": "contro",
+   "pos": "prep",
+   "note": "",
+   "ex": "Я не про́тив э́того.",
+   "ex_it": "Non sono contrario a questo."
+  },
+  {
+   "w": "ита́к",
+   "tr": "itàk",
+   "it": "dunque",
+   "pos": "conj",
+   "note": "",
+   "ex": "Ита́к, начина́ем трениро́вку.",
+   "ex_it": "Dunque, iniziamo l'allenamento."
+  },
+  {
+   "w": "при",
+   "tr": "pri",
+   "it": "presso, durante",
+   "pos": "prep",
+   "note": "Es.: при вхо́де = all'ingresso",
+   "ex": "При вхо́де покажи́те биле́т.",
+   "ex_it": "All'ingresso mostrate il biglietto."
+  },
+  {
+   "w": "ра́ди",
+   "tr": "ràdi",
+   "it": "per amore di",
+   "pos": "prep",
+   "note": "",
+   "ex": "Я э́то де́лаю ра́ди дете́й.",
+   "ex_it": "Lo faccio per i bambini."
+  },
+  {
+   "w": "хотя́",
+   "tr": "khatià",
+   "it": "anche se",
+   "pos": "conj",
+   "note": "",
+   "ex": "Я иду́, хотя́ уста́л.",
+   "ex_it": "Vado anche se sono stanco."
+  },
+  {
+   "w": "над",
+   "tr": "nat",
+   "it": "sopra",
+   "pos": "prep",
+   "note": "",
+   "ex": "Ла́мпа над столо́м.",
+   "ex_it": "La lampada è sopra il tavolo."
+  },
+  {
+   "w": "бу́дто",
+   "tr": "bùtta",
+   "it": "come se",
+   "pos": "conj",
+   "note": "",
+   "ex": "Он говори́т, бу́дто всё зна́ет.",
+   "ex_it": "Parla come se sapesse tutto."
+  },
+  {
+   "w": "ме́жду",
+   "tr": "mièzhdu",
+   "it": "tra",
+   "pos": "prep",
+   "note": "Tra due cose o persone",
+   "ex": "Банк ме́жду па́рком и шко́лой.",
+   "ex_it": "La banca è tra il parco e la scuola."
+  },
+  {
+   "w": "кро́ме",
+   "tr": "kròmie",
+   "it": "tranne",
+   "pos": "prep",
+   "note": "",
+   "ex": "Все здесь, кро́ме Ива́на.",
+   "ex_it": "Tutti sono qui, tranne Ivan."
+  },
+  {
+   "w": "чтоб",
+   "tr": "shtop",
+   "it": "affinché",
+   "pos": "conj",
+   "note": "Forma breve di что́бы",
+   "ex": "Я прошу́, чтоб ты пришёл.",
+   "ex_it": "Chiedo che tu venga."
+  },
+  {
+   "w": "вокру́г",
+   "tr": "vakrùk",
+   "it": "intorno",
+   "pos": "prep",
+   "note": "Con il genitivo",
+   "ex": "Вокру́г па́рка есть доро́жка.",
+   "ex_it": "Intorno al parco c'è un sentiero."
+  },
+  {
+   "w": "о́коло",
+   "tr": "òkala",
+   "it": "circa, vicino a",
+   "pos": "prep",
+   "note": "",
+   "ex": "О́коло часа́ я бегу́.",
+   "ex_it": "Corro circa un'ora."
+  },
+  {
+   "w": "вме́сто",
+   "tr": "vmièsta",
+   "it": "invece di",
+   "pos": "prep",
+   "note": "",
+   "ex": "Вме́сто ко́фе я пью чай.",
+   "ex_it": "Invece del caffè bevo tè."
+  },
+  {
+   "w": "ли́бо",
+   "tr": "libo",
+   "it": "oppure",
+   "pos": "conj",
+   "note": "Di solito si ripete: либо... либо...",
+   "ex": "Приходи́ ли́бо за́втра, ли́бо в пя́тницу.",
+   "ex_it": "Vieni domani oppure venerdì."
+  },
+  {
+   "w": "сло́вно",
+   "tr": "slòvna",
+   "it": "come, quasi",
+   "pos": "conj",
+   "note": "",
+   "ex": "Он бежи́т, сло́вно ве́тер.",
+   "ex_it": "Corre come il vento."
+  },
+  {
+   "w": "среди́",
+   "tr": "sridì",
+   "it": "tra, in mezzo a",
+   "pos": "prep",
+   "note": "Con il genitivo, in un gruppo",
+   "ex": "Среди́ друзе́й я весёлый.",
+   "ex_it": "Tra amici sono allegro."
+  },
+  {
+   "w": "благодаря́",
+   "tr": "blagadarià",
+   "it": "grazie a",
+   "pos": "prep",
+   "note": "Con il dativo",
+   "ex": "Благодаря́ тре́неру я бегу́ бы́стро.",
+   "ex_it": "Grazie all'allenatore corro veloce."
+  },
+  {
+   "w": "одна́ко",
+   "tr": "adnàka",
+   "it": "tuttavia",
+   "pos": "conj",
+   "note": "",
+   "ex": "Одна́ко, э́то не так про́сто.",
+   "ex_it": "Tuttavia, non è così semplice."
+  }
+ ],
+ "grammar": {
+  "title": "Fare domande",
+  "text": [
+   "In russo per una domanda a cui si risponde sì o no non cambia l'ordine delle parole: cambia solo l'intonazione. La voce sale sulla parola più importante: Ты рабо́таешь? (Lavori?) con la voce che sale su рабо́таешь.",
+   "Per le domande con una parola interrogativa si mette la parola all'inizio: Где ты рабо́таешь? Non servono verbi ausiliari come in inglese. Puoi anche usare la particella ли dopo il verbo: Рабо́таешь ли ты здесь?",
+   "Le parole interrogative più importanti sono nella tabella. Imparale a memoria: le userai ogni giorno."
+  ],
+  "table": {
+   "head": [
+    "Russo",
+    "Italiano",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "кто",
+     "chi",
+     "Кто э́то?"
+    ],
+    [
+     "что",
+     "che cosa",
+     "Что э́то?"
+    ],
+    [
+     "где",
+     "dove",
+     "Где зал?"
+    ],
+    [
+     "куда́",
+     "dove (moto)",
+     "Куда́ ты идёшь?"
+    ],
+    [
+     "когда́",
+     "quando",
+     "Когда́ ты прихо́дишь?"
+    ],
+    [
+     "почему́",
+     "perché",
+     "Почему́ ты здесь?"
+    ],
+    [
+     "как",
+     "come",
+     "Как дела́?"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Ты рабо́таешь здесь?",
+    "it": "Lavori qui?"
+   },
+   {
+    "t": "Где ты рабо́таешь?",
+    "it": "Dove lavori?"
+   },
+   {
+    "t": "Когда́ ты прихо́дишь?",
+    "it": "Quando vieni?"
+   },
+   {
+    "t": "Почему́ ты до́ма?",
+    "it": "Perché sei a casa?"
+   },
+   {
+    "t": "Как тебя́ зову́т?",
+    "it": "Come ti chiami?"
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Andiamo in palestra",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "Приве́т, Дми́трий! Ты идёшь в зал?",
+    "it": "Ciao, Dmitrij! Vai in palestra?"
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Да, я иду́ по́сле рабо́ты.",
+    "it": "Sì, vado dopo il lavoro."
+   },
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "Идём вме́сте! Я без дру́га.",
+    "it": "Andiamo insieme! Sono senza amici."
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Хорошо́. Мы идём к тре́неру?",
+    "it": "Bene. Andiamo dall'allenatore?"
+   },
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "Да, он ждёт нас до шести́.",
+    "it": "Sì, ci aspetta fino alle sei."
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Тогда́ идём сейча́с, е́сли ты гото́ва.",
+    "it": "Allora andiamo adesso, se sei pronta."
+   },
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "Да, я гото́ва. Но снача́ла ко́фе?",
+    "it": "Sì, sono pronta. Ma prima un caffè?"
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Нет, ко́фе по́сле трениро́вки, а не пе́ред ней.",
+    "it": "No, il caffè dopo l'allenamento, non prima."
+   },
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "Ла́дно. Спаси́бо за сове́т!",
+    "it": "Va bene. Grazie per il consiglio!"
+   },
+   {
+    "s": "B",
+    "name": "Дми́трий",
+    "t": "Пожа́луйста! Идём!",
+    "it": "Prego! Andiamo!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "У меня́ есть вопро́с.",
+   "it": "Ho una domanda."
+  },
+  {
+   "t": "Э́то для тебя́.",
+   "it": "È per te."
+  },
+  {
+   "t": "Че́рез пять мину́т.",
+   "it": "Tra cinque minuti."
+  },
+  {
+   "t": "По́сле рабо́ты.",
+   "it": "Dopo il lavoro."
+  },
+  {
+   "t": "Я не про́тив.",
+   "it": "Non sono contrario."
+  },
+  {
+   "t": "Спаси́бо за по́мощь.",
+   "it": "Grazie per l'aiuto."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Vado in palestra con un amico.»",
+   "a": "Я иду́ в зал с дру́гом."
+  },
+  {
+   "q": "Completa: Я иду́ ___ тре́неру. (da, verso)",
+   "a": "Я иду́ к тре́неру."
+  },
+  {
+   "q": "Traduci: «Tra un'ora.»",
+   "a": "Че́рез час."
+  },
+  {
+   "q": "Scegli и / но: Я уста́л, ___ иду́ в зал.",
+   "a": "Я уста́л, но иду́ в зал."
+  },
+  {
+   "q": "Completa: Э́то пода́рок ___ тебя́. (per)",
+   "a": "Э́то пода́рок для тебя́."
+  },
+  {
+   "q": "Traduci: «Dopo il lavoro sono a casa.»",
+   "a": "По́сле рабо́ты я до́ма."
+  },
+  {
+   "q": "Completa: Я рабо́таю ___ ве́чера. (fino a)",
+   "a": "Я рабо́таю до ве́чера."
+  },
+  {
+   "q": "Traduci: «Vuoi tè o caffè?»",
+   "a": "Ты хо́чешь чай и́ли ко́фе?"
+  }
+ ],
+ "tip": "Per dire «ho» in russo si usa spesso У меня́ есть, che letteralmente significa «presso di me c'è». Esempio: У меня́ есть ключ = ho una chiave. Imparalo come una formula unica."
+}

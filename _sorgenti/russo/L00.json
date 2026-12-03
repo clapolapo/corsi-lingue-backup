@@ -1,0 +1,380 @@
+{
+ "title": "Alfabeto e pronuncia",
+ "audio_intro": "Traccia zero. L'alfabeto e i suoni del russo. Ascolta ogni parola due volte e ripetila ad alta voce.",
+ "sections": [
+  {
+   "h": "L'alfabeto cirillico",
+   "p": [
+    "Il russo si scrive in cirillico: 33 lettere. Sembra un muro, ma in due o tre giorni di pratica lo leggi. Molte lettere sono uguali alle nostre (А, К, М, О, Т), altre si leggono come lettere greche che conosci già (Г = gamma, Д = delta, П = pi greco, Ф = fi).",
+    "Attenzione alle «false amiche»: sembrano lettere latine ma sono altri suoni. В = v, Н = n, Р = r, С = s, Х = kh, У = u, Е = ie, Я = ia. Sono la prima causa di errori: ripassale finché non le leggi senza pensarci.",
+    "Il corsivo scritto a mano è diverso dallo stampato; in questo libro trovi solo lo stampato, che è quello di telefoni, insegne e siti."
+   ]
+  },
+  {
+   "h": "L'accento tonico: la regola d'oro",
+   "p": [
+    "In russo l'accento può cadere su qualsiasi sillaba e non segue regole fisse. Nei testi russi normali non è scritto: i russi lo sanno a memoria. In questo libro è sempre segnato con un apice sulla vocale: молоко́, спаси́бо, хорошо́. Imparalo insieme alla parola, come fosse una lettera in più.",
+    "L'accento conta davvero: cambia il suono delle vocali intorno, e a volte il significato. за́мок vuol dire «castello», замо́к vuol dire «lucchetto»."
+   ]
+  },
+  {
+   "h": "Le vocali non accentate",
+   "p": [
+    "La О accentata si legge «o»; non accentata si legge quasi «a». Per questo молоко́ (latte) si dice «malakò» e хорошо́ (bene) si dice «kharashò».",
+    "Е e Я non accentate si avvicinano a una «i» breve: сего́дня (oggi) si dice «sivòdnia», язы́к (lingua) «izýk».",
+    "Nella pronuncia figurata di questo libro trovi già scritto come suona la parola: leggila come fosse italiano."
+   ]
+  },
+  {
+   "h": "Consonanti dure e molli",
+   "p": [
+    "Quasi ogni consonante russa ha due versioni: dura e molle. La consonante diventa molle se è seguita da Ь (segno molle) o da una delle vocali Я, Ё, Ю, Е, И. Il suono molle si ottiene alzando la lingua verso il palato, come quando diciamo «gn» in «gnocchi» o «gl» in «figli».",
+    "Esempio: мат (scacco matto) e мать (madre) differiscono solo per il segno molle. Nella pronuncia figurata la consonante molle in fondo alla parola è segnata con l'apostrofo: mat'."
+   ]
+  },
+  {
+   "h": "Le consonanti in fondo alla parola",
+   "p": [
+    "Alla fine della parola le consonanti sonore diventano sorde: Б→p, В→f, Г→k, Д→t, Ж→sh, З→s. Così хлеб (pane) si dice «khlep», год (anno) «got», друг (amico) «druk». Lo stesso succede davanti a una consonante sorda: в спортза́л si dice «fspartzàl»."
+   ]
+  },
+  {
+   "h": "Come leggere la pronuncia figurata",
+   "p": [
+    "Accanto a ogni parola trovi la pronuncia scritta per un lettore italiano. La vocale con l'accento grave (à, è, ì, ò, ù, ý) è quella accentata.",
+    "Leggi: c/ci = c di «ciao» (Ч) · sh = sc di «scena» (Ш) · sc = sc morbida e lunga (Щ) · zh = j francese (Ж) · kh = ch tedesca (Х) · ts = z di «pizza» (Ц) · z = s di «rosa» (З) · s e ss = s di «sole» (С) · gh = g dura davanti a e/i · y = i cupa (Ы) · ' = consonante molle (Ь)."
+   ]
+  }
+ ],
+ "alpha_head": [
+  "Lettera",
+  "Come si legge",
+  "Esempio",
+  "Pronuncia",
+  "Significato"
+ ],
+ "items": [
+  {
+   "label": "А а",
+   "desc": "a, come in «casa»",
+   "t": "ма́ма",
+   "tr": "màma",
+   "it": "mamma"
+  },
+  {
+   "label": "Б б",
+   "desc": "b",
+   "t": "брат",
+   "tr": "brat",
+   "it": "fratello"
+  },
+  {
+   "label": "В в",
+   "desc": "v (attenzione: non è una b!)",
+   "t": "вода́",
+   "tr": "vadà",
+   "it": "acqua"
+  },
+  {
+   "label": "Г г",
+   "desc": "g dura, come in «gatto»",
+   "t": "газе́та",
+   "tr": "gazèta",
+   "it": "giornale"
+  },
+  {
+   "label": "Д д",
+   "desc": "d",
+   "t": "дом",
+   "tr": "dom",
+   "it": "casa"
+  },
+  {
+   "label": "Е е",
+   "desc": "ie (dopo consonante: e, e la consonante si ammorbidisce)",
+   "t": "е́сли",
+   "tr": "ièsli",
+   "it": "se"
+  },
+  {
+   "label": "Ё ё",
+   "desc": "io, sempre accentata",
+   "t": "ёлка",
+   "tr": "iòlka",
+   "it": "abete"
+  },
+  {
+   "label": "Ж ж",
+   "desc": "zh, come la j francese di «journal»",
+   "t": "жена́",
+   "tr": "zhenà",
+   "it": "moglie"
+  },
+  {
+   "label": "З з",
+   "desc": "z sonora, come la s di «rosa»",
+   "t": "зал",
+   "tr": "zal",
+   "it": "sala"
+  },
+  {
+   "label": "И и",
+   "desc": "i",
+   "t": "и́мя",
+   "tr": "ìmia",
+   "it": "nome"
+  },
+  {
+   "label": "Й й",
+   "desc": "i breve, come in «noi»",
+   "t": "мой",
+   "tr": "moi",
+   "it": "mio"
+  },
+  {
+   "label": "К к",
+   "desc": "k, come in «casa»",
+   "t": "ко́фе",
+   "tr": "kòfe",
+   "it": "caffè"
+  },
+  {
+   "label": "Л л",
+   "desc": "l (più scura della nostra)",
+   "t": "ла́мпа",
+   "tr": "làmpa",
+   "it": "lampada"
+  },
+  {
+   "label": "М м",
+   "desc": "m",
+   "t": "мир",
+   "tr": "mir",
+   "it": "pace, mondo"
+  },
+  {
+   "label": "Н н",
+   "desc": "n (non è una h!)",
+   "t": "нос",
+   "tr": "nos",
+   "it": "naso"
+  },
+  {
+   "label": "О о",
+   "desc": "o se accentata, quasi a se non accentata",
+   "t": "молоко́",
+   "tr": "malakò",
+   "it": "latte"
+  },
+  {
+   "label": "П п",
+   "desc": "p",
+   "t": "па́па",
+   "tr": "pàpa",
+   "it": "papà"
+  },
+  {
+   "label": "Р р",
+   "desc": "r vibrata, come in italiano (non è una p!)",
+   "t": "ры́ба",
+   "tr": "rýba",
+   "it": "pesce"
+  },
+  {
+   "label": "С с",
+   "desc": "s sorda, come in «sole» (non è una c!)",
+   "t": "сок",
+   "tr": "sok",
+   "it": "succo"
+  },
+  {
+   "label": "Т т",
+   "desc": "t",
+   "t": "торт",
+   "tr": "tort",
+   "it": "torta"
+  },
+  {
+   "label": "У у",
+   "desc": "u (non è una y!)",
+   "t": "у́тро",
+   "tr": "ùtra",
+   "it": "mattina"
+  },
+  {
+   "label": "Ф ф",
+   "desc": "f",
+   "t": "фо́то",
+   "tr": "fòta",
+   "it": "foto"
+  },
+  {
+   "label": "Х х",
+   "desc": "kh, come la ch tedesca di «Bach»",
+   "t": "хлеб",
+   "tr": "khlep",
+   "it": "pane"
+  },
+  {
+   "label": "Ц ц",
+   "desc": "ts, come la z di «pizza»",
+   "t": "цирк",
+   "tr": "tsirk",
+   "it": "circo"
+  },
+  {
+   "label": "Ч ч",
+   "desc": "c dolce, come in «ciao»",
+   "t": "чай",
+   "tr": "ciai",
+   "it": "tè"
+  },
+  {
+   "label": "Ш ш",
+   "desc": "sh, come «sc» in «scena» ma più dura",
+   "t": "шко́ла",
+   "tr": "shkòla",
+   "it": "scuola"
+  },
+  {
+   "label": "Щ щ",
+   "desc": "sc morbida e lunga, come in «pesce»",
+   "t": "борщ",
+   "tr": "borsc'",
+   "it": "boršč (zuppa)"
+  },
+  {
+   "label": "Ъ ъ",
+   "desc": "segno duro: non si pronuncia, separa",
+   "t": "подъе́зд",
+   "tr": "padièzd",
+   "it": "ingresso del palazzo"
+  },
+  {
+   "label": "Ы ы",
+   "desc": "y: una i cupa, con la lingua indietro",
+   "t": "сыр",
+   "tr": "syr",
+   "it": "formaggio"
+  },
+  {
+   "label": "Ь ь",
+   "desc": "segno molle: ammorbidisce la consonante prima",
+   "t": "мать",
+   "tr": "mat'",
+   "it": "madre"
+  },
+  {
+   "label": "Э э",
+   "desc": "e aperta, come «è»",
+   "t": "э́то",
+   "tr": "èta",
+   "it": "questo"
+  },
+  {
+   "label": "Ю ю",
+   "desc": "iu",
+   "t": "юг",
+   "tr": "iuk",
+   "it": "sud"
+  },
+  {
+   "label": "Я я",
+   "desc": "ia",
+   "t": "я",
+   "tr": "ia",
+   "it": "io"
+  },
+  {
+   "label": "Accento e vocali",
+   "desc": "",
+   "t": "хорошо́",
+   "tr": "kharashò",
+   "it": "bene"
+  },
+  {
+   "label": "Accento e vocali",
+   "desc": "",
+   "t": "спаси́бо",
+   "tr": "spassìba",
+   "it": "grazie"
+  },
+  {
+   "label": "Accento e vocali",
+   "desc": "",
+   "t": "сего́дня",
+   "tr": "sivòdnia",
+   "it": "oggi"
+  },
+  {
+   "label": "Accento e vocali",
+   "desc": "",
+   "t": "язы́к",
+   "tr": "izýk",
+   "it": "lingua"
+  },
+  {
+   "label": "Dura o molle",
+   "desc": "",
+   "t": "мат",
+   "tr": "mat",
+   "it": "scacco matto"
+  },
+  {
+   "label": "Dura o molle",
+   "desc": "",
+   "t": "мать",
+   "tr": "mat'",
+   "it": "madre"
+  },
+  {
+   "label": "Dura o molle",
+   "desc": "",
+   "t": "брат",
+   "tr": "brat",
+   "it": "fratello"
+  },
+  {
+   "label": "Dura o molle",
+   "desc": "",
+   "t": "брать",
+   "tr": "brat'",
+   "it": "prendere"
+  },
+  {
+   "label": "Consonante finale sorda",
+   "desc": "",
+   "t": "год",
+   "tr": "got",
+   "it": "anno"
+  },
+  {
+   "label": "Consonante finale sorda",
+   "desc": "",
+   "t": "друг",
+   "tr": "druk",
+   "it": "amico"
+  },
+  {
+   "label": "Consonante finale sorda",
+   "desc": "",
+   "t": "раз",
+   "tr": "ras",
+   "it": "volta"
+  },
+  {
+   "label": "Frase",
+   "desc": "",
+   "t": "Приве́т! Меня́ зову́т Кла́удио.",
+   "tr": "privèt! minià zavùt klàudia",
+   "it": "Ciao! Mi chiamo Claudio."
+  },
+  {
+   "label": "Frase",
+   "desc": "",
+   "t": "Я говорю́ по-ру́сски.",
+   "tr": "ia gavariù pa-rùsski",
+   "it": "Parlo russo."
+  }
+ ]
+}

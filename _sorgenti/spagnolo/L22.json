@@ -1,0 +1,617 @@
+{
+ "n": 22,
+ "title": "Descrivere le persone",
+ "intro": "In questa lezione impari 50 aggettivi per descrivere le persone: carattere, aspetto, qualità. Impari anche l'imperfetto, il tempo che serve per raccontare com'erano le cose una volta. Ti permette di descrivere una persona e di raccontare il passato.",
+ "words": [
+  {
+   "w": "pequeño",
+   "it": "piccolo",
+   "pos": "adj",
+   "note": "f. pequeña",
+   "ex": "Mi coche es muy pequeño.",
+   "ex_it": "La mia macchina è molto piccola."
+  },
+  {
+   "w": "serio",
+   "it": "serio",
+   "pos": "adj",
+   "note": "f. seria. «En serio» = sul serio",
+   "ex": "Mi jefe es una persona seria.",
+   "ex_it": "Il mio capo è una persona seria."
+  },
+  {
+   "w": "muerto",
+   "it": "morto",
+   "pos": "adj",
+   "note": "f. muerta",
+   "ex": "La planta de mi casa está muerta.",
+   "ex_it": "La pianta di casa mia è morta."
+  },
+  {
+   "w": "loco",
+   "it": "pazzo",
+   "pos": "adj",
+   "note": "f. loca",
+   "ex": "Estás loco, hace mucho frío.",
+   "ex_it": "Sei pazzo, fa molto freddo."
+  },
+  {
+   "w": "grande",
+   "it": "grande",
+   "pos": "adj",
+   "note": "invariabile. Davanti a un nome singolare diventa «gran»",
+   "ex": "Tenemos un gimnasio muy grande.",
+   "ex_it": "Abbiamo una palestra molto grande."
+  },
+  {
+   "w": "listo",
+   "it": "furbo, pronto",
+   "pos": "adj",
+   "note": "ser listo = essere furbo; estar listo = essere pronto",
+   "ex": "¿Estás listo para entrenar?",
+   "ex_it": "Sei pronto per allenarti?"
+  },
+  {
+   "w": "alto",
+   "it": "alto",
+   "pos": "adj",
+   "note": "f. alta",
+   "ex": "Mi hermano es muy alto.",
+   "ex_it": "Mio fratello è molto alto."
+  },
+  {
+   "w": "malo",
+   "it": "cattivo, brutto",
+   "pos": "adj",
+   "note": "Davanti a un nome maschile diventa «mal»: un mal día",
+   "ex": "Hoy es un mal día.",
+   "ex_it": "Oggi è una brutta giornata."
+  },
+  {
+   "w": "bonito",
+   "it": "carino, bello",
+   "pos": "adj",
+   "note": "f. bonita",
+   "ex": "Tienes una casa muy bonita.",
+   "ex_it": "Hai una casa molto bella."
+  },
+  {
+   "w": "hermoso",
+   "it": "bellissimo",
+   "pos": "adj",
+   "note": "f. hermosa. Più elegante di «bonito»",
+   "ex": "Es un paisaje hermoso.",
+   "ex_it": "È un paesaggio bellissimo."
+  },
+  {
+   "w": "vivo",
+   "it": "vivo",
+   "pos": "adj",
+   "note": "f. viva",
+   "ex": "Mi abuelo sigue vivo.",
+   "ex_it": "Mio nonno è ancora vivo."
+  },
+  {
+   "w": "raro",
+   "it": "strano, raro",
+   "pos": "adj",
+   "note": "f. rara",
+   "ex": "Es muy raro, nadie contesta.",
+   "ex_it": "È molto strano, nessuno risponde."
+  },
+  {
+   "w": "humano",
+   "it": "umano",
+   "pos": "adj",
+   "note": "f. humana",
+   "ex": "Todos somos humanos.",
+   "ex_it": "Siamo tutti umani."
+  },
+  {
+   "w": "especial",
+   "it": "speciale",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Hoy es un día especial.",
+   "ex_it": "Oggi è un giorno speciale."
+  },
+  {
+   "w": "tonto",
+   "it": "sciocco",
+   "pos": "adj",
+   "note": "f. tonta",
+   "ex": "No seas tonto, ven con nosotros.",
+   "ex_it": "Non essere sciocco, vieni con noi."
+  },
+  {
+   "w": "libre",
+   "it": "libero",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "¿Está libre este asiento?",
+   "ex_it": "Questo posto è libero?"
+  },
+  {
+   "w": "extraño",
+   "it": "strano",
+   "pos": "adj",
+   "note": "f. extraña. Il verbo «extrañar» invece significa sentire la mancanza",
+   "ex": "Oí un ruido extraño.",
+   "ex_it": "Ho sentito un rumore strano."
+  },
+  {
+   "w": "divertido",
+   "it": "divertente",
+   "pos": "adj",
+   "note": "f. divertida",
+   "ex": "La clase fue muy divertida.",
+   "ex_it": "La lezione è stata molto divertente."
+  },
+  {
+   "w": "normal",
+   "it": "normale",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Es normal tener miedo.",
+   "ex_it": "È normale avere paura."
+  },
+  {
+   "w": "conocido",
+   "it": "conosciuto, conoscente",
+   "pos": "adj",
+   "note": "Può essere anche nome: un conocido = un conoscente",
+   "ex": "Es un actor muy conocido.",
+   "ex_it": "È un attore molto conosciuto."
+  },
+  {
+   "w": "gracioso",
+   "it": "divertente, buffo",
+   "pos": "adj",
+   "note": "FALSO AMICO: non significa «grazioso», ma divertente",
+   "ex": "Tu hermano es muy gracioso.",
+   "ex_it": "Tuo fratello è molto divertente."
+  },
+  {
+   "w": "amable",
+   "it": "gentile",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "La camarera es muy amable.",
+   "ex_it": "La cameriera è molto gentile."
+  },
+  {
+   "w": "lindo",
+   "it": "carino, grazioso",
+   "pos": "adj",
+   "note": "f. linda. Molto usato in America Latina, in Spagna si preferisce «bonito»",
+   "ex": "¡Qué perro tan lindo!",
+   "ex_it": "Che bel cane!"
+  },
+  {
+   "w": "agradable",
+   "it": "piacevole",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Es una persona muy agradable.",
+   "ex_it": "È una persona molto piacevole."
+  },
+  {
+   "w": "guapo",
+   "it": "bello, carino",
+   "pos": "adj",
+   "note": "f. guapa. Si dice di persone",
+   "ex": "Tu novio es muy guapo.",
+   "ex_it": "Il tuo fidanzato è molto bello."
+  },
+  {
+   "w": "común",
+   "it": "comune",
+   "pos": "adj",
+   "note": "invariabile. Plurale: comunes",
+   "ex": "Es un nombre muy común.",
+   "ex_it": "È un nome molto comune."
+  },
+  {
+   "w": "el estilo",
+   "it": "stile",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Me gusta tu estilo.",
+   "ex_it": "Mi piace il tuo stile."
+  },
+  {
+   "w": "famoso",
+   "it": "famoso",
+   "pos": "adj",
+   "note": "f. famosa",
+   "ex": "Mi entrenador es famoso.",
+   "ex_it": "Il mio allenatore è famoso."
+  },
+  {
+   "w": "encantador",
+   "it": "incantevole, adorabile",
+   "pos": "adj",
+   "note": "f. encantadora",
+   "ex": "Tu hija es encantadora.",
+   "ex_it": "Tua figlia è adorabile."
+  },
+  {
+   "w": "feo",
+   "it": "brutto",
+   "pos": "adj",
+   "note": "f. fea",
+   "ex": "El tiempo está feo hoy.",
+   "ex_it": "Oggi il tempo è brutto."
+  },
+  {
+   "w": "la belleza",
+   "it": "bellezza",
+   "pos": "n",
+   "note": "f.",
+   "ex": "La belleza no es lo más importante.",
+   "ex_it": "La bellezza non è la cosa più importante."
+  },
+  {
+   "w": "el aspecto",
+   "it": "aspetto",
+   "pos": "n",
+   "note": "m. «Tener buen aspecto» = avere un bell'aspetto",
+   "ex": "Tienes buen aspecto hoy.",
+   "ex_it": "Oggi hai un bell'aspetto."
+  },
+  {
+   "w": "mentiroso",
+   "it": "bugiardo",
+   "pos": "adj",
+   "note": "f. mentirosa",
+   "ex": "Mi primo es un poco mentiroso.",
+   "ex_it": "Mio cugino è un po' bugiardo."
+  },
+  {
+   "w": "desconocido",
+   "it": "sconosciuto",
+   "pos": "adj",
+   "note": "f. desconocida",
+   "ex": "Un hombre desconocido llamó a la puerta.",
+   "ex_it": "Uno sconosciuto ha bussato alla porta."
+  },
+  {
+   "w": "atractivo",
+   "it": "attraente",
+   "pos": "adj",
+   "note": "f. atractiva",
+   "ex": "Es un trabajo muy atractivo.",
+   "ex_it": "È un lavoro molto attraente."
+  },
+  {
+   "w": "honesto",
+   "it": "onesto",
+   "pos": "adj",
+   "note": "f. honesta",
+   "ex": "Mi socio es muy honesto.",
+   "ex_it": "Il mio socio è molto onesto."
+  },
+  {
+   "w": "romántico",
+   "it": "romantico",
+   "pos": "adj",
+   "note": "f. romántica",
+   "ex": "Fue una cena muy romántica.",
+   "ex_it": "È stata una cena molto romantica."
+  },
+  {
+   "w": "despierto",
+   "it": "sveglio",
+   "pos": "adj",
+   "note": "f. despierta",
+   "ex": "Estoy despierto desde las seis.",
+   "ex_it": "Sono sveglio dalle sei."
+  },
+  {
+   "w": "cruel",
+   "it": "crudele",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "No seas cruel con el perro.",
+   "ex_it": "Non essere crudele con il cane."
+  },
+  {
+   "w": "particular",
+   "it": "particolare",
+   "pos": "adj",
+   "note": "invariabile. «Clase particular» = lezione privata",
+   "ex": "Tengo un caso muy particular.",
+   "ex_it": "Ho un caso molto particolare."
+  },
+  {
+   "w": "popular",
+   "it": "popolare",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "El fútbol es muy popular en España.",
+   "ex_it": "Il calcio è molto popolare in Spagna."
+  },
+  {
+   "w": "el comportamiento",
+   "it": "comportamento",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Su comportamiento fue excelente.",
+   "ex_it": "Il suo comportamento è stato eccellente."
+  },
+  {
+   "w": "elegante",
+   "it": "elegante",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Vas muy elegante hoy.",
+   "ex_it": "Oggi sei molto elegante."
+  },
+  {
+   "w": "la actitud",
+   "it": "atteggiamento",
+   "pos": "n",
+   "note": "f. FALSO AMICO: non significa «attitudine»",
+   "ex": "Tienes una actitud muy positiva.",
+   "ex_it": "Hai un atteggiamento molto positivo."
+  },
+  {
+   "w": "sincero",
+   "it": "sincero",
+   "pos": "adj",
+   "note": "f. sincera",
+   "ex": "Quiero ser sincero contigo.",
+   "ex_it": "Voglio essere sincero con te."
+  },
+  {
+   "w": "la figura",
+   "it": "figura, fisico",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Ella tiene una figura atlética.",
+   "ex_it": "Lei ha un fisico atletico."
+  },
+  {
+   "w": "la personalidad",
+   "it": "personalità",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Mi madre tiene mucha personalidad.",
+   "ex_it": "Mia madre ha molta personalità."
+  },
+  {
+   "w": "generoso",
+   "it": "generoso",
+   "pos": "adj",
+   "note": "f. generosa",
+   "ex": "Mi padre es muy generoso.",
+   "ex_it": "Mio padre è molto generoso."
+  },
+  {
+   "w": "rubia",
+   "it": "bionda",
+   "pos": "adj",
+   "note": "f. Il maschile è «rubio»",
+   "ex": "Mi hermana es rubia.",
+   "ex_it": "Mia sorella è bionda."
+  },
+  {
+   "w": "egoísta",
+   "it": "egoista",
+   "pos": "adj",
+   "note": "invariabile, vale per maschile e femminile",
+   "ex": "No seas egoísta, comparte.",
+   "ex_it": "Non essere egoista, condividi."
+  }
+ ],
+ "grammar": {
+  "title": "L'imperfetto",
+  "text": [
+   "L'imperfetto serve per descrivere come erano le persone e le cose nel passato, e per le abitudini: «Mi abuelo era muy alto» (mio nonno era molto alto). Come in italiano, non dice quando è finita l'azione.",
+   "È molto regolare. I verbi in -ar prendono -aba; i verbi in -er e -ir prendono -ía. Solo tre verbi sono irregolari: ser (era, eras, era...), ir (iba, ibas, iba...) e ver (veía, veías, veía...).",
+   "Attenzione: nei verbi in -ar la forma «nosotros» ha l'accento scritto (hablábamos), e la prima e la terza persona singolare sono uguali (yo hablaba, él hablaba)."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "hablar",
+    "comer",
+    "vivir",
+    "ser",
+    "ir"
+   ],
+   "rows": [
+    [
+     "yo",
+     "hablaba",
+     "comía",
+     "vivía",
+     "era",
+     "iba"
+    ],
+    [
+     "tú",
+     "hablabas",
+     "comías",
+     "vivías",
+     "eras",
+     "ibas"
+    ],
+    [
+     "él / ella",
+     "hablaba",
+     "comía",
+     "vivía",
+     "era",
+     "iba"
+    ],
+    [
+     "nosotros",
+     "hablábamos",
+     "comíamos",
+     "vivíamos",
+     "éramos",
+     "íbamos"
+    ],
+    [
+     "vosotros",
+     "hablabais",
+     "comíais",
+     "vivíais",
+     "erais",
+     "ibais"
+    ],
+    [
+     "ellos",
+     "hablaban",
+     "comían",
+     "vivían",
+     "eran",
+     "iban"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Cuando era pequeño, vivía en Madrid.",
+    "it": "Quando ero piccolo, abitavo a Madrid."
+   },
+   {
+    "t": "Mi abuela siempre cantaba en casa.",
+    "it": "Mia nonna cantava sempre in casa."
+   },
+   {
+    "t": "Éramos muy amigos de niños.",
+    "it": "Da bambini eravamo molto amici."
+   },
+   {
+    "t": "Todos los sábados íbamos al parque.",
+    "it": "Tutti i sabati andavamo al parco."
+   },
+   {
+    "t": "Ella tenía el pelo largo y rubio.",
+    "it": "Lei aveva i capelli lunghi e biondi."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Una vecchia foto",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Elena",
+    "t": "Mira, Miguel, una foto de cuando éramos jóvenes.",
+    "it": "Guarda, Miguel, una foto di quando eravamo giovani."
+   },
+   {
+    "s": "B",
+    "name": "Miguel",
+    "t": "¡Qué divertido! Yo era muy delgado y tenía el pelo largo.",
+    "it": "Che divertente! Io ero molto magro e avevo i capelli lunghi."
+   },
+   {
+    "s": "A",
+    "name": "Elena",
+    "t": "Y yo era rubia. Ahora tengo el pelo oscuro.",
+    "it": "E io ero bionda. Ora ho i capelli scuri."
+   },
+   {
+    "s": "B",
+    "name": "Miguel",
+    "t": "Tu hermano estaba contigo. Era muy alto y muy gracioso.",
+    "it": "C'era anche tuo fratello. Era molto alto e molto divertente."
+   },
+   {
+    "s": "A",
+    "name": "Elena",
+    "t": "Sí, siempre contaba chistes. Tenía una actitud muy positiva.",
+    "it": "Sì, raccontava sempre barzellette. Aveva un atteggiamento molto positivo."
+   },
+   {
+    "s": "B",
+    "name": "Miguel",
+    "t": "Y esa chica, ¿quién era? Me parece muy conocida.",
+    "it": "E quella ragazza, chi era? Mi sembra molto conosciuta."
+   },
+   {
+    "s": "A",
+    "name": "Elena",
+    "t": "Es Carmen, nuestra vecina. Era muy amable y encantadora.",
+    "it": "È Carmen, la nostra vicina. Era molto gentile e adorabile."
+   },
+   {
+    "s": "B",
+    "name": "Miguel",
+    "t": "¡Es verdad! Era la chica más... bueno, era muy guapa.",
+    "it": "È vero! Era la ragazza più... beh, era molto carina."
+   },
+   {
+    "s": "A",
+    "name": "Elena",
+    "t": "Ja, ja. ¡Qué tonto eres! Todavía te gusta Carmen.",
+    "it": "Ah ah. Che sciocco che sei! Ti piace ancora Carmen."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "¿Cómo es tu amigo?",
+   "it": "Com'è il tuo amico?"
+  },
+  {
+   "t": "Es alto y muy simpático.",
+   "it": "È alto e molto simpatico."
+  },
+  {
+   "t": "Es una persona muy amable.",
+   "it": "È una persona molto gentile."
+  },
+  {
+   "t": "Tiene un estilo especial.",
+   "it": "Ha uno stile speciale."
+  },
+  {
+   "t": "Era muy divertido.",
+   "it": "Era molto divertente."
+  },
+  {
+   "t": "No es nada especial.",
+   "it": "Non è niente di speciale."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Mia sorella è bionda e molto simpatica.»",
+   "a": "Mi hermana es rubia y muy simpática."
+  },
+  {
+   "q": "Completa all'imperfetto: Cuando yo ___ pequeño, vivía en Roma. (ser)",
+   "a": "era"
+  },
+  {
+   "q": "Completa all'imperfetto: Nosotros ___ al gimnasio cada día. (ir)",
+   "a": "íbamos"
+  },
+  {
+   "q": "Scegli la forma giusta: Ellos (hablaban / hablaba) mucho.",
+   "a": "hablaban"
+  },
+  {
+   "q": "Traduci: «Era una persona molto gentile.»",
+   "a": "Era una persona muy amable."
+  },
+  {
+   "q": "Completa con la forma giusta di «comer»: Tú ___ siempre temprano.",
+   "a": "comías"
+  },
+  {
+   "q": "Traduci: «Che bel cane!» (usa «lindo»)",
+   "a": "¡Qué perro tan lindo!"
+  },
+  {
+   "q": "Completa: Mi abuelo ___ (avere) el pelo blanco.",
+   "a": "tenía"
+  }
+ ],
+ "tip": "In spagnolo «guapo» e «guapa» si usano molto per le persone, e «bonito» per le cose. Attenzione a «gracioso»: non è «grazioso» ma «divertente». Per l'imperfetto, impara prima «era» e «tenía»: ti bastano per descrivere quasi tutto il passato."
+}

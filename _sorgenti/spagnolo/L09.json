@@ -1,0 +1,608 @@
+{
+ "n": 9,
+ "title": "La famiglia e le persone",
+ "intro": "In questa lezione impari le parole della famiglia: madre, padre, fratello, nonno, zio, cugino. Impari anche a parlare di persone e a dire mio, tuo, nostro, utile con clienti e amici.",
+ "words": [
+  {
+   "w": "el hombre",
+   "it": "l'uomo",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Ese hombre es mi entrenador.",
+   "ex_it": "Quell'uomo è il mio allenatore."
+  },
+  {
+   "w": "la vida",
+   "it": "la vita",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La vida en España es tranquila.",
+   "ex_it": "La vita in Spagna è tranquilla."
+  },
+  {
+   "w": "el chico",
+   "it": "il ragazzo",
+   "pos": "n",
+   "note": "femminile: la chica; in Spagna molto usato",
+   "ex": "Ese chico es mi hijo.",
+   "ex_it": "Quel ragazzo è mio figlio."
+  },
+  {
+   "w": "el padre",
+   "it": "il padre",
+   "pos": "n",
+   "note": "maschile; al plurale \"los padres\" = i genitori",
+   "ex": "Mi padre trabaja en un banco.",
+   "ex_it": "Mio padre lavora in banca."
+  },
+  {
+   "w": "el hecho",
+   "it": "il fatto",
+   "pos": "n",
+   "note": "maschile; si pronuncia \"écho\", la h non si legge",
+   "ex": "Es un hecho muy importante.",
+   "ex_it": "È un fatto molto importante."
+  },
+  {
+   "w": "la gente",
+   "it": "la gente",
+   "pos": "n",
+   "note": "femminile singolare: \"la gente es amable\"",
+   "ex": "La gente aquí es muy amable.",
+   "ex_it": "La gente qui è molto gentile."
+  },
+  {
+   "w": "el hijo",
+   "it": "il figlio",
+   "pos": "n",
+   "note": "femminile: la hija; plurale \"los hijos\" = i figli",
+   "ex": "Mi hijo tiene diez años.",
+   "ex_it": "Mio figlio ha dieci anni."
+  },
+  {
+   "w": "la mujer",
+   "it": "la donna, la moglie",
+   "pos": "n",
+   "note": "femminile; \"mi mujer\" = mia moglie",
+   "ex": "Mi mujer trabaja en casa.",
+   "ex_it": "Mia moglie lavora da casa."
+  },
+  {
+   "w": "la madre",
+   "it": "la madre",
+   "pos": "n",
+   "note": "femminile; \"mi madre\"",
+   "ex": "Mi madre cocina muy bien.",
+   "ex_it": "Mia madre cucina molto bene."
+  },
+  {
+   "w": "la persona",
+   "it": "la persona",
+   "pos": "n",
+   "note": "femminile anche per un uomo: \"una persona simpática\"",
+   "ex": "Es una persona muy simpática.",
+   "ex_it": "È una persona molto simpatica."
+  },
+  {
+   "w": "el niño",
+   "it": "il bambino",
+   "pos": "n",
+   "note": "femminile: la niña; con la ñ",
+   "ex": "El niño juega en el parque.",
+   "ex_it": "Il bambino gioca nel parco."
+  },
+  {
+   "w": "la mamá",
+   "it": "la mamma",
+   "pos": "n",
+   "note": "informale; in America Latina si usa moltissimo",
+   "ex": "Mi mamá me llama cada día.",
+   "ex_it": "Mia mamma mi chiama ogni giorno."
+  },
+  {
+   "w": "el papá",
+   "it": "il papà",
+   "pos": "n",
+   "note": "informale; accento sulla seconda a",
+   "ex": "Mi papá trabaja en la tienda.",
+   "ex_it": "Mio papà lavora nel negozio."
+  },
+  {
+   "w": "la familia",
+   "it": "la famiglia",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Mi familia vive en Italia.",
+   "ex_it": "La mia famiglia vive in Italia."
+  },
+  {
+   "w": "el hermano",
+   "it": "il fratello",
+   "pos": "n",
+   "note": "femminile: la hermana; plurale \"los hermanos\" = fratelli e sorelle",
+   "ex": "Mi hermano mayor vive en Madrid.",
+   "ex_it": "Mio fratello maggiore vive a Madrid."
+  },
+  {
+   "w": "viejo",
+   "it": "vecchio",
+   "pos": "adj",
+   "note": "femminile: vieja; per le persone meglio \"mayor\" o \"anciano\"",
+   "ex": "Mi coche es muy viejo.",
+   "ex_it": "La mia macchina è molto vecchia."
+  },
+  {
+   "w": "el tío",
+   "it": "lo zio",
+   "pos": "n",
+   "note": "femminile: la tía; in Spagna anche \"tipo, tizio\" informale",
+   "ex": "Mi tío vive en Barcelona.",
+   "ex_it": "Mio zio vive a Barcellona."
+  },
+  {
+   "w": "la hija",
+   "it": "la figlia",
+   "pos": "n",
+   "note": "femminile di \"hijo\"",
+   "ex": "Mi hija estudia en la universidad.",
+   "ex_it": "Mia figlia studia all'università."
+  },
+  {
+   "w": "la esposa",
+   "it": "la moglie",
+   "pos": "n",
+   "note": "più formale di \"mujer\"",
+   "ex": "Mi esposa trabaja en un hospital.",
+   "ex_it": "Mia moglie lavora in un ospedale."
+  },
+  {
+   "w": "joven",
+   "it": "giovane",
+   "pos": "adj",
+   "note": "non cambia al femminile; plurale: jóvenes",
+   "ex": "Mi entrenador es muy joven.",
+   "ex_it": "Il mio allenatore è molto giovane."
+  },
+  {
+   "w": "la hermana",
+   "it": "la sorella",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Mi hermana vive cerca de aquí.",
+   "ex_it": "Mia sorella vive qui vicino."
+  },
+  {
+   "w": "el bebé",
+   "it": "il neonato",
+   "pos": "n",
+   "note": "maschile, anche per una bimba; accento sulla é",
+   "ex": "El bebé duerme mucho.",
+   "ex_it": "Il neonato dorme molto."
+  },
+  {
+   "w": "la chica",
+   "it": "la ragazza",
+   "pos": "n",
+   "note": "maschile: chico",
+   "ex": "Esa chica es mi vecina.",
+   "ex_it": "Quella ragazza è la mia vicina."
+  },
+  {
+   "w": "el marido",
+   "it": "il marito",
+   "pos": "n",
+   "note": "maschile; più comune di \"esposo\"",
+   "ex": "Su marido es entrenador.",
+   "ex_it": "Suo marito è allenatore."
+  },
+  {
+   "w": "la niña",
+   "it": "la bambina",
+   "pos": "n",
+   "note": "con la ñ",
+   "ex": "La niña juega con su hermano.",
+   "ex_it": "La bambina gioca con il fratello."
+  },
+  {
+   "w": "crecer",
+   "it": "crescere",
+   "pos": "v",
+   "note": "irregolare: crezco, creces, crece",
+   "ex": "Los niños crecen muy rápido.",
+   "ex_it": "I bambini crescono molto in fretta."
+  },
+  {
+   "w": "casado",
+   "it": "sposato",
+   "pos": "adj",
+   "note": "femminile: casada; \"casarse\" = sposarsi",
+   "ex": "Mi hermano está casado.",
+   "ex_it": "Mio fratello è sposato."
+  },
+  {
+   "w": "la abuela",
+   "it": "la nonna",
+   "pos": "n",
+   "note": "femminile di \"abuelo\"",
+   "ex": "Mi abuela cocina muy bien.",
+   "ex_it": "Mia nonna cucina molto bene."
+  },
+  {
+   "w": "el abuelo",
+   "it": "il nonno",
+   "pos": "n",
+   "note": "\"los abuelos\" = i nonni",
+   "ex": "Mi abuelo tiene ochenta años.",
+   "ex_it": "Mio nonno ha ottant'anni."
+  },
+  {
+   "w": "el esposo",
+   "it": "il marito, lo sposo",
+   "pos": "n",
+   "note": "formale; \"los esposos\" = i coniugi",
+   "ex": "Su esposo trabaja mucho.",
+   "ex_it": "Suo marito lavora molto."
+  },
+  {
+   "w": "nacer",
+   "it": "nascere",
+   "pos": "v",
+   "note": "irregolare: nazco, naces, nace",
+   "ex": "Mi hijo nace en mayo.",
+   "ex_it": "Mio figlio nasce a maggio."
+  },
+  {
+   "w": "la tía",
+   "it": "la zia",
+   "pos": "n",
+   "note": "femminile; anche \"ragazza\" in modo informale",
+   "ex": "Mi tía viene en Navidad.",
+   "ex_it": "Mia zia viene a Natale."
+  },
+  {
+   "w": "el hogar",
+   "it": "la casa, il focolare",
+   "pos": "n",
+   "note": "maschile; più affettuoso di \"casa\"",
+   "ex": "Mi hogar es mi lugar favorito.",
+   "ex_it": "La mia casa è il mio posto preferito."
+  },
+  {
+   "w": "familiar",
+   "it": "familiare",
+   "pos": "adj",
+   "note": "non cambia al femminile; anche \"un familiar\" = un parente",
+   "ex": "Es un ambiente muy familiar.",
+   "ex_it": "È un ambiente molto familiare."
+  },
+  {
+   "w": "el vecino",
+   "it": "il vicino di casa",
+   "pos": "n",
+   "note": "femminile: la vecina",
+   "ex": "Mi vecino es muy simpático.",
+   "ex_it": "Il mio vicino è molto simpatico."
+  },
+  {
+   "w": "embarazada",
+   "it": "incinta",
+   "pos": "adj",
+   "note": "FALSO AMICO: non vuol dire \"imbarazzata\", ma incinta",
+   "ex": "Mi hermana está embarazada.",
+   "ex_it": "Mia sorella è incinta."
+  },
+  {
+   "w": "el adulto",
+   "it": "l'adulto",
+   "pos": "n",
+   "note": "femminile: la adulta",
+   "ex": "Esta clase es solo para adultos.",
+   "ex_it": "Questa lezione è solo per adulti."
+  },
+  {
+   "w": "el primo",
+   "it": "il cugino",
+   "pos": "n",
+   "note": "femminile: la prima; attenzione: \"prima\" = cugina, non \"first\"",
+   "ex": "Mi primo vive en Valencia.",
+   "ex_it": "Mio cugino vive a Valencia."
+  },
+  {
+   "w": "soltero",
+   "it": "single, celibe",
+   "pos": "adj",
+   "note": "femminile: soltera",
+   "ex": "Mi hermano todavía está soltero.",
+   "ex_it": "Mio fratello è ancora single."
+  },
+  {
+   "w": "el anciano",
+   "it": "l'anziano",
+   "pos": "n",
+   "note": "femminile: la anciana; modo rispettoso",
+   "ex": "El anciano vive con su hija.",
+   "ex_it": "L'anziano vive con sua figlia."
+  },
+  {
+   "w": "el sobrino",
+   "it": "il nipote (di zii)",
+   "pos": "n",
+   "note": "femminile: la sobrina; FALSO AMICO: \"nipote\" dei nonni è \"nieto\"",
+   "ex": "Mi sobrino tiene cinco años.",
+   "ex_it": "Mio nipote ha cinque anni."
+  },
+  {
+   "w": "el adolescente",
+   "it": "l'adolescente",
+   "pos": "n",
+   "note": "maschile e femminile: la adolescente",
+   "ex": "Mi hijo es un adolescente.",
+   "ex_it": "Mio figlio è un adolescente."
+  },
+  {
+   "w": "la generación",
+   "it": "la generazione",
+   "pos": "n",
+   "note": "femminile; accento sulla o",
+   "ex": "Mi generación usa mucho el móvil.",
+   "ex_it": "La mia generazione usa molto il cellulare."
+  },
+  {
+   "w": "criar",
+   "it": "crescere, allevare",
+   "pos": "v",
+   "note": "irregolare come \"enviar\": crío, crías, cría",
+   "ex": "Quiero criar a mis hijos aquí.",
+   "ex_it": "Voglio crescere i miei figli qui."
+  },
+  {
+   "w": "el nacimiento",
+   "it": "la nascita",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El nacimiento del bebé es en mayo.",
+   "ex_it": "La nascita del bebè è a maggio."
+  },
+  {
+   "w": "el pariente",
+   "it": "il parente",
+   "pos": "n",
+   "note": "FALSO AMICO: non è \"genitore\"; \"los padres\" sono i genitori",
+   "ex": "Tengo muchos parientes en Italia.",
+   "ex_it": "Ho molti parenti in Italia."
+  },
+  {
+   "w": "el nieto",
+   "it": "il nipote (di nonni)",
+   "pos": "n",
+   "note": "femminile: la nieta; \"nipote\" di zii è \"sobrino\"",
+   "ex": "Mi abuelo tiene tres nietos.",
+   "ex_it": "Mio nonno ha tre nipoti."
+  },
+  {
+   "w": "el apellido",
+   "it": "il cognome",
+   "pos": "n",
+   "note": "maschile; in Spagna si usano due cognomi",
+   "ex": "¿Cuál es tu apellido?",
+   "ex_it": "Qual è il tuo cognome?"
+  },
+  {
+   "w": "la niñera",
+   "it": "la babysitter",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La niñera cuida a los niños.",
+   "ex_it": "La babysitter si prende cura dei bambini."
+  },
+  {
+   "w": "la prima",
+   "it": "la cugina",
+   "pos": "n",
+   "note": "femminile di \"primo\"; ma \"primera\" = prima",
+   "ex": "Mi prima trabaja en un hotel.",
+   "ex_it": "Mia cugina lavora in un hotel."
+  }
+ ],
+ "grammar": {
+  "title": "I possessivi (mi, tu, su, nuestro...)",
+  "text": [
+   "I possessivi spagnoli stanno davanti al nome e, a differenza dell'italiano, non vogliono l'articolo: \"mi hermano\", non \"el mi hermano\". Mi, tu e su cambiano solo al plurale: mis, tus, sus.",
+   "Nuestro e vuestro concordano con il nome: nuestro padre, nuestra madre, nuestros hijos, nuestras hijas. Su vale per tutto: suo, sua, loro e anche \"Lei\" formale. Se serve chiarire: \"la casa de él\", \"la casa de ella\", \"la casa de usted\".",
+   "Fai attenzione alla differenza tra tu (possessivo, senza accento) e tú (pronome, con accento). \"Tu hermano\" = tuo fratello; \"Tú eres mi hermano\" = tu sei mio fratello. Vuestro si usa solo in Spagna: in America Latina si dice sempre \"su\"."
+  ],
+  "table": {
+   "head": [
+    "Possessore",
+    "Un solo oggetto",
+    "Più oggetti"
+   ],
+   "rows": [
+    [
+     "mio",
+     "mi hermano",
+     "mis hermanos"
+    ],
+    [
+     "tuo",
+     "tu casa",
+     "tus casas"
+    ],
+    [
+     "suo / Suo",
+     "su familia",
+     "sus familias"
+    ],
+    [
+     "nostro",
+     "nuestro padre / nuestra madre",
+     "nuestros padres / nuestras madres"
+    ],
+    [
+     "vostro",
+     "vuestro hijo / vuestra hija",
+     "vuestros hijos / vuestras hijas"
+    ],
+    [
+     "loro",
+     "su casa",
+     "sus casas"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Mi padre trabaja en un banco.",
+    "it": "Mio padre lavora in banca."
+   },
+   {
+    "t": "¿Tu hermana vive aquí?",
+    "it": "Tua sorella vive qui?"
+   },
+   {
+    "t": "Nuestros hijos juegan en el parque.",
+    "it": "I nostri figli giocano nel parco."
+   },
+   {
+    "t": "Vuestra madre es muy simpática.",
+    "it": "Vostra madre è molto simpatica."
+   },
+   {
+    "t": "Su abuelo tiene ochenta años.",
+    "it": "Suo nonno ha ottant'anni."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Parlare della famiglia",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Marta",
+    "t": "¡Hola, Daniel! ¿Quién es ese chico?",
+    "it": "Ciao, Marta! Chi è quel ragazzo?"
+   },
+   {
+    "s": "B",
+    "name": "Daniel",
+    "t": "Es mi hermano pequeño. Se llama Lucas.",
+    "it": "È il mio fratello più piccolo. Si chiama Lucas."
+   },
+   {
+    "s": "A",
+    "name": "Marta",
+    "t": "¿Y tu familia? ¿Vive aquí?",
+    "it": "E la tua famiglia? Vive qui?"
+   },
+   {
+    "s": "B",
+    "name": "Daniel",
+    "t": "Mis padres sí, pero mi hermano mayor vive en Madrid.",
+    "it": "I miei genitori sì, ma mio fratello maggiore vive a Madrid."
+   },
+   {
+    "s": "A",
+    "name": "Marta",
+    "t": "¿Tienes sobrinos?",
+    "it": "Hai dei nipoti?"
+   },
+   {
+    "s": "B",
+    "name": "Daniel",
+    "t": "Sí, mi hermano tiene dos hijos. Su mujer está embarazada.",
+    "it": "Sì, mio fratello ha due figli. Sua moglie è incinta."
+   },
+   {
+    "s": "A",
+    "name": "Marta",
+    "t": "¡Qué bien! ¿Cuántos años tienen los niños?",
+    "it": "Che bello! Quanti anni hanno i bambini?"
+   },
+   {
+    "s": "B",
+    "name": "Daniel",
+    "t": "Cinco y siete. Mi abuela cuida de ellos los viernes.",
+    "it": "Cinque e sette. Mia nonna si occupa di loro il venerdì."
+   },
+   {
+    "s": "A",
+    "name": "Marta",
+    "t": "¿Y tú? ¿Estás casado?",
+    "it": "E tu? Sei sposato?"
+   },
+   {
+    "s": "B",
+    "name": "Daniel",
+    "t": "No, soy soltero, pero tengo novia. Ella es muy simpática.",
+    "it": "No, sono single, ma ho la fidanzata. Lei è molto simpatica."
+   },
+   {
+    "s": "A",
+    "name": "Marta",
+    "t": "Seguro. Nuestra familia es pequeña, pero muy unida.",
+    "it": "Sicuramente. La nostra famiglia è piccola, ma molto unita."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "¿Tienes hermanos?",
+   "it": "Hai fratelli?"
+  },
+  {
+   "t": "Tengo dos hijos y una hija.",
+   "it": "Ho due figli e una figlia."
+  },
+  {
+   "t": "Esta es mi familia.",
+   "it": "Questa è la mia famiglia."
+  },
+  {
+   "t": "Mi madre se llama Rosa.",
+   "it": "Mia madre si chiama Rosa."
+  },
+  {
+   "t": "¿Cuántos años tiene tu hijo?",
+   "it": "Quanti anni ha tuo figlio?"
+  },
+  {
+   "t": "Mis abuelos viven en el pueblo.",
+   "it": "I miei nonni vivono in paese."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Mio padre lavora in banca.»",
+   "a": "Mi padre trabaja en un banco."
+  },
+  {
+   "q": "Completa: «___ hermanos viven aquí.» (i miei)",
+   "a": "Mis hermanos viven aquí."
+  },
+  {
+   "q": "Traduci: «Nostra madre è molto simpatica.»",
+   "a": "Nuestra madre es muy simpática."
+  },
+  {
+   "q": "Scegli: «Mi hermano está (soltero / soltera).»",
+   "a": "Mi hermano está soltero."
+  },
+  {
+   "q": "Traduci: «Ho due figli e una figlia.»",
+   "a": "Tengo dos hijos y una hija."
+  },
+  {
+   "q": "Completa: «¿___ hermana vive aquí?» (tua)",
+   "a": "¿Tu hermana vive aquí?"
+  },
+  {
+   "q": "Traduci: «Mia moglie è incinta.»",
+   "a": "Mi mujer está embarazada."
+  },
+  {
+   "q": "Traduci: «Il vostro figlio è giovane.» (Spagna)",
+   "a": "Vuestro hijo es joven."
+  }
+ ],
+ "tip": "In Spagna ogni persona ha due cognomi: il primo del padre e il secondo della madre. Se ti chiedono \"¿Cuáles son tus apellidos?\", rispondi con entrambi."
+}

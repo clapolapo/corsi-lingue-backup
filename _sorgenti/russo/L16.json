@@ -1,0 +1,647 @@
+{
+ "n": 16,
+ "title": "Viaggiare",
+ "intro": "In questa lezione impari le parole per viaggiare: treno, aereo, albergo, direzioni e mezzi di trasporto. Ti servono per comprare un biglietto, prenotare una camera e farti capire. Impari anche il genitivo, che serve per dire «non c'è» e «di».",
+ "words": [
+  {
+   "w": "вы́ход",
+   "tr": "vỳkhat",
+   "it": "uscita",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Где вы́ход?",
+   "ex_it": "Dov'è l'uscita?"
+  },
+  {
+   "w": "добра́ться",
+   "tr": "dabràt'sia",
+   "it": "arrivare",
+   "pos": "v",
+   "note": "pf. (impf. добира́ться); доберу́сь, доберёшься",
+   "ex": "Как мне добра́ться до вокза́ла?",
+   "ex_it": "Come posso arrivare alla stazione?"
+  },
+  {
+   "w": "оте́ль",
+   "tr": "atèl'",
+   "it": "albergo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Наш оте́ль недалеко́ от мо́ря.",
+   "ex_it": "Il nostro albergo non è lontano dal mare."
+  },
+  {
+   "w": "отпра́виться",
+   "tr": "atpràvit'sia",
+   "it": "partire",
+   "pos": "v",
+   "note": "pf. (impf. отправля́ться); отпра́влюсь, отпра́вишься",
+   "ex": "Мы отпра́вимся в во́семь.",
+   "ex_it": "Partiremo alle otto."
+  },
+  {
+   "w": "докуме́нт",
+   "tr": "dakumènt",
+   "it": "documento",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У вас есть докуме́нты?",
+   "ex_it": "Ha dei documenti?"
+  },
+  {
+   "w": "а́дрес",
+   "tr": "àdris",
+   "it": "indirizzo",
+   "pos": "n",
+   "note": "m.; pl. адреса́",
+   "ex": "Напиши́те а́дрес, пожа́луйста.",
+   "ex_it": "Scriva l'indirizzo, per favore."
+  },
+  {
+   "w": "вниз",
+   "tr": "vnis",
+   "it": "giù",
+   "pos": "adv",
+   "note": "verso il basso (moto)",
+   "ex": "Лифт идёт вниз.",
+   "ex_it": "L'ascensore scende."
+  },
+  {
+   "w": "биле́т",
+   "tr": "bilèt",
+   "it": "biglietto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я купи́л два биле́та на по́езд.",
+   "ex_it": "Ho comprato due biglietti per il treno."
+  },
+  {
+   "w": "о́стров",
+   "tr": "òstraf",
+   "it": "isola",
+   "pos": "n",
+   "note": "m.; pl. острова́",
+   "ex": "Мы отдыха́ем на о́строве.",
+   "ex_it": "Siamo in vacanza su un'isola."
+  },
+  {
+   "w": "по́езд",
+   "tr": "pòist",
+   "it": "treno",
+   "pos": "n",
+   "note": "m.; pl. поезда́",
+   "ex": "По́езд прихо́дит в семь.",
+   "ex_it": "Il treno arriva alle sette."
+  },
+  {
+   "w": "привезти́",
+   "tr": "privistì",
+   "it": "portare (con mezzo)",
+   "pos": "v",
+   "note": "pf. (impf. привози́ть); привезу́, привезёшь; passato привёз",
+   "ex": "Я привезу́ вам пода́рок из Росси́и.",
+   "ex_it": "Vi porterò un regalo dalla Russia."
+  },
+  {
+   "w": "бли́зко",
+   "tr": "blìzka",
+   "it": "vicino",
+   "pos": "adv",
+   "note": "",
+   "ex": "Пляж совсе́м бли́зко.",
+   "ex_it": "La spiaggia è proprio vicina."
+  },
+  {
+   "w": "америка́нский",
+   "tr": "amirikànskii",
+   "it": "americano",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то америка́нский па́спорт.",
+   "ex_it": "Questo è un passaporto americano."
+  },
+  {
+   "w": "ло́дка",
+   "tr": "lòtka",
+   "it": "barca",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Мы пла́ваем на ло́дке.",
+   "ex_it": "Andiamo in barca."
+  },
+  {
+   "w": "грани́ца",
+   "tr": "granìtsa",
+   "it": "confine",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Мы пересека́ем грани́цу.",
+   "ex_it": "Attraversiamo il confine."
+  },
+  {
+   "w": "лете́ть",
+   "tr": "litèt'",
+   "it": "volare",
+   "pos": "v",
+   "note": "impf.; лечу́, лети́шь; un volo, una direzione",
+   "ex": "Мы лети́м в Росси́ю.",
+   "ex_it": "Voliamo in Russia."
+  },
+  {
+   "w": "ру́сский",
+   "tr": "rùsskii",
+   "it": "russo",
+   "pos": "adj",
+   "note": "anche come nome: il russo (uomo); ру́сский язы́к = lingua russa",
+   "ex": "Я изуча́ю ру́сский язы́к.",
+   "ex_it": "Studio la lingua russa."
+  },
+  {
+   "w": "снару́жи",
+   "tr": "snarùzhi",
+   "it": "fuori",
+   "pos": "adv",
+   "note": "",
+   "ex": "Снару́жи о́чень хо́лодно.",
+   "ex_it": "Fuori fa molto freddo."
+  },
+  {
+   "w": "пое́здка",
+   "tr": "paièstka",
+   "it": "gita, viaggio",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то была́ отли́чная пое́здка.",
+   "ex_it": "È stato un ottimo viaggio."
+  },
+  {
+   "w": "возвраще́ние",
+   "tr": "vazvrascènie",
+   "it": "ritorno",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Возвраще́ние за́втра ве́чером.",
+   "ex_it": "Il ritorno è domani sera."
+  },
+  {
+   "w": "внизу́",
+   "tr": "vnizù",
+   "it": "in basso",
+   "pos": "adv",
+   "note": "stato (dove?): внизу́ = di sotto",
+   "ex": "Внизу́ нахо́дится кафе́.",
+   "ex_it": "Di sotto c'è un bar."
+  },
+  {
+   "w": "вверх",
+   "tr": "vverkh",
+   "it": "su",
+   "pos": "adv",
+   "note": "verso l'alto (moto)",
+   "ex": "Иди́те вверх по ле́стнице.",
+   "ex_it": "Salga su per la scala."
+  },
+  {
+   "w": "ста́нция",
+   "tr": "stàntsiia",
+   "it": "stazione",
+   "pos": "n",
+   "note": "f.; fermata della metro o piccola stazione",
+   "ex": "Сле́дующая ста́нция — «Парк».",
+   "ex_it": "La prossima fermata è «Park»."
+  },
+  {
+   "w": "такси́",
+   "tr": "taksì",
+   "it": "taxi",
+   "pos": "n",
+   "note": "n., non cambia mai",
+   "ex": "Вы́зовите такси́, пожа́луйста.",
+   "ex_it": "Chiami un taxi, per favore."
+  },
+  {
+   "w": "грузови́к",
+   "tr": "gruzavìk",
+   "it": "camion",
+   "pos": "n",
+   "note": "m.; gen. грузовика́",
+   "ex": "Грузови́к стои́т у магази́на.",
+   "ex_it": "Il camion è davanti al negozio."
+  },
+  {
+   "w": "наверху́",
+   "tr": "navirkhù",
+   "it": "di sopra",
+   "pos": "adv",
+   "note": "stato (dove?)",
+   "ex": "Наверху́ нахо́дится спа́льня.",
+   "ex_it": "Di sopra c'è la camera da letto."
+  },
+  {
+   "w": "путеше́ствие",
+   "tr": "putishèstvie",
+   "it": "viaggio",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то бы́ло лу́чшее путеше́ствие в жи́зни.",
+   "ex_it": "È stato il miglior viaggio della vita."
+  },
+  {
+   "w": "внутрь",
+   "tr": "vnutr'",
+   "it": "dentro (verso)",
+   "pos": "adv",
+   "note": "moto (verso l'interno)",
+   "ex": "Прохо́дите внутрь, пожа́луйста.",
+   "ex_it": "Entri pure, per favore."
+  },
+  {
+   "w": "англи́йский",
+   "tr": "anglìiskii",
+   "it": "inglese",
+   "pos": "adj",
+   "note": "по-англи́йски = in inglese",
+   "ex": "Вы говори́те по-англи́йски?",
+   "ex_it": "Parla inglese?"
+  },
+  {
+   "w": "прибы́ть",
+   "tr": "pribỳt'",
+   "it": "arrivare",
+   "pos": "v",
+   "note": "pf. (impf. прибыва́ть); прибу́ду, прибу́дешь; passato при́был",
+   "ex": "По́езд при́был по расписа́нию.",
+   "ex_it": "Il treno è arrivato in orario."
+  },
+  {
+   "w": "автомоби́ль",
+   "tr": "aftamabìl'",
+   "it": "automobile",
+   "pos": "n",
+   "note": "m.",
+   "ex": "У меня́ но́вый автомоби́ль.",
+   "ex_it": "Ho un'auto nuova."
+  },
+  {
+   "w": "наве́рх",
+   "tr": "navèrkh",
+   "it": "in alto, su",
+   "pos": "adv",
+   "note": "moto (verso l'alto)",
+   "ex": "Подними́тесь наве́рх, пожа́луйста.",
+   "ex_it": "Salga di sopra, per favore."
+  },
+  {
+   "w": "отправля́ться",
+   "tr": "atpravliàt'sia",
+   "it": "partire",
+   "pos": "v",
+   "note": "impf. (pf. отпра́виться); отправля́юсь",
+   "ex": "По́езд отправля́ется в пять.",
+   "ex_it": "Il treno parte alle cinque."
+  },
+  {
+   "w": "води́тель",
+   "tr": "vadìtil'",
+   "it": "autista",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Води́тель ждёт нас у вхо́да.",
+   "ex_it": "L'autista ci aspetta all'ingresso."
+  },
+  {
+   "w": "вход",
+   "tr": "vkhot",
+   "it": "ingresso",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Вход — спра́ва.",
+   "ex_it": "L'ingresso è a destra."
+  },
+  {
+   "w": "ла́герь",
+   "tr": "làgir'",
+   "it": "campo",
+   "pos": "n",
+   "note": "m.; pl. лагеря́",
+   "ex": "Де́ти е́дут в ла́герь на ле́то.",
+   "ex_it": "I bambini vanno al campo estivo."
+  },
+  {
+   "w": "лета́ть",
+   "tr": "litàt'",
+   "it": "volare",
+   "pos": "v",
+   "note": "impf.; лета́ю, лета́ешь; di solito, spesso",
+   "ex": "Я ча́сто лета́ю по рабо́те.",
+   "ex_it": "Volo spesso per lavoro."
+  },
+  {
+   "w": "о́тпуск",
+   "tr": "òtpusk",
+   "it": "ferie",
+   "pos": "n",
+   "note": "m.; в о́тпуске = in ferie",
+   "ex": "Я в о́тпуске два́дцать дней.",
+   "ex_it": "Sono in ferie per venti giorni."
+  },
+  {
+   "w": "впереди́",
+   "tr": "fpiridì",
+   "it": "davanti",
+   "pos": "adv",
+   "note": "",
+   "ex": "Впереди́ мост.",
+   "ex_it": "Davanti c'è un ponte."
+  },
+  {
+   "w": "везти́",
+   "tr": "vistì",
+   "it": "trasportare",
+   "pos": "v",
+   "note": "impf.; везу́, везёшь; passato вёз",
+   "ex": "Такси́ст везёт нас в оте́ль.",
+   "ex_it": "Il tassista ci porta in albergo."
+  },
+  {
+   "w": "францу́зский",
+   "tr": "frantsùskii",
+   "it": "francese",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то францу́зский сыр.",
+   "ex_it": "Questo è formaggio francese."
+  },
+  {
+   "w": "руль",
+   "tr": "rul'",
+   "it": "volante",
+   "pos": "n",
+   "note": "m.; gen. руля́",
+   "ex": "Он сиди́т за рулём.",
+   "ex_it": "È al volante."
+  },
+  {
+   "w": "пляж",
+   "tr": "pliash",
+   "it": "spiaggia",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Пляж далеко́ от гости́ницы.",
+   "ex_it": "La spiaggia è lontana dall'albergo."
+  },
+  {
+   "w": "сза́ди",
+   "tr": "zzàdi",
+   "it": "dietro",
+   "pos": "adv",
+   "note": "",
+   "ex": "Сза́ди сиди́т ребёнок.",
+   "ex_it": "Dietro è seduto un bambino."
+  },
+  {
+   "w": "позади́",
+   "tr": "pazadì",
+   "it": "dietro",
+   "pos": "adv",
+   "note": "anche preposizione: позади́ нас = alle nostre spalle",
+   "ex": "Позади́ нас идёт друг.",
+   "ex_it": "Alle nostre spalle cammina un amico."
+  },
+  {
+   "w": "дви́гатель",
+   "tr": "dvìgatil'",
+   "it": "motore",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Дви́гатель о́чень шуми́т.",
+   "ex_it": "Il motore fa molto rumore."
+  },
+  {
+   "w": "води́ть",
+   "tr": "vadìt'",
+   "it": "guidare",
+   "pos": "v",
+   "note": "impf.; вожу́, во́дишь; води́ть маши́ну = guidare",
+   "ex": "Я вожу́ маши́ну пять лет.",
+   "ex_it": "Guido da cinque anni."
+  },
+  {
+   "w": "колесо́",
+   "tr": "kalisò",
+   "it": "ruota",
+   "pos": "n",
+   "note": "n.; pl. колёса",
+   "ex": "У маши́ны четы́ре колеса́.",
+   "ex_it": "L'auto ha quattro ruote."
+  },
+  {
+   "w": "кита́йский",
+   "tr": "kitàiskii",
+   "it": "cinese",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то кита́йский рестора́н.",
+   "ex_it": "Questo è un ristorante cinese."
+  },
+  {
+   "w": "прое́хать",
+   "tr": "praièkhat'",
+   "it": "passare (con mezzo)",
+   "pos": "v",
+   "note": "pf. (impf. проезжа́ть); прое́ду, прое́дешь",
+   "ex": "Мы прое́хали ста́нцию.",
+   "ex_it": "Abbiamo superato la stazione."
+  }
+ ],
+ "grammar": {
+  "title": "Il genitivo: нет + genitivo, possesso, quantità",
+  "text": [
+   "Il genitivo risponde a «di chi? di che cosa?» e si usa in tre casi frequenti. 1) Dopo нет («non c'è, non ho»): У меня́ нет биле́та (non ho il biglietto). 2) Per il possesso: маши́на бра́та (l'auto di mio fratello). 3) Dopo quantità: буты́лка воды́ (una bottiglia d'acqua), мно́го вре́мени (molto tempo).",
+   "Le desinenze al singolare: maschile e neutro -а/-я (биле́т → биле́та, окно́ → окна́), femminile in -а → -ы, in -я e -ь → -и (сестра́ → сестры́, неде́ля → неде́ли, дверь → две́ри). Il genitivo corrisponde un po' al «di» italiano, ma il russo lo usa anche dove l'italiano non lo userebbe, come dopo нет.",
+   "Attenzione: «non avevo» si dice у меня́ не было + genitivo; l'espressione resta sempre al genitivo."
+  ],
+  "table": {
+   "head": [
+    "Tipo",
+    "Nominativo",
+    "Genitivo"
+   ],
+   "rows": [
+    [
+     "m.",
+     "биле́т",
+     "биле́та"
+    ],
+    [
+     "f. in -а",
+     "сестра́",
+     "сестры́"
+    ],
+    [
+     "f. in -я",
+     "неде́ля",
+     "неде́ли"
+    ],
+    [
+     "f. in -ь",
+     "дверь",
+     "две́ри"
+    ],
+    [
+     "n.",
+     "окно́",
+     "окна́"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "У меня́ нет биле́та.",
+    "it": "Non ho il biglietto."
+   },
+   {
+    "t": "Здесь нет апте́ки.",
+    "it": "Qui non c'è la farmacia."
+   },
+   {
+    "t": "Э́то маши́на моего́ бра́та.",
+    "it": "Questa è l'auto di mio fratello."
+   },
+   {
+    "t": "Мне нужна́ буты́лка воды́.",
+    "it": "Mi serve una bottiglia d'acqua."
+   },
+   {
+    "t": "У нас нет вре́мени.",
+    "it": "Non abbiamo tempo."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "In albergo",
+  "lines": [
+   {
+    "s": "A",
+    "name": "А́лла",
+    "t": "До́брый день! Добро́ пожа́ловать в наш оте́ль.",
+    "it": "Buongiorno! Benvenuto nel nostro albergo."
+   },
+   {
+    "s": "B",
+    "name": "Бори́с",
+    "t": "Здра́вствуйте. У меня́ заброни́рован но́мер на фами́лию Ро́сси.",
+    "it": "Buongiorno. Ho una camera prenotata a nome Rossi."
+   },
+   {
+    "s": "A",
+    "name": "А́лла",
+    "t": "Да, вот ваш но́мер. Покажи́те, пожа́луйста, докуме́нт.",
+    "it": "Sì, ecco la sua camera. Mi mostri un documento, per favore."
+   },
+   {
+    "s": "B",
+    "name": "Бори́с",
+    "t": "Вот мой па́спорт. Како́й э́то эта́ж?",
+    "it": "Ecco il mio passaporto. A che piano è?"
+   },
+   {
+    "s": "A",
+    "name": "А́лла",
+    "t": "Шесто́й эта́ж. За́втрак — внизу́, с семи́ до десяти́.",
+    "it": "Sesto piano. La colazione è di sotto, dalle sette alle dieci."
+   },
+   {
+    "s": "B",
+    "name": "Бори́с",
+    "t": "А вокза́л далеко́ отсю́да?",
+    "it": "E la stazione è lontana da qui?"
+   },
+   {
+    "s": "A",
+    "name": "А́лла",
+    "t": "Нет, бли́зко. Мо́жно дойти́ пешко́м и́ли взять такси́.",
+    "it": "No, è vicina. Si può andare a piedi o prendere un taxi."
+   },
+   {
+    "s": "B",
+    "name": "Бори́с",
+    "t": "Спаси́бо. У вас есть ка́рта го́рода?",
+    "it": "Grazie. Avete una mappa della città?"
+   },
+   {
+    "s": "A",
+    "name": "А́лла",
+    "t": "Да, вот ка́рта и расписа́ние авто́бусов.",
+    "it": "Sì, ecco la mappa e l'orario degli autobus."
+   },
+   {
+    "s": "B",
+    "name": "Бори́с",
+    "t": "Спаси́бо большо́е. Прия́тного дня!",
+    "it": "Grazie mille. Buona giornata!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Как добра́ться до аэропо́рта?",
+   "it": "Come si arriva all'aeroporto?"
+  },
+  {
+   "t": "Оди́н биле́т до Москвы́, пожа́луйста.",
+   "it": "Un biglietto per Mosca, per favore."
+  },
+  {
+   "t": "Когда́ отправля́ется по́езд?",
+   "it": "Quando parte il treno?"
+  },
+  {
+   "t": "У меня́ заброни́рован но́мер.",
+   "it": "Ho una camera prenotata."
+  },
+  {
+   "t": "Где вы́ход?",
+   "it": "Dov'è l'uscita?"
+  },
+  {
+   "t": "Вы говори́те по-англи́йски?",
+   "it": "Parla inglese?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Non ho il biglietto.»",
+   "a": "У меня́ нет биле́та."
+  },
+  {
+   "q": "Traduci: «Qui non c'è la farmacia.»",
+   "a": "Здесь нет апте́ки."
+  },
+  {
+   "q": "Completa al genitivo: Э́то маши́на ___. (брат)",
+   "a": "Э́то маши́на бра́та."
+  },
+  {
+   "q": "Traduci: «Una bottiglia d'acqua.»",
+   "a": "Буты́лка воды́."
+  },
+  {
+   "q": "Traduci: «Quando parte il treno?»",
+   "a": "Когда́ отправля́ется по́езд?"
+  },
+  {
+   "q": "Completa al genitivo: У нас нет ___. (вре́мя)",
+   "a": "У нас нет вре́мени."
+  },
+  {
+   "q": "Traduci: «Parla inglese?»",
+   "a": "Вы говори́те по-англи́йски?"
+  },
+  {
+   "q": "Traduci: «È stato un ottimo viaggio.»",
+   "a": "Э́то была́ отли́чная пое́здка."
+  }
+ ],
+ "tip": "In Russia per comprare un biglietto del treno serve il passaporto, perché il biglietto è nominativo. Sui treni a lunga percorrenza i posti più comuni sono il купе́ (scompartimento da quattro posti) e il плацка́рт (vagone aperto, più economico)."
+}

@@ -1,0 +1,659 @@
+{
+ "n": 9,
+ "title": "La famiglia e le persone",
+ "intro": "In questa lezione impari i nomi dei familiari e delle persone che incontri ogni giorno. Sono parole che servono subito per presentarti e per parlare con i clienti. Vedrai anche come dire «mio», «tuo», «suo».",
+ "words": [
+  {
+   "w": "челове́к",
+   "tr": "chelavèk",
+   "it": "persona, uomo",
+   "pos": "n",
+   "note": "m.; pl. лю́ди (le persone)",
+   "ex": "Он о́чень до́брый челове́к.",
+   "ex_it": "È una persona molto buona."
+  },
+  {
+   "w": "друг",
+   "tr": "drug",
+   "it": "amico",
+   "pos": "n",
+   "note": "m.; pl. друзья́",
+   "ex": "Э́то мой друг Макси́м.",
+   "ex_it": "Questo è il mio amico Maksim."
+  },
+  {
+   "w": "ребёнок",
+   "tr": "ribiònak",
+   "it": "bambino",
+   "pos": "n",
+   "note": "m.; pl. де́ти",
+   "ex": "Ребёнок до́ма.",
+   "ex_it": "Il bambino è a casa."
+  },
+  {
+   "w": "па́рень",
+   "tr": "pàrin'",
+   "it": "ragazzo, tizio",
+   "pos": "n",
+   "note": "m.; informale",
+   "ex": "Э́тот па́рень рабо́тает в спортза́ле.",
+   "ex_it": "Questo ragazzo lavora in palestra."
+  },
+  {
+   "w": "оте́ц",
+   "tr": "atèts",
+   "it": "padre",
+   "pos": "n",
+   "note": "m.; gen. отца́",
+   "ex": "Мой оте́ц живёт в Москве́.",
+   "ex_it": "Mio padre vive a Mosca."
+  },
+  {
+   "w": "ма́ма",
+   "tr": "màma",
+   "it": "mamma",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Моя́ ма́ма рабо́тает в больни́це.",
+   "ex_it": "Mia madre lavora in ospedale."
+  },
+  {
+   "w": "же́нщина",
+   "tr": "zhènscina",
+   "it": "donna",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́та же́нщина — врач.",
+   "ex_it": "Questa donna è medico."
+  },
+  {
+   "w": "па́па",
+   "tr": "pàpa",
+   "it": "papà",
+   "pos": "n",
+   "note": "m. (declina come f.)",
+   "ex": "Мой па́па лю́бит футбо́л.",
+   "ex_it": "Mio papà ama il calcio."
+  },
+  {
+   "w": "и́мя",
+   "tr": "ìmia",
+   "it": "nome",
+   "pos": "n",
+   "note": "n.; gen. и́мени",
+   "ex": "Как ва́ше и́мя?",
+   "ex_it": "Qual è il suo nome?"
+  },
+  {
+   "w": "семья́",
+   "tr": "simià",
+   "it": "famiglia",
+   "pos": "n",
+   "note": "f.; pl. се́мьи",
+   "ex": "У нас больша́я семья́.",
+   "ex_it": "Abbiamo una famiglia numerosa."
+  },
+  {
+   "w": "мать",
+   "tr": "mat'",
+   "it": "madre",
+   "pos": "n",
+   "note": "f.; gen. ма́тери",
+   "ex": "Её мать рабо́тает в апте́ке.",
+   "ex_it": "Sua madre lavora in farmacia."
+  },
+  {
+   "w": "сын",
+   "tr": "syn",
+   "it": "figlio",
+   "pos": "n",
+   "note": "m.; pl. сыновья́",
+   "ex": "Мой сын лю́бит спорт.",
+   "ex_it": "Mio figlio ama lo sport."
+  },
+  {
+   "w": "жена́",
+   "tr": "zhinà",
+   "it": "moglie",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Его́ жена́ — учи́тельница.",
+   "ex_it": "Sua moglie è insegnante."
+  },
+  {
+   "w": "де́вушка",
+   "tr": "dèvushka",
+   "it": "ragazza",
+   "pos": "n",
+   "note": "f.; anche per rivolgersi a una giovane",
+   "ex": "Э́та де́вушка рабо́тает в кафе́.",
+   "ex_it": "Questa ragazza lavora in un bar."
+  },
+  {
+   "w": "брат",
+   "tr": "brat",
+   "it": "fratello",
+   "pos": "n",
+   "note": "m.; pl. бра́тья",
+   "ex": "Мой брат живёт в Мила́не.",
+   "ex_it": "Mio fratello vive a Milano."
+  },
+  {
+   "w": "ребя́та",
+   "tr": "ribiàta",
+   "it": "ragazzi",
+   "pos": "n",
+   "note": "solo plurale; informale",
+   "ex": "Ребя́та, приве́т! Как дела́?",
+   "ex_it": "Ragazzi, ciao! Come va?"
+  },
+  {
+   "w": "мужчи́на",
+   "tr": "mushcìna",
+   "it": "uomo",
+   "pos": "n",
+   "note": "m. (declina come f.)",
+   "ex": "Тот мужчи́на ждёт такси́.",
+   "ex_it": "Quell'uomo aspetta il taxi."
+  },
+  {
+   "w": "сестра́",
+   "tr": "sistrà",
+   "it": "sorella",
+   "pos": "n",
+   "note": "f.; pl. сёстры",
+   "ex": "Моя́ сестра́ живёт в Ри́ме.",
+   "ex_it": "Mia sorella vive a Roma."
+  },
+  {
+   "w": "муж",
+   "tr": "mush",
+   "it": "marito",
+   "pos": "n",
+   "note": "m.; pl. мужья́",
+   "ex": "Её муж — води́тель.",
+   "ex_it": "Suo marito è autista."
+  },
+  {
+   "w": "де́вочка",
+   "tr": "dèvacka",
+   "it": "bambina",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Де́вочка игра́ет во дворе́.",
+   "ex_it": "La bambina gioca in cortile."
+  },
+  {
+   "w": "дочь",
+   "tr": "doc'",
+   "it": "figlia",
+   "pos": "n",
+   "note": "f.; gen. до́чери",
+   "ex": "Моя́ дочь лю́бит рисова́ть.",
+   "ex_it": "Mia figlia ama disegnare."
+  },
+  {
+   "w": "ма́льчик",
+   "tr": "màl'cik",
+   "it": "bambino, ragazzo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Ма́льчик чита́ет кни́гу.",
+   "ex_it": "Il bambino legge un libro."
+  },
+  {
+   "w": "роди́тель",
+   "tr": "radìtil'",
+   "it": "genitore",
+   "pos": "n",
+   "note": "m.; pl. роди́тели",
+   "ex": "Мои́ роди́тели живу́т в дере́вне.",
+   "ex_it": "I miei genitori vivono in un villaggio."
+  },
+  {
+   "w": "тип",
+   "tr": "tip",
+   "it": "tipo",
+   "pos": "n",
+   "note": "m.; informale",
+   "ex": "Како́й стра́нный тип!",
+   "ex_it": "Che tipo strano!"
+  },
+  {
+   "w": "прия́тель",
+   "tr": "priàtil'",
+   "it": "amico, conoscente",
+   "pos": "n",
+   "note": "m.; meno stretto di друг",
+   "ex": "Э́то мой прия́тель из спортза́ла.",
+   "ex_it": "È un mio amico della palestra."
+  },
+  {
+   "w": "подру́га",
+   "tr": "padrùga",
+   "it": "amica",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Её подру́га говори́т по-ру́сски.",
+   "ex_it": "La sua amica parla russo."
+  },
+  {
+   "w": "малы́ш",
+   "tr": "malỳsh",
+   "it": "piccolo, bimbo",
+   "pos": "n",
+   "note": "m.; affettuoso",
+   "ex": "Малы́ш ещё спит.",
+   "ex_it": "Il piccolo dorme ancora."
+  },
+  {
+   "w": "дя́дя",
+   "tr": "diàdia",
+   "it": "zio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мой дя́дя рабо́тает в ба́нке.",
+   "ex_it": "Mio zio lavora in banca."
+  },
+  {
+   "w": "знако́мый",
+   "tr": "znakòmyi",
+   "it": "conoscente",
+   "pos": "n",
+   "note": "aggettivo usato come nome; f. знако́мая",
+   "ex": "Э́то мой ста́рый знако́мый.",
+   "ex_it": "È un mio vecchio conoscente."
+  },
+  {
+   "w": "наро́д",
+   "tr": "naròt",
+   "it": "popolo, gente",
+   "pos": "n",
+   "note": "m.",
+   "ex": "На вокза́ле мно́го наро́да.",
+   "ex_it": "In stazione c'è molta gente."
+  },
+  {
+   "w": "гость",
+   "tr": "gost'",
+   "it": "ospite",
+   "pos": "n",
+   "note": "m.; pl. го́сти",
+   "ex": "У нас сего́дня го́сти.",
+   "ex_it": "Oggi abbiamo ospiti."
+  },
+  {
+   "w": "ба́бушка",
+   "tr": "bàbushka",
+   "it": "nonna",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Моя́ ба́бушка о́чень до́брая.",
+   "ex_it": "Mia nonna è molto buona."
+  },
+  {
+   "w": "стари́к",
+   "tr": "starìk",
+   "it": "vecchio",
+   "pos": "n",
+   "note": "m.; gen. старика́",
+   "ex": "Стари́к идёт по у́лице.",
+   "ex_it": "Il vecchio cammina per la strada."
+  },
+  {
+   "w": "сосе́д",
+   "tr": "sasèt",
+   "it": "vicino di casa",
+   "pos": "n",
+   "note": "m.; f. сосе́дка",
+   "ex": "Мой сосе́д рабо́тает но́чью.",
+   "ex_it": "Il mio vicino lavora di notte."
+  },
+  {
+   "w": "вы́расти",
+   "tr": "vỳrasti",
+   "it": "crescere",
+   "pos": "v",
+   "note": "pf. (impf. расти́); вы́расту, вы́растешь; passato вы́рос",
+   "ex": "Мой сын бы́стро вы́рос.",
+   "ex_it": "Mio figlio è cresciuto in fretta."
+  },
+  {
+   "w": "расти́",
+   "tr": "rastì",
+   "it": "crescere",
+   "pos": "v",
+   "note": "impf. (pf. вы́расти); расту́, растёшь; passato рос",
+   "ex": "Де́ти бы́стро расту́т.",
+   "ex_it": "I bambini crescono in fretta."
+  },
+  {
+   "w": "де́душка",
+   "tr": "dèdushka",
+   "it": "nonno",
+   "pos": "n",
+   "note": "m. (declina come f.)",
+   "ex": "Мой де́душка живёт в дере́вне.",
+   "ex_it": "Mio nonno vive in un villaggio."
+  },
+  {
+   "w": "тётя",
+   "tr": "tiòtia",
+   "it": "zia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Моя́ тётя лю́бит чай.",
+   "ex_it": "Mia zia ama il tè."
+  },
+  {
+   "w": "подру́жка",
+   "tr": "padrùshka",
+   "it": "amichetta, fidanzata",
+   "pos": "n",
+   "note": "f.; informale",
+   "ex": "Э́то его́ подру́жка Ната́ша.",
+   "ex_it": "Questa è la sua ragazza Natasha."
+  },
+  {
+   "w": "семе́йный",
+   "tr": "simèinyi",
+   "it": "familiare",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то семе́йный рестора́н.",
+   "ex_it": "È un ristorante a conduzione familiare."
+  },
+  {
+   "w": "де́тство",
+   "tr": "dètstva",
+   "it": "infanzia",
+   "pos": "n",
+   "note": "n.",
+   "ex": "В де́тстве я игра́л в футбо́л.",
+   "ex_it": "Da bambino giocavo a calcio."
+  },
+  {
+   "w": "неве́ста",
+   "tr": "nivèsta",
+   "it": "fidanzata, sposa",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Его́ неве́ста о́чень краси́вая.",
+   "ex_it": "La sua fidanzata è molto bella."
+  },
+  {
+   "w": "ро́дный",
+   "tr": "ròdnyi",
+   "it": "natale, caro",
+   "pos": "adj",
+   "note": "",
+   "ex": "Э́то мой ро́дный го́род.",
+   "ex_it": "Questa è la mia città natale."
+  },
+  {
+   "w": "това́рищ",
+   "tr": "tavàrisc",
+   "it": "compagno",
+   "pos": "n",
+   "note": "m.; un po' datato, usato tra colleghi",
+   "ex": "Он мой това́рищ по рабо́те.",
+   "ex_it": "È un mio compagno di lavoro."
+  },
+  {
+   "w": "америка́нец",
+   "tr": "amirikànits",
+   "it": "americano",
+   "pos": "n",
+   "note": "m.; f. америка́нка",
+   "ex": "Мой сосе́д — америка́нец.",
+   "ex_it": "Il mio vicino è americano."
+  },
+  {
+   "w": "фами́лия",
+   "tr": "famìlia",
+   "it": "cognome",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Как ва́ша фами́лия?",
+   "ex_it": "Qual è il suo cognome?"
+  },
+  {
+   "w": "ро́дственник",
+   "tr": "ròdstvinnik",
+   "it": "parente",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мой ро́дственник живёт в Герма́нии.",
+   "ex_it": "Un mio parente vive in Germania."
+  },
+  {
+   "w": "игру́шка",
+   "tr": "igrùshka",
+   "it": "giocattolo",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У ма́льчика но́вая игру́шка.",
+   "ex_it": "Il bambino ha un giocattolo nuovo."
+  },
+  {
+   "w": "роди́ть",
+   "tr": "radìt'",
+   "it": "partorire",
+   "pos": "v",
+   "note": "pf.; рожу́, роди́шь; passato родила́",
+   "ex": "Она́ родила́ сы́на.",
+   "ex_it": "Ha partorito un figlio."
+  },
+  {
+   "w": "жени́х",
+   "tr": "zhinìkh",
+   "it": "fidanzato, sposo",
+   "pos": "n",
+   "note": "m.; gen. жениха́",
+   "ex": "Её жени́х — врач.",
+   "ex_it": "Il suo fidanzato è medico."
+  }
+ ],
+ "grammar": {
+  "title": "I possessivi (мой, твой, наш, ваш, его́, её, их)",
+  "text": [
+   "In russo il possessivo concorda con la cosa posseduta, non con il possessore: «mia madre» si dice моя́ ма́ма perché ма́ма è femminile. Come in italiano, ma senza articolo: мой брат, моя́ сестра́.",
+   "Мой, твой, наш, ваш hanno quattro forme (maschile, femminile, neutro, plurale). Invece его́ («suo, di lui»), её («suo, di lei») e их («loro») non cambiano mai: его́ жена́, её муж, их дети.",
+   "Attenzione: «suo» in italiano può essere di lui o di lei, in russo si distingue: его́ брат = il fratello di lui, её брат = il fratello di lei."
+  ],
+  "table": {
+   "head": [
+    "",
+    "masch.",
+    "femm.",
+    "neutro",
+    "plur."
+   ],
+   "rows": [
+    [
+     "mio",
+     "мой",
+     "моя́",
+     "моё",
+     "мои́"
+    ],
+    [
+     "tuo",
+     "твой",
+     "твоя́",
+     "твоё",
+     "твои́"
+    ],
+    [
+     "nostro",
+     "наш",
+     "на́ша",
+     "на́ше",
+     "на́ши"
+    ],
+    [
+     "vostro, Suo",
+     "ваш",
+     "ва́ша",
+     "ва́ше",
+     "ва́ши"
+    ],
+    [
+     "suo, loro",
+     "его́ / её / их",
+     "его́ / её / их",
+     "его́ / её / их",
+     "его́ / её / их"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Э́то мой брат.",
+    "it": "Questo è mio fratello."
+   },
+   {
+    "t": "Э́то моя́ сестра́.",
+    "it": "Questa è mia sorella."
+   },
+   {
+    "t": "Э́то на́ше и́мя.",
+    "it": "Questo è il nostro nome."
+   },
+   {
+    "t": "Её муж — врач.",
+    "it": "Suo marito (di lei) è medico."
+   },
+   {
+    "t": "Мои́ роди́тели до́ма.",
+    "it": "I miei genitori sono a casa."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "In palestra, si parla di famiglia",
+  "lines": [
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Приве́т, Ива́н! Кто э́то?",
+    "it": "Ciao, Ivan! Chi è?"
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Э́то мой брат Макси́м.",
+    "it": "È mio fratello Maksim."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "А э́то твоя́ сестра́?",
+    "it": "E questa è tua sorella?"
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Нет, э́то на́ша подру́га О́льга.",
+    "it": "No, è la nostra amica Olga."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "Ра́да познако́миться! Вы друзья́?",
+    "it": "Piacere di conoscerti! Siete amici?"
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Да, мы давно́ друзья́.",
+    "it": "Sì, siamo amici da tanto."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "А где твои́ роди́тели?",
+    "it": "E dove sono i tuoi genitori?"
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Они́ до́ма, с ба́бушкой и де́душкой.",
+    "it": "Sono a casa, con la nonna e il nonno."
+   },
+   {
+    "s": "A",
+    "name": "А́нна",
+    "t": "У вас больша́я семья́!",
+    "it": "Avete una famiglia numerosa!"
+   },
+   {
+    "s": "B",
+    "name": "Ива́н",
+    "t": "Да, и я её о́чень люблю́.",
+    "it": "Sì, e le voglio molto bene."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Э́то моя́ семья́.",
+   "it": "Questa è la mia famiglia."
+  },
+  {
+   "t": "Познако́мьтесь, э́то мой муж.",
+   "it": "Vi presento mio marito."
+  },
+  {
+   "t": "Как зову́т ва́шего сы́на?",
+   "it": "Come si chiama suo figlio?"
+  },
+  {
+   "t": "Э́то мой друг.",
+   "it": "Questo è un mio amico."
+  },
+  {
+   "t": "Мои́ роди́тели живу́т в Москве́.",
+   "it": "I miei genitori vivono a Mosca."
+  },
+  {
+   "t": "У меня́ есть брат и сестра́.",
+   "it": "Ho un fratello e una sorella."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Questa è mia madre.»",
+   "a": "Э́то моя́ ма́ма."
+  },
+  {
+   "q": "Completa col possessivo giusto: Э́то ___ сестра́. (la mia)",
+   "a": "Э́то моя́ сестра́."
+  },
+  {
+   "q": "Completa: Э́то ___ ребёнок. (nostro)",
+   "a": "Э́то наш ребёнок."
+  },
+  {
+   "q": "Traduci: «Suo marito (di lei) è medico.»",
+   "a": "Её муж — врач."
+  },
+  {
+   "q": "Scegli la forma giusta: Э́то ___ и́мя. (мой / моя́ / моё)",
+   "a": "Э́то моё и́мя."
+  },
+  {
+   "q": "Traduci: «I miei genitori sono a casa.»",
+   "a": "Мои́ роди́тели до́ма."
+  },
+  {
+   "q": "Traduci: «Il vostro amico lavora in palestra.»",
+   "a": "Ваш друг рабо́тает в спортза́ле."
+  },
+  {
+   "q": "Completa: ___ дочь у́чится. (loro)",
+   "a": "Их дочь у́чится."
+  }
+ ],
+ "tip": "In Russia ogni persona ha tre nomi: nome, patronimico e cognome, per esempio Ива́н Петро́вич Смирно́в. Il patronimico (Петро́вич = figlio di Pëtr) si usa con il nome per rivolgersi con rispetto a una persona più grande."
+}

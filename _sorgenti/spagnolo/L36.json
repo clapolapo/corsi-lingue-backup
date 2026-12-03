@@ -1,0 +1,602 @@
+{
+ "n": 36,
+ "title": "Parole utili 4",
+ "intro": "In questa lezione impari 50 nomi utili, dalla ristorazione ai documenti, dalla salute alla vita di città. Vedrai anche i verbi come gustar: doler, encantar, parecer, importar. Sono i verbi che usi per dire cosa ti piace, ti fa male o ti sembra giusto.",
+ "words": [
+  {
+   "w": "la entrega",
+   "it": "consegna",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La entrega es mañana por la mañana.",
+   "ex_it": "La consegna è domani mattina."
+  },
+  {
+   "w": "la campaña",
+   "it": "campagna",
+   "pos": "n",
+   "note": "femminile; ñ = come \"gn\"",
+   "ex": "Lanzamos una campaña de verano.",
+   "ex_it": "Lanciamo una campagna estiva."
+  },
+  {
+   "w": "la ventaja",
+   "it": "vantaggio",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Tienes ventaja porque eres alto.",
+   "ex_it": "Hai un vantaggio perché sei alto."
+  },
+  {
+   "w": "la sonrisa",
+   "it": "sorriso",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Tiene una sonrisa muy simpática.",
+   "ex_it": "Ha un sorriso molto simpatico."
+  },
+  {
+   "w": "el vehículo",
+   "it": "veicolo",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Este vehículo es muy grande.",
+   "ex_it": "Questo veicolo è molto grande."
+  },
+  {
+   "w": "la presencia",
+   "it": "presenza",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Tu presencia es muy importante.",
+   "ex_it": "La tua presenza è molto importante."
+  },
+  {
+   "w": "el tratamiento",
+   "it": "trattamento, cura",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El tratamiento dura dos semanas.",
+   "ex_it": "La cura dura due settimane."
+  },
+  {
+   "w": "el marco",
+   "it": "cornice",
+   "pos": "n",
+   "note": "maschile; anche il marco (moneta)",
+   "ex": "Pongo la foto en un marco.",
+   "ex_it": "Metto la foto in una cornice."
+  },
+  {
+   "w": "el político",
+   "it": "politico",
+   "pos": "n",
+   "note": "femminile: la política",
+   "ex": "Mi tío es político.",
+   "ex_it": "Mio zio è un politico."
+  },
+  {
+   "w": "el pasillo",
+   "it": "corridoio",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Los baños están en el pasillo.",
+   "ex_it": "I bagni sono nel corridoio."
+  },
+  {
+   "w": "la fila",
+   "it": "fila",
+   "pos": "n",
+   "note": "femminile; hacer fila = fare la fila",
+   "ex": "Hay mucha fila en la entrada.",
+   "ex_it": "C'è molta fila all'ingresso."
+  },
+  {
+   "w": "la coincidencia",
+   "it": "coincidenza",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "¡Qué coincidencia verte aquí!",
+   "ex_it": "Che coincidenza vederti qui!"
+  },
+  {
+   "w": "la maravilla",
+   "it": "meraviglia",
+   "pos": "n",
+   "note": "femminile; ¡qué maravilla! = che meraviglia",
+   "ex": "El parque es una maravilla.",
+   "ex_it": "Il parco è una meraviglia."
+  },
+  {
+   "w": "el cuadro",
+   "it": "quadro",
+   "pos": "n",
+   "note": "maschile; anche quadrato",
+   "ex": "Cuelgo un cuadro en la pared.",
+   "ex_it": "Appendo un quadro alla parete."
+  },
+  {
+   "w": "la ambulancia",
+   "it": "ambulanza",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La ambulancia llega en cinco minutos.",
+   "ex_it": "L'ambulanza arriva in cinque minuti."
+  },
+  {
+   "w": "el encargo",
+   "it": "incarico, ordine",
+   "pos": "n",
+   "note": "maschile; por encargo = su ordinazione",
+   "ex": "Tengo un encargo para mañana.",
+   "ex_it": "Ho un incarico per domani."
+  },
+  {
+   "w": "el plano",
+   "it": "pianta, mappa, piano",
+   "pos": "n",
+   "note": "maschile; piano = anche livello",
+   "ex": "Mira el plano del gimnasio.",
+   "ex_it": "Guarda la pianta della palestra."
+  },
+  {
+   "w": "el camarero",
+   "it": "cameriere",
+   "pos": "n",
+   "note": "femminile: la camarera",
+   "ex": "El camarero trae las bebidas.",
+   "ex_it": "Il cameriere porta le bevande."
+  },
+  {
+   "w": "el misterio",
+   "it": "mistero",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "La casa tiene un gran misterio.",
+   "ex_it": "La casa ha un grande mistero."
+  },
+  {
+   "w": "la identidad",
+   "it": "identità",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Necesito una prueba de identidad.",
+   "ex_it": "Mi serve un documento di identità."
+  },
+  {
+   "w": "la sección",
+   "it": "sezione, reparto",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La sección de pesas está arriba.",
+   "ex_it": "La sezione pesi è al piano di sopra."
+  },
+  {
+   "w": "la circunstancia",
+   "it": "circostanza",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "En esa circunstancia, no puedo ir.",
+   "ex_it": "In questa circostanza, non posso venire."
+  },
+  {
+   "w": "la versión",
+   "it": "versione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Prefiero la versión original.",
+   "ex_it": "Preferisco la versione originale."
+  },
+  {
+   "w": "el episodio",
+   "it": "episodio",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Hoy veo el último episodio.",
+   "ex_it": "Oggi guardo l'ultimo episodio."
+  },
+  {
+   "w": "la recompensa",
+   "it": "ricompensa",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La recompensa llega con el esfuerzo.",
+   "ex_it": "La ricompensa arriva con l'impegno."
+  },
+  {
+   "w": "el título",
+   "it": "titolo",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "¿Cuál es el título de la película?",
+   "ex_it": "Qual è il titolo del film?"
+  },
+  {
+   "w": "la humanidad",
+   "it": "umanità",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La humanidad necesita más paz.",
+   "ex_it": "L'umanità ha bisogno di più pace."
+  },
+  {
+   "w": "la reserva",
+   "it": "prenotazione, riserva",
+   "pos": "n",
+   "note": "femminile; hacer una reserva = prenotare",
+   "ex": "Tengo una reserva a nombre de Pablo.",
+   "ex_it": "Ho una prenotazione a nome di Pablo."
+  },
+  {
+   "w": "la cubierta",
+   "it": "copertura, copertina, ponte",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La cubierta del libro es roja.",
+   "ex_it": "La copertina del libro è rossa."
+  },
+  {
+   "w": "el león",
+   "it": "leone",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El león duerme muchas horas.",
+   "ex_it": "Il leone dorme molte ore."
+  },
+  {
+   "w": "el término",
+   "it": "termine",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Ese término es muy técnico.",
+   "ex_it": "Quel termine è molto tecnico."
+  },
+  {
+   "w": "la pastilla",
+   "it": "pastiglia, compressa",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Tomo una pastilla después de comer.",
+   "ex_it": "Prendo una pastiglia dopo mangiato."
+  },
+  {
+   "w": "la preocupación",
+   "it": "preoccupazione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Mi mayor preocupación es el tiempo.",
+   "ex_it": "La mia preoccupazione maggiore è il tempo."
+  },
+  {
+   "w": "la marina",
+   "it": "marina",
+   "pos": "n",
+   "note": "femminile; il marinaio = el marinero",
+   "ex": "Mi tío trabaja en la marina.",
+   "ex_it": "Mio zio lavora in marina."
+  },
+  {
+   "w": "el kilo",
+   "it": "chilo",
+   "pos": "n",
+   "note": "maschile; kilo = anche kilogramo",
+   "ex": "Compro un kilo de manzanas.",
+   "ex_it": "Compro un chilo di mele."
+  },
+  {
+   "w": "la conciencia",
+   "it": "coscienza",
+   "pos": "n",
+   "note": "femminile; FALSO AMICO parziale: conoscenza = conocimiento",
+   "ex": "Tengo la conciencia tranquila.",
+   "ex_it": "Ho la coscienza tranquilla."
+  },
+  {
+   "w": "el círculo",
+   "it": "cerchio",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Hacemos un círculo en la sala.",
+   "ex_it": "Facciamo un cerchio in sala."
+  },
+  {
+   "w": "la paciencia",
+   "it": "pazienza",
+   "pos": "n",
+   "note": "femminile; tener paciencia = avere pazienza",
+   "ex": "Ten paciencia, ya casi llegamos.",
+   "ex_it": "Abbi pazienza, siamo quasi arrivati."
+  },
+  {
+   "w": "la audiencia",
+   "it": "pubblico, udienza",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La audiencia aplaude de pie.",
+   "ex_it": "Il pubblico applaude in piedi."
+  },
+  {
+   "w": "el desafío",
+   "it": "sfida",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Correr una maratón es un desafío.",
+   "ex_it": "Correre una maratona è una sfida."
+  },
+  {
+   "w": "la curiosidad",
+   "it": "curiosità",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Tengo curiosidad por tu rutina.",
+   "ex_it": "Sono curioso della tua routine."
+  },
+  {
+   "w": "el océano",
+   "it": "oceano",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El océano es muy profundo.",
+   "ex_it": "L'oceano è molto profondo."
+  },
+  {
+   "w": "el palo",
+   "it": "bastone, legno",
+   "pos": "n",
+   "note": "maschile; palo = anche seme delle carte",
+   "ex": "Usa un palo para caminar.",
+   "ex_it": "Usa un bastone per camminare."
+  },
+  {
+   "w": "la impresión",
+   "it": "impressione",
+   "pos": "n",
+   "note": "femminile; tengo la impresión de que = ho l'impressione che",
+   "ex": "Tengo la impresión de que llueve.",
+   "ex_it": "Ho l'impressione che stia piovendo."
+  },
+  {
+   "w": "el puerto",
+   "it": "porto",
+   "pos": "n",
+   "note": "maschile; anche il passo di montagna",
+   "ex": "Salimos del puerto a las ocho.",
+   "ex_it": "Partiamo dal porto alle otto."
+  },
+  {
+   "w": "el escritorio",
+   "it": "scrivania",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Mi escritorio está muy ordenado.",
+   "ex_it": "La mia scrivania è molto ordinata."
+  },
+  {
+   "w": "el terreno",
+   "it": "terreno",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Este terreno es muy llano.",
+   "ex_it": "Questo terreno è molto piano."
+  },
+  {
+   "w": "el virus",
+   "it": "virus",
+   "pos": "n",
+   "note": "maschile; invariabile: los virus",
+   "ex": "Tengo un virus y estoy en cama.",
+   "ex_it": "Ho un virus e sono a letto."
+  },
+  {
+   "w": "el distrito",
+   "it": "distretto, quartiere",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Vivo en el distrito centro.",
+   "ex_it": "Vivo nel quartiere centro."
+  },
+  {
+   "w": "la pasión",
+   "it": "passione",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "El deporte es mi gran pasión.",
+   "ex_it": "Lo sport è la mia grande passione."
+  }
+ ],
+ "grammar": {
+  "title": "Verbi come gustar: doler, encantar, parecer, importar",
+  "text": [
+   "Con gustar la persona che prova il sentimento non è il soggetto, ma il complemento indiretto: me gusta il gimnasio, letteralmente \"mi piace la palestra\". Il verbo concorda con la cosa che piace, non con la persona.",
+   "Lo stesso schema vale per doler (far male), encantar (piacere tantissimo), parecer (sembrare), importar (importare) e interesar (interessare). Si dice: me duele la cabeza, me encantan los churros, me parece bien.",
+   "Si usano i pronomi me, te, le, nos, os, les. Se la cosa è plurale, il verbo va al plurale: me duelen los pies. Se è un infinito, il verbo resta singolare: me encanta correr."
+  ],
+  "table": {
+   "head": [
+    "Pronome",
+    "Singolare",
+    "Plurale"
+   ],
+   "rows": [
+    [
+     "me",
+     "me gusta / me duele",
+     "me gustan / me duelen"
+    ],
+    [
+     "te",
+     "te encanta",
+     "te encantan"
+    ],
+    [
+     "le",
+     "le parece",
+     "le parecen"
+    ],
+    [
+     "nos",
+     "nos importa",
+     "nos importan"
+    ],
+    [
+     "os",
+     "os interesa",
+     "os interesan"
+    ],
+    [
+     "les",
+     "les gusta",
+     "les gustan"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Me duele la espalda.",
+    "it": "Mi fa male la schiena."
+   },
+   {
+    "t": "Me encantan los churros.",
+    "it": "Adoro i churros."
+   },
+   {
+    "t": "¿Qué te parece esta idea?",
+    "it": "Cosa ne pensi di questa idea?"
+   },
+   {
+    "t": "No me importa esperar.",
+    "it": "Non mi importa aspettare."
+   },
+   {
+    "t": "Nos gustan los domingos.",
+    "it": "Ci piacciono le domeniche."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Reservar una mesa",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Buenas tardes, quiero hacer una reserva para esta noche.",
+    "it": "Buonasera, vorrei fare una prenotazione per stasera."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Claro. ¿Para cuántas personas?",
+    "it": "Certo. Per quante persone?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Para cuatro. A las nueve, si es posible.",
+    "it": "Per quattro. Alle nove, se è possibile."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Tenemos una mesa cerca de la ventana. ¿Le parece bien?",
+    "it": "Abbiamo un tavolo vicino alla finestra. Le va bene?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Perfecto. Pero no puede haber ruido; a mi mujer le duele la cabeza.",
+    "it": "Perfetto. Ma non ci deve essere rumore; a mia moglie fa male la testa."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "No hay problema. El pasillo es tranquilo a esa hora.",
+    "it": "Nessun problema. Il corridoio è tranquillo a quell'ora."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿Hay platos sin carne? A mis hijos no les gusta.",
+    "it": "Ci sono piatti senza carne? Ai miei figli non piace."
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "Sí, tenemos pasta y una buena sección de verduras.",
+    "it": "Sì, abbiamo pasta e una buona sezione di verdure."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Perfecto. ¿A nombre de quién pongo la reserva?",
+    "it": "Perfetto. A nome di chi metto la prenotazione?"
+   },
+   {
+    "s": "B",
+    "name": "Pablo",
+    "t": "A nombre de Pablo. Muchas gracias por su paciencia.",
+    "it": "A nome di Pablo. Grazie mille per la pazienza."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Me duele la cabeza.",
+   "it": "Mi fa male la testa."
+  },
+  {
+   "t": "Me encanta este sitio.",
+   "it": "Adoro questo posto."
+  },
+  {
+   "t": "¿Qué te parece?",
+   "it": "Cosa ne pensi?"
+  },
+  {
+   "t": "No me importa.",
+   "it": "Non mi importa."
+  },
+  {
+   "t": "Quiero hacer una reserva.",
+   "it": "Vorrei fare una prenotazione."
+  },
+  {
+   "t": "Tengo curiosidad.",
+   "it": "Sono curioso."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Mi fa male la schiena.»",
+   "a": "Me duele la espalda."
+  },
+  {
+   "q": "Completa: Me ___ los churros. (piacciono tantissimo)",
+   "a": "encantan"
+  },
+  {
+   "q": "Completa: ¿Qué te ___ esta idea? (sembra)",
+   "a": "parece"
+  },
+  {
+   "q": "Traduci: «Non mi importa aspettare.»",
+   "a": "No me importa esperar."
+  },
+  {
+   "q": "Traduci: «Mi fanno male i piedi.»",
+   "a": "Me duelen los pies."
+  },
+  {
+   "q": "Scegli: A mí me (gusta / gustan) los domingos.",
+   "a": "gustan"
+  },
+  {
+   "q": "Traduci: «Ho una prenotazione.»",
+   "a": "Tengo una reserva."
+  },
+  {
+   "q": "Completa: A ellos no ___ gusta la carne. (pronome)",
+   "a": "les"
+  }
+ ],
+ "tip": "Quando sei dal medico, la frase che serve è \"me duele\" + la parte del corpo. Se ti fa male qualcosa di plurale, come i piedi, usi duelen: me duelen los pies. Una sola frase e il medico capisce subito."
+}

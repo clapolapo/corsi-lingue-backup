@@ -1,0 +1,608 @@
+{
+ "n": 18,
+ "title": "Il corpo e la salute",
+ "intro": "Impari le parti del corpo e le parole della salute: dal medico, dal dolore, dalla malattia. Impari anche «estar + gerundio» per dire che cosa stai facendo adesso. Ti serve in palestra e in farmacia.",
+ "words": [
+  {
+   "w": "la mano",
+   "it": "mano",
+   "pos": "n",
+   "note": "femminile, anche se finisce in -o",
+   "ex": "Me duele la mano derecha.",
+   "ex_it": "Mi fa male la mano destra."
+  },
+  {
+   "w": "la cabeza",
+   "it": "testa",
+   "pos": "n",
+   "note": "",
+   "ex": "Me duele la cabeza.",
+   "ex_it": "Mi fa male la testa."
+  },
+  {
+   "w": "el ojo",
+   "it": "occhio",
+   "pos": "n",
+   "note": "plurale: los ojos",
+   "ex": "Tengo un problema en el ojo.",
+   "ex_it": "Ho un problema a un occhio."
+  },
+  {
+   "w": "el corazón",
+   "it": "cuore",
+   "pos": "n",
+   "note": "",
+   "ex": "Mi corazón late muy rápido.",
+   "ex_it": "Il mio cuore batte molto veloce."
+  },
+  {
+   "w": "la cara",
+   "it": "faccia, viso",
+   "pos": "n",
+   "note": "",
+   "ex": "Me lavo la cara con agua fría.",
+   "ex_it": "Mi lavo il viso con acqua fredda."
+  },
+  {
+   "w": "el cuerpo",
+   "it": "corpo",
+   "pos": "n",
+   "note": "",
+   "ex": "El cuerpo necesita descanso.",
+   "ex_it": "Il corpo ha bisogno di riposo."
+  },
+  {
+   "w": "el doctor",
+   "it": "dottore",
+   "pos": "n",
+   "note": "femminile: la doctora",
+   "ex": "El doctor llega a las nueve.",
+   "ex_it": "Il dottore arriva alle nove."
+  },
+  {
+   "w": "la sangre",
+   "it": "sangue",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Necesito un análisis de sangre.",
+   "ex_it": "Mi serve un'analisi del sangue."
+  },
+  {
+   "w": "tocar",
+   "it": "toccare, suonare",
+   "pos": "v",
+   "note": "",
+   "ex": "No toques esta máquina, por favor.",
+   "ex_it": "Non toccare questa macchina, per favore."
+  },
+  {
+   "w": "el pie",
+   "it": "piede",
+   "pos": "n",
+   "note": "plurale: los pies",
+   "ex": "Me duele el pie izquierdo.",
+   "ex_it": "Mi fa male il piede sinistro."
+  },
+  {
+   "w": "el oído",
+   "it": "udito, orecchio interno",
+   "pos": "n",
+   "note": "",
+   "ex": "Tengo dolor de oído.",
+   "ex_it": "Ho mal d'orecchio."
+  },
+  {
+   "w": "el sueño",
+   "it": "sonno, sogno",
+   "pos": "n",
+   "note": "",
+   "ex": "Tengo mucho sueño hoy.",
+   "ex_it": "Oggi ho molto sonno."
+  },
+  {
+   "w": "el médico",
+   "it": "medico",
+   "pos": "n",
+   "note": "femminile: la médica",
+   "ex": "Quiero ver al médico.",
+   "ex_it": "Voglio vedere il medico."
+  },
+  {
+   "w": "despertar",
+   "it": "svegliare",
+   "pos": "v",
+   "note": "irregolare: despierto, despiertas",
+   "ex": "Despierto a mis hijos a las siete.",
+   "ex_it": "Sveglio i miei figli alle sette."
+  },
+  {
+   "w": "la voz",
+   "it": "voce",
+   "pos": "n",
+   "note": "plurale: las voces",
+   "ex": "Tiene una voz muy bonita.",
+   "ex_it": "Ha una voce molto bella."
+  },
+  {
+   "w": "el dolor",
+   "it": "dolore",
+   "pos": "n",
+   "note": "",
+   "ex": "Siento un dolor en la espalda.",
+   "ex_it": "Sento un dolore alla schiena."
+  },
+  {
+   "w": "la boca",
+   "it": "bocca",
+   "pos": "n",
+   "note": "",
+   "ex": "Abre la boca, por favor.",
+   "ex_it": "Apri la bocca, per favore."
+  },
+  {
+   "w": "la mente",
+   "it": "mente",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Necesito descansar la mente.",
+   "ex_it": "Ho bisogno di riposare la mente."
+  },
+  {
+   "w": "el pelo",
+   "it": "capelli, pelo",
+   "pos": "n",
+   "note": "",
+   "ex": "Tengo el pelo corto.",
+   "ex_it": "Ho i capelli corti."
+  },
+  {
+   "w": "el accidente",
+   "it": "incidente",
+   "pos": "n",
+   "note": "",
+   "ex": "Hubo un accidente en la carretera.",
+   "ex_it": "C'è stato un incidente sulla strada."
+  },
+  {
+   "w": "el brazo",
+   "it": "braccio",
+   "pos": "n",
+   "note": "",
+   "ex": "Me duele el brazo derecho.",
+   "ex_it": "Mi fa male il braccio destro."
+  },
+  {
+   "w": "el alma",
+   "it": "anima",
+   "pos": "n",
+   "note": "femminile: el alma",
+   "ex": "Es una persona de buena alma.",
+   "ex_it": "È una persona di buon cuore."
+  },
+  {
+   "w": "la pierna",
+   "it": "gamba",
+   "pos": "n",
+   "note": "",
+   "ex": "Hoy entreno las piernas.",
+   "ex_it": "Oggi alleno le gambe."
+  },
+  {
+   "w": "el paciente",
+   "it": "paziente",
+   "pos": "n",
+   "note": "femminile: la paciente",
+   "ex": "El paciente espera en la sala.",
+   "ex_it": "Il paziente aspetta in sala."
+  },
+  {
+   "w": "doler",
+   "it": "far male",
+   "pos": "v",
+   "note": "irregolare: me duele, me duelen",
+   "ex": "Me duelen los pies.",
+   "ex_it": "Mi fanno male i piedi."
+  },
+  {
+   "w": "oler",
+   "it": "annusare, odorare",
+   "pos": "v",
+   "note": "irregolare: huelo, hueles, huele",
+   "ex": "Esta comida huele muy bien.",
+   "ex_it": "Questo cibo ha un buon odore."
+  },
+  {
+   "w": "la espalda",
+   "it": "schiena",
+   "pos": "n",
+   "note": "",
+   "ex": "Tengo dolor de espalda.",
+   "ex_it": "Ho mal di schiena."
+  },
+  {
+   "w": "el cerebro",
+   "it": "cervello",
+   "pos": "n",
+   "note": "",
+   "ex": "El cerebro necesita descanso.",
+   "ex_it": "Il cervello ha bisogno di riposo."
+  },
+  {
+   "w": "el dedo",
+   "it": "dito",
+   "pos": "n",
+   "note": "",
+   "ex": "Me duele el dedo gordo.",
+   "ex_it": "Mi fa male il dito grosso."
+  },
+  {
+   "w": "enfermo",
+   "it": "malato",
+   "pos": "adj",
+   "note": "femminile: enferma",
+   "ex": "Mi hijo está enfermo hoy.",
+   "ex_it": "Mio figlio oggi è malato."
+  },
+  {
+   "w": "la herida",
+   "it": "ferita",
+   "pos": "n",
+   "note": "",
+   "ex": "La herida no es grave.",
+   "ex_it": "La ferita non è grave."
+  },
+  {
+   "w": "fumar",
+   "it": "fumare",
+   "pos": "v",
+   "note": "",
+   "ex": "No se puede fumar aquí.",
+   "ex_it": "Qui non si può fumare."
+  },
+  {
+   "w": "la piel",
+   "it": "pelle",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Tengo la piel muy seca.",
+   "ex_it": "Ho la pelle molto secca."
+  },
+  {
+   "w": "el diente",
+   "it": "dente",
+   "pos": "n",
+   "note": "",
+   "ex": "Me duele un diente.",
+   "ex_it": "Mi fa male un dente."
+  },
+  {
+   "w": "el cuello",
+   "it": "collo",
+   "pos": "n",
+   "note": "",
+   "ex": "Tengo dolor de cuello.",
+   "ex_it": "Ho mal di collo."
+  },
+  {
+   "w": "la nariz",
+   "it": "naso",
+   "pos": "n",
+   "note": "plurale: las narices",
+   "ex": "Me duele la nariz.",
+   "ex_it": "Mi fa male il naso."
+  },
+  {
+   "w": "el cabello",
+   "it": "capelli",
+   "pos": "n",
+   "note": "più formale di \"pelo\"",
+   "ex": "Mi madre tiene el cabello largo.",
+   "ex_it": "Mia madre ha i capelli lunghi."
+  },
+  {
+   "w": "el pecho",
+   "it": "petto",
+   "pos": "n",
+   "note": "",
+   "ex": "Siento un dolor en el pecho.",
+   "ex_it": "Sento un dolore al petto."
+  },
+  {
+   "w": "el hueso",
+   "it": "osso",
+   "pos": "n",
+   "note": "",
+   "ex": "Me duele un hueso del pie.",
+   "ex_it": "Mi fa male un osso del piede."
+  },
+  {
+   "w": "el rostro",
+   "it": "volto",
+   "pos": "n",
+   "note": "più letterario di \"cara\"",
+   "ex": "Tiene un rostro muy amable.",
+   "ex_it": "Ha un volto molto gentile."
+  },
+  {
+   "w": "la rodilla",
+   "it": "ginocchio",
+   "pos": "n",
+   "note": "",
+   "ex": "Me duele la rodilla izquierda.",
+   "ex_it": "Mi fa male il ginocchio sinistro."
+  },
+  {
+   "w": "la muñeca",
+   "it": "polso",
+   "pos": "n",
+   "note": "anche \"bambola\"",
+   "ex": "Me duele la muñeca derecha.",
+   "ex_it": "Mi fa male il polso destro."
+  },
+  {
+   "w": "la altura",
+   "it": "altezza",
+   "pos": "n",
+   "note": "",
+   "ex": "Mi altura es de un metro ochenta.",
+   "ex_it": "La mia altezza è un metro e ottanta."
+  },
+  {
+   "w": "el hombro",
+   "it": "spalla",
+   "pos": "n",
+   "note": "",
+   "ex": "Me duele el hombro derecho.",
+   "ex_it": "Mi fa male la spalla destra."
+  },
+  {
+   "w": "el labio",
+   "it": "labbro",
+   "pos": "n",
+   "note": "",
+   "ex": "Tengo el labio seco.",
+   "ex_it": "Ho il labbro secco."
+  },
+  {
+   "w": "la pata",
+   "it": "zampa",
+   "pos": "n",
+   "note": "si usa per gli animali",
+   "ex": "El perro tiene la pata herida.",
+   "ex_it": "Il cane ha la zampa ferita."
+  },
+  {
+   "w": "el estómago",
+   "it": "stomaco",
+   "pos": "n",
+   "note": "",
+   "ex": "Me duele el estómago.",
+   "ex_it": "Mi fa male lo stomaco."
+  },
+  {
+   "w": "la oreja",
+   "it": "orecchio",
+   "pos": "n",
+   "note": "",
+   "ex": "Me duele la oreja izquierda.",
+   "ex_it": "Mi fa male l'orecchio sinistro."
+  },
+  {
+   "w": "la garganta",
+   "it": "gola",
+   "pos": "n",
+   "note": "",
+   "ex": "Tengo dolor de garganta.",
+   "ex_it": "Ho mal di gola."
+  },
+  {
+   "w": "el nervio",
+   "it": "nervo",
+   "pos": "n",
+   "note": "",
+   "ex": "Tengo un nervio inflamado.",
+   "ex_it": "Ho un nervo infiammato."
+  }
+ ],
+ "grammar": {
+  "title": "Estar + gerundio",
+  "text": [
+   "Per dire che cosa stai facendo adesso si usa estar + gerundio. È come l'italiano «sto mangiando»: «Estoy comiendo».",
+   "Il gerundio si forma così: verbi in -ar → -ando (hablar → hablando), verbi in -er e -ir → -iendo (comer → comiendo, vivir → viviendo). Alcuni sono irregolari: leer → leyendo, dormir → durmiendo.",
+   "Il verbo estar cambia con la persona, il gerundio non cambia mai."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "estar",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "yo",
+     "estoy",
+     "estoy comiendo"
+    ],
+    [
+     "tú",
+     "estás",
+     "estás hablando"
+    ],
+    [
+     "él, ella, usted",
+     "está",
+     "está viviendo"
+    ],
+    [
+     "nosotros",
+     "estamos",
+     "estamos corriendo"
+    ],
+    [
+     "vosotros",
+     "estáis",
+     "estáis bebiendo"
+    ],
+    [
+     "ellos, ustedes",
+     "están",
+     "están trabajando"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Estoy esperando al médico.",
+    "it": "Sto aspettando il medico."
+   },
+   {
+    "t": "¿Qué estás haciendo?",
+    "it": "Che cosa stai facendo?"
+   },
+   {
+    "t": "Mi hijo está durmiendo ahora.",
+    "it": "Mio figlio sta dormendo adesso."
+   },
+   {
+    "t": "Estamos corriendo en el parque.",
+    "it": "Stiamo correndo nel parco."
+   },
+   {
+    "t": "Los pacientes están esperando fuera.",
+    "it": "I pazienti stanno aspettando fuori."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Dal medico",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Buenos días, doctor. Me duele mucho la espalda.",
+    "it": "Buongiorno, dottore. Mi fa molto male la schiena."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Buenos días. ¿Desde cuándo tiene el dolor?",
+    "it": "Buongiorno. Da quando ha il dolore?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Desde hace tres días. Estoy trabajando mucho en el gimnasio.",
+    "it": "Da tre giorni. Sto lavorando molto in palestra."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "¿Levanta peso todos los días?",
+    "it": "Solleva pesi ogni giorno?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Sí, y ayer también corrí un poco.",
+    "it": "Sì, e ieri ho anche corso un po'."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "A ver. ¿Le duele aquí, en el hombro?",
+    "it": "Vediamo. Le fa male qui, nella spalla?"
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "No, me duele más aquí, abajo.",
+    "it": "No, mi fa più male qui, sotto."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Tiene un músculo cansado. No es grave.",
+    "it": "Ha un muscolo stanco. Non è grave."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿Puedo seguir entrenando?",
+    "it": "Posso continuare ad allenarmi?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Descanse unos días y beba mucha agua.",
+    "it": "Riposi qualche giorno e beva molta acqua."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Muchas gracias, doctor.",
+    "it": "Grazie mille, dottore."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Me duele la cabeza.",
+   "it": "Mi fa male la testa."
+  },
+  {
+   "t": "Me duelen los pies.",
+   "it": "Mi fanno male i piedi."
+  },
+  {
+   "t": "No me siento bien.",
+   "it": "Non mi sento bene."
+  },
+  {
+   "t": "Necesito un médico.",
+   "it": "Ho bisogno di un medico."
+  },
+  {
+   "t": "Tengo dolor de espalda.",
+   "it": "Ho mal di schiena."
+  },
+  {
+   "t": "¿Dónde está la farmacia?",
+   "it": "Dov'è la farmacia?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Mi fa male la testa.»",
+   "a": "Me duele la cabeza."
+  },
+  {
+   "q": "Traduci: «Mi fanno male i piedi.»",
+   "a": "Me duelen los pies."
+  },
+  {
+   "q": "Completa: «Ella ___ comiendo ahora.» (estar)",
+   "a": "Ella está comiendo ahora."
+  },
+  {
+   "q": "Scegli: «Estoy (hablo / hablando) con el médico.»",
+   "a": "Estoy hablando con el médico."
+  },
+  {
+   "q": "Traduci: «Sto aspettando il dottore.»",
+   "a": "Estoy esperando al doctor."
+  },
+  {
+   "q": "Completa: «Nosotros ___ corriendo.» (estar)",
+   "a": "Nosotros estamos corriendo."
+  },
+  {
+   "q": "Traduci: «Ho mal di schiena.»",
+   "a": "Tengo dolor de espalda."
+  },
+  {
+   "q": "Traduci: «Che cosa stai facendo?» (tu)",
+   "a": "¿Qué estás haciendo?"
+  }
+ ],
+ "tip": "In Spagna per una visita urgente si va al «centro de salud» o al «hospital». Per le cose semplici puoi chiedere consiglio direttamente in farmacia: i farmacisti spagnoli aiutano molto."
+}

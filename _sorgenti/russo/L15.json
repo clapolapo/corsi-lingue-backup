@@ -1,0 +1,652 @@
+{
+ "n": 15,
+ "title": "In città",
+ "intro": "In questa lezione impari i luoghi della città e le parole per chiedere e capire un'indicazione stradale. Ti servono per muoverti senza paura quando sei in viaggio. Impari anche la differenza tra «dove sono» e «dove vado».",
+ "words": [
+  {
+   "w": "ме́сто",
+   "tr": "mèsta",
+   "it": "posto",
+   "pos": "n",
+   "note": "n.; pl. места́",
+   "ex": "Здесь есть свобо́дное ме́сто?",
+   "ex_it": "C'è un posto libero qui?"
+  },
+  {
+   "w": "маши́на",
+   "tr": "mashìna",
+   "it": "auto, macchina",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Моя́ маши́на стои́т во дворе́.",
+   "ex_it": "La mia auto è nel cortile."
+  },
+  {
+   "w": "пря́мо",
+   "tr": "priàma",
+   "it": "dritto, direttamente",
+   "pos": "adv",
+   "note": "",
+   "ex": "Иди́те пря́мо, пото́м напра́во.",
+   "ex_it": "Vada dritto, poi a destra."
+  },
+  {
+   "w": "го́род",
+   "tr": "gòrat",
+   "it": "città",
+   "pos": "n",
+   "note": "m.; pl. города́",
+   "ex": "Москва́ — большо́й го́род.",
+   "ex_it": "Mosca è una grande città."
+  },
+  {
+   "w": "доро́га",
+   "tr": "daròga",
+   "it": "strada",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Доро́га до це́нтра занима́ет час.",
+   "ex_it": "Il viaggio fino al centro richiede un'ora."
+  },
+  {
+   "w": "пое́хать",
+   "tr": "paièkhat'",
+   "it": "andare (con mezzo)",
+   "pos": "v",
+   "note": "pf. (impf. е́хать); пое́ду, пое́дешь",
+   "ex": "За́втра мы пое́дем в Мила́н.",
+   "ex_it": "Domani andiamo a Milano."
+  },
+  {
+   "w": "сторона́",
+   "tr": "staranà",
+   "it": "lato, parte",
+   "pos": "n",
+   "note": "f.; acc. сто́рону; pl. сто́роны",
+   "ex": "Апте́ка на друго́й стороне́ у́лицы.",
+   "ex_it": "La farmacia è dall'altra parte della strada."
+  },
+  {
+   "w": "прие́хать",
+   "tr": "prieèkhat'",
+   "it": "arrivare (con mezzo)",
+   "pos": "v",
+   "note": "pf. (impf. приезжа́ть); прие́ду, прие́дешь",
+   "ex": "Мой друг прие́хал вчера́.",
+   "ex_it": "Il mio amico è arrivato ieri."
+  },
+  {
+   "w": "путь",
+   "tr": "put'",
+   "it": "via, cammino",
+   "pos": "n",
+   "note": "m.; gen. пути́; Счастли́вого пути́! = Buon viaggio!",
+   "ex": "Счастли́вого пути́!",
+   "ex_it": "Buon viaggio!"
+  },
+  {
+   "w": "е́хать",
+   "tr": "ièkhat'",
+   "it": "andare (con mezzo)",
+   "pos": "v",
+   "note": "impf. (pf. пое́хать); е́ду, е́дешь",
+   "ex": "Я е́ду на рабо́ту на метро́.",
+   "ex_it": "Vado al lavoro in metropolitana."
+  },
+  {
+   "w": "ря́дом",
+   "tr": "riàdam",
+   "it": "vicino",
+   "pos": "adv",
+   "note": "",
+   "ex": "Рестора́н совсе́м ря́дом.",
+   "ex_it": "Il ristorante è proprio qui vicino."
+  },
+  {
+   "w": "вперёд",
+   "tr": "fpiriòt",
+   "it": "avanti",
+   "pos": "adv",
+   "note": "",
+   "ex": "Иди́те вперёд до светофо́ра.",
+   "ex_it": "Vada avanti fino al semaforo."
+  },
+  {
+   "w": "уе́хать",
+   "tr": "uièkhat'",
+   "it": "partire",
+   "pos": "v",
+   "note": "pf. (impf. уезжа́ть); уе́ду, уе́дешь",
+   "ex": "Он уе́хал в о́тпуск.",
+   "ex_it": "È partito per le ferie."
+  },
+  {
+   "w": "у́лица",
+   "tr": "ùlitsa",
+   "it": "strada",
+   "pos": "n",
+   "note": "f.; на у́лице = fuori, per strada",
+   "ex": "Как называ́ется э́та у́лица?",
+   "ex_it": "Come si chiama questa strada?"
+  },
+  {
+   "w": "страна́",
+   "tr": "stranà",
+   "it": "paese",
+   "pos": "n",
+   "note": "f.; acc. страну́; pl. стра́ны",
+   "ex": "Росси́я — больша́я страна́.",
+   "ex_it": "La Russia è un grande paese."
+  },
+  {
+   "w": "кора́бль",
+   "tr": "karàbl'",
+   "it": "nave",
+   "pos": "n",
+   "note": "m.; gen. корабля́",
+   "ex": "Большо́й кора́бль подхо́дит к по́рту.",
+   "ex_it": "Una grande nave si avvicina al porto."
+  },
+  {
+   "w": "больни́ца",
+   "tr": "bal'nìtsa",
+   "it": "ospedale",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Больни́ца нахо́дится в це́нтре.",
+   "ex_it": "L'ospedale si trova in centro."
+  },
+  {
+   "w": "магази́н",
+   "tr": "magazìn",
+   "it": "negozio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Магази́н закрыва́ется в де́вять.",
+   "ex_it": "Il negozio chiude alle nove."
+  },
+  {
+   "w": "внутри́",
+   "tr": "vnutrì",
+   "it": "dentro",
+   "pos": "adv",
+   "note": "",
+   "ex": "Здесь внутри́ о́чень тепло́.",
+   "ex_it": "Qui dentro fa molto caldo."
+  },
+  {
+   "w": "далеко́",
+   "tr": "dalikò",
+   "it": "lontano",
+   "pos": "adv",
+   "note": "",
+   "ex": "Э́то далеко́ отсю́да?",
+   "ex_it": "È lontano da qui?"
+  },
+  {
+   "w": "самолёт",
+   "tr": "samaliòt",
+   "it": "aereo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Наш самолёт лети́т в Рим.",
+   "ex_it": "Il nostro aereo vola a Roma."
+  },
+  {
+   "w": "ка́рта",
+   "tr": "kàrta",
+   "it": "mappa, carta",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У вас есть ка́рта го́рода?",
+   "ex_it": "Avete una mappa della città?"
+  },
+  {
+   "w": "центр",
+   "tr": "tsentr",
+   "it": "centro",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я живу́ недалеко́ от це́нтра.",
+   "ex_it": "Abito non lontano dal centro."
+  },
+  {
+   "w": "банк",
+   "tr": "bank",
+   "it": "banca",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Банк рабо́тает до шести́.",
+   "ex_it": "La banca è aperta fino alle sei."
+  },
+  {
+   "w": "зда́ние",
+   "tr": "zdànie",
+   "it": "edificio",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то зда́ние о́чень ста́рое.",
+   "ex_it": "Questo edificio è molto vecchio."
+  },
+  {
+   "w": "уезжа́ть",
+   "tr": "uizzhàt'",
+   "it": "partire",
+   "pos": "v",
+   "note": "impf. (pf. уе́хать); уезжа́ю, уезжа́ешь",
+   "ex": "Я уезжа́ю в пя́тницу.",
+   "ex_it": "Parto venerdì."
+  },
+  {
+   "w": "бар",
+   "tr": "bar",
+   "it": "bar",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мы встреча́емся в ба́ре.",
+   "ex_it": "Ci incontriamo al bar."
+  },
+  {
+   "w": "ме́стный",
+   "tr": "mèstnyi",
+   "it": "locale",
+   "pos": "adj",
+   "note": "",
+   "ex": "Я люблю́ ме́стную еду́.",
+   "ex_it": "Mi piace il cibo locale."
+  },
+  {
+   "w": "прави́тельство",
+   "tr": "pravìtil'stva",
+   "it": "governo",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Зда́ние прави́тельства — в це́нтре.",
+   "ex_it": "L'edificio del governo è in centro."
+  },
+  {
+   "w": "райо́н",
+   "tr": "raiòn",
+   "it": "quartiere",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то ти́хий райо́н.",
+   "ex_it": "È un quartiere tranquillo."
+  },
+  {
+   "w": "у́гол",
+   "tr": "ùgal",
+   "it": "angolo",
+   "pos": "n",
+   "note": "m.; gen. угла́; на углу́",
+   "ex": "Апте́ка за угло́м.",
+   "ex_it": "La farmacia è dietro l'angolo."
+  },
+  {
+   "w": "е́здить",
+   "tr": "ièzdit'",
+   "it": "andare (con mezzo)",
+   "pos": "v",
+   "note": "impf. (pf. пое́хать); е́зжу, е́здишь; abitudine o andata e ritorno",
+   "ex": "Я е́зжу в Ита́лию ка́ждое ле́то.",
+   "ex_it": "Vado in Italia ogni estate."
+  },
+  {
+   "w": "авто́бус",
+   "tr": "aftòbus",
+   "it": "autobus",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Авто́бус идёт в центр.",
+   "ex_it": "L'autobus va in centro."
+  },
+  {
+   "w": "ле́вый",
+   "tr": "lèvyi",
+   "it": "sinistro",
+   "pos": "adj",
+   "note": "нале́во = a sinistra",
+   "ex": "Апте́ка на ле́вой стороне́.",
+   "ex_it": "La farmacia è sul lato sinistro."
+  },
+  {
+   "w": "приезжа́ть",
+   "tr": "priizzhàt'",
+   "it": "arrivare (con mezzo)",
+   "pos": "v",
+   "note": "impf. (pf. прие́хать); приезжа́ю, приезжа́ешь",
+   "ex": "Он приезжа́ет в понеде́льник.",
+   "ex_it": "Arriva lunedì."
+  },
+  {
+   "w": "дере́вня",
+   "tr": "dirèvnia",
+   "it": "villaggio",
+   "pos": "n",
+   "note": "f.; acc. дере́вню",
+   "ex": "Моя́ ба́бушка живёт в дере́вне.",
+   "ex_it": "Mia nonna vive in campagna."
+  },
+  {
+   "w": "зо́на",
+   "tr": "zòna",
+   "it": "zona",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то пешехо́дная зо́на.",
+   "ex_it": "È una zona pedonale."
+  },
+  {
+   "w": "по́чта",
+   "tr": "pòcta",
+   "it": "posta",
+   "pos": "n",
+   "note": "f.",
+   "ex": "По́чта рабо́тает до пяти́.",
+   "ex_it": "La posta è aperta fino alle cinque."
+  },
+  {
+   "w": "аэропо́рт",
+   "tr": "aerapòrt",
+   "it": "aeroporto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Наш самолёт вылета́ет из аэропо́рта.",
+   "ex_it": "Il nostro aereo parte dall'aeroporto."
+  },
+  {
+   "w": "мост",
+   "tr": "most",
+   "it": "ponte",
+   "pos": "n",
+   "note": "m.; на мосту́",
+   "ex": "Мы идём по мосту́.",
+   "ex_it": "Camminiamo sul ponte."
+  },
+  {
+   "w": "парк",
+   "tr": "park",
+   "it": "parco",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я бе́гаю в па́рке.",
+   "ex_it": "Corro nel parco."
+  },
+  {
+   "w": "направле́ние",
+   "tr": "napravlènie",
+   "it": "direzione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Вы идёте в пра́вильном направле́нии.",
+   "ex_it": "Sta andando nella direzione giusta."
+  },
+  {
+   "w": "толпа́",
+   "tr": "talpà",
+   "it": "folla",
+   "pos": "n",
+   "note": "f.",
+   "ex": "На у́лице больша́я толпа́.",
+   "ex_it": "In strada c'è una grande folla."
+  },
+  {
+   "w": "жи́тель",
+   "tr": "zhìtil'",
+   "it": "abitante",
+   "pos": "n",
+   "note": "m.; pl. жи́тели",
+   "ex": "Мы жи́тели э́того до́ма.",
+   "ex_it": "Siamo abitanti di questo palazzo."
+  },
+  {
+   "w": "кварта́л",
+   "tr": "kvartàl",
+   "it": "isolato, trimestre",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Банк в двух кварта́лах отсю́да.",
+   "ex_it": "La banca è a due isolati da qui."
+  },
+  {
+   "w": "городско́й",
+   "tr": "garatskòi",
+   "it": "cittadino",
+   "pos": "adj",
+   "note": "",
+   "ex": "Городско́й тра́нспорт здесь удо́бный.",
+   "ex_it": "I trasporti urbani qui sono comodi."
+  },
+  {
+   "w": "апте́ка",
+   "tr": "aptèka",
+   "it": "farmacia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Где здесь апте́ка?",
+   "ex_it": "Dov'è la farmacia qui?"
+  },
+  {
+   "w": "вокза́л",
+   "tr": "vakzàl",
+   "it": "stazione ferroviaria",
+   "pos": "n",
+   "note": "m.",
+   "ex": "По́езд отхо́дит с вокза́ла в де́сять.",
+   "ex_it": "Il treno parte dalla stazione alle dieci."
+  },
+  {
+   "w": "метро́",
+   "tr": "mitrò",
+   "it": "metropolitana",
+   "pos": "n",
+   "note": "n., non cambia mai",
+   "ex": "Я е́зжу на метро́.",
+   "ex_it": "Vado in metropolitana."
+  },
+  {
+   "w": "гости́ница",
+   "tr": "gastìnitsa",
+   "it": "albergo",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Гости́ница нахо́дится ря́дом с вокза́лом.",
+   "ex_it": "L'albergo è vicino alla stazione."
+  }
+ ],
+ "grammar": {
+  "title": "Dove vs verso dove: где + prepositivo, куда́ + accusativo",
+  "text": [
+   "Il russo distingue lo stato dal movimento. Con где? («dove si trova?») si usa в/на + prepositivo: Я в спортза́ле (sono in palestra). Con куда́? («verso dove?») si usa в/на + accusativo: Я иду́ в спортза́л (vado in palestra).",
+   "Fai attenzione alla parola che segue: con в/на si usa lo stesso в o на nelle due domande, cambia solo il caso. Se una parola femminile finisce in -а o -я, l'accusativo finisce in -у o -ю: Москва́ → в Москву́. I nomi maschili che indicano cose non cambiano: в спортза́л.",
+   "Anche gli avverbi sono doppi: здесь (qui) risponde a где?, сюда́ (qui, verso) risponde a куда́?; там (là) e туда́ (là, verso)."
+  ],
+  "table": {
+   "head": [
+    "Nominativo",
+    "Где? (stato)",
+    "Куда́? (moto)"
+   ],
+   "rows": [
+    [
+     "рестора́н",
+     "в рестора́не",
+     "в рестора́н"
+    ],
+    [
+     "Москва́",
+     "в Москве́",
+     "в Москву́"
+    ],
+    [
+     "спортза́л",
+     "в спортза́ле",
+     "в спортза́л"
+    ],
+    [
+     "ста́нция",
+     "на ста́нции",
+     "на ста́нцию"
+    ],
+    [
+     "Ита́лия",
+     "в Ита́лии",
+     "в Ита́лию"
+    ],
+    [
+     "кафе́",
+     "в кафе́",
+     "в кафе́"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Я в спортза́ле.",
+    "it": "Sono in palestra."
+   },
+   {
+    "t": "Я иду́ в спортза́л.",
+    "it": "Vado in palestra."
+   },
+   {
+    "t": "Мы живём в Москве́.",
+    "it": "Viviamo a Mosca."
+   },
+   {
+    "t": "Мы е́дем в Москву́.",
+    "it": "Andiamo a Mosca."
+   },
+   {
+    "t": "Куда́ вы е́дете?",
+    "it": "Dove andate?"
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Chiedere la strada",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "Извини́те, где нахо́дится вокза́л?",
+    "it": "Mi scusi, dov'è la stazione?"
+   },
+   {
+    "s": "B",
+    "name": "И́горь",
+    "t": "Вокза́л? Э́то далеко́ отсю́да.",
+    "it": "La stazione? È lontano da qui."
+   },
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "А как туда́ дое́хать?",
+    "it": "E come ci si arriva?"
+   },
+   {
+    "s": "B",
+    "name": "И́горь",
+    "t": "Мо́жно на метро́ и́ли на авто́бусе. Метро́ ря́дом.",
+    "it": "Si può in metro o in autobus. La metro è qui vicino."
+   },
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "Где ста́нция метро́?",
+    "it": "Dov'è la fermata della metro?"
+   },
+   {
+    "s": "B",
+    "name": "И́горь",
+    "t": "Иди́те пря́мо, пото́м нале́во. Она́ за угло́м.",
+    "it": "Vada dritto, poi a sinistra. È dietro l'angolo."
+   },
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "А ско́лько е́хать?",
+    "it": "E quanto ci vuole?"
+   },
+   {
+    "s": "B",
+    "name": "И́горь",
+    "t": "Мину́т два́дцать. Выходи́те на ста́нции «Вокза́льная».",
+    "it": "Una ventina di minuti. Scenda alla fermata «Vokzal'naja»."
+   },
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "Спаси́бо большо́е!",
+    "it": "Grazie mille!"
+   },
+   {
+    "s": "B",
+    "name": "И́горь",
+    "t": "Не за что. Счастли́вого пути́!",
+    "it": "Di niente. Buon viaggio!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Где нахо́дится вокза́л?",
+   "it": "Dov'è la stazione?"
+  },
+  {
+   "t": "Как дойти́ до це́нтра?",
+   "it": "Come si arriva in centro?"
+  },
+  {
+   "t": "Я заблуди́лся.",
+   "it": "Mi sono perso."
+  },
+  {
+   "t": "Скажи́те, пожа́луйста, где апте́ка?",
+   "it": "Mi dica, per favore, dov'è la farmacia?"
+  },
+  {
+   "t": "Э́то далеко́?",
+   "it": "È lontano?"
+  },
+  {
+   "t": "Счастли́вого пути́!",
+   "it": "Buon viaggio!"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Dov'è la farmacia?»",
+   "a": "Где апте́ка?"
+  },
+  {
+   "q": "Traduci: «Vado in palestra.»",
+   "a": "Я иду́ в спортза́л."
+  },
+  {
+   "q": "Traduci: «Sono in palestra.»",
+   "a": "Я в спортза́ле."
+  },
+  {
+   "q": "Completa all'accusativo: Мы е́дем в ___. (Москва́)",
+   "a": "Мы е́дем в Москву́."
+  },
+  {
+   "q": "Completa al prepositivo: Мы живём в ___. (Москва́)",
+   "a": "Мы живём в Москве́."
+  },
+  {
+   "q": "Traduci: «Vada dritto, poi a sinistra.»",
+   "a": "Иди́те пря́мо, пото́м нале́во."
+  },
+  {
+   "q": "Traduci: «La banca è lontana?»",
+   "a": "Банк далеко́?"
+  },
+  {
+   "q": "Traduci: «Arrivo lunedì.»",
+   "a": "Я приезжа́ю в понеде́льник."
+  }
+ ],
+ "tip": "Il метро́ di Mosca è famoso nel mondo: molte stazioni sono decorate come piccoli palazzi con marmi, lampadari e mosaici, e i treni passano molto spesso. Per chiedere la strada comincia sempre con «Извини́те» (mi scusi)."
+}

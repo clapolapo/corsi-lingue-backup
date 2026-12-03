@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__NAME__ in 2000 parole · audio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm study companion, like a pocket audio phrasebook that sits next to the printed book.
+   IDEA: the book's vocabulary table, made tappable: every word, example and line speaks.
+   PICTURE: the lesson's word list itself, large target words with the playing row lit up.
+   COLOUR and TYPE: the book's own cover colours (__C1__ field, __C2__ accent) on white; PT Sans for words, PT Serif for examples.
+   LAYOUT: sticky header with search, a sideways lesson strip, then one column of rows; tabs for words, dialogue, phrases, grammar. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#1c1c1c,#eceef1);--mute:light-dark(#6b6f76,#a3a8b0);--line:light-dark(#e6e7ea,#2a2e34);--c1:__C1__;--c2:__C2__;--soft:light-dark(__SOFT__,#1d2127);--hi:light-dark(#fff4d6,#3a3320)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'PT Sans',system-ui,sans-serif;overflow-x:clip}
+header{background:var(--c1);color:#fff;padding:14px max(4vw,14px) 0;position:sticky;top:0;z-index:5}
+.top{display:flex;gap:12px;align-items:center;flex-wrap:wrap;max-width:900px;margin:0 auto}
+h1{font-size:22px;line-height:1.1;margin:0;flex:1 1 220px}
+h1 small{display:block;font-size:13px;font-weight:400;opacity:.85}
+#q{flex:1 1 220px;font:16px 'PT Sans',sans-serif;padding:10px 14px;border-radius:22px;border:0;background:rgba(255,255,255,.95);color:#1c1c1c;min-height:44px}
+#q:focus{outline:3px solid var(--c2)}
+.strip{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 0 12px;max-width:900px;margin:0 auto;scrollbar-width:none}
+.strip button{scroll-snap-align:start;flex:none;min-width:44px;height:44px;border-radius:22px;border:1.5px solid rgba(255,255,255,.5);background:transparent;color:#fff;font:700 15px 'PT Sans';cursor:pointer}
+.strip button.on{background:#fff;color:var(--c1);border-color:#fff}
+main{max-width:900px;margin:0 auto;padding:18px max(4vw,14px) 80px}
+.lt{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.lt h2{font-size:clamp(24px,5vw,34px);line-height:1.08;margin:0;color:var(--c1);text-wrap:balance}
+:root[data-theme=dark] .lt h2{color:#fff}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .lt h2{color:#fff}}
+.lt .n{font-weight:700;color:var(--c2)}
+.intro{color:var(--mute);margin:6px 0 12px}
+.full{display:flex;align-items:center;gap:10px;background:var(--soft);border-radius:14px;padding:10px 12px;margin:0 0 14px;flex-wrap:wrap}
+.full span{font-size:14px;color:var(--mute);flex:1 1 160px}
+.full audio{width:100%;max-width:420px;height:40px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px;align-items:center}
+.tabs button,.tg{min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:700 15px 'PT Sans';cursor:pointer}
+.tabs button.on{background:var(--c1);border-color:var(--c1);color:#fff}
+.tg{margin-left:auto;font-weight:400}.tg[aria-pressed=true]{border-color:var(--c2);color:var(--c2)}
+button:focus-visible{outline:3px solid var(--c2);outline-offset:2px}
+.row{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:4px 10px;padding:12px 6px;border-bottom:1px solid var(--line);cursor:pointer;border-radius:10px}
+.row:hover{background:var(--soft)}.row.play{background:var(--hi)}.load .pb{opacity:.5}
+.row .i{color:var(--mute);font-size:13px;padding-top:4px}
+.w{font-size:21px;font-weight:700;line-height:1.2}
+.tr{color:var(--c2);font:italic 15px 'PT Serif',serif;margin-left:6px}
+.it{color:var(--ink);font-size:15px}.hideit .it,.hideit .exi{filter:blur(6px);transition:filter .2s}.hideit .row:hover .it,.hideit .row:hover .exi{filter:none}
+.note{color:var(--mute);font-size:13px}
+.ex{grid-column:2/4;display:flex;gap:8px;align-items:flex-start}
+.ex p{margin:0;font:italic 15px/1.4 'PT Serif',serif}.ex .exi{display:block;font-style:normal;color:var(--mute);font-size:14px}
+.pb{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--c1);color:#fff;cursor:pointer;display:grid;place-items:center}
+.pb.sm{width:36px;height:36px;background:var(--soft);color:var(--c1)}
+.pb svg{width:18px;height:18px;fill:currentColor}
+.line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 12px;padding:12px 6px;border-bottom:1px solid var(--line);cursor:pointer;border-radius:10px;align-items:start}
+.line.play{background:var(--hi)}.line .s{font-weight:700;color:var(--c1);font-size:14px;padding-top:3px;min-width:4.5em}.line.B .s{color:var(--c2)}
+.line .t{font-size:18px}.line .g{grid-column:2;color:var(--mute);font-size:15px}
+.gt{font-size:18px;color:var(--c1);margin:14px 0 6px}
+.empty{color:var(--mute);padding:30px 0;text-align:center}
+.res .lnk{font-size:13px;color:var(--c2);font-weight:700}
+footer{color:var(--mute);font-size:13px;margin-top:28px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:600px){.w{font-size:19px}.tg{margin-left:0}}
+</style></head><body>
+<header><div class="top"><h1>__NAME__ in 2000 parole<small>Tocca una parola o una frase per ascoltarla</small></h1>
+<input id="q" type="search" placeholder="Cerca una parola (__ADJ__ o italiano)" autocomplete="off" aria-label="Cerca"></div>
+<nav class="strip" id="strip" aria-label="Lezioni"></nav></header>
+<main id="main"><p class="empty">Caricamento delle lezioni…</p></main>
+<script>
+{
+const PRE = "__PRE__", RU = __RU__;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad = n => String(n).padStart(2, "0");
+const ico = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+let D = [], cur = 0, tab = "w", hideIt = false, stopAt = null, playingEl = null;
+const A = new Audio(); A.preload = "auto";
+function url(n){ return `audio/${PRE}_${pad(n)}.mp3`; }
+function tick(){ if (stopAt !== null && A.currentTime >= stopAt){ A.pause(); stopAt = null; mark(null); } if (!A.paused) requestAnimationFrame(tick); }
+A.addEventListener("play", () => requestAnimationFrame(tick));
+A.addEventListener("ended", () => mark(null));
+function mark(el){ if (playingEl) playingEl.classList.remove("play"); playingEl = el; if (el) el.classList.add("play"); }
+const blobs = {};
+function prep(n){
+  if (!blobs[n]) blobs[n] = fetch(url(n)).then(r => { if (!r.ok) throw 0; return r.blob(); }).then(b => (blobs[n] = URL.createObjectURL(b))).catch(() => (blobs[n] = new URL(url(n), location.href).href));
+  return Promise.resolve(blobs[n]);
+}
+function playAt(o){
+  const go = () => { try { A.currentTime = Math.max(0, o[0] - 0.04); } catch(e){} A.play().catch(()=>{}); };
+  if (A.readyState >= 1) go(); else A.addEventListener("loadedmetadata", go, {once:true});
+}
+function seg(n, key, el){
+  const o = D[n] && D[n].off[key]; if (!o) return;
+  mark(el); stopAt = o[1] + 0.08;
+  const u = blobs[n];
+  if (typeof u === "string"){ if (A.src !== u) A.src = u; playAt(o); return; }
+  if (el) el.classList.add("load");
+  prep(n).then(v => { if (el) el.classList.remove("load"); if (!v){ mark(null); return; } if (A.src !== v) A.src = v; playAt(o); });
+}
+function wordRow(d, w, i, showLesson){
+  const tr = RU && w.tr ? `<span class="tr">${esc(w.tr)}</span>` : "";
+  return `<div class="row" data-n="${d.n}" data-k="w${i}"><span class="i">${showLesson ? "L" + d.n : i}</span>
+  <div><span class="w">${esc(w.w)}</span>${tr}<div class="it">${esc(w.it)}</div>${w.note ? `<div class="note">${esc(w.note)}</div>` : ""}</div>
+  <button class="pb" aria-label="Ascolta ${esc(w.w)}">${ico}</button>
+  <div class="ex"><button class="pb sm" data-n="${d.n}" data-k="x${i}" aria-label="Ascolta l'esempio">${ico}</button><p>${esc(w.ex)}<span class="exi">${esc(w.ex_it)}</span></p></div></div>`;
+}
+function lineRow(d, k, t, g, who, cls){
+  return `<div class="line ${cls||""}" data-n="${d.n}" data-k="${k}">${who !== null ? `<span class="s">${esc(who)}</span>` : `<span class="s"></span>`}<div class="t">${esc(t)}</div><button class="pb sm" aria-label="Ascolta">${ico}</button><div class="g">${esc(g)}</div></div>`;
+}
+function render(){
+  document.querySelectorAll(".strip button").forEach(b => b.classList.toggle("on", +b.dataset.sel === cur));
+  const q = $("#q").value.trim().toLowerCase();
+  const m = $("#main");
+  if (q.length >= 2){
+    const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+    const nq = norm(q), out = [];
+    for (const d of D) if (d.n > 0) d.words.forEach((w, i) => { if (norm(w.w).includes(nq) || norm(w.it).includes(nq)) out.push(wordRow(d, w, i + 1, true)); });
+    m.innerHTML = `<div class="lt"><h2>Risultati per «${esc(q)}»</h2></div><p class="intro">${out.length} parole trovate. Il numero a sinistra è la lezione.</p><div class="res">${out.slice(0, 120).join("") || '<p class="empty">Nessuna parola trovata.</p>'}</div>`;
+    return;
+  }
+  const d = D[cur]; if (!d) return;
+  let body = "";
+  if (d.n === 0){
+    body = d.items.map((it, i) => lineRow(d, "i" + (i + 1), it.t, (it.tr ? it.tr + " · " : "") + it.it, it.label)).join("");
+  } else if (tab === "w") body = d.words.map((w, i) => wordRow(d, w, i + 1)).join("");
+  else if (tab === "d") body = `<h3 class="gt">${esc(d.dialogue.title)}</h3>` + d.dialogue.lines.map((l, i) => lineRow(d, "d" + (i + 1), l.t, l.it, l.name, l.s)).join("");
+  else if (tab === "p") body = d.phrases.map((p, i) => lineRow(d, "p" + (i + 1), p.t, p.it, null)).join("");
+  else body = `<h3 class="gt">${esc(d.grammar.title)}</h3>` + d.grammar.examples.map((e, i) => lineRow(d, "g" + (i + 1), e.t, e.it, null)).join("") + `<p class="intro">La spiegazione completa è nel libro, lezione ${d.n}.</p>`;
+  const tabs = d.n === 0 ? "" : `<div class="tabs" role="tablist">${[["w","Parole"],["d","Dialogo"],["p","Frasi utili"],["g","Grammatica"]].map(([k, l]) => `<button role="tab" data-t="${k}" class="${tab === k ? "on" : ""}" aria-selected="${tab === k}">${l}</button>`).join("")}<button class="tg" id="hid" aria-pressed="${hideIt}">Nascondi italiano</button></div>`;
+  m.innerHTML = `<div class="lt"><span class="n">Lezione ${d.n}</span><h2>${esc(d.title)}</h2></div>${d.intro ? `<p class="intro">${esc(d.intro)}</p>` : ""}
+  <div class="full"><span>Traccia completa ${PRE}_${pad(d.n)}.mp3: parola, italiano, parola, esempio. Ascoltala in palestra o in auto.</span><audio controls preload="none" src="${typeof blobs[d.n] === "string" ? blobs[d.n] : url(d.n)}"></audio></div>
+  ${tabs}<div class="${hideIt ? "hideit" : ""}">${body}</div><footer>Voci sintetiche. ${RU ? "L'accento tonico è segnato nel libro con ´." : "Spagnolo di Spagna."}</footer>`;
+}
+function go(n){ prep(n).then(v => { if (v && cur === n){ if (A.paused && A.src !== v) A.src = v; const f = document.querySelector(".full audio"); if (f && !f.src.startsWith("blob:")) f.src = v; } }); cur = n; tab = "w"; $("#q").value = ""; try { localStorage.setItem(PRE + "-l", n); } catch(e){} if (location.hash !== "#l" + n) history.replaceState(null, "", "#l" + n); render(); window.scrollTo(0, 0);
+  const b = document.querySelector(`.strip button[data-sel="${n}"]`); if (b) b.scrollIntoView({inline: "center", block: "nearest"}); }
+document.addEventListener("click", ev => {
+  const s = ev.target.closest("[data-sel]"); if (s){ go(+s.dataset.sel); return; }
+  const t = ev.target.closest("[data-t]"); if (t){ tab = t.dataset.t; render(); return; }
+  if (ev.target.closest("#hid")){ hideIt = !hideIt; render(); return; }
+  const sm = ev.target.closest(".pb.sm[data-k]"); if (sm){ seg(+sm.dataset.n, sm.dataset.k, sm.closest(".row")); return; }
+  const r = ev.target.closest("[data-k]"); if (r) seg(+r.dataset.n, r.dataset.k, r);
+});
+$("#q").addEventListener("input", render);
+window.addEventListener("hashchange", () => { const m = /^#l(\d+)$/.exec(location.hash); if (m && +m[1] !== cur) go(+m[1]); });
+function start(data){
+  D = data;
+  $("#strip").innerHTML = D.map(d => `<button data-sel="${d.n}" aria-label="Lezione ${d.n}: ${esc(d.title)}" title="${esc(d.title)}">${d.n}</button>`).join("");
+  let n = 1; const m = /^#l(\d+)$/.exec(location.hash);
+  if (m) n = +m[1]; else { try { const s = localStorage.getItem(PRE + "-l"); if (s !== null) n = +s; } catch(e){} }
+  go(Math.min(40, Math.max(0, n || 0)));
+}
+if (window.DATA) start(window.DATA);
+else fetch("data.json").then(r => r.json()).then(start).catch(() => { $("#main").innerHTML = '<p class="empty">Non riesco a caricare le lezioni. Ricarica la pagina.</p>'; });
+}
+</script>
+</body></html>

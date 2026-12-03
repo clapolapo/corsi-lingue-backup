@@ -1,0 +1,608 @@
+{
+ "n": 8,
+ "title": "Giorni, mesi e tempo",
+ "intro": "In questa lezione impari i giorni, i mesi, le stagioni e le parole del tempo: oggi, ieri, domani, settimana. Ti servono per fissare appuntamenti, orari e vacanze.",
+ "words": [
+  {
+   "w": "la vez",
+   "it": "la volta",
+   "pos": "n",
+   "note": "femminile; plurale: veces; \"a veces\" = a volte",
+   "ex": "Entreno tres veces por semana.",
+   "ex_it": "Mi alleno tre volte a settimana."
+  },
+  {
+   "w": "el día",
+   "it": "il giorno",
+   "pos": "n",
+   "note": "maschile, anche se finisce in -a; \"buenos días\"",
+   "ex": "Hoy es un buen día.",
+   "ex_it": "Oggi è una bella giornata."
+  },
+  {
+   "w": "el tiempo",
+   "it": "il tempo",
+   "pos": "n",
+   "note": "maschile; vale per \"tempo\" e \"meteo\"",
+   "ex": "No tengo tiempo hoy.",
+   "ex_it": "Oggi non ho tempo."
+  },
+  {
+   "w": "el año",
+   "it": "l'anno",
+   "pos": "n",
+   "note": "maschile; la ñ si pronuncia \"gn\"",
+   "ex": "Este año quiero viajar.",
+   "ex_it": "Quest'anno voglio viaggiare."
+  },
+  {
+   "w": "la noche",
+   "it": "la notte, la sera",
+   "pos": "n",
+   "note": "femminile; \"buenas noches\" si dice anche come saluto serale",
+   "ex": "Por la noche ceno en casa.",
+   "ex_it": "La sera ceno a casa."
+  },
+  {
+   "w": "el momento",
+   "it": "il momento",
+   "pos": "n",
+   "note": "maschile; \"un momento\" = un attimo",
+   "ex": "Un momento, por favor.",
+   "ex_it": "Un attimo, per favore."
+  },
+  {
+   "w": "la hora",
+   "it": "l'ora",
+   "pos": "n",
+   "note": "femminile; \"¿qué hora es?\" = che ora è?",
+   "ex": "¿Qué hora es?",
+   "ex_it": "Che ora è?"
+  },
+  {
+   "w": "la mañana",
+   "it": "la mattina, domani",
+   "pos": "n",
+   "note": "\"mañana\" senza articolo = domani; \"por la mañana\" = di mattina",
+   "ex": "Mañana entreno por la mañana.",
+   "ex_it": "Domani mi alleno di mattina."
+  },
+  {
+   "w": "hoy",
+   "it": "oggi",
+   "pos": "adv",
+   "note": "senza accento",
+   "ex": "Hoy tengo mucho trabajo.",
+   "ex_it": "Oggi ho molto lavoro."
+  },
+  {
+   "w": "la tarde",
+   "it": "il pomeriggio",
+   "pos": "n",
+   "note": "femminile; come avverbio \"tarde\" = tardi",
+   "ex": "Por la tarde voy al gimnasio.",
+   "ex_it": "Il pomeriggio vado in palestra."
+  },
+  {
+   "w": "el pasado",
+   "it": "il passato",
+   "pos": "n",
+   "note": "maschile; anche aggettivo \"pasado\": la semana pasada",
+   "ex": "El año pasado viví en Roma.",
+   "ex_it": "L'anno scorso ho vissuto a Roma."
+  },
+  {
+   "w": "el minuto",
+   "it": "il minuto",
+   "pos": "n",
+   "note": "maschile; accento sulla u",
+   "ex": "Espera un minuto, por favor.",
+   "ex_it": "Aspetta un minuto, per favore."
+  },
+  {
+   "w": "la semana",
+   "it": "la settimana",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Esta semana trabajo mucho.",
+   "ex_it": "Questa settimana lavoro molto."
+  },
+  {
+   "w": "el mes",
+   "it": "il mese",
+   "pos": "n",
+   "note": "maschile; plurale: meses",
+   "ex": "Pago el abono cada mes.",
+   "ex_it": "Pago l'abbonamento ogni mese."
+  },
+  {
+   "w": "el fin",
+   "it": "la fine",
+   "pos": "n",
+   "note": "maschile; \"el fin de semana\" = il fine settimana",
+   "ex": "El fin de semana descanso.",
+   "ex_it": "Nel fine settimana riposo."
+  },
+  {
+   "w": "la fiesta",
+   "it": "la festa",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Mañana hay una fiesta en casa.",
+   "ex_it": "Domani c'è una festa a casa."
+  },
+  {
+   "w": "anoche",
+   "it": "ieri sera",
+   "pos": "adv",
+   "note": "avverbio; non porta l'articolo",
+   "ex": "Anoche dormí muy bien.",
+   "ex_it": "Ieri sera ho dormito molto bene."
+  },
+  {
+   "w": "el futuro",
+   "it": "il futuro",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Pienso mucho en el futuro.",
+   "ex_it": "Penso molto al futuro."
+  },
+  {
+   "w": "ayer",
+   "it": "ieri",
+   "pos": "adv",
+   "note": "avverbio",
+   "ex": "Ayer fui al gimnasio.",
+   "ex_it": "Ieri sono andato in palestra."
+  },
+  {
+   "w": "el cumpleaños",
+   "it": "il compleanno",
+   "pos": "n",
+   "note": "maschile; non cambia al plurale: los cumpleaños",
+   "ex": "Mañana es mi cumpleaños.",
+   "ex_it": "Domani è il mio compleanno."
+  },
+  {
+   "w": "la Navidad",
+   "it": "il Natale",
+   "pos": "n",
+   "note": "femminile; si scrive spesso con la maiuscola",
+   "ex": "En Navidad visito a mi familia.",
+   "ex_it": "A Natale visito la mia famiglia."
+  },
+  {
+   "w": "el verano",
+   "it": "l'estate",
+   "pos": "n",
+   "note": "maschile; in Spagna fa molto caldo",
+   "ex": "En verano hace mucho calor.",
+   "ex_it": "In estate fa molto caldo."
+  },
+  {
+   "w": "las vacaciones",
+   "it": "le vacanze",
+   "pos": "n",
+   "note": "solo plurale; \"de vacaciones\" = in vacanza",
+   "ex": "Estoy de vacaciones en agosto.",
+   "ex_it": "Sono in vacanza ad agosto."
+  },
+  {
+   "w": "diario",
+   "it": "quotidiano",
+   "pos": "adj",
+   "note": "femminile: diaria; \"el diario\" = il giornale (quotidiano)",
+   "ex": "Mi rutina diaria es sencilla.",
+   "ex_it": "La mia routine quotidiana è semplice."
+  },
+  {
+   "w": "el siglo",
+   "it": "il secolo",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Estamos en el siglo veintiuno.",
+   "ex_it": "Siamo nel ventunesimo secolo."
+  },
+  {
+   "w": "la época",
+   "it": "l'epoca",
+   "pos": "n",
+   "note": "femminile; con l'accento",
+   "ex": "En esta época hace frío.",
+   "ex_it": "In questo periodo fa freddo."
+  },
+  {
+   "w": "el domingo",
+   "it": "la domenica",
+   "pos": "n",
+   "note": "maschile; i giorni non vogliono la maiuscola",
+   "ex": "El domingo descanso en casa.",
+   "ex_it": "La domenica riposo a casa."
+  },
+  {
+   "w": "el viernes",
+   "it": "il venerdì",
+   "pos": "n",
+   "note": "maschile; non cambia al plurale: los viernes",
+   "ex": "El viernes salgo con mis amigos.",
+   "ex_it": "Il venerdì esco con i miei amici."
+  },
+  {
+   "w": "el sábado",
+   "it": "il sabato",
+   "pos": "n",
+   "note": "maschile; accento sulla a",
+   "ex": "El sábado entreno por la mañana.",
+   "ex_it": "Il sabato mi alleno di mattina."
+  },
+  {
+   "w": "la fecha",
+   "it": "la data",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "¿Cuál es la fecha de hoy?",
+   "ex_it": "Qual è la data di oggi?"
+  },
+  {
+   "w": "la temporada",
+   "it": "la stagione, il periodo",
+   "pos": "n",
+   "note": "femminile; \"alta temporada\" = alta stagione",
+   "ex": "Es temporada alta en la costa.",
+   "ex_it": "È alta stagione sulla costa."
+  },
+  {
+   "w": "el lunes",
+   "it": "il lunedì",
+   "pos": "n",
+   "note": "maschile; \"los lunes\" = ogni lunedì",
+   "ex": "El lunes empiezo una dieta.",
+   "ex_it": "Il lunedì comincio una dieta."
+  },
+  {
+   "w": "el invierno",
+   "it": "l'inverno",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "En invierno hace frío.",
+   "ex_it": "In inverno fa freddo."
+  },
+  {
+   "w": "el jueves",
+   "it": "il giovedì",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El jueves tengo clase de yoga.",
+   "ex_it": "Il giovedì ho lezione di yoga."
+  },
+  {
+   "w": "la primavera",
+   "it": "la primavera",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La primavera es mi estación favorita.",
+   "ex_it": "La primavera è la mia stagione preferita."
+  },
+  {
+   "w": "el martes",
+   "it": "il martedì",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El martes cierro el gimnasio temprano.",
+   "ex_it": "Il martedì chiudo la palestra presto."
+  },
+  {
+   "w": "julio",
+   "it": "luglio",
+   "pos": "n",
+   "note": "maschile; i mesi non vogliono la maiuscola",
+   "ex": "En julio hace mucho calor.",
+   "ex_it": "A luglio fa molto caldo."
+  },
+  {
+   "w": "el miércoles",
+   "it": "il mercoledì",
+   "pos": "n",
+   "note": "maschile; accento sulla e",
+   "ex": "El miércoles es mi día libre.",
+   "ex_it": "Il mercoledì è il mio giorno libero."
+  },
+  {
+   "w": "mayo",
+   "it": "maggio",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Mi cumpleaños es en mayo.",
+   "ex_it": "Il mio compleanno è a maggio."
+  },
+  {
+   "w": "septiembre",
+   "it": "settembre",
+   "pos": "n",
+   "note": "si scrive anche \"setiembre\"",
+   "ex": "En septiembre vuelvo al trabajo.",
+   "ex_it": "A settembre torno al lavoro."
+  },
+  {
+   "w": "abril",
+   "it": "aprile",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "En abril llueve mucho.",
+   "ex_it": "Ad aprile piove molto."
+  },
+  {
+   "w": "agosto",
+   "it": "agosto",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "En agosto estoy de vacaciones.",
+   "ex_it": "Ad agosto sono in vacanza."
+  },
+  {
+   "w": "diciembre",
+   "it": "dicembre",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "En diciembre hace frío.",
+   "ex_it": "A dicembre fa freddo."
+  },
+  {
+   "w": "enero",
+   "it": "gennaio",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "En enero empiezo el gimnasio.",
+   "ex_it": "A gennaio comincio la palestra."
+  },
+  {
+   "w": "febrero",
+   "it": "febbraio",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Febrero es un mes corto.",
+   "ex_it": "Febbraio è un mese corto."
+  },
+  {
+   "w": "junio",
+   "it": "giugno",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "En junio terminan las clases.",
+   "ex_it": "A giugno finiscono le lezioni."
+  },
+  {
+   "w": "marzo",
+   "it": "marzo",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "En marzo empieza la primavera.",
+   "ex_it": "A marzo comincia la primavera."
+  },
+  {
+   "w": "noviembre",
+   "it": "novembre",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "En noviembre llueve bastante.",
+   "ex_it": "A novembre piove abbastanza."
+  },
+  {
+   "w": "octubre",
+   "it": "ottobre",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Octubre es mi mes favorito.",
+   "ex_it": "Ottobre è il mio mese preferito."
+  },
+  {
+   "w": "el otoño",
+   "it": "l'autunno",
+   "pos": "n",
+   "note": "maschile; con la ñ",
+   "ex": "En otoño caen las hojas.",
+   "ex_it": "In autunno cadono le foglie."
+  }
+ ],
+ "grammar": {
+  "title": "Tener e hay; tener que + infinito",
+  "text": [
+   "Tener significa \"avere\" (possesso, età, sensazioni). È irregolare: tengo, tienes, tiene, tenemos, tenéis, tienen. In spagnolo l'età si dice con tener: \"Tengo treinta años\". Anche fame, sete, caldo, freddo e sonno si dicono con tener: \"Tengo hambre\", \"Tengo sueño\".",
+   "Hay significa \"c'è\" e \"ci sono\": non cambia mai. \"Hay un gimnasio\", \"Hay tres clases\". Si usa per dire che qualcosa esiste in un posto. Per la forma negativa: \"No hay clase hoy\". Per le date non serve: usa ser (\"Hoy es lunes\") e per i mesi usa \"en\" (\"en julio\").",
+   "Tener que + infinito significa \"dovere\": \"Tengo que trabajar\" = devo lavorare. Non confonderlo con \"tener\" da solo. I giorni della settimana vogliono l'articolo: \"El lunes entreno\" = il lunedì mi alleno; \"los lunes\" = ogni lunedì."
+  ],
+  "table": {
+   "head": [
+    "Verbo",
+    "tener",
+    "haber (hay)"
+   ],
+   "rows": [
+    [
+     "yo",
+     "tengo",
+     "—"
+    ],
+    [
+     "tú",
+     "tienes",
+     "—"
+    ],
+    [
+     "él / ella / usted",
+     "tiene",
+     "hay"
+    ],
+    [
+     "nosotros",
+     "tenemos",
+     "—"
+    ],
+    [
+     "vosotros",
+     "tenéis",
+     "—"
+    ],
+    [
+     "ellos / ellas / ustedes",
+     "tienen",
+     "hay"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Tengo treinta años y dos hijos.",
+    "it": "Ho trent'anni e due figli."
+   },
+   {
+    "t": "Hay una clase de yoga el jueves.",
+    "it": "C'è una lezione di yoga il giovedì."
+   },
+   {
+    "t": "Tienes que llamar a tu madre.",
+    "it": "Devi telefonare a tua madre."
+   },
+   {
+    "t": "No hay nadie en la sala hoy.",
+    "it": "Oggi non c'è nessuno nella sala."
+   },
+   {
+    "t": "Tenemos mucho trabajo en diciembre.",
+    "it": "Abbiamo molto lavoro a dicembre."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Che giorno è?",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Inés",
+    "t": "Hola, ¿qué día es hoy? Tengo que mirar mi agenda.",
+    "it": "Ciao, che giorno è oggi? Devo guardare la mia agenda."
+   },
+   {
+    "s": "B",
+    "name": "Diego",
+    "t": "Hoy es martes, tres de diciembre.",
+    "it": "Oggi è martedì, tre dicembre."
+   },
+   {
+    "s": "A",
+    "name": "Inés",
+    "t": "¡Ya es diciembre! Este año pasa muy rápido.",
+    "it": "Siamo già a dicembre! Quest'anno passa in fretta."
+   },
+   {
+    "s": "B",
+    "name": "Diego",
+    "t": "Sí. ¿Qué haces en Navidad?",
+    "it": "Sì. Che fai a Natale?"
+   },
+   {
+    "s": "A",
+    "name": "Inés",
+    "t": "Voy a casa de mis padres. Mi hermana tiene una fiesta el sábado.",
+    "it": "Vado a casa dei miei genitori. Mia sorella fa una festa sabato."
+   },
+   {
+    "s": "B",
+    "name": "Diego",
+    "t": "¿Y el gimnasio? ¿Abres en vacaciones?",
+    "it": "E la palestra? Apri in vacanza?"
+   },
+   {
+    "s": "A",
+    "name": "Inés",
+    "t": "Sí, pero solo por la mañana, de diez a una.",
+    "it": "Sì, ma solo di mattina, dalle dieci all'una."
+   },
+   {
+    "s": "B",
+    "name": "Diego",
+    "t": "Perfecto. ¿Hay clase el domingo?",
+    "it": "Perfetto. C'è lezione la domenica?"
+   },
+   {
+    "s": "A",
+    "name": "Inés",
+    "t": "No, el domingo cerramos. Abrimos el lunes a las ocho.",
+    "it": "No, la domenica chiudiamo. Apriamo il lunedì alle otto."
+   },
+   {
+    "s": "B",
+    "name": "Diego",
+    "t": "Muy bien. Entonces vengo el lunes por la tarde.",
+    "it": "Molto bene. Allora vengo lunedì pomeriggio."
+   },
+   {
+    "s": "A",
+    "name": "Inés",
+    "t": "Genial. Hasta el lunes.",
+    "it": "Ottimo. A lunedì."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "¿Qué día es hoy?",
+   "it": "Che giorno è oggi?"
+  },
+  {
+   "t": "Hoy es lunes.",
+   "it": "Oggi è lunedì."
+  },
+  {
+   "t": "¿A qué hora abre?",
+   "it": "A che ora apre?"
+  },
+  {
+   "t": "Nos vemos el viernes.",
+   "it": "Ci vediamo venerdì."
+  },
+  {
+   "t": "Mañana por la mañana.",
+   "it": "Domani mattina."
+  },
+  {
+   "t": "¡Feliz cumpleaños!",
+   "it": "Buon compleanno!"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Ho trent'anni.»",
+   "a": "Tengo treinta años."
+  },
+  {
+   "q": "Completa: «___ una clase mañana.» (c'è)",
+   "a": "Hay una clase mañana."
+  },
+  {
+   "q": "Traduci: «Devo lavorare.»",
+   "a": "Tengo que trabajar."
+  },
+  {
+   "q": "Completa: «Nosotros ___ mucho trabajo.» (abbiamo)",
+   "a": "Nosotros tenemos mucho trabajo."
+  },
+  {
+   "q": "Traduci: «Il lunedì mi alleno.»",
+   "a": "El lunes entreno."
+  },
+  {
+   "q": "Traduci: «Non c'è nessuno qui.»",
+   "a": "No hay nadie aquí."
+  },
+  {
+   "q": "Scegli: «Tengo ___ hambre.» (muy / mucho)",
+   "a": "Tengo mucha hambre."
+  },
+  {
+   "q": "Traduci: «A luglio sono in vacanza.»",
+   "a": "En julio estoy de vacaciones."
+  }
+ ],
+ "tip": "In spagnolo i giorni della settimana e i mesi si scrivono con la minuscola: \"el lunes\", \"en julio\". La settimana per gli spagnoli comincia di lunedì, come in Italia."
+}

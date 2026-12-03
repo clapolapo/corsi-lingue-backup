@@ -1,0 +1,644 @@
+{
+ "n": 28,
+ "title": "Verbi di movimento",
+ "intro": "In questa lezione impari 50 verbi e parole per muoverti: venire, andare via, entrare, uscire, tornare. Serve per chiedere la strada e organizzare gli spostamenti. Impari anche a dire «il più...».",
+ "words": [
+  {
+   "w": "верну́ться",
+   "tr": "virnùtsa",
+   "it": "tornare",
+   "pos": "v",
+   "note": "pf. (impf. возвраща́ться); я верну́сь, ты вернёшься",
+   "ex": "Я верну́сь че́рез час.",
+   "ex_it": "Torno tra un'ora."
+  },
+  {
+   "w": "прийти́",
+   "tr": "priitì",
+   "it": "venire, arrivare",
+   "pos": "v",
+   "note": "pf. (impf. приходи́ть); я приду́, ты придёшь; passato: пришёл, пришла́",
+   "ex": "Я приду́ в семь часо́в.",
+   "ex_it": "Arrivo alle sette."
+  },
+  {
+   "w": "уйти́",
+   "tr": "uitì",
+   "it": "andare via",
+   "pos": "v",
+   "note": "pf. (impf. уходи́ть); я уйду́, ты уйдёшь; passato: ушёл, ушла́",
+   "ex": "Мне пора́ уйти́.",
+   "ex_it": "Devo andare via."
+  },
+  {
+   "w": "вы́йти",
+   "tr": "výiti",
+   "it": "uscire",
+   "pos": "v",
+   "note": "pf. (impf. выходи́ть); я вы́йду, ты вы́йдешь; passato: вы́шел, вы́шла",
+   "ex": "Я вы́йду че́рез пять мину́т.",
+   "ex_it": "Esco tra cinque minuti."
+  },
+  {
+   "w": "домо́й",
+   "tr": "damòi",
+   "it": "a casa",
+   "pos": "adv",
+   "note": "avv., verso casa; «a casa» (stato) si dice до́ма",
+   "ex": "Я иду́ домо́й.",
+   "ex_it": "Vado a casa."
+  },
+  {
+   "w": "пройти́",
+   "tr": "praitì",
+   "it": "passare, attraversare",
+   "pos": "v",
+   "note": "pf. (impf. проходи́ть); я пройду́, ты пройдёшь",
+   "ex": "Как пройти́ в библиоте́ку?",
+   "ex_it": "Come si arriva alla biblioteca?"
+  },
+  {
+   "w": "уходи́ть",
+   "tr": "ukhadìt'",
+   "it": "andare via",
+   "pos": "v",
+   "note": "impf. (pf. уйти́); я ухожу́, ты ухо́дишь",
+   "ex": "Он ухо́дит в шесть.",
+   "ex_it": "Se ne va alle sei."
+  },
+  {
+   "w": "забра́ть",
+   "tr": "zabràt'",
+   "it": "portare via, ritirare",
+   "pos": "v",
+   "note": "pf. (impf. забира́ть); я заберу́, ты заберёшь",
+   "ex": "Я заберу́ су́мку из за́ла.",
+   "ex_it": "Ritiro la borsa dalla palestra."
+  },
+  {
+   "w": "вести́",
+   "tr": "vistì",
+   "it": "condurre, guidare",
+   "pos": "v",
+   "note": "impf.; я веду́, ты ведёшь",
+   "ex": "Он ведёт маши́ну о́чень хорошо́.",
+   "ex_it": "Guida molto bene."
+  },
+  {
+   "w": "принести́",
+   "tr": "prinistì",
+   "it": "portare",
+   "pos": "v",
+   "note": "pf. (impf. приноси́ть); я принесу́, ты принесёшь",
+   "ex": "Принеси́те воды́, пожа́луйста.",
+   "ex_it": "Porti dell'acqua, per favore."
+  },
+  {
+   "w": "попа́сть",
+   "tr": "papàst'",
+   "it": "finire, riuscire a entrare",
+   "pos": "v",
+   "note": "pf. (impf. попада́ть); я попаду́, ты попадёшь",
+   "ex": "Как попа́сть в центр?",
+   "ex_it": "Come si arriva in centro?"
+  },
+  {
+   "w": "приходи́ть",
+   "tr": "prikhadìt'",
+   "it": "venire",
+   "pos": "v",
+   "note": "impf. (pf. прийти́); я прихожу́, ты прихо́дишь",
+   "ex": "Я прихожу́ в зал в семь.",
+   "ex_it": "Vengo in palestra alle sette."
+  },
+  {
+   "w": "выходи́ть",
+   "tr": "vykhadìt'",
+   "it": "uscire",
+   "pos": "v",
+   "note": "impf. (pf. вы́йти); я выхожу́, ты выхо́дишь",
+   "ex": "Мы выхо́дим на сле́дующей остано́вке.",
+   "ex_it": "Scendiamo alla prossima fermata."
+  },
+  {
+   "w": "возвраща́ться",
+   "tr": "vazvrasciàtsa",
+   "it": "tornare",
+   "pos": "v",
+   "note": "impf. (pf. верну́ться); я возвраща́юсь",
+   "ex": "Он возвраща́ется домо́й по́здно.",
+   "ex_it": "Torna a casa tardi."
+  },
+  {
+   "w": "обра́тно",
+   "tr": "abràtna",
+   "it": "indietro",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Мы идём обра́тно.",
+   "ex_it": "Torniamo indietro."
+  },
+  {
+   "w": "зайти́",
+   "tr": "zaitì",
+   "it": "passare a trovare, entrare",
+   "pos": "v",
+   "note": "pf. (impf. заходи́ть); я зайду́, ты зайдёшь",
+   "ex": "Зайди́ ко мне за́втра.",
+   "ex_it": "Passa da me domani."
+  },
+  {
+   "w": "дви́гаться",
+   "tr": "dvìgatsa",
+   "it": "muoversi",
+   "pos": "v",
+   "note": "impf.; я дви́гаюсь, ты дви́гаешься",
+   "ex": "Ну́жно бо́льше дви́гаться.",
+   "ex_it": "Bisogna muoversi di più."
+  },
+  {
+   "w": "доста́ть",
+   "tr": "dastàt'",
+   "it": "prendere, tirare fuori",
+   "pos": "v",
+   "note": "pf. (impf. достава́ть); я доста́ну, ты доста́нешь",
+   "ex": "Доста́нь телефо́н из карма́на.",
+   "ex_it": "Tira fuori il telefono dalla tasca."
+  },
+  {
+   "w": "проходи́ть",
+   "tr": "prakhadìt'",
+   "it": "passare",
+   "pos": "v",
+   "note": "impf. (pf. пройти́); я прохожу́, ты прохо́дишь",
+   "ex": "Мы прохо́дим ми́мо па́рка.",
+   "ex_it": "Passiamo davanti al parco."
+  },
+  {
+   "w": "положи́ть",
+   "tr": "palazhìt'",
+   "it": "mettere, posare",
+   "pos": "v",
+   "note": "pf. (impf. класть); я положу́, ты поло́жишь",
+   "ex": "Положи́ ключи́ на стол.",
+   "ex_it": "Metti le chiavi sul tavolo."
+  },
+  {
+   "w": "войти́",
+   "tr": "vaitì",
+   "it": "entrare",
+   "pos": "v",
+   "note": "pf. (impf. входи́ть); я войду́, ты войдёшь",
+   "ex": "Мо́жно войти́?",
+   "ex_it": "Posso entrare?"
+  },
+  {
+   "w": "подойти́",
+   "tr": "padaitì",
+   "it": "avvicinarsi",
+   "pos": "v",
+   "note": "pf. (impf. подходи́ть); я подойду́, ты подойдёшь",
+   "ex": "Подойди́ ко мне, пожа́луйста.",
+   "ex_it": "Avvicinati a me, per favore."
+  },
+  {
+   "w": "сходи́ть",
+   "tr": "skhadìt'",
+   "it": "andare un attimo",
+   "pos": "v",
+   "note": "pf.; я схожу́, ты схо́дишь",
+   "ex": "Я схожу́ в магази́н.",
+   "ex_it": "Faccio un salto al negozio."
+  },
+  {
+   "w": "заходи́ть",
+   "tr": "zakhadìt'",
+   "it": "passare, entrare",
+   "pos": "v",
+   "note": "impf. (pf. зайти́); я захожу́, ты захо́дишь",
+   "ex": "Он ча́сто заходи́т в наш зал.",
+   "ex_it": "Passa spesso nella nostra palestra."
+  },
+  {
+   "w": "подходи́ть",
+   "tr": "patkhadìt'",
+   "it": "avvicinarsi, andare bene",
+   "pos": "v",
+   "note": "impf. (pf. подойти́); я подхожу́, ты подхо́дишь",
+   "ex": "Э́та ку́ртка мне подхо́дит.",
+   "ex_it": "Questa giacca mi sta bene."
+  },
+  {
+   "w": "сойти́",
+   "tr": "saitì",
+   "it": "scendere",
+   "pos": "v",
+   "note": "pf.; я сойду́, ты сойдёшь; impf. сходи́ть, ma con altro senso",
+   "ex": "Я сойду́ на сле́дующей.",
+   "ex_it": "Scendo alla prossima."
+  },
+  {
+   "w": "шаг",
+   "tr": "shak",
+   "it": "passo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Сде́лай оди́н шаг.",
+   "ex_it": "Fai un passo."
+  },
+  {
+   "w": "вы́тащить",
+   "tr": "výtascit'",
+   "it": "tirare fuori",
+   "pos": "v",
+   "note": "pf. (impf. вытаскива́ть); я вы́тащу, ты вы́тащишь",
+   "ex": "Он вы́тащил ключ из карма́на.",
+   "ex_it": "Ha tirato fuori la chiave dalla tasca."
+  },
+  {
+   "w": "отвезти́",
+   "tr": "atvistì",
+   "it": "portare con un mezzo",
+   "pos": "v",
+   "note": "pf. (impf. отвози́ть); я отвезу́, ты отвезёшь",
+   "ex": "Я отвезу́ тебя́ домо́й.",
+   "ex_it": "Ti porto a casa."
+  },
+  {
+   "w": "входи́ть",
+   "tr": "vkhadìt'",
+   "it": "entrare",
+   "pos": "v",
+   "note": "impf. (pf. войти́); я вхожу́, ты вхо́дишь",
+   "ex": "Мы вхо́дим в зал.",
+   "ex_it": "Entriamo in sala."
+  },
+  {
+   "w": "отойти́",
+   "tr": "ataitì",
+   "it": "allontanarsi",
+   "pos": "v",
+   "note": "pf. (impf. отходи́ть); я отойду́, ты отойдёшь",
+   "ex": "Отойди́те от две́ри, пожа́луйста.",
+   "ex_it": "Si allontani dalla porta, per favore."
+  },
+  {
+   "w": "нести́",
+   "tr": "nistì",
+   "it": "portare a piedi",
+   "pos": "v",
+   "note": "impf.; я несу́, ты несёшь",
+   "ex": "Я несу́ су́мку.",
+   "ex_it": "Porto la borsa."
+  },
+  {
+   "w": "поки́нуть",
+   "tr": "pakìnut'",
+   "it": "lasciare",
+   "pos": "v",
+   "note": "pf. (impf. покида́ть); я поки́ну, ты поки́нешь",
+   "ex": "Он поки́нул го́род.",
+   "ex_it": "Ha lasciato la città."
+  },
+  {
+   "w": "забира́ть",
+   "tr": "zabiràt'",
+   "it": "portare via, ritirare",
+   "pos": "v",
+   "note": "impf. (pf. забра́ть); я забира́ю, ты забира́ешь",
+   "ex": "Я забира́ю дете́й из шко́лы.",
+   "ex_it": "Vado a prendere i bambini a scuola."
+  },
+  {
+   "w": "подня́ться",
+   "tr": "padniàtsa",
+   "it": "salire",
+   "pos": "v",
+   "note": "pf. (impf. поднима́ться); я подниму́сь, ты подни́мешься",
+   "ex": "Мы подни́мемся на тре́тий эта́ж.",
+   "ex_it": "Saliamo al terzo piano."
+  },
+  {
+   "w": "приноси́ть",
+   "tr": "prinasìt'",
+   "it": "portare",
+   "pos": "v",
+   "note": "impf. (pf. принести́); я приношу́, ты прино́сишь",
+   "ex": "Я всегда́ приношу́ во́ду.",
+   "ex_it": "Porto sempre l'acqua."
+  },
+  {
+   "w": "убежа́ть",
+   "tr": "ubizhàt'",
+   "it": "scappare",
+   "pos": "v",
+   "note": "pf. (impf. убега́ть); я убегу́, ты убежи́шь",
+   "ex": "Соба́ка убежа́ла.",
+   "ex_it": "Il cane è scappato."
+  },
+  {
+   "w": "дойти́",
+   "tr": "daitì",
+   "it": "arrivare a piedi",
+   "pos": "v",
+   "note": "pf. (impf. доходи́ть); я дойду́, ты дойдёшь",
+   "ex": "Мы дойдём за де́сять мину́т.",
+   "ex_it": "Arriviamo in dieci minuti a piedi."
+  },
+  {
+   "w": "отвести́",
+   "tr": "atvistì",
+   "it": "portare a piedi",
+   "pos": "v",
+   "note": "pf. (impf. отводи́ть); я отведу́, ты отведёшь",
+   "ex": "Я отведу́ сы́на в шко́лу.",
+   "ex_it": "Accompagno mio figlio a scuola."
+  },
+  {
+   "w": "перейти́",
+   "tr": "piriitì",
+   "it": "attraversare",
+   "pos": "v",
+   "note": "pf. (impf. переходи́ть); я перейду́, ты перейдёшь",
+   "ex": "Перейди́те доро́гу на зелёный.",
+   "ex_it": "Attraversi la strada con il verde."
+  },
+  {
+   "w": "спусти́ться",
+   "tr": "spustìtsa",
+   "it": "scendere",
+   "pos": "v",
+   "note": "pf. (impf. спуска́ться); я спущу́сь, ты спу́стишься",
+   "ex": "Спусти́тесь на пе́рвый эта́ж.",
+   "ex_it": "Scenda al primo piano."
+  },
+  {
+   "w": "поднима́ться",
+   "tr": "padnimàtsa",
+   "it": "salire",
+   "pos": "v",
+   "note": "impf. (pf. подня́ться); я поднима́юсь",
+   "ex": "Мы поднима́емся на ли́фте.",
+   "ex_it": "Saliamo in ascensore."
+  },
+  {
+   "w": "прочь",
+   "tr": "proc",
+   "it": "via",
+   "pos": "adv",
+   "note": "avv.",
+   "ex": "Я хочу́ бежа́ть прочь отсю́да.",
+   "ex_it": "Voglio scappare via da qui."
+  },
+  {
+   "w": "вы́вести",
+   "tr": "vývisti",
+   "it": "portare fuori, far uscire",
+   "pos": "v",
+   "note": "pf. (impf. выводи́ть); я вы́веду, ты вы́ведешь",
+   "ex": "Я вы́веду соба́ку гуля́ть.",
+   "ex_it": "Porto il cane a passeggio."
+  },
+  {
+   "w": "направля́ться",
+   "tr": "napravliàtsa",
+   "it": "dirigersi",
+   "pos": "v",
+   "note": "impf.; я направля́юсь",
+   "ex": "Мы направля́емся в спортза́л.",
+   "ex_it": "Ci dirigiamo in palestra."
+  },
+  {
+   "w": "приближа́ться",
+   "tr": "priblizhàtsa",
+   "it": "avvicinarsi",
+   "pos": "v",
+   "note": "impf.; я приближа́юсь",
+   "ex": "Зима́ приближа́ется.",
+   "ex_it": "L'inverno si avvicina."
+  },
+  {
+   "w": "убега́ть",
+   "tr": "ubigàt'",
+   "it": "scappare",
+   "pos": "v",
+   "note": "impf. (pf. убежа́ть); я убега́ю",
+   "ex": "Кот убега́ет из до́ма.",
+   "ex_it": "Il gatto scappa di casa."
+  },
+  {
+   "w": "покида́ть",
+   "tr": "pakidàt'",
+   "it": "lasciare",
+   "pos": "v",
+   "note": "impf. (pf. поки́нуть); я покида́ю",
+   "ex": "Они́ покида́ют зал в де́вять.",
+   "ex_it": "Lasciano la palestra alle nove."
+  },
+  {
+   "w": "вы́нести",
+   "tr": "výnisti",
+   "it": "portare fuori, sopportare",
+   "pos": "v",
+   "note": "pf. (impf. выноси́ть); я вы́несу, ты вы́несешь",
+   "ex": "Вы́неси му́сор, пожа́луйста.",
+   "ex_it": "Porta fuori la spazzatura, per favore."
+  },
+  {
+   "w": "попа́сться",
+   "tr": "papàstsa",
+   "it": "capitare, farsi beccare",
+   "pos": "v",
+   "note": "pf. (impf. попада́ться); я попаду́сь",
+   "ex": "Мне попа́лась интере́сная кни́га.",
+   "ex_it": "Mi è capitato un libro interessante."
+  }
+ ],
+ "grammar": {
+  "title": "Il superlativo (са́мый)",
+  "text": [
+   "Per dire «il più...» si mette са́мый davanti all'aggettivo. Tutti e due concordano con il nome, come un aggettivo normale: са́мый бы́стрый (m), са́мая бы́страя (f), са́мое бы́строе (n), са́мые бы́стрые (plurale).",
+   "Per dire «in» o «di» tutto un gruppo si usa la preposizione в o из: са́мый большо́й зал в го́роде.",
+   "Esiste anche лу́чший («il migliore») e ху́дший («il peggiore»), ma са́мый хоро́ший e са́мый плохо́й si sentono molto spesso nel parlato."
+  ],
+  "table": {
+   "head": [
+    "Genere",
+    "са́мый + aggettivo",
+    "Italiano"
+   ],
+   "rows": [
+    [
+     "maschile",
+     "са́мый бы́стрый",
+     "il più veloce"
+    ],
+    [
+     "femminile",
+     "са́мая бы́страя",
+     "la più veloce"
+    ],
+    [
+     "neutro",
+     "са́мое бы́строе",
+     "il più veloce"
+    ],
+    [
+     "plurale",
+     "са́мые бы́стрые",
+     "i più veloci"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Э́то са́мый большо́й зал в го́роде.",
+    "it": "È la palestra più grande della città."
+   },
+   {
+    "t": "Она́ са́мая краси́вая в гру́ппе.",
+    "it": "È la più bella del gruppo."
+   },
+   {
+    "t": "Э́то са́мое ва́жное.",
+    "it": "Questa è la cosa più importante."
+   },
+   {
+    "t": "Э́то са́мые бы́стрые кроссо́вки.",
+    "it": "Queste sono le scarpe da ginnastica più veloci."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Chiedere la strada",
+  "lines": [
+   {
+    "s": "B",
+    "name": "Анто́н",
+    "t": "Извини́те, как пройти́ в спортза́л «Оли́мп»?",
+    "it": "Scusi, come si arriva alla palestra «Olimp»?"
+   },
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "Вы пешко́м?",
+    "it": "È a piedi?"
+   },
+   {
+    "s": "B",
+    "name": "Анто́н",
+    "t": "Да, пешко́м. Э́то далеко́?",
+    "it": "Sì, a piedi. È lontano?"
+   },
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "Нет, недалеко́. Иди́те пря́мо, пото́м поверни́те нале́во.",
+    "it": "No, non è lontano. Vada dritto, poi giri a sinistra."
+   },
+   {
+    "s": "B",
+    "name": "Анто́н",
+    "t": "Пря́мо, пото́м нале́во. Поня́тно.",
+    "it": "Dritto, poi a sinistra. Chiaro."
+   },
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "Пото́м пройди́те ми́мо па́рка.",
+    "it": "Poi passi accanto al parco."
+   },
+   {
+    "s": "B",
+    "name": "Анто́н",
+    "t": "А пото́м?",
+    "it": "E poi?"
+   },
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "Пото́м вы уви́дите большо́е зда́ние. Э́то и есть спортза́л.",
+    "it": "Poi vedrà un grande edificio. Quello è la palestra."
+   },
+   {
+    "s": "B",
+    "name": "Анто́н",
+    "t": "Э́то са́мый бы́стрый путь?",
+    "it": "È la strada più veloce?"
+   },
+   {
+    "s": "A",
+    "name": "Ната́ша",
+    "t": "Да, са́мый бы́стрый. Дойдёте за пять мину́т.",
+    "it": "Sì, la più veloce. Ci arriva in cinque minuti."
+   },
+   {
+    "s": "B",
+    "name": "Анто́н",
+    "t": "Большо́е спаси́бо!",
+    "it": "Grazie mille!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Как пройти́ в спортза́л?",
+   "it": "Come si arriva in palestra?"
+  },
+  {
+   "t": "Иди́те пря́мо.",
+   "it": "Vada dritto."
+  },
+  {
+   "t": "Поверни́те нале́во.",
+   "it": "Giri a sinistra."
+  },
+  {
+   "t": "Поверни́те напра́во.",
+   "it": "Giri a destra."
+  },
+  {
+   "t": "Э́то далеко́?",
+   "it": "È lontano?"
+  },
+  {
+   "t": "Я ско́ро верну́сь.",
+   "it": "Torno presto."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Come si arriva in centro?»",
+   "a": "Как пройти́ в центр?"
+  },
+  {
+   "q": "Completa con il prefisso giusto (venire): Я ___ду за́втра. (при- / у-)",
+   "a": "Я приду́ за́втра."
+  },
+  {
+   "q": "Traduci: «Torno tra un'ora.»",
+   "a": "Я верну́сь че́рез час."
+  },
+  {
+   "q": "Completa con са́мый: Э́то ___ большо́й зал. (са́мый / са́мая)",
+   "a": "са́мый"
+  },
+  {
+   "q": "Scegli la forma: Она́ ___ краси́вая в гру́ппе. (са́мый / са́мая)",
+   "a": "са́мая"
+  },
+  {
+   "q": "Traduci: «Vado a casa.»",
+   "a": "Я иду́ домо́й."
+  },
+  {
+   "q": "Traduci: «Posso entrare?»",
+   "a": "Мо́жно войти́?"
+  },
+  {
+   "q": "Completa: Я ___ в магази́н. (схожу́ / сойду́)",
+   "a": "схожу́"
+  }
+ ],
+ "tip": "In russo «andare» cambia molto: con un prefisso il verbo indica la direzione (при- arrivare, у- andare via, в- entrare, вы- uscire). Per le indicazioni stradali impara le tre parole base: пря́мо (dritto), нале́во (a sinistra), напра́во (a destra)."
+}

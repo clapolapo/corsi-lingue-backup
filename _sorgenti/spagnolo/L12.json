@@ -1,0 +1,608 @@
+{
+ "n": 12,
+ "title": "In città",
+ "intro": "Impari i luoghi della città e i mezzi di trasporto: dove andare, come arrivare e come chiedere indicazioni. Impari anche a parlare del futuro prossimo con «ir a». Ti serve ogni volta che sei in giro.",
+ "words": [
+  {
+   "w": "el lugar",
+   "it": "luogo, posto",
+   "pos": "n",
+   "note": "",
+   "ex": "Este es un buen lugar para correr.",
+   "ex_it": "Questo è un buon posto per correre."
+  },
+  {
+   "w": "la policía",
+   "it": "polizia",
+   "pos": "n",
+   "note": "el policía = l'agente",
+   "ex": "La policía está en la calle.",
+   "ex_it": "La polizia è in strada."
+  },
+  {
+   "w": "el camino",
+   "it": "cammino, strada",
+   "pos": "n",
+   "note": "",
+   "ex": "Este camino va al pueblo.",
+   "ex_it": "Questa strada va al paese."
+  },
+  {
+   "w": "la ciudad",
+   "it": "città",
+   "pos": "n",
+   "note": "",
+   "ex": "Madrid es una ciudad grande.",
+   "ex_it": "Madrid è una città grande."
+  },
+  {
+   "w": "la realidad",
+   "it": "realtà",
+   "pos": "n",
+   "note": "",
+   "ex": "La realidad es difícil.",
+   "ex_it": "La realtà è difficile."
+  },
+  {
+   "w": "el coche",
+   "it": "auto",
+   "pos": "n",
+   "note": "in America Latina: el carro",
+   "ex": "Mi coche está en el garaje.",
+   "ex_it": "La mia auto è in garage."
+  },
+  {
+   "w": "la escuela",
+   "it": "scuola",
+   "pos": "n",
+   "note": "",
+   "ex": "La escuela está cerca de casa.",
+   "ex_it": "La scuola è vicino a casa."
+  },
+  {
+   "w": "la calle",
+   "it": "strada, via",
+   "pos": "n",
+   "note": "",
+   "ex": "Vivo en esta calle.",
+   "ex_it": "Abito in questa via."
+  },
+  {
+   "w": "el sitio",
+   "it": "luogo, posto",
+   "pos": "n",
+   "note": "molto usato nel parlato",
+   "ex": "¿Hay sitio para dos personas?",
+   "ex_it": "C'è posto per due persone?"
+  },
+  {
+   "w": "la oficina",
+   "it": "ufficio",
+   "pos": "n",
+   "note": "",
+   "ex": "Trabajo en una oficina.",
+   "ex_it": "Lavoro in un ufficio."
+  },
+  {
+   "w": "el país",
+   "it": "paese, nazione",
+   "pos": "n",
+   "note": "",
+   "ex": "España es un país bonito.",
+   "ex_it": "La Spagna è un bel paese."
+  },
+  {
+   "w": "el pueblo",
+   "it": "paese, villaggio",
+   "pos": "n",
+   "note": "significa anche \"popolo\"",
+   "ex": "Mi abuela vive en un pueblo pequeño.",
+   "ex_it": "Mia nonna vive in un paesino."
+  },
+  {
+   "w": "el hospital",
+   "it": "ospedale",
+   "pos": "n",
+   "note": "",
+   "ex": "El hospital está al lado del parque.",
+   "ex_it": "L'ospedale è accanto al parco."
+  },
+  {
+   "w": "conducir",
+   "it": "guidare",
+   "pos": "v",
+   "note": "irregolare: conduzco, conduces",
+   "ex": "Mi padre conduce muy despacio.",
+   "ex_it": "Mio padre guida molto piano."
+  },
+  {
+   "w": "la tienda",
+   "it": "negozio",
+   "pos": "n",
+   "note": "",
+   "ex": "Voy a la tienda de deporte.",
+   "ex_it": "Vado al negozio di sport."
+  },
+  {
+   "w": "el hotel",
+   "it": "albergo",
+   "pos": "n",
+   "note": "",
+   "ex": "Nuestro hotel está en el centro.",
+   "ex_it": "Il nostro albergo è in centro."
+  },
+  {
+   "w": "la dirección",
+   "it": "indirizzo, direzione",
+   "pos": "n",
+   "note": "",
+   "ex": "¿Cuál es tu dirección?",
+   "ex_it": "Qual è il tuo indirizzo?"
+  },
+  {
+   "w": "público",
+   "it": "pubblico",
+   "pos": "adj",
+   "note": "femminile: pública",
+   "ex": "Prefiero el transporte público.",
+   "ex_it": "Preferisco il trasporto pubblico."
+  },
+  {
+   "w": "el banco",
+   "it": "banca, panchina",
+   "pos": "n",
+   "note": "",
+   "ex": "El banco abre a las ocho.",
+   "ex_it": "La banca apre alle otto."
+  },
+  {
+   "w": "la iglesia",
+   "it": "chiesa",
+   "pos": "n",
+   "note": "",
+   "ex": "La iglesia está en la plaza.",
+   "ex_it": "La chiesa è in piazza."
+  },
+  {
+   "w": "la zona",
+   "it": "zona",
+   "pos": "n",
+   "note": "",
+   "ex": "Vivimos en una zona tranquila.",
+   "ex_it": "Viviamo in una zona tranquilla."
+  },
+  {
+   "w": "la estación",
+   "it": "stazione",
+   "pos": "n",
+   "note": "anche \"stagione\" dell'anno",
+   "ex": "La estación está lejos de aquí.",
+   "ex_it": "La stazione è lontana da qui."
+  },
+  {
+   "w": "el metro",
+   "it": "metropolitana",
+   "pos": "n",
+   "note": "",
+   "ex": "Voy al trabajo en metro.",
+   "ex_it": "Vado al lavoro in metropolitana."
+  },
+  {
+   "w": "el camión",
+   "it": "camion",
+   "pos": "n",
+   "note": "in Messico: autobus",
+   "ex": "El camión no puede pasar.",
+   "ex_it": "Il camion non può passare."
+  },
+  {
+   "w": "el cine",
+   "it": "cinema",
+   "pos": "n",
+   "note": "",
+   "ex": "Esta noche vamos al cine.",
+   "ex_it": "Stasera andiamo al cinema."
+  },
+  {
+   "w": "el taxi",
+   "it": "taxi",
+   "pos": "n",
+   "note": "",
+   "ex": "Necesito un taxi para el aeropuerto.",
+   "ex_it": "Mi serve un taxi per l'aeroporto."
+  },
+  {
+   "w": "el local",
+   "it": "locale, negozio",
+   "pos": "n",
+   "note": "indica un locale commerciale",
+   "ex": "Alquilamos un local para el gimnasio.",
+   "ex_it": "Affittiamo un locale per la palestra."
+  },
+  {
+   "w": "el autobús",
+   "it": "autobus",
+   "pos": "n",
+   "note": "",
+   "ex": "El autobús llega en cinco minutos.",
+   "ex_it": "L'autobus arriva tra cinque minuti."
+  },
+  {
+   "w": "el parque",
+   "it": "parco",
+   "pos": "n",
+   "note": "",
+   "ex": "Corro en el parque cada mañana.",
+   "ex_it": "Corro nel parco ogni mattina."
+  },
+  {
+   "w": "el puente",
+   "it": "ponte",
+   "pos": "n",
+   "note": "",
+   "ex": "El puente es muy antiguo.",
+   "ex_it": "Il ponte è molto antico."
+  },
+  {
+   "w": "el mercado",
+   "it": "mercato",
+   "pos": "n",
+   "note": "",
+   "ex": "Compro la fruta en el mercado.",
+   "ex_it": "Compro la frutta al mercato."
+  },
+  {
+   "w": "la carretera",
+   "it": "strada extraurbana",
+   "pos": "n",
+   "note": "indica la strada fuori città",
+   "ex": "La carretera está cerrada.",
+   "ex_it": "La strada è chiusa."
+  },
+  {
+   "w": "el teatro",
+   "it": "teatro",
+   "pos": "n",
+   "note": "",
+   "ex": "El teatro abre a las siete.",
+   "ex_it": "Il teatro apre alle sette."
+  },
+  {
+   "w": "el mapa",
+   "it": "mappa, cartina",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Mira el mapa, por favor.",
+   "ex_it": "Guarda la mappa, per favore."
+  },
+  {
+   "w": "la esquina",
+   "it": "angolo",
+   "pos": "n",
+   "note": "",
+   "ex": "El bar está en la esquina.",
+   "ex_it": "Il bar è all'angolo."
+  },
+  {
+   "w": "el aeropuerto",
+   "it": "aeroporto",
+   "pos": "n",
+   "note": "",
+   "ex": "Llegamos al aeropuerto temprano.",
+   "ex_it": "Arriviamo presto all'aeroporto."
+  },
+  {
+   "w": "el barrio",
+   "it": "quartiere",
+   "pos": "n",
+   "note": "",
+   "ex": "Mi barrio es muy tranquilo.",
+   "ex_it": "Il mio quartiere è molto tranquillo."
+  },
+  {
+   "w": "la granja",
+   "it": "fattoria",
+   "pos": "n",
+   "note": "il granaio è \"el granero\"",
+   "ex": "Mis tíos tienen una granja.",
+   "ex_it": "I miei zii hanno una fattoria."
+  },
+  {
+   "w": "el conductor",
+   "it": "autista, conducente",
+   "pos": "n",
+   "note": "femminile: la conductora",
+   "ex": "El conductor es muy amable.",
+   "ex_it": "L'autista è molto gentile."
+  },
+  {
+   "w": "la parada",
+   "it": "fermata",
+   "pos": "n",
+   "note": "",
+   "ex": "¿Dónde está la parada del autobús?",
+   "ex_it": "Dov'è la fermata dell'autobus?"
+  },
+  {
+   "w": "la ruta",
+   "it": "percorso, rotta",
+   "pos": "n",
+   "note": "",
+   "ex": "Esta ruta es más corta.",
+   "ex_it": "Questo percorso è più corto."
+  },
+  {
+   "w": "la vía",
+   "it": "via, binario",
+   "pos": "n",
+   "note": "",
+   "ex": "El tren sale de la vía tres.",
+   "ex_it": "Il treno parte dal binario tre."
+  },
+  {
+   "w": "el tráfico",
+   "it": "traffico",
+   "pos": "n",
+   "note": "",
+   "ex": "Hay mucho tráfico por la mañana.",
+   "ex_it": "C'è molto traffico la mattina."
+  },
+  {
+   "w": "la moto",
+   "it": "moto",
+   "pos": "n",
+   "note": "femminile, abbreviazione di motocicleta",
+   "ex": "Mi hermano tiene una moto roja.",
+   "ex_it": "Mio fratello ha una moto rossa."
+  },
+  {
+   "w": "la biblioteca",
+   "it": "biblioteca",
+   "pos": "n",
+   "note": "",
+   "ex": "Estudio en la biblioteca.",
+   "ex_it": "Studio in biblioteca."
+  },
+  {
+   "w": "la bicicleta",
+   "it": "bicicletta",
+   "pos": "n",
+   "note": "",
+   "ex": "Voy al gimnasio en bicicleta.",
+   "ex_it": "Vado in palestra in bicicletta."
+  },
+  {
+   "w": "el museo",
+   "it": "museo",
+   "pos": "n",
+   "note": "",
+   "ex": "El museo cierra los lunes.",
+   "ex_it": "Il museo chiude il lunedì."
+  },
+  {
+   "w": "la gasolina",
+   "it": "benzina",
+   "pos": "n",
+   "note": "",
+   "ex": "Tengo que comprar gasolina.",
+   "ex_it": "Devo comprare benzina."
+  },
+  {
+   "w": "la plaza",
+   "it": "piazza",
+   "pos": "n",
+   "note": "",
+   "ex": "Quedamos en la plaza a las seis.",
+   "ex_it": "Ci vediamo in piazza alle sei."
+  },
+  {
+   "w": "la farmacia",
+   "it": "farmacia",
+   "pos": "n",
+   "note": "",
+   "ex": "La farmacia está abierta hasta las diez.",
+   "ex_it": "La farmacia è aperta fino alle dieci."
+  }
+ ],
+ "grammar": {
+  "title": "Il futuro prossimo: ir a + infinito",
+  "text": [
+   "Per parlare di ciò che stai per fare si usa il verbo ir (andare) + a + infinito. È come l'italiano «sto per» o «vado a»: «Voy a comer» = «Sto per mangiare».",
+   "Il verbo ir è irregolare, quindi conviene impararlo a memoria. Poi basta aggiungere «a» e il verbo all'infinito, che non cambia mai.",
+   "Si usa moltissimo nel parlato al posto del futuro. Anche «ir» da solo significa andare: «Voy a Madrid» = «Vado a Madrid»."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "ir",
+    "ir a + infinito"
+   ],
+   "rows": [
+    [
+     "yo",
+     "voy",
+     "voy a comer"
+    ],
+    [
+     "tú",
+     "vas",
+     "vas a comer"
+    ],
+    [
+     "él, ella, usted",
+     "va",
+     "va a comer"
+    ],
+    [
+     "nosotros",
+     "vamos",
+     "vamos a comer"
+    ],
+    [
+     "vosotros",
+     "vais",
+     "vais a comer"
+    ],
+    [
+     "ellos, ustedes",
+     "van",
+     "van a comer"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Voy a coger el autobús.",
+    "it": "Sto per prendere l'autobus."
+   },
+   {
+    "t": "¿Vas a venir al cine?",
+    "it": "Vieni al cinema?"
+   },
+   {
+    "t": "Mañana vamos a visitar el museo.",
+    "it": "Domani visitiamo il museo."
+   },
+   {
+    "t": "Mis padres van a comprar un coche.",
+    "it": "I miei genitori stanno per comprare un'auto."
+   },
+   {
+    "t": "No voy a conducir esta noche.",
+    "it": "Stasera non guido."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Chiedere la strada",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Perdona, ¿sabes dónde está la estación?",
+    "it": "Scusa, sai dov'è la stazione?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Sí, está cerca. Sigue esta calle hasta la plaza.",
+    "it": "Sì, è vicino. Segui questa strada fino alla piazza."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿Y después?",
+    "it": "E poi?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Después giras a la derecha y está en la esquina.",
+    "it": "Poi giri a destra ed è all'angolo."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿Voy a pie o es mejor coger el autobús?",
+    "it": "Vado a piedi o è meglio prendere l'autobus?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "A pie son diez minutos. Hay mucho tráfico ahora.",
+    "it": "A piedi sono dieci minuti. C'è molto traffico adesso."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Perfecto. ¿Hay una farmacia por aquí?",
+    "it": "Perfetto. C'è una farmacia qui vicino?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Sí, hay una al lado del banco.",
+    "it": "Sì, ce n'è una accanto alla banca."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Muchas gracias. ¿Vas a la estación también?",
+    "it": "Grazie mille. Anche tu vai alla stazione?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "No, voy a trabajar a esa oficina de allí.",
+    "it": "No, vado a lavorare in quell'ufficio là."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Pues, ¡hasta luego y gracias!",
+    "it": "Allora, a dopo e grazie!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "¿Dónde está la estación?",
+   "it": "Dov'è la stazione?"
+  },
+  {
+   "t": "¿Cómo llego al centro?",
+   "it": "Come arrivo in centro?"
+  },
+  {
+   "t": "Siga todo recto.",
+   "it": "Vada sempre dritto."
+  },
+  {
+   "t": "Gire a la izquierda.",
+   "it": "Giri a sinistra."
+  },
+  {
+   "t": "Está muy cerca de aquí.",
+   "it": "È molto vicino da qui."
+  },
+  {
+   "t": "¿Hay una parada de metro por aquí?",
+   "it": "C'è una fermata della metro qui vicino?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Vado in palestra in bicicletta.»",
+   "a": "Voy al gimnasio en bicicleta."
+  },
+  {
+   "q": "Completa: «Mañana ___ a visitar el museo.» (noi, ir)",
+   "a": "Mañana vamos a visitar el museo."
+  },
+  {
+   "q": "Traduci: «Stai per prendere l'autobus.» (tu)",
+   "a": "Vas a coger el autobús."
+  },
+  {
+   "q": "Scegli: «Ellos (va / van) a la plaza.»",
+   "a": "Ellos van a la plaza."
+  },
+  {
+   "q": "Traduci: «Dov'è la fermata?»",
+   "a": "¿Dónde está la parada?"
+  },
+  {
+   "q": "Completa: «El banco está en la ___.» (angolo)",
+   "a": "El banco está en la esquina."
+  },
+  {
+   "q": "Traduci: «C'è molto traffico.»",
+   "a": "Hay mucho tráfico."
+  },
+  {
+   "q": "Traduci: «Io non guido stasera.»",
+   "a": "No voy a conducir esta noche."
+  }
+ ],
+ "tip": "Per chiedere un'indicazione inizia sempre con «Perdona» o «Perdone» (più formale). In Spagna molte città si girano bene a piedi e la metro è comoda e economica nei grandi centri."
+}

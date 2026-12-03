@@ -1,0 +1,649 @@
+{
+ "n": 36,
+ "title": "Verbi utili 4",
+ "intro": "In questa lezione impari 50 verbi molto usati: affrettarsi, preferire, cambiare idea, annullare, organizzare e altri. Impari anche la doppia negazione russa, che è obbligatoria e molto frequente. Ti serve per esprimere opinioni, cambi di programma e piccoli problemi quotidiani.",
+ "words": [
+  {
+   "w": "порабо́тать",
+   "tr": "parabòtat'",
+   "it": "lavorare un po'",
+   "pos": "v",
+   "note": "pf.; я порабо́таю, ты порабо́таешь",
+   "ex": "Я хочу́ порабо́тать в тишине́.",
+   "ex_it": "Voglio lavorare un po' in silenzio."
+  },
+  {
+   "w": "причини́ть",
+   "tr": "pricinìt'",
+   "it": "causare",
+   "pos": "v",
+   "note": "pf.; я причиню́, ты причини́шь",
+   "ex": "Э́то причини́ло нам пробле́мы.",
+   "ex_it": "Questo ci ha causato dei problemi."
+  },
+  {
+   "w": "спеши́ть",
+   "tr": "spishìt'",
+   "it": "avere fretta, affrettarsi",
+   "pos": "v",
+   "note": "impf.; я спешу́, ты спеши́шь",
+   "ex": "Я спешу́ на рабо́ту.",
+   "ex_it": "Ho fretta di andare al lavoro."
+  },
+  {
+   "w": "схвати́ть",
+   "tr": "skhvatìt'",
+   "it": "afferrare",
+   "pos": "v",
+   "note": "pf.; я схвачу́, ты схва́тишь",
+   "ex": "Он схвати́л су́мку и убежа́л.",
+   "ex_it": "Ha afferrato la borsa ed è corso via."
+  },
+  {
+   "w": "притворя́ться",
+   "tr": "pritvariàtsa",
+   "it": "fingere",
+   "pos": "v",
+   "note": "impf. (pf. притвори́ться); я притворя́юсь",
+   "ex": "Не притворя́йся, ты всё зна́ешь!",
+   "ex_it": "Non fingere, sai tutto!"
+  },
+  {
+   "w": "предпочита́ть",
+   "tr": "pritpacitàt'",
+   "it": "preferire",
+   "pos": "v",
+   "note": "impf. (pf. предпоче́сть); я предпочита́ю",
+   "ex": "Я предпочита́ю чай ко́фе.",
+   "ex_it": "Preferisco il tè al caffè."
+  },
+  {
+   "w": "болта́ть",
+   "tr": "baltàt'",
+   "it": "chiacchierare",
+   "pos": "v",
+   "note": "impf.; я болта́ю, ты болта́ешь",
+   "ex": "Мы до́лго болта́ли по телефо́ну.",
+   "ex_it": "Abbiamo chiacchierato a lungo al telefono."
+  },
+  {
+   "w": "предполага́ть",
+   "tr": "pritpalagàt'",
+   "it": "supporre",
+   "pos": "v",
+   "note": "impf.; я предполага́ю",
+   "ex": "Я предполага́ю, что он придёт.",
+   "ex_it": "Suppongo che verrà."
+  },
+  {
+   "w": "приказа́ть",
+   "tr": "prikazàt'",
+   "it": "ordinare, comandare",
+   "pos": "v",
+   "note": "pf. (impf. прика́зывать); я прикажу́, ты прика́жешь",
+   "ex": "Тре́нер приказа́л нам бе́гать.",
+   "ex_it": "L'allenatore ci ha ordinato di correre."
+  },
+  {
+   "w": "дожда́ться",
+   "tr": "dazhdàtsa",
+   "it": "aspettare fino all'arrivo",
+   "pos": "v",
+   "note": "pf.; я дожду́сь, ты дождёшься; con il genitivo",
+   "ex": "Я дожда́лся авто́буса.",
+   "ex_it": "Ho aspettato fino all'arrivo dell'autobus."
+  },
+  {
+   "w": "утвержда́ть",
+   "tr": "utvirzhdàt'",
+   "it": "affermare, sostenere",
+   "pos": "v",
+   "note": "impf.; я утвержда́ю",
+   "ex": "Он утвержда́ет, что э́то пра́вда.",
+   "ex_it": "Sostiene che sia vero."
+  },
+  {
+   "w": "вини́ть",
+   "tr": "vinìt'",
+   "it": "incolpare",
+   "pos": "v",
+   "note": "impf.; я виню́, ты вини́шь",
+   "ex": "Не вини́ себя́!",
+   "ex_it": "Non incolparti!"
+  },
+  {
+   "w": "упусти́ть",
+   "tr": "upustìt'",
+   "it": "lasciarsi sfuggire",
+   "pos": "v",
+   "note": "pf. (impf. упуска́ть); я упущу́, ты упу́стишь",
+   "ex": "Не упусти́ шанс!",
+   "ex_it": "Non lasciarti sfuggire l'occasione!"
+  },
+  {
+   "w": "переду́мать",
+   "tr": "piridùmat'",
+   "it": "cambiare idea",
+   "pos": "v",
+   "note": "pf.; я переду́маю",
+   "ex": "Я переду́мал и оста́лся до́ма.",
+   "ex_it": "Ho cambiato idea e sono rimasto a casa."
+  },
+  {
+   "w": "отмени́ть",
+   "tr": "atminìt'",
+   "it": "annullare",
+   "pos": "v",
+   "note": "pf. (impf. отменя́ть); я отменю́, ты отме́нишь",
+   "ex": "Трениро́вку отмени́ли из-за дождя́.",
+   "ex_it": "L'allenamento è stato annullato per la pioggia."
+  },
+  {
+   "w": "потряса́ть",
+   "tr": "patrissàt'",
+   "it": "scuotere, sbalordire",
+   "pos": "v",
+   "note": "impf. (pf. потрясти́); я потряса́ю",
+   "ex": "Его́ расска́з потряса́ет.",
+   "ex_it": "Il suo racconto è sbalorditivo."
+  },
+  {
+   "w": "интересова́ть",
+   "tr": "intirissavàt'",
+   "it": "interessare",
+   "pos": "v",
+   "note": "impf.; я интересу́ю, ты интересу́ешь",
+   "ex": "Меня́ интересу́ет му́зыка.",
+   "ex_it": "Mi interessa la musica."
+  },
+  {
+   "w": "спо́рить",
+   "tr": "spòrit'",
+   "it": "discutere, litigare",
+   "pos": "v",
+   "note": "impf. (pf. поспо́рить); я спо́рю, ты спо́ришь",
+   "ex": "Не бу́дем спо́рить!",
+   "ex_it": "Non discutiamo!"
+  },
+  {
+   "w": "завести́",
+   "tr": "zavistì",
+   "it": "avviare, prendere (un animale)",
+   "pos": "v",
+   "note": "pf. (impf. заводи́ть); я заведу́, ты заведёшь",
+   "ex": "Мы завели́ соба́ку.",
+   "ex_it": "Abbiamo preso un cane."
+  },
+  {
+   "w": "торопи́ться",
+   "tr": "tarapìtsa",
+   "it": "affrettarsi",
+   "pos": "v",
+   "note": "impf. (pf. поторопи́ться); я тороплю́сь, ты торо́пишься",
+   "ex": "Не торопи́сь, у нас есть вре́мя.",
+   "ex_it": "Non avere fretta, abbiamo tempo."
+  },
+  {
+   "w": "запрети́ть",
+   "tr": "zapritìt'",
+   "it": "vietare",
+   "pos": "v",
+   "note": "pf. (impf. запреща́ть); я запрещу́, ты запрети́шь",
+   "ex": "Врач запрети́л мне сла́дкое.",
+   "ex_it": "Il medico mi ha vietato i dolci."
+  },
+  {
+   "w": "улыба́ться",
+   "tr": "ulybàtsa",
+   "it": "sorridere",
+   "pos": "v",
+   "note": "impf. (pf. улыбну́ться); я улыба́юсь",
+   "ex": "Она́ всегда́ улыба́ется.",
+   "ex_it": "Sorride sempre."
+  },
+  {
+   "w": "испы́тывать",
+   "tr": "ispýtyvat'",
+   "it": "provare (un sentimento), mettere alla prova",
+   "pos": "v",
+   "note": "impf.; я испы́тываю",
+   "ex": "Я испы́тываю ра́дость.",
+   "ex_it": "Provo gioia."
+  },
+  {
+   "w": "рассчи́тывать",
+   "tr": "rasscìtyvat'",
+   "it": "contare su, calcolare",
+   "pos": "v",
+   "note": "impf. (pf. рассчита́ть); я рассчи́тываю",
+   "ex": "Я рассчи́тываю на ва́шу по́мощь.",
+   "ex_it": "Conto sul vostro aiuto."
+  },
+  {
+   "w": "задержа́ть",
+   "tr": "zaderzhàt'",
+   "it": "trattenere, ritardare",
+   "pos": "v",
+   "note": "pf. (impf. задерживать); я задержу́, ты заде́ржишь",
+   "ex": "Рейс задержа́ли на час.",
+   "ex_it": "Il volo è stato ritardato di un'ora."
+  },
+  {
+   "w": "пообеща́ть",
+   "tr": "paabisciàt'",
+   "it": "promettere",
+   "pos": "v",
+   "note": "pf. (impf. обеща́ть); я пообеща́ю",
+   "ex": "Я пообеща́л звони́ть ка́ждый день.",
+   "ex_it": "Ho promesso di telefonare ogni giorno."
+  },
+  {
+   "w": "изуча́ть",
+   "tr": "izuciàt'",
+   "it": "studiare a fondo",
+   "pos": "v",
+   "note": "impf.; я изуча́ю, ты изуча́ешь",
+   "ex": "Я изуча́ю ру́сский язы́к.",
+   "ex_it": "Studio la lingua russa."
+  },
+  {
+   "w": "соверша́ть",
+   "tr": "savirshàt'",
+   "it": "compiere, commettere",
+   "pos": "v",
+   "note": "impf. (pf. соверши́ть); я соверша́ю",
+   "ex": "Она́ соверша́ет большу́ю оши́бку.",
+   "ex_it": "Sta commettendo un grosso errore."
+  },
+  {
+   "w": "надое́сть",
+   "tr": "nadaièst'",
+   "it": "stufare, venire a noia",
+   "pos": "v",
+   "note": "pf. (impf. надоеда́ть); надое́ло",
+   "ex": "Мне надое́ло ждать.",
+   "ex_it": "Mi sono stufato di aspettare."
+  },
+  {
+   "w": "раскры́ть",
+   "tr": "raskrýt'",
+   "it": "rivelare, aprire",
+   "pos": "v",
+   "note": "pf.; я раскро́ю, ты раскро́ешь",
+   "ex": "Он раскры́л мне свой секре́т.",
+   "ex_it": "Mi ha rivelato il suo segreto."
+  },
+  {
+   "w": "организова́ть",
+   "tr": "arganizavàt'",
+   "it": "organizzare",
+   "pos": "v",
+   "note": "pf. e impf.; я организу́ю, ты организу́ешь",
+   "ex": "Мы организу́ем вечери́нку.",
+   "ex_it": "Organizziamo una festa."
+  },
+  {
+   "w": "стро́ить",
+   "tr": "stròit'",
+   "it": "costruire",
+   "pos": "v",
+   "note": "impf. (pf. постро́ить); я стро́ю, ты стро́ишь",
+   "ex": "Они́ стро́ят но́вый спортза́л.",
+   "ex_it": "Stanno costruendo una nuova palestra."
+  },
+  {
+   "w": "твори́ть",
+   "tr": "tvarìt'",
+   "it": "creare, fare",
+   "pos": "v",
+   "note": "impf.; я творю́, ты твори́шь; registro letterario",
+   "ex": "Ему́ нра́вится твори́ть.",
+   "ex_it": "Gli piace creare."
+  },
+  {
+   "w": "потре́боваться",
+   "tr": "patrèbavatsa",
+   "it": "servire, essere necessario",
+   "pos": "v",
+   "note": "pf.; потре́буется",
+   "ex": "Мне потре́буется ещё час.",
+   "ex_it": "Mi servirà ancora un'ora."
+  },
+  {
+   "w": "догада́ться",
+   "tr": "dagadàtsa",
+   "it": "indovinare, capire",
+   "pos": "v",
+   "note": "pf. (impf. дога́дываться); я догада́юсь",
+   "ex": "Я сра́зу догада́лся!",
+   "ex_it": "L'ho capito subito!"
+  },
+  {
+   "w": "поторопи́ться",
+   "tr": "patarapìtsa",
+   "it": "affrettarsi",
+   "pos": "v",
+   "note": "pf. (impf. торопи́ться); я поторо́плюсь",
+   "ex": "Поторопи́сь, а то опозда́ем!",
+   "ex_it": "Sbrigati, altrimenti facciamo tardi!"
+  },
+  {
+   "w": "удиви́ть",
+   "tr": "udivìt'",
+   "it": "sorprendere",
+   "pos": "v",
+   "note": "pf. (impf. удивля́ть); я удивлю́, ты удиви́шь",
+   "ex": "Он нас удиви́л.",
+   "ex_it": "Ci ha sorpreso."
+  },
+  {
+   "w": "предоста́вить",
+   "tr": "predastàvit'",
+   "it": "fornire, concedere",
+   "pos": "v",
+   "note": "pf. (impf. предоставля́ть); я предоста́влю",
+   "ex": "Гости́ница предоста́вила нам ко́мнату.",
+   "ex_it": "L'albergo ci ha fornito una camera."
+  },
+  {
+   "w": "поиска́ть",
+   "tr": "paiskàt'",
+   "it": "cercare un po'",
+   "pos": "v",
+   "note": "pf.; я поищу́, ты пои́щешь",
+   "ex": "Я поищу́ ключи́ в су́мке.",
+   "ex_it": "Cercherò le chiavi nella borsa."
+  },
+  {
+   "w": "смени́ть",
+   "tr": "sminìt'",
+   "it": "cambiare, sostituire",
+   "pos": "v",
+   "note": "pf. (impf. меня́ть); я сменю́, ты сме́нишь",
+   "ex": "Я хочу́ смени́ть рабо́ту.",
+   "ex_it": "Voglio cambiare lavoro."
+  },
+  {
+   "w": "отста́ть",
+   "tr": "atstàt'",
+   "it": "restare indietro",
+   "pos": "v",
+   "note": "pf. (impf. отстава́ть); я отста́ну, ты отста́нешь",
+   "ex": "Он отста́л от гру́ппы.",
+   "ex_it": "È rimasto indietro rispetto al gruppo."
+  },
+  {
+   "w": "объяви́ть",
+   "tr": "abiavìt'",
+   "it": "annunciare",
+   "pos": "v",
+   "note": "pf. (impf. объявля́ть); я объявлю́, ты объя́вишь",
+   "ex": "Нам объяви́ли ва́жную но́вость.",
+   "ex_it": "Ci hanno annunciato una novità importante."
+  },
+  {
+   "w": "возни́кнуть",
+   "tr": "vaznìknut'",
+   "it": "sorgere, nascere (di problema)",
+   "pos": "v",
+   "note": "pf.; passato возни́к, возни́кла",
+   "ex": "У нас возни́кла пробле́ма.",
+   "ex_it": "Ci è sorto un problema."
+  },
+  {
+   "w": "шевели́ться",
+   "tr": "shivilìtsa",
+   "it": "muoversi",
+   "pos": "v",
+   "note": "impf.; я шевелю́сь, ты шевели́шься",
+   "ex": "Не шевели́сь!",
+   "ex_it": "Non muoverti!"
+  },
+  {
+   "w": "подели́ться",
+   "tr": "padilìtsa",
+   "it": "condividere",
+   "pos": "v",
+   "note": "pf. (impf. дели́ться); я поделю́сь, ты подели́шься",
+   "ex": "Он подели́лся со мной обе́дом.",
+   "ex_it": "Ha condiviso il pranzo con me."
+  },
+  {
+   "w": "обойти́сь",
+   "tr": "abaitìs'",
+   "it": "farne a meno, cavarsela",
+   "pos": "v",
+   "note": "pf.; я обойду́сь, ты обойдёшься; passato обошёлся",
+   "ex": "Мы обошли́сь без такси́.",
+   "ex_it": "Ce la siamo cavata senza taxi."
+  },
+  {
+   "w": "избежа́ть",
+   "tr": "izbizhàt'",
+   "it": "evitare",
+   "pos": "v",
+   "note": "pf.; я избегу́, ты избежи́шь",
+   "ex": "Мы избежа́ли про́бок.",
+   "ex_it": "Abbiamo evitato il traffico."
+  },
+  {
+   "w": "гляде́ть",
+   "tr": "glidèt'",
+   "it": "guardare",
+   "pos": "v",
+   "note": "impf.; я гляжу́, ты гляди́шь",
+   "ex": "Не гляди́ на меня́ так!",
+   "ex_it": "Non guardarmi così!"
+  },
+  {
+   "w": "определи́ть",
+   "tr": "apridilìt'",
+   "it": "determinare, stabilire",
+   "pos": "v",
+   "note": "pf. (impf. определя́ть); я определю́, ты определи́шь",
+   "ex": "Врач определи́л диа́гноз.",
+   "ex_it": "Il medico ha stabilito la diagnosi."
+  },
+  {
+   "w": "предпоче́сть",
+   "tr": "pritpacèst'",
+   "it": "preferire",
+   "pos": "v",
+   "note": "pf. (impf. предпочита́ть); я предпочту́, ты предпочтёшь",
+   "ex": "Он предпочёл оста́ться до́ма.",
+   "ex_it": "Ha preferito restare a casa."
+  }
+ ],
+ "grammar": {
+  "title": "La doppia negazione",
+  "text": [
+   "In russo, quando c'è una parola negativa come никто́ (nessuno) o ничего́ (niente), il verbo ha anche не. Non si può dire «nessuno sa» senza не: «Никто́ не зна́ет».",
+   "È come in italiano «non vedo niente»: la negazione si ripete. Ma in russo vale sempre, anche quando la parola negativa sta all'inizio della frase.",
+   "Le parole negative nascono dalle parole interrogative: кто → никто́, что → ничего́, когда́ → никогда́, где → нигде́, куда́ → никуда́."
+  ],
+  "table": {
+   "head": [
+    "Parola",
+    "Significato",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "никто́",
+     "nessuno",
+     "Никто́ не зна́ет."
+    ],
+    [
+     "ничего́",
+     "niente",
+     "Я ничего́ не понима́ю."
+    ],
+    [
+     "никогда́",
+     "mai",
+     "Он никогда́ не опа́здывает."
+    ],
+    [
+     "нигде́",
+     "da nessuna parte",
+     "Я нигде́ не ви́жу ключи́."
+    ],
+    [
+     "никуда́",
+     "verso nessun posto",
+     "Мы никуда́ не идём."
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Никто́ не зна́ет.",
+    "it": "Nessuno lo sa."
+   },
+   {
+    "t": "Я ничего́ не понима́ю.",
+    "it": "Non capisco niente."
+   },
+   {
+    "t": "Он никогда́ не опа́здывает.",
+    "it": "Non è mai in ritardo."
+   },
+   {
+    "t": "Мы никуда́ не идём.",
+    "it": "Non andiamo da nessuna parte."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Una giornata storta",
+  "lines": [
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Макси́м, ты почему́ тако́й гру́стный?",
+    "it": "Massimo, perché sei così triste?"
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Мне ничего́ не хо́чется. Сего́дня всё пло́хо.",
+    "it": "Non ho voglia di niente. Oggi va tutto male."
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Что случи́лось?",
+    "it": "Cosa è successo?"
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Трениро́вку отмени́ли, а я спеши́л в спортза́л.",
+    "it": "L'allenamento è stato annullato e io correvo in palestra."
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Не беда́. Не торопи́сь, лу́чше отдохни́.",
+    "it": "Non è grave. Non avere fretta, meglio riposare."
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Я хоте́л порабо́тать, но переду́мал.",
+    "it": "Volevo lavorare un po', ma ho cambiato idea."
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Ты никогда́ не отдыха́ешь! Тебе́ на́до улыба́ться.",
+    "it": "Non ti riposi mai! Devi sorridere."
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Ты права́. Мне уже́ надое́ло жа́ловаться.",
+    "it": "Hai ragione. Mi sono già stufato di lamentarmi."
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Дава́й погуля́ем в па́рке!",
+    "it": "Facciamo una passeggiata nel parco!"
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Хорошо́. Спаси́бо, что ты всегда́ меня́ слу́шаешь.",
+    "it": "Va bene. Grazie che mi ascolti sempre."
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Для э́того и нужны́ друзья́!",
+    "it": "Per questo servono gli amici!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Я спешу́.",
+   "it": "Ho fretta."
+  },
+  {
+   "t": "Не торопи́сь!",
+   "it": "Non avere fretta!"
+  },
+  {
+   "t": "Я ничего́ не понима́ю.",
+   "it": "Non capisco niente."
+  },
+  {
+   "t": "Я никогда́ не опа́здываю.",
+   "it": "Non arrivo mai in ritardo."
+  },
+  {
+   "t": "Мне на́до порабо́тать.",
+   "it": "Devo lavorare un po'."
+  },
+  {
+   "t": "Что тебя́ интересу́ет?",
+   "it": "Cosa ti interessa?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Nessuno lo sa.»",
+   "a": "Никто́ не зна́ет."
+  },
+  {
+   "q": "Traduci: «Non capisco niente.»",
+   "a": "Я ничего́ не понима́ю."
+  },
+  {
+   "q": "Completa: «Мы ___ не идём.» (da nessuna parte, verso)",
+   "a": "Мы никуда́ не идём."
+  },
+  {
+   "q": "Traduci: «Preferisco il tè al caffè.»",
+   "a": "Я предпочита́ю чай ко́фе."
+  },
+  {
+   "q": "Completa: «Он ___ не опа́здывает.» (mai)",
+   "a": "Он никогда́ не опа́здывает."
+  },
+  {
+   "q": "Traduci: «Ho cambiato idea.» (uomo)",
+   "a": "Я переду́мал."
+  },
+  {
+   "q": "Traduci: «Non avere fretta!»",
+   "a": "Не торопи́сь!"
+  },
+  {
+   "q": "Traduci: «Mi interessa la musica.»",
+   "a": "Меня́ интересу́ет му́зыка."
+  }
+ ],
+ "tip": "Ricorda: in russo due negazioni non si annullano come in italiano formale, ma si rafforzano. Per studiare i verbi a coppie, annota sempre insieme la forma imperfettiva e quella perfettiva, per esempio торопи́ться e поторопи́ться."
+}

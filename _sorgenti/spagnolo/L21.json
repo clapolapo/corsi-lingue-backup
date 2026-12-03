@@ -1,0 +1,612 @@
+{
+ "n": 21,
+ "title": "Emozioni",
+ "intro": "In questa lezione impari 50 parole per parlare di emozioni e sentimenti: felice, triste, paura, fiducia. Impari anche i passati irregolari più usati (fui, tuve, hice, estuve). Servono per raccontare come stai e come è andata la tua giornata.",
+ "words": [
+  {
+   "w": "el amor",
+   "it": "amore",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Mi familia me da mucho amor.",
+   "ex_it": "La mia famiglia mi dà molto amore."
+  },
+  {
+   "w": "el cariño",
+   "it": "affetto",
+   "pos": "n",
+   "note": "m. Anche vezzeggiativo: «mi cariño» = tesoro",
+   "ex": "Te tengo mucho cariño.",
+   "ex_it": "Ti voglio molto bene."
+  },
+  {
+   "w": "feliz",
+   "it": "felice",
+   "pos": "adj",
+   "note": "plurale: felices",
+   "ex": "Estoy muy feliz en mi gimnasio.",
+   "ex_it": "Sono molto felice nella mia palestra."
+  },
+  {
+   "w": "querido",
+   "it": "caro, amato",
+   "pos": "adj",
+   "note": "f. querida",
+   "ex": "Querido Pablo, gracias por tu ayuda.",
+   "ex_it": "Caro Pablo, grazie per il tuo aiuto."
+  },
+  {
+   "w": "el miedo",
+   "it": "paura",
+   "pos": "n",
+   "note": "m. «tener miedo» = avere paura",
+   "ex": "Tengo miedo de los perros grandes.",
+   "ex_it": "Ho paura dei cani grandi."
+  },
+  {
+   "w": "molestar",
+   "it": "disturbare, dare fastidio",
+   "pos": "v",
+   "note": "«¿Te molesta…?» = ti dà fastidio?",
+   "ex": "¿Te molesta la música?",
+   "ex_it": "Ti dà fastidio la musica?"
+  },
+  {
+   "w": "desear",
+   "it": "desiderare, augurare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Te deseo un feliz cumpleaños.",
+   "ex_it": "Ti auguro un felice compleanno."
+  },
+  {
+   "w": "tranquilo",
+   "it": "tranquillo",
+   "pos": "adj",
+   "note": "f. tranquila",
+   "ex": "Estoy tranquilo, no pasa nada.",
+   "ex_it": "Sono tranquillo, non succede niente."
+  },
+  {
+   "w": "asustar",
+   "it": "spaventare",
+   "pos": "v",
+   "note": "asustarse = spaventarsi",
+   "ex": "El perro grande me asusta.",
+   "ex_it": "Il cane grande mi spaventa."
+  },
+  {
+   "w": "increíble",
+   "it": "incredibile",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "¡Es increíble, ganamos el partido!",
+   "ex_it": "È incredibile, abbiamo vinto la partita!"
+  },
+  {
+   "w": "temer",
+   "it": "temere",
+   "pos": "v",
+   "note": "—",
+   "ex": "Mi hijo teme a la oscuridad.",
+   "ex_it": "Mio figlio ha paura del buio."
+  },
+  {
+   "w": "llorar",
+   "it": "piangere",
+   "pos": "v",
+   "note": "—",
+   "ex": "El bebé llora toda la noche.",
+   "ex_it": "Il bambino piange tutta la notte."
+  },
+  {
+   "w": "amar",
+   "it": "amare",
+   "pos": "v",
+   "note": "«te amo» è più forte di «te quiero»",
+   "ex": "Ella ama su trabajo.",
+   "ex_it": "Lei ama il suo lavoro."
+  },
+  {
+   "w": "maravilloso",
+   "it": "meraviglioso",
+   "pos": "adj",
+   "note": "f. maravillosa",
+   "ex": "Fue un viaje maravilloso.",
+   "ex_it": "È stato un viaggio meraviglioso."
+  },
+  {
+   "w": "el odio",
+   "it": "odio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "El odio no ayuda a nadie.",
+   "ex_it": "L'odio non aiuta nessuno."
+  },
+  {
+   "w": "la calma",
+   "it": "calma",
+   "pos": "n",
+   "note": "f. «con calma» = con calma",
+   "ex": "Mantén la calma, por favor.",
+   "ex_it": "Mantieni la calma, per favore."
+  },
+  {
+   "w": "la pena",
+   "it": "pena, dispiacere",
+   "pos": "n",
+   "note": "f. «¡qué pena!» = che peccato! In America Latina anche «vergogna»",
+   "ex": "Me da pena verte triste.",
+   "ex_it": "Mi dispiace vederti triste."
+  },
+  {
+   "w": "reír",
+   "it": "ridere",
+   "pos": "v",
+   "note": "irregolare: río, ríes, ríe; indefinido: rio, rieron",
+   "ex": "Nos reímos mucho con la película.",
+   "ex_it": "Abbiamo riso molto con il film."
+  },
+  {
+   "w": "la gana",
+   "it": "voglia",
+   "pos": "n",
+   "note": "f. Si usa quasi sempre al plurale: «tener ganas de»",
+   "ex": "Tengo ganas de entrenar hoy.",
+   "ex_it": "Ho voglia di allenarmi oggi."
+  },
+  {
+   "w": "el deseo",
+   "it": "desiderio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Mi mayor deseo es viajar.",
+   "ex_it": "Il mio più grande desiderio è viaggiare."
+  },
+  {
+   "w": "odiar",
+   "it": "odiare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Odio levantarme temprano.",
+   "ex_it": "Odio alzarmi presto."
+  },
+  {
+   "w": "horrible",
+   "it": "orribile",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Hace un tiempo horrible hoy.",
+   "ex_it": "Oggi c'è un tempo orribile."
+  },
+  {
+   "w": "la duda",
+   "it": "dubbio",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Si tienes una duda, pregúntame.",
+   "ex_it": "Se hai un dubbio, chiedimi."
+  },
+  {
+   "w": "terrible",
+   "it": "terribile",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Tengo un dolor de cabeza terrible.",
+   "ex_it": "Ho un terribile mal di testa."
+  },
+  {
+   "w": "sorprender",
+   "it": "sorprendere",
+   "pos": "v",
+   "note": "—",
+   "ex": "Tu respuesta me sorprende mucho.",
+   "ex_it": "La tua risposta mi sorprende molto."
+  },
+  {
+   "w": "la sorpresa",
+   "it": "sorpresa",
+   "pos": "n",
+   "note": "f.",
+   "ex": "¡Qué sorpresa verte aquí!",
+   "ex_it": "Che sorpresa vederti qui!"
+  },
+  {
+   "w": "triste",
+   "it": "triste",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Mi madre está triste hoy.",
+   "ex_it": "Mia madre oggi è triste."
+  },
+  {
+   "w": "nervioso",
+   "it": "nervoso, agitato",
+   "pos": "adj",
+   "note": "f. nerviosa",
+   "ex": "Estoy nervioso antes del examen.",
+   "ex_it": "Sono agitato prima dell'esame."
+  },
+  {
+   "w": "orgulloso",
+   "it": "orgoglioso",
+   "pos": "adj",
+   "note": "f. orgullosa; «orgulloso de»",
+   "ex": "Estoy orgulloso de mi equipo.",
+   "ex_it": "Sono orgoglioso della mia squadra."
+  },
+  {
+   "w": "alegrar",
+   "it": "rallegrare",
+   "pos": "v",
+   "note": "alegrarse de = essere contento di",
+   "ex": "Me alegro de verte, Marta.",
+   "ex_it": "Sono contento di vederti, Marta."
+  },
+  {
+   "w": "contento",
+   "it": "contento",
+   "pos": "adj",
+   "note": "f. contenta",
+   "ex": "Estamos contentos con el resultado.",
+   "ex_it": "Siamo contenti del risultato."
+  },
+  {
+   "w": "la esperanza",
+   "it": "speranza",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Nunca pierdas la esperanza.",
+   "ex_it": "Non perdere mai la speranza."
+  },
+  {
+   "w": "relajar",
+   "it": "rilassare",
+   "pos": "v",
+   "note": "relajarse = rilassarsi",
+   "ex": "Me relajo con un baño caliente.",
+   "ex_it": "Mi rilasso con un bagno caldo."
+  },
+  {
+   "w": "enojar",
+   "it": "arrabbiare",
+   "pos": "v",
+   "note": "enojarse. Più usato in America Latina; in Spagna si dice «enfadarse»",
+   "ex": "No te enojes conmigo, por favor.",
+   "ex_it": "Non arrabbiarti con me, per favore."
+  },
+  {
+   "w": "el sentimiento",
+   "it": "sentimento",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Es difícil explicar un sentimiento.",
+   "ex_it": "È difficile spiegare un sentimento."
+  },
+  {
+   "w": "la felicidad",
+   "it": "felicità",
+   "pos": "n",
+   "note": "f.",
+   "ex": "La felicidad está en las cosas simples.",
+   "ex_it": "La felicità sta nelle cose semplici."
+  },
+  {
+   "w": "enfadar",
+   "it": "arrabbiare",
+   "pos": "v",
+   "note": "enfadarse. È la forma usata in Spagna",
+   "ex": "Mi hermana se enfada muy rápido.",
+   "ex_it": "Mia sorella si arrabbia molto in fretta."
+  },
+  {
+   "w": "dudar",
+   "it": "dubitare",
+   "pos": "v",
+   "note": "—",
+   "ex": "No dudo de tu palabra.",
+   "ex_it": "Non dubito della tua parola."
+  },
+  {
+   "w": "la confianza",
+   "it": "fiducia",
+   "pos": "n",
+   "note": "f. «tener confianza» = avere fiducia",
+   "ex": "Tengo confianza en mi entrenador.",
+   "ex_it": "Ho fiducia nel mio allenatore."
+  },
+  {
+   "w": "calmar",
+   "it": "calmare",
+   "pos": "v",
+   "note": "calmarse = calmarsi",
+   "ex": "Respira y cálmate un poco.",
+   "ex_it": "Respira e calmati un po'."
+  },
+  {
+   "w": "sonreír",
+   "it": "sorridere",
+   "pos": "v",
+   "note": "irregolare come reír: sonrío, sonríes",
+   "ex": "Ella siempre sonríe a los clientes.",
+   "ex_it": "Lei sorride sempre ai clienti."
+  },
+  {
+   "w": "cómodo",
+   "it": "comodo",
+   "pos": "adj",
+   "note": "f. cómoda",
+   "ex": "Este sillón es muy cómodo.",
+   "ex_it": "Questa poltrona è molto comoda."
+  },
+  {
+   "w": "valiente",
+   "it": "coraggioso",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "Mi hija es muy valiente.",
+   "ex_it": "Mia figlia è molto coraggiosa."
+  },
+  {
+   "w": "la vergüenza",
+   "it": "vergogna",
+   "pos": "n",
+   "note": "f. «dar vergüenza» = far vergognare",
+   "ex": "¡Qué vergüenza! Olvidé tu nombre.",
+   "ex_it": "Che vergogna! Ho dimenticato il tuo nome."
+  },
+  {
+   "w": "avergonzar",
+   "it": "far vergognare",
+   "pos": "v",
+   "note": "avergonzarse = vergognarsi. Irregolare: me avergüenzo",
+   "ex": "Me avergüenzo de mi error.",
+   "ex_it": "Mi vergogno del mio errore."
+  },
+  {
+   "w": "la lástima",
+   "it": "peccato, pietà",
+   "pos": "n",
+   "note": "f. «¡qué lástima!» = che peccato!",
+   "ex": "¡Qué lástima, está cerrado!",
+   "ex_it": "Che peccato, è chiuso!"
+  },
+  {
+   "w": "la sensación",
+   "it": "sensazione",
+   "pos": "n",
+   "note": "f. plurale: sensaciones",
+   "ex": "Tengo una sensación extraña.",
+   "ex_it": "Ho una sensazione strana."
+  },
+  {
+   "w": "celoso",
+   "it": "geloso",
+   "pos": "adj",
+   "note": "f. celosa",
+   "ex": "Mi novio es un poco celoso.",
+   "ex_it": "Il mio fidanzato è un po' geloso."
+  },
+  {
+   "w": "la emoción",
+   "it": "emozione",
+   "pos": "n",
+   "note": "f. plurale: emociones",
+   "ex": "Lloré de emoción.",
+   "ex_it": "Ho pianto di emozione."
+  },
+  {
+   "w": "cobarde",
+   "it": "codardo",
+   "pos": "adj",
+   "note": "invariabile",
+   "ex": "No seas cobarde, inténtalo.",
+   "ex_it": "Non essere codardo, provaci."
+  }
+ ],
+ "grammar": {
+  "title": "L'indefinido irregolare",
+  "text": [
+   "L'indefinido (passato remoto) dei verbi regolari lo conosci già. Alcuni verbi molto frequenti, però, hanno una radice tutta loro e vanno imparati a memoria. Per fortuna le desinenze sono quasi sempre le stesse e non hanno accento scritto.",
+   "Attenzione: «ser» (essere) e «ir» (andare) hanno la stessa identica forma: fui, fuiste, fue... Il senso si capisce dal contesto: «Fui al gimnasio» (sono andato) e «Fui feliz» (sono stato felice).",
+   "Per «hacer» la terza persona singolare diventa «hizo» (con la z), per mantenere il suono. In Italia usiamo spesso il passato prossimo («ho fatto»), mentre in Spagna l'indefinido si usa per azioni concluse in un tempo finito, come ieri, la settimana scorsa, nel 2020."
+  ],
+  "table": {
+   "head": [
+    "Verbo",
+    "yo",
+    "tú",
+    "él/ella",
+    "nosotros",
+    "vosotros",
+    "ellos"
+   ],
+   "rows": [
+    [
+     "ser / ir",
+     "fui",
+     "fuiste",
+     "fue",
+     "fuimos",
+     "fuisteis",
+     "fueron"
+    ],
+    [
+     "tener",
+     "tuve",
+     "tuviste",
+     "tuvo",
+     "tuvimos",
+     "tuvisteis",
+     "tuvieron"
+    ],
+    [
+     "hacer",
+     "hice",
+     "hiciste",
+     "hizo",
+     "hicimos",
+     "hicisteis",
+     "hicieron"
+    ],
+    [
+     "estar",
+     "estuve",
+     "estuviste",
+     "estuvo",
+     "estuvimos",
+     "estuvisteis",
+     "estuvieron"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Ayer estuve muy nervioso.",
+    "it": "Ieri ero molto nervoso."
+   },
+   {
+    "t": "Tuvimos una sorpresa en el gimnasio.",
+    "it": "Abbiamo avuto una sorpresa in palestra."
+   },
+   {
+    "t": "¿Qué hiciste el sábado?",
+    "it": "Che cosa hai fatto sabato?"
+   },
+   {
+    "t": "Fuimos al cine y fue increíble.",
+    "it": "Siamo andati al cinema ed è stato incredibile."
+   },
+   {
+    "t": "Mis padres fueron muy felices.",
+    "it": "I miei genitori sono stati molto felici."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Dopo una brutta giornata",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Hola, Carlos. ¿Qué tal estuvo tu día?",
+    "it": "Ciao, Carlos. Com'è andata la tua giornata?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Fue terrible. Tuve un problema en el trabajo.",
+    "it": "È stata terribile. Ho avuto un problema al lavoro."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¡Qué pena! ¿Estás triste?",
+    "it": "Che peccato! Sei triste?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Un poco nervioso, la verdad. Tengo miedo de perder a un cliente.",
+    "it": "Un po' agitato, a dire il vero. Ho paura di perdere un cliente."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Tranquilo, mantén la calma. Tienes mucha experiencia.",
+    "it": "Tranquillo, mantieni la calma. Hai molta esperienza."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Gracias, Lucía. Tu confianza me ayuda mucho.",
+    "it": "Grazie, Lucía. La tua fiducia mi aiuta molto."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Ayer yo estuve en el gimnasio y me relajé un montón.",
+    "it": "Ieri sono stata in palestra e mi sono rilassata moltissimo."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "¿Sí? Tengo ganas de entrenar mañana.",
+    "it": "Sì? Ho voglia di allenarmi domani."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Perfecto. Y después tomamos un café. ¡Te invito yo!",
+    "it": "Perfetto. E poi prendiamo un caffè. Ti invito io!"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "¡Qué buena idea! Eres muy amable.",
+    "it": "Che bella idea! Sei molto gentile."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Estoy muy contento.",
+   "it": "Sono molto contento."
+  },
+  {
+   "t": "Tengo miedo.",
+   "it": "Ho paura."
+  },
+  {
+   "t": "¡Qué sorpresa!",
+   "it": "Che sorpresa!"
+  },
+  {
+   "t": "Mantén la calma.",
+   "it": "Mantieni la calma."
+  },
+  {
+   "t": "¿Qué te pasa? ¿Estás triste?",
+   "it": "Che cosa ti succede? Sei triste?"
+  },
+  {
+   "t": "Me da vergüenza.",
+   "it": "Mi vergogno."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Ieri sono stato molto felice.»",
+   "a": "Ayer estuve muy feliz."
+  },
+  {
+   "q": "Completa con «tener» all'indefinido: Ayer yo ___ una sorpresa.",
+   "a": "tuve"
+  },
+  {
+   "q": "Completa con «hacer»: Ella ___ una tarta para mí.",
+   "a": "hizo"
+  },
+  {
+   "q": "Scegli la forma giusta: Nosotros (fuimos / fueron) al gimnasio.",
+   "a": "fuimos"
+  },
+  {
+   "q": "Traduci: «Ho paura del buio.»",
+   "a": "Tengo miedo de la oscuridad."
+  },
+  {
+   "q": "Completa con «estar»: Vosotros ___ muy nerviosos en el examen.",
+   "a": "estuvisteis"
+  },
+  {
+   "q": "Traduci: «Che peccato!»",
+   "a": "¡Qué lástima!"
+  },
+  {
+   "q": "Completa con «codardo»: No seas ___, inténtalo.",
+   "a": "No seas cobarde, inténtalo."
+  }
+ ],
+ "tip": "In spagnolo «te quiero» si dice a fidanzati, familiari e amici, mentre «te amo» è molto più forte e si riserva all'amore romantico. Per ricordare i passati irregolari, ripetili ad alta voce con «ayer» (ieri): «ayer tuve, ayer hice, ayer estuve»."
+}

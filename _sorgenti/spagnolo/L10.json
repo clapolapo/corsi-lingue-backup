@@ -1,0 +1,608 @@
+{
+ "n": 10,
+ "title": "La casa",
+ "intro": "In questa lezione impari le parole della casa: stanze, mobili, pulizie e affitto. Impari anche a descrivere le cose con gli aggettivi, utile per cercare un appartamento o parlare di dove vivi.",
+ "words": [
+  {
+   "w": "la casa",
+   "it": "la casa",
+   "pos": "n",
+   "note": "femminile; \"en casa\" = a casa; \"a casa de Juan\" = a casa di Juan",
+   "ex": "Estoy en casa hoy.",
+   "ex_it": "Oggi sono a casa."
+  },
+  {
+   "w": "el tipo",
+   "it": "il tipo",
+   "pos": "n",
+   "note": "maschile; in Spagna anche \"tizio\"",
+   "ex": "¿Qué tipo de clase quieres?",
+   "ex_it": "Che tipo di lezione vuoi?"
+  },
+  {
+   "w": "la parte",
+   "it": "la parte",
+   "pos": "n",
+   "note": "femminile; \"en todas partes\" = dappertutto",
+   "ex": "¿En qué parte de la casa estás?",
+   "ex_it": "In che parte della casa sei?"
+  },
+  {
+   "w": "el caso",
+   "it": "il caso",
+   "pos": "n",
+   "note": "maschile; \"en ese caso\" = in quel caso",
+   "ex": "En ese caso, mejor mañana.",
+   "ex_it": "In quel caso, meglio domani."
+  },
+  {
+   "w": "la puerta",
+   "it": "la porta",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Cierra la puerta, por favor.",
+   "ex_it": "Chiudi la porta, per favore."
+  },
+  {
+   "w": "la manera",
+   "it": "il modo",
+   "pos": "n",
+   "note": "femminile; \"de esta manera\" = in questo modo",
+   "ex": "Hazlo de esta manera.",
+   "ex_it": "Fallo in questo modo."
+  },
+  {
+   "w": "la muerte",
+   "it": "la morte",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La muerte es parte de la vida.",
+   "ex_it": "La morte fa parte della vita."
+  },
+  {
+   "w": "el teléfono",
+   "it": "il telefono",
+   "pos": "n",
+   "note": "maschile; accento sulla e; \"el móvil\" = il cellulare in Spagna",
+   "ex": "El teléfono suena en la sala.",
+   "ex_it": "Il telefono suona nella sala."
+  },
+  {
+   "w": "la luz",
+   "it": "la luce",
+   "pos": "n",
+   "note": "femminile; plurale: las luces; \"la luz\" = anche la corrente elettrica",
+   "ex": "Apaga la luz, por favor.",
+   "ex_it": "Spegni la luce, per favore."
+  },
+  {
+   "w": "la habitación",
+   "it": "la stanza",
+   "pos": "n",
+   "note": "femminile; in Spagna anche \"camera da letto\"",
+   "ex": "Mi habitación es grande.",
+   "ex_it": "La mia stanza è grande."
+  },
+  {
+   "w": "la cama",
+   "it": "il letto",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Mi cama es muy cómoda.",
+   "ex_it": "Il mio letto è molto comodo."
+  },
+  {
+   "w": "el baño",
+   "it": "il bagno",
+   "pos": "n",
+   "note": "maschile; \"el aseo\" = il bagno pubblico",
+   "ex": "El baño está al fondo.",
+   "ex_it": "Il bagno è in fondo."
+  },
+  {
+   "w": "la llave",
+   "it": "la chiave",
+   "pos": "n",
+   "note": "femminile; plurale: llaves",
+   "ex": "¿Dónde están las llaves?",
+   "ex_it": "Dove sono le chiavi?"
+  },
+  {
+   "w": "la mesa",
+   "it": "il tavolo",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "La mesa está en el salón.",
+   "ex_it": "Il tavolo è nel salotto."
+  },
+  {
+   "w": "la sala",
+   "it": "la sala",
+   "pos": "n",
+   "note": "femminile; \"la sala de espera\" = la sala d'attesa",
+   "ex": "La sala de pesas está arriba.",
+   "ex_it": "La sala pesi è di sopra."
+  },
+  {
+   "w": "el suelo",
+   "it": "il pavimento, il suolo",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "El suelo está limpio.",
+   "ex_it": "Il pavimento è pulito."
+  },
+  {
+   "w": "el edificio",
+   "it": "l'edificio",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Mi gimnasio está en ese edificio.",
+   "ex_it": "La mia palestra è in quell'edificio."
+  },
+  {
+   "w": "la ventana",
+   "it": "la finestra",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Abre la ventana, por favor.",
+   "ex_it": "Apri la finestra, per favore."
+  },
+  {
+   "w": "el piso",
+   "it": "l'appartamento, il piano",
+   "pos": "n",
+   "note": "in Spagna \"piso\" = appartamento; in America Latina \"departamento\"",
+   "ex": "Vivo en un piso pequeño.",
+   "ex_it": "Vivo in un piccolo appartamento."
+  },
+  {
+   "w": "la basura",
+   "it": "la spazzatura",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Saco la basura por la noche.",
+   "ex_it": "Porto fuori la spazzatura la sera."
+  },
+  {
+   "w": "limpiar",
+   "it": "pulire",
+   "pos": "v",
+   "note": "regolare in -ar",
+   "ex": "Limpio la casa los sábados.",
+   "ex_it": "Pulisco la casa il sabato."
+  },
+  {
+   "w": "la cocina",
+   "it": "la cucina",
+   "pos": "n",
+   "note": "femminile; anche \"cucina\" come arte del cucinare",
+   "ex": "Mi madre está en la cocina.",
+   "ex_it": "Mia madre è in cucina."
+  },
+  {
+   "w": "limpio",
+   "it": "pulito",
+   "pos": "adj",
+   "note": "femminile: limpia",
+   "ex": "La habitación está limpia.",
+   "ex_it": "La stanza è pulita."
+  },
+  {
+   "w": "apagar",
+   "it": "spegnere",
+   "pos": "v",
+   "note": "regolare in -ar; \"apagar la luz\"",
+   "ex": "Apago la luz al salir.",
+   "ex_it": "Spengo la luce uscendo."
+  },
+  {
+   "w": "la pared",
+   "it": "la parete",
+   "pos": "n",
+   "note": "femminile; plurale: paredes",
+   "ex": "Hay un espejo en la pared.",
+   "ex_it": "C'è uno specchio sulla parete."
+  },
+  {
+   "w": "sucio",
+   "it": "sporco",
+   "pos": "adj",
+   "note": "femminile: sucia",
+   "ex": "El suelo está sucio.",
+   "ex_it": "Il pavimento è sporco."
+  },
+  {
+   "w": "el apartamento",
+   "it": "l'appartamento",
+   "pos": "n",
+   "note": "maschile; più usato in America Latina",
+   "ex": "Mi apartamento es pequeño.",
+   "ex_it": "Il mio appartamento è piccolo."
+  },
+  {
+   "w": "el dueño",
+   "it": "il proprietario",
+   "pos": "n",
+   "note": "femminile: la dueña",
+   "ex": "El dueño del piso vive aquí.",
+   "ex_it": "Il proprietario dell'appartamento vive qui."
+  },
+  {
+   "w": "la silla",
+   "it": "la sedia",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Necesito una silla más.",
+   "ex_it": "Mi serve una sedia in più."
+  },
+  {
+   "w": "encender",
+   "it": "accendere",
+   "pos": "v",
+   "note": "irregolare: enciendo, enciendes, enciende",
+   "ex": "Enciendo la luz de la cocina.",
+   "ex_it": "Accendo la luce della cucina."
+  },
+  {
+   "w": "la escalera",
+   "it": "la scala",
+   "pos": "n",
+   "note": "femminile; spesso plurale \"las escaleras\"",
+   "ex": "Subo por la escalera.",
+   "ex_it": "Salgo per le scale."
+  },
+  {
+   "w": "la televisión",
+   "it": "la televisione",
+   "pos": "n",
+   "note": "femminile; abbreviato \"la tele\"",
+   "ex": "Veo la televisión por la noche.",
+   "ex_it": "Guardo la televisione la sera."
+  },
+  {
+   "w": "la propiedad",
+   "it": "la proprietà",
+   "pos": "n",
+   "note": "femminile",
+   "ex": "Esta es una propiedad privada.",
+   "ex_it": "Questa è una proprietà privata."
+  },
+  {
+   "w": "el jardín",
+   "it": "il giardino",
+   "pos": "n",
+   "note": "maschile; accento sulla í",
+   "ex": "Mi casa tiene un jardín pequeño.",
+   "ex_it": "La mia casa ha un piccolo giardino."
+  },
+  {
+   "w": "el techo",
+   "it": "il soffitto",
+   "pos": "n",
+   "note": "maschile; anche \"tetto\"",
+   "ex": "El techo es muy alto.",
+   "ex_it": "Il soffitto è molto alto."
+  },
+  {
+   "w": "lavar",
+   "it": "lavare",
+   "pos": "v",
+   "note": "regolare in -ar; \"lavarse\" = lavarsi",
+   "ex": "Lavo la ropa los domingos.",
+   "ex_it": "Lavo i vestiti la domenica."
+  },
+  {
+   "w": "el salón",
+   "it": "il salotto",
+   "pos": "n",
+   "note": "maschile; accento sulla ó",
+   "ex": "Veo la tele en el salón.",
+   "ex_it": "Guardo la tele in salotto."
+  },
+  {
+   "w": "el espejo",
+   "it": "lo specchio",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Hay un espejo grande en la sala.",
+   "ex_it": "C'è un grande specchio nella sala."
+  },
+  {
+   "w": "el cable",
+   "it": "il cavo",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Necesito un cable para el móvil.",
+   "ex_it": "Mi serve un cavo per il cellulare."
+  },
+  {
+   "w": "el armario",
+   "it": "l'armadio",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Mi ropa está en el armario.",
+   "ex_it": "I miei vestiti sono nell'armadio."
+  },
+  {
+   "w": "la ducha",
+   "it": "la doccia",
+   "pos": "n",
+   "note": "femminile; \"ducharse\" = farsi la doccia",
+   "ex": "Me doy una ducha después de entrenar.",
+   "ex_it": "Faccio la doccia dopo l'allenamento."
+  },
+  {
+   "w": "el sótano",
+   "it": "la cantina, il seminterrato",
+   "pos": "n",
+   "note": "maschile; accento sulla o",
+   "ex": "El gimnasio está en el sótano.",
+   "ex_it": "La palestra è nel seminterrato."
+  },
+  {
+   "w": "el ordenador",
+   "it": "il computer",
+   "pos": "n",
+   "note": "in Spagna \"el ordenador\"; in America Latina \"la computadora\"",
+   "ex": "Trabajo con el ordenador.",
+   "ex_it": "Lavoro con il computer."
+  },
+  {
+   "w": "el sofá",
+   "it": "il divano",
+   "pos": "n",
+   "note": "maschile; accento sulla a",
+   "ex": "Me siento en el sofá.",
+   "ex_it": "Mi siedo sul divano."
+  },
+  {
+   "w": "el patio",
+   "it": "il cortile",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Los niños juegan en el patio.",
+   "ex_it": "I bambini giocano nel cortile."
+  },
+  {
+   "w": "abierto",
+   "it": "aperto",
+   "pos": "adj",
+   "note": "femminile: abierta; participio di \"abrir\"",
+   "ex": "La puerta está abierta.",
+   "ex_it": "La porta è aperta."
+  },
+  {
+   "w": "el dormitorio",
+   "it": "la camera da letto",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Mi dormitorio es muy pequeño.",
+   "ex_it": "La mia camera da letto è molto piccola."
+  },
+  {
+   "w": "el alquiler",
+   "it": "l'affitto",
+   "pos": "n",
+   "note": "maschile; \"un piso de alquiler\" = appartamento in affitto",
+   "ex": "Pago mil euros de alquiler.",
+   "ex_it": "Pago mille euro di affitto."
+  },
+  {
+   "w": "el ascensor",
+   "it": "l'ascensore",
+   "pos": "n",
+   "note": "maschile",
+   "ex": "Subo en el ascensor.",
+   "ex_it": "Salgo con l'ascensore."
+  },
+  {
+   "w": "alquilar",
+   "it": "affittare",
+   "pos": "v",
+   "note": "regolare in -ar",
+   "ex": "Quiero alquilar un piso.",
+   "ex_it": "Voglio affittare un appartamento."
+  }
+ ],
+ "grammar": {
+  "title": "Gli aggettivi: accordo e posizione",
+  "text": [
+   "Gli aggettivi spagnoli concordano con il nome in genere e numero, come in italiano. Quelli in -o hanno quattro forme: limpio, limpia, limpios, limpias. Quelli in -e o in consonante hanno solo due: grande / grandes, fácil / fáciles. \"Una casa limpia\", \"unos pisos pequeños\".",
+   "La posizione è diversa dall'italiano: di solito l'aggettivo sta dopo il nome (\"un piso pequeño\", \"una casa limpia\"). Davanti al nome stanno soprattutto quantità e giudizi come bueno, malo, gran: \"un buen gimnasio\", \"un gran problema\". Alcuni cambiano significato: \"un gran hombre\" (grande per valore) e \"un hombre grande\" (di corporatura).",
+   "Bueno e malo perdono la -o davanti a un nome maschile singolare: \"un buen día\", \"un mal día\". Grande diventa \"gran\" davanti a un nome singolare: \"una gran casa\". Con ser e estar l'aggettivo concorda sempre con il soggetto: \"La puerta está abierta\"."
+  ],
+  "table": {
+   "head": [
+    "Maschile",
+    "Femminile",
+    "Italiano"
+   ],
+   "rows": [
+    [
+     "limpio",
+     "limpia",
+     "pulito, pulita"
+    ],
+    [
+     "sucio",
+     "sucia",
+     "sporco, sporca"
+    ],
+    [
+     "abierto",
+     "abierta",
+     "aperto, aperta"
+    ],
+    [
+     "grande",
+     "grande",
+     "grande"
+    ],
+    [
+     "pequeño",
+     "pequeña",
+     "piccolo, piccola"
+    ],
+    [
+     "los pisos limpios",
+     "las casas limpias",
+     "plurale: aggiungi -s"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Tengo un piso pequeño y luminoso.",
+    "it": "Ho un appartamento piccolo e luminoso."
+   },
+   {
+    "t": "La cocina está limpia, pero la sala está sucia.",
+    "it": "La cucina è pulita, ma la sala è sporca."
+   },
+   {
+    "t": "Es una casa muy bonita.",
+    "it": "È una casa molto bella."
+   },
+   {
+    "t": "Tenemos unos vecinos simpáticos.",
+    "it": "Abbiamo dei vicini simpatici."
+   },
+   {
+    "t": "Hoy es un buen día para entrenar.",
+    "it": "Oggi è una bella giornata per allenarsi."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Cercare un appartamento in affitto",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Cristina",
+    "t": "Buenos días. Quiero alquilar un piso en el centro.",
+    "it": "Buongiorno. Voglio affittare un appartamento in centro."
+   },
+   {
+    "s": "B",
+    "name": "Manuel",
+    "t": "Tengo uno muy bonito, con dos dormitorios y un baño.",
+    "it": "Ne ho uno molto bello, con due camere da letto e un bagno."
+   },
+   {
+    "s": "A",
+    "name": "Cristina",
+    "t": "¿Tiene ascensor? Mi madre es mayor.",
+    "it": "Ha l'ascensore? Mia madre è anziana."
+   },
+   {
+    "s": "B",
+    "name": "Manuel",
+    "t": "Sí, hay ascensor. El piso está en la tercera planta.",
+    "it": "Sì, c'è l'ascensore. L'appartamento è al terzo piano."
+   },
+   {
+    "s": "A",
+    "name": "Cristina",
+    "t": "¿Y la cocina? ¿Está abierta al salón?",
+    "it": "E la cucina? È aperta sul salotto?"
+   },
+   {
+    "s": "B",
+    "name": "Manuel",
+    "t": "Sí, y todo está limpio. Las ventanas dan al patio.",
+    "it": "Sì, e tutto è pulito. Le finestre danno sul cortile."
+   },
+   {
+    "s": "A",
+    "name": "Cristina",
+    "t": "Perfecto. ¿Cuánto cuesta el alquiler al mes?",
+    "it": "Perfetto. Quanto costa l'affitto al mese?"
+   },
+   {
+    "s": "B",
+    "name": "Manuel",
+    "t": "Son ochocientos euros, con la luz incluida.",
+    "it": "Sono ottocento euro, con la luce inclusa."
+   },
+   {
+    "s": "A",
+    "name": "Cristina",
+    "t": "¿Puedo ver el piso hoy?",
+    "it": "Posso vedere l'appartamento oggi?"
+   },
+   {
+    "s": "B",
+    "name": "Manuel",
+    "t": "Claro. Aquí tiene la llave. Está al lado del gimnasio.",
+    "it": "Certo. Ecco la chiave. È accanto alla palestra."
+   },
+   {
+    "s": "A",
+    "name": "Cristina",
+    "t": "Genial, entonces voy ahora mismo.",
+    "it": "Ottimo, allora vado subito."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "¿Dónde está el baño?",
+   "it": "Dov'è il bagno?"
+  },
+  {
+   "t": "La puerta está abierta.",
+   "it": "La porta è aperta."
+  },
+  {
+   "t": "¿Puedo apagar la luz?",
+   "it": "Posso spegnere la luce?"
+  },
+  {
+   "t": "Quiero alquilar un piso.",
+   "it": "Voglio affittare un appartamento."
+  },
+  {
+   "t": "¿Cuánto es el alquiler?",
+   "it": "Quanto costa l'affitto?"
+  },
+  {
+   "t": "Mi casa es pequeña, pero cómoda.",
+   "it": "La mia casa è piccola, ma comoda."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «La porta è aperta.»",
+   "a": "La puerta está abierta."
+  },
+  {
+   "q": "Completa: «La casa es ___.» (pulita)",
+   "a": "La casa es limpia."
+  },
+  {
+   "q": "Traduci: «un piccolo appartamento»",
+   "a": "un piso pequeño"
+  },
+  {
+   "q": "Scegli: «Es un (buen / bueno) día.»",
+   "a": "Es un buen día."
+  },
+  {
+   "q": "Traduci: «Spengo la luce.»",
+   "a": "Apago la luz."
+  },
+  {
+   "q": "Completa: «Las ventanas están ___.» (aperte)",
+   "a": "Las ventanas están abiertas."
+  },
+  {
+   "q": "Traduci: «Voglio affittare un appartamento.»",
+   "a": "Quiero alquilar un piso."
+  },
+  {
+   "q": "Traduci: «una bella casa»",
+   "a": "una casa bonita"
+  }
+ ],
+ "tip": "In Spagna \"piso\" è l'appartamento in un condominio e \"casa\" è di solito una casa indipendente. Gli affitti si pagano ogni mese e spesso la luce, l'acqua e il gas sono a parte."
+}

@@ -1,0 +1,655 @@
+{
+ "n": 38,
+ "title": "Nomi utili 2",
+ "intro": "In questa lezione impari 50 nomi utili del lavoro, dello studio e della tecnologia: riunione, contratto, file, esame, esperto e altri. Impari anche a riconoscere participi e gerundi, che trovi spesso nei testi scritti. Ti serve per capire e scrivere messaggi di lavoro.",
+ "words": [
+  {
+   "w": "труд",
+   "tr": "trut",
+   "it": "fatica, lavoro",
+   "pos": "n",
+   "note": "m.; gen. труда́",
+   "ex": "Э́то результа́т до́лгого труда́.",
+   "ex_it": "È il risultato di un lungo lavoro."
+  },
+  {
+   "w": "устро́йство",
+   "tr": "ustròistva",
+   "it": "dispositivo, apparecchio",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то устро́йство о́чень просто́е.",
+   "ex_it": "Questo apparecchio è molto semplice."
+  },
+  {
+   "w": "шум",
+   "tr": "shum",
+   "it": "rumore",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я не люблю́ шум.",
+   "ex_it": "Non mi piace il rumore."
+  },
+  {
+   "w": "зада́ча",
+   "tr": "zadàcia",
+   "it": "compito, problema",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то непроста́я зада́ча.",
+   "ex_it": "Non è un compito semplice."
+  },
+  {
+   "w": "извине́ние",
+   "tr": "izvinènie",
+   "it": "scusa",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Прими́те мои́ извине́ния.",
+   "ex_it": "Accetti le mie scuse."
+  },
+  {
+   "w": "сме́на",
+   "tr": "smèna",
+   "it": "turno, cambio",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У меня́ ночна́я сме́на.",
+   "ex_it": "Ho il turno di notte."
+  },
+  {
+   "w": "учени́к",
+   "tr": "ucinìk",
+   "it": "allievo, alunno",
+   "pos": "n",
+   "note": "m.; pl. ученики́",
+   "ex": "Он мой лу́чший учени́к.",
+   "ex_it": "È il mio miglior allievo."
+  },
+  {
+   "w": "ко́пия",
+   "tr": "kòpiia",
+   "it": "copia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Мне нужна́ ко́пия докуме́нта.",
+   "ex_it": "Mi serve una copia del documento."
+  },
+  {
+   "w": "ве́рсия",
+   "tr": "vèrsiia",
+   "it": "versione",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то но́вая ве́рсия програ́ммы.",
+   "ex_it": "È la nuova versione del programma."
+  },
+  {
+   "w": "слеза́",
+   "tr": "slizà",
+   "it": "lacrima",
+   "pos": "n",
+   "note": "f.; pl. слёзы",
+   "ex": "У неё на глаза́х слёзы.",
+   "ex_it": "Ha le lacrime agli occhi."
+  },
+  {
+   "w": "нау́ка",
+   "tr": "naùka",
+   "it": "scienza",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Я люблю́ нау́ку и те́хнику.",
+   "ex_it": "Mi piacciono la scienza e la tecnica."
+  },
+  {
+   "w": "собра́ние",
+   "tr": "sabrànie",
+   "it": "riunione, assemblea",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Собра́ние начина́ется в де́сять.",
+   "ex_it": "La riunione inizia alle dieci."
+  },
+  {
+   "w": "ма́стер",
+   "tr": "màstir",
+   "it": "maestro, esperto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Он ма́стер своего́ де́ла.",
+   "ex_it": "È un maestro del suo mestiere."
+  },
+  {
+   "w": "реа́льность",
+   "tr": "riàl'nast'",
+   "it": "realtà",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то и есть реа́льность.",
+   "ex_it": "Questa è la realtà."
+  },
+  {
+   "w": "мно́жество",
+   "tr": "mnòzhistva",
+   "it": "moltitudine, molti",
+   "pos": "n",
+   "note": "n.",
+   "ex": "У нас мно́жество иде́й.",
+   "ex_it": "Abbiamo moltissime idee."
+  },
+  {
+   "w": "крик",
+   "tr": "krik",
+   "it": "grido",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я услы́шал крик.",
+   "ex_it": "Ho sentito un grido."
+  },
+  {
+   "w": "исключе́ние",
+   "tr": "iskliucènie",
+   "it": "eccezione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то исключе́ние из пра́вила.",
+   "ex_it": "È un'eccezione alla regola."
+  },
+  {
+   "w": "интервью́",
+   "tr": "intirviù",
+   "it": "intervista",
+   "pos": "n",
+   "note": "n.; indeclinabile",
+   "ex": "Я чита́ю интервью́ в журна́ле.",
+   "ex_it": "Leggo un'intervista su una rivista."
+  },
+  {
+   "w": "учёный",
+   "tr": "uciònyi",
+   "it": "scienziato",
+   "pos": "n",
+   "note": "m.; anche aggettivo «istruito»",
+   "ex": "Мой друг — учёный.",
+   "ex_it": "Il mio amico è uno scienziato."
+  },
+  {
+   "w": "студе́нт",
+   "tr": "studènt",
+   "it": "studente",
+   "pos": "n",
+   "note": "m.; f. студе́нтка",
+   "ex": "Я студе́нт университе́та.",
+   "ex_it": "Sono studente universitario."
+  },
+  {
+   "w": "рекла́ма",
+   "tr": "riklàma",
+   "it": "pubblicità",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Я не люблю́ рекла́му.",
+   "ex_it": "Non mi piace la pubblicità."
+  },
+  {
+   "w": "запи́ска",
+   "tr": "zapìska",
+   "it": "biglietto, nota",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Он оста́вил запи́ску на столе́.",
+   "ex_it": "Ha lasciato un biglietto sul tavolo."
+  },
+  {
+   "w": "созда́ние",
+   "tr": "sazdànie",
+   "it": "creazione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Созда́ние са́йта занима́ет неде́лю.",
+   "ex_it": "La creazione del sito richiede una settimana."
+  },
+  {
+   "w": "необходи́мость",
+   "tr": "niapkhadìmast'",
+   "it": "necessità",
+   "pos": "n",
+   "note": "f.",
+   "ex": "В э́том нет необходи́мости.",
+   "ex_it": "Non ce n'è bisogno."
+  },
+  {
+   "w": "файл",
+   "tr": "fail",
+   "it": "file",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я отпра́вил тебе́ файл.",
+   "ex_it": "Ti ho mandato il file."
+  },
+  {
+   "w": "охра́нник",
+   "tr": "akhrànnik",
+   "it": "guardia, addetto alla sicurezza",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Охра́нник стои́т у вхо́да.",
+   "ex_it": "La guardia sta all'ingresso."
+  },
+  {
+   "w": "обя́занность",
+   "tr": "abiàzannast'",
+   "it": "dovere, compito",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то моя́ обя́занность.",
+   "ex_it": "È mio dovere."
+  },
+  {
+   "w": "реа́кция",
+   "tr": "riàktsiia",
+   "it": "reazione",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У него́ бы́страя реа́кция.",
+   "ex_it": "Ha una reazione rapida."
+  },
+  {
+   "w": "одино́чество",
+   "tr": "adinòcistva",
+   "it": "solitudine",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Одино́чество — э́то тру́дно.",
+   "ex_it": "La solitudine è difficile."
+  },
+  {
+   "w": "экза́мен",
+   "tr": "egzàmin",
+   "it": "esame",
+   "pos": "n",
+   "note": "m.",
+   "ex": "За́втра у меня́ экза́мен.",
+   "ex_it": "Domani ho un esame."
+  },
+  {
+   "w": "край",
+   "tr": "krai",
+   "it": "bordo, regione",
+   "pos": "n",
+   "note": "m.; на краю́ = sul bordo",
+   "ex": "Он живёт на краю́ го́рода.",
+   "ex_it": "Vive ai margini della città."
+  },
+  {
+   "w": "до́лжность",
+   "tr": "dòlzhnast'",
+   "it": "posizione, incarico",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У него́ хоро́шая до́лжность.",
+   "ex_it": "Ha un buon incarico."
+  },
+  {
+   "w": "сте́пень",
+   "tr": "stèpin'",
+   "it": "grado",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то высо́кая сте́пень ри́ска.",
+   "ex_it": "È un alto grado di rischio."
+  },
+  {
+   "w": "ме́неджер",
+   "tr": "mènidzhir",
+   "it": "manager, responsabile",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мой брат рабо́тает ме́неджером.",
+   "ex_it": "Mio fratello lavora come manager."
+  },
+  {
+   "w": "рабо́тник",
+   "tr": "rabòtnik",
+   "it": "lavoratore",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Он хоро́ший рабо́тник.",
+   "ex_it": "È un buon lavoratore."
+  },
+  {
+   "w": "грязь",
+   "tr": "grias'",
+   "it": "sporcizia, fango",
+   "pos": "n",
+   "note": "f.",
+   "ex": "На у́лице грязь.",
+   "ex_it": "In strada c'è fango."
+  },
+  {
+   "w": "основа́ние",
+   "tr": "asnavànie",
+   "it": "base, motivo",
+   "pos": "n",
+   "note": "n.",
+   "ex": "У нас есть основа́ние ве́рить.",
+   "ex_it": "Abbiamo motivo di credere."
+  },
+  {
+   "w": "после́дствие",
+   "tr": "paslètstvie",
+   "it": "conseguenza",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Э́то име́ет серьёзные после́дствия.",
+   "ex_it": "Questo ha gravi conseguenze."
+  },
+  {
+   "w": "впечатле́ние",
+   "tr": "fpiciatlènie",
+   "it": "impressione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Он произвёл хоро́шее впечатле́ние.",
+   "ex_it": "Ha fatto una buona impressione."
+  },
+  {
+   "w": "прису́тствие",
+   "tr": "prissùtstvie",
+   "it": "presenza",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Ва́ше прису́тствие обяза́тельно.",
+   "ex_it": "La vostra presenza è obbligatoria."
+  },
+  {
+   "w": "измене́ние",
+   "tr": "izminènie",
+   "it": "cambiamento",
+   "pos": "n",
+   "note": "n.",
+   "ex": "В расписа́нии есть измене́ния.",
+   "ex_it": "Ci sono cambiamenti nell'orario."
+  },
+  {
+   "w": "догово́р",
+   "tr": "dagavòr",
+   "it": "accordo, contratto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мы подписа́ли догово́р.",
+   "ex_it": "Abbiamo firmato il contratto."
+  },
+  {
+   "w": "сту́дия",
+   "tr": "stùdiia",
+   "it": "studio",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Моя́ сту́дия на тре́тьем этаже́.",
+   "ex_it": "Il mio studio è al terzo piano."
+  },
+  {
+   "w": "про́сьба",
+   "tr": "pròz'ba",
+   "it": "richiesta",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У меня́ к вам про́сьба.",
+   "ex_it": "Ho una richiesta per lei."
+  },
+  {
+   "w": "экспе́рт",
+   "tr": "ekspèrt",
+   "it": "esperto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Он экспе́рт по пита́нию.",
+   "ex_it": "È un esperto di alimentazione."
+  },
+  {
+   "w": "трево́га",
+   "tr": "trivòga",
+   "it": "allarme, ansia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "У неё трево́га за сы́на.",
+   "ex_it": "È in ansia per il figlio."
+  },
+  {
+   "w": "страсть",
+   "tr": "strast'",
+   "it": "passione",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Му́зыка — моя́ страсть.",
+   "ex_it": "La musica è la mia passione."
+  },
+  {
+   "w": "техноло́гия",
+   "tr": "tikhnalòghiia",
+   "it": "tecnologia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Но́вые техноло́гии помога́ют нам.",
+   "ex_it": "Le nuove tecnologie ci aiutano."
+  },
+  {
+   "w": "призна́ние",
+   "tr": "priznànie",
+   "it": "riconoscimento, confessione",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Он получи́л призна́ние за рабо́ту.",
+   "ex_it": "Ha ottenuto un riconoscimento per il lavoro."
+  },
+  {
+   "w": "объе́кт",
+   "tr": "abièkt",
+   "it": "oggetto, struttura",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Э́то строи́тельный объе́кт.",
+   "ex_it": "È un cantiere."
+  }
+ ],
+ "grammar": {
+  "title": "Riconoscere participi e gerundi",
+  "text": [
+   "Nei testi scritti trovi forme che sembrano aggettivi o avverbi ma vengono da un verbo: sono participi e gerundi. Per ora basta riconoscerli.",
+   "Il participio descrive un nome: «челове́к, чита́ющий кни́гу» (la persona che legge un libro). Il gerundio descrive un'azione fatta nello stesso momento: «слу́шая му́зыку» (ascoltando musica). Il gerundio non cambia mai.",
+   "Come riconoscerli: il participio presente finisce in -ющий, -ящий; il passivo in -нны́й, -ты́й; il gerundio imperfettivo in -я o -а; il gerundio perfettivo in -в."
+  ],
+  "table": {
+   "head": [
+    "Forma",
+    "Finale",
+    "Esempio",
+    "Significato"
+   ],
+   "rows": [
+    [
+     "participio presente",
+     "-ющий, -ящий",
+     "чита́ющий",
+     "che legge"
+    ],
+    [
+     "participio passato",
+     "-вши́й",
+     "чита́вший",
+     "che leggeva"
+    ],
+    [
+     "participio passivo",
+     "-нны́й, -ты́й",
+     "прочи́танный",
+     "letto"
+    ],
+    [
+     "gerundio imperfettivo",
+     "-я, -а",
+     "чита́я",
+     "leggendo"
+    ],
+    [
+     "gerundio perfettivo",
+     "-в",
+     "прочита́в",
+     "dopo aver letto"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Челове́к, чита́ющий кни́гу, — мой друг.",
+    "it": "La persona che legge un libro è un mio amico."
+   },
+   {
+    "t": "Он идёт, слу́шая му́зыку.",
+    "it": "Cammina ascoltando musica."
+   },
+   {
+    "t": "Прочита́в письмо́, она́ улыбну́лась.",
+    "it": "Dopo aver letto la lettera, ha sorriso."
+   },
+   {
+    "t": "Э́то кни́га, напи́санная мои́м дру́гом.",
+    "it": "È un libro scritto da un mio amico."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Prima della riunione",
+  "lines": [
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Здра́вствуйте! Собра́ние начина́ется в де́сять?",
+    "it": "Buongiorno! La riunione inizia alle dieci?"
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Да. Мне ещё нужна́ ко́пия догово́ра.",
+    "it": "Sì. Mi serve ancora una copia del contratto."
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Я отпра́влю вам файл. Э́то после́дняя ве́рсия.",
+    "it": "Le mando il file. È l'ultima versione."
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Спаси́бо. А кто бу́дет на собра́нии?",
+    "it": "Grazie. E chi ci sarà alla riunione?"
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Ме́неджер и два экспе́рта. Ва́ше прису́тствие обяза́тельно.",
+    "it": "Il manager e due esperti. La sua presenza è obbligatoria."
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Я понима́ю. Э́то моя́ обя́занность.",
+    "it": "Capisco. È mio dovere."
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Прости́те за шум, в сту́дии идёт ремо́нт.",
+    "it": "Scusi il rumore, nello studio ci sono lavori in corso."
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Не беда́! У меня́ есть запи́ска с вопро́сами.",
+    "it": "Non fa niente! Ho un biglietto con le domande."
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Отли́чно. Тогда́ у нас не бу́дет пробле́м.",
+    "it": "Ottimo. Allora non avremo problemi."
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Наде́юсь. Но я немно́го волну́юсь.",
+    "it": "Spero. Ma sono un po' agitato."
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Не волну́йтесь! Всё бу́дет хорошо́.",
+    "it": "Non si preoccupi! Andrà tutto bene."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Когда́ начина́ется собра́ние?",
+   "it": "Quando inizia la riunione?"
+  },
+  {
+   "t": "Мне нужна́ ко́пия догово́ра.",
+   "it": "Mi serve una copia del contratto."
+  },
+  {
+   "t": "Я отпра́вил вам файл.",
+   "it": "Le ho mandato il file."
+  },
+  {
+   "t": "У меня́ к вам про́сьба.",
+   "it": "Ho una richiesta per lei."
+  },
+  {
+   "t": "Извини́те за шум.",
+   "it": "Scusi per il rumore."
+  },
+  {
+   "t": "Э́то моя́ обя́занность.",
+   "it": "È mio dovere."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Domani ho un esame.»",
+   "a": "За́втра у меня́ экза́мен."
+  },
+  {
+   "q": "Traduci: «Mi serve una copia del contratto.»",
+   "a": "Мне нужна́ ко́пия догово́ра."
+  },
+  {
+   "q": "Completa: «Собра́ние начина́ется в ___.» (dieci)",
+   "a": "Собра́ние начина́ется в де́сять."
+  },
+  {
+   "q": "Traduci: «Ti ho mandato il file.»",
+   "a": "Я отпра́вил тебе́ файл."
+  },
+  {
+   "q": "Riconosci: «слу́шая» è participio o gerundio? Traduci «ascoltando».",
+   "a": "Слу́шая è un gerundio: «ascoltando»."
+  },
+  {
+   "q": "Traduci: «Ho una richiesta per lei.»",
+   "a": "У меня́ к вам про́сьба."
+  },
+  {
+   "q": "Traduci: «Ha un buon incarico.»",
+   "a": "У него́ хоро́шая до́лжность."
+  },
+  {
+   "q": "Traduci: «Non ce n'è bisogno.»",
+   "a": "В э́том нет необходи́мости."
+  }
+ ],
+ "tip": "Il suffisso -ние (собра́ние, измене́ние, призна́ние) forma molti nomi astratti neutri: li riconosci subito, e il genere è sempre neutro. Per i participi non serve saperli formare ora: impara a riconoscere i finali -ющий, -нный e il gerundio in -я."
+}

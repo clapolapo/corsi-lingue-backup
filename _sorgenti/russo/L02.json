@@ -1,0 +1,637 @@
+{
+ "n": 2,
+ "title": "Dove, quando, come",
+ "intro": "In questa lezione impari le parole per chiedere e orientarti: dove, quando, come, quanto, perché. Con queste sai chiedere informazioni, orari e indicazioni, utili ogni giorno in palestra e in viaggio.",
+ "words": [
+  {
+   "w": "что",
+   "tr": "shto",
+   "it": "che, cosa",
+   "pos": "pron",
+   "note": "Si pronuncia «shto»",
+   "ex": "Что э́то?",
+   "ex_it": "Che cos'è?"
+  },
+  {
+   "w": "как",
+   "tr": "kak",
+   "it": "come",
+   "pos": "adv",
+   "note": "",
+   "ex": "Как вас зову́т?",
+   "ex_it": "Come si chiama?"
+  },
+  {
+   "w": "когда́",
+   "tr": "kagdà",
+   "it": "quando",
+   "pos": "adv",
+   "note": "",
+   "ex": "Когда́ ты прихо́дишь?",
+   "ex_it": "Quando vieni?"
+  },
+  {
+   "w": "кто",
+   "tr": "kto",
+   "it": "chi",
+   "pos": "pron",
+   "note": "",
+   "ex": "Кто э́то?",
+   "ex_it": "Chi è?"
+  },
+  {
+   "w": "здесь",
+   "tr": "zdies'",
+   "it": "qui",
+   "pos": "adv",
+   "note": "",
+   "ex": "Я здесь рабо́таю.",
+   "ex_it": "Lavoro qui."
+  },
+  {
+   "w": "кото́рый",
+   "tr": "katòryi",
+   "it": "che, quale",
+   "pos": "pron",
+   "note": "Pronome relativo, cambia come un aggettivo",
+   "ex": "Э́то тре́нер, кото́рый рабо́тает здесь.",
+   "ex_it": "Questo è l'allenatore che lavora qui."
+  },
+  {
+   "w": "почему́",
+   "tr": "pacimù",
+   "it": "perché",
+   "pos": "adv",
+   "note": "Solo nelle domande",
+   "ex": "Почему́ ты здесь?",
+   "ex_it": "Perché sei qui?"
+  },
+  {
+   "w": "там",
+   "tr": "tam",
+   "it": "là",
+   "pos": "adv",
+   "note": "",
+   "ex": "Он там, в за́ле.",
+   "ex_it": "Lui è là, in palestra."
+  },
+  {
+   "w": "сейча́с",
+   "tr": "siciàs",
+   "it": "adesso",
+   "pos": "adv",
+   "note": "",
+   "ex": "Сейча́с я свобо́ден.",
+   "ex_it": "Adesso sono libero."
+  },
+  {
+   "w": "где",
+   "tr": "gdie",
+   "it": "dove",
+   "pos": "adv",
+   "note": "",
+   "ex": "Где мой ключ?",
+   "ex_it": "Dov'è la mia chiave?"
+  },
+  {
+   "w": "тепе́рь",
+   "tr": "tipièr'",
+   "it": "ora",
+   "pos": "adv",
+   "note": "",
+   "ex": "Тепе́рь я зна́ю.",
+   "ex_it": "Ora lo so."
+  },
+  {
+   "w": "како́й",
+   "tr": "kakòi",
+   "it": "quale, che",
+   "pos": "pron",
+   "note": "f. кака́я, n. како́е, pl. каки́е",
+   "ex": "Како́й сего́дня день?",
+   "ex_it": "Che giorno è oggi?"
+  },
+  {
+   "w": "ли",
+   "tr": "li",
+   "it": "se, particella della domanda",
+   "pos": "part",
+   "note": "Va dopo il verbo: зна́ешь ли ты?",
+   "ex": "Зна́ешь ли ты его́?",
+   "ex_it": "Lo conosci?"
+  },
+  {
+   "w": "никогда́",
+   "tr": "nikagdà",
+   "it": "mai",
+   "pos": "adv",
+   "note": "Richiede la negazione не",
+   "ex": "Я никогда́ не опа́здываю.",
+   "ex_it": "Non arrivo mai in ritardo."
+  },
+  {
+   "w": "тогда́",
+   "tr": "tagdà",
+   "it": "allora",
+   "pos": "adv",
+   "note": "",
+   "ex": "Тогда́ до за́втра.",
+   "ex_it": "Allora a domani."
+  },
+  {
+   "w": "тут",
+   "tr": "tut",
+   "it": "qui",
+   "pos": "adv",
+   "note": "Più colloquiale di здесь",
+   "ex": "Мой друг тут, в за́ле.",
+   "ex_it": "Il mio amico è qui, in palestra."
+  },
+  {
+   "w": "сего́дня",
+   "tr": "sivòdnia",
+   "it": "oggi",
+   "pos": "adv",
+   "note": "Si scrive «г» ma si legge «в»",
+   "ex": "Сего́дня я рабо́таю до ве́чера.",
+   "ex_it": "Oggi lavoro fino a sera."
+  },
+  {
+   "w": "сюда́",
+   "tr": "siudà",
+   "it": "qui, verso questo posto",
+   "pos": "adv",
+   "note": "Indica movimento verso chi parla",
+   "ex": "Иди́ сюда́, я покажу́ зал.",
+   "ex_it": "Vieni qui, ti mostro la palestra."
+  },
+  {
+   "w": "всегда́",
+   "tr": "fsigdà",
+   "it": "sempre",
+   "pos": "adv",
+   "note": "",
+   "ex": "Я всегда́ прихожу́ ра́но.",
+   "ex_it": "Arrivo sempre presto."
+  },
+  {
+   "w": "пото́м",
+   "tr": "patòm",
+   "it": "poi",
+   "pos": "adv",
+   "note": "",
+   "ex": "Снача́ла разми́нка, пото́м трениро́вка.",
+   "ex_it": "Prima il riscaldamento, poi l'allenamento."
+  },
+  {
+   "w": "заче́м",
+   "tr": "zacèm",
+   "it": "perché, a che scopo",
+   "pos": "adv",
+   "note": "",
+   "ex": "Заче́м ты э́то де́лаешь?",
+   "ex_it": "Perché lo fai?"
+  },
+  {
+   "w": "пора́",
+   "tr": "parà",
+   "it": "è ora",
+   "pos": "adv",
+   "note": "Si usa da solo: Мне пора́ = devo andare",
+   "ex": "Пора́ на трениро́вку.",
+   "ex_it": "È ora di andare all'allenamento."
+  },
+  {
+   "w": "наза́д",
+   "tr": "nazàt",
+   "it": "indietro, fa",
+   "pos": "adv",
+   "note": "Dopo un'espressione di tempo: час наза́д = un'ora fa",
+   "ex": "Он ушёл час наза́д.",
+   "ex_it": "È andato via un'ora fa."
+  },
+  {
+   "w": "куда́",
+   "tr": "kudà",
+   "it": "dove, verso dove",
+   "pos": "adv",
+   "note": "Per il movimento: где = stato, куда́ = moto",
+   "ex": "Куда́ ты идёшь?",
+   "ex_it": "Dove vai?"
+  },
+  {
+   "w": "ско́лько",
+   "tr": "skòl'ka",
+   "it": "quanto, quanti",
+   "pos": "adv",
+   "note": "",
+   "ex": "Ско́лько сто́ит абонеме́нт?",
+   "ex_it": "Quanto costa l'abbonamento?"
+  },
+  {
+   "w": "сно́ва",
+   "tr": "snòva",
+   "it": "di nuovo",
+   "pos": "adv",
+   "note": "",
+   "ex": "Мы сно́ва здесь.",
+   "ex_it": "Siamo di nuovo qui."
+  },
+  {
+   "w": "ра́зве",
+   "tr": "ràzvie",
+   "it": "davvero?",
+   "pos": "part",
+   "note": "Esprime sorpresa",
+   "ex": "Ра́зве ты не зна́ешь?",
+   "ex_it": "Davvero non lo sai?"
+  },
+  {
+   "w": "туда́",
+   "tr": "tudà",
+   "it": "là, verso quel posto",
+   "pos": "adv",
+   "note": "Indica movimento verso un altro luogo",
+   "ex": "Мы идём туда́ ве́чером.",
+   "ex_it": "Ci andiamo di sera."
+  },
+  {
+   "w": "за́втра",
+   "tr": "zàftra",
+   "it": "domani",
+   "pos": "adv",
+   "note": "",
+   "ex": "За́втра я рабо́таю.",
+   "ex_it": "Domani lavoro."
+  },
+  {
+   "w": "отсю́да",
+   "tr": "atsiùda",
+   "it": "da qui",
+   "pos": "adv",
+   "note": "",
+   "ex": "Отсю́да до за́ла пять мину́т.",
+   "ex_it": "Da qui alla palestra ci sono cinque minuti."
+  },
+  {
+   "w": "отку́да",
+   "tr": "atkùda",
+   "it": "da dove",
+   "pos": "adv",
+   "note": "",
+   "ex": "Отку́да вы?",
+   "ex_it": "Di dove siete?"
+  },
+  {
+   "w": "ско́ро",
+   "tr": "skòra",
+   "it": "presto, tra poco",
+   "pos": "adv",
+   "note": "",
+   "ex": "Ско́ро я приду́.",
+   "ex_it": "Arrivo tra poco."
+  },
+  {
+   "w": "иногда́",
+   "tr": "inagdà",
+   "it": "a volte",
+   "pos": "adv",
+   "note": "",
+   "ex": "Иногда́ я бегу́ ве́чером.",
+   "ex_it": "A volte corro di sera."
+  },
+  {
+   "w": "вчера́",
+   "tr": "fcirà",
+   "it": "ieri",
+   "pos": "adv",
+   "note": "",
+   "ex": "Вчера́ я был в за́ле.",
+   "ex_it": "Ieri ero in palestra."
+  },
+  {
+   "w": "до́лго",
+   "tr": "dòlga",
+   "it": "a lungo",
+   "pos": "adv",
+   "note": "",
+   "ex": "Я до́лго жду авто́бус.",
+   "ex_it": "Aspetto l'autobus da molto."
+  },
+  {
+   "w": "давно́",
+   "tr": "davnò",
+   "it": "da tanto tempo",
+   "pos": "adv",
+   "note": "",
+   "ex": "Мы давно́ зна́ем друг дру́га.",
+   "ex_it": "Ci conosciamo da tanto tempo."
+  },
+  {
+   "w": "ве́чером",
+   "tr": "vièciram",
+   "it": "di sera",
+   "pos": "adv",
+   "note": "",
+   "ex": "Ве́чером я до́ма.",
+   "ex_it": "Di sera sono a casa."
+  },
+  {
+   "w": "опя́ть",
+   "tr": "apiàt'",
+   "it": "di nuovo",
+   "pos": "adv",
+   "note": "",
+   "ex": "Опя́ть идёт дождь.",
+   "ex_it": "Piove di nuovo."
+  },
+  {
+   "w": "снача́ла",
+   "tr": "snaciàla",
+   "it": "prima, all'inizio",
+   "pos": "adv",
+   "note": "",
+   "ex": "Снача́ла я бегу́, пото́м рабо́таю.",
+   "ex_it": "Prima corro, poi lavoro."
+  },
+  {
+   "w": "но́чью",
+   "tr": "nòc'iu",
+   "it": "di notte",
+   "pos": "adv",
+   "note": "Dal sostantivo ночь (notte)",
+   "ex": "Но́чью я сплю.",
+   "ex_it": "Di notte dormo."
+  },
+  {
+   "w": "сра́зу",
+   "tr": "sràzu",
+   "it": "subito",
+   "pos": "adv",
+   "note": "",
+   "ex": "Приходи́ сра́зу по́сле рабо́ты.",
+   "ex_it": "Vieni subito dopo il lavoro."
+  },
+  {
+   "w": "вон",
+   "tr": "von",
+   "it": "ecco là",
+   "pos": "part",
+   "note": "Per indicare qualcosa di lontano",
+   "ex": "Вон там мой тре́нер.",
+   "ex_it": "Ecco là il mio allenatore."
+  },
+  {
+   "w": "наско́лько",
+   "tr": "naskòl'ka",
+   "it": "quanto, fino a che punto",
+   "pos": "adv",
+   "note": "",
+   "ex": "Наско́лько э́то далеко́?",
+   "ex_it": "Quanto è lontano?"
+  },
+  {
+   "w": "где-то",
+   "tr": "gdièta",
+   "it": "da qualche parte",
+   "pos": "adv",
+   "note": "",
+   "ex": "Мой телефо́н где-то здесь.",
+   "ex_it": "Il mio telefono è qui da qualche parte."
+  },
+  {
+   "w": "неуже́ли",
+   "tr": "niuzhèli",
+   "it": "davvero?",
+   "pos": "part",
+   "note": "Esprime forte sorpresa",
+   "ex": "Неуже́ли ты не уста́л?",
+   "ex_it": "Davvero non sei stanco?"
+  },
+  {
+   "w": "чей",
+   "tr": "cei",
+   "it": "di chi",
+   "pos": "pron",
+   "note": "f. чья, n. чьё, pl. чьи",
+   "ex": "Чей э́то ключ?",
+   "ex_it": "Di chi è questa chiave?"
+  },
+  {
+   "w": "никуда́",
+   "tr": "nikudà",
+   "it": "da nessuna parte",
+   "pos": "adv",
+   "note": "Richiede la negazione не",
+   "ex": "Я никуда́ не иду́.",
+   "ex_it": "Non vado da nessuna parte."
+  },
+  {
+   "w": "отту́да",
+   "tr": "attùda",
+   "it": "da là",
+   "pos": "adv",
+   "note": "",
+   "ex": "Они́ иду́т отту́да.",
+   "ex_it": "Vengono da là."
+  },
+  {
+   "w": "везде́",
+   "tr": "vizdiè",
+   "it": "dappertutto",
+   "pos": "adv",
+   "note": "",
+   "ex": "В э́том за́ле везде́ чи́сто.",
+   "ex_it": "In questa palestra è pulito dappertutto."
+  },
+  {
+   "w": "повсю́ду",
+   "tr": "pafsiùdu",
+   "it": "ovunque",
+   "pos": "adv",
+   "note": "",
+   "ex": "Тут повсю́ду зерка́ла.",
+   "ex_it": "Qui ci sono specchi ovunque."
+  }
+ ],
+ "grammar": {
+  "title": "Il genere dei nomi e «questo / questa»",
+  "text": [
+   "Ogni nome russo ha un genere: maschile, femminile o neutro. Di solito lo capisci dalla fine della parola: consonante = maschile (зал), -а o -я = femminile (су́мка), -о o -е = neutro (окно́).",
+   "La parola «questo» cambia con il genere: э́тот (maschile), э́та (femminile), э́то (neutro). Anche мой, твой, наш seguono il genere: мой зал, моя́ су́мка, моё окно́.",
+   "Attenzione ai nomi in -ь (мя́гкий знак): possono essere maschili (день) o femminili (ночь). Il genere di questi nomi va imparato con la parola."
+  ],
+  "table": {
+   "head": [
+    "Genere",
+    "Finale tipica",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "Maschile",
+     "consonante, -й, -ь",
+     "э́тот зал"
+    ],
+    [
+     "Femminile",
+     "-а, -я",
+     "э́та су́мка"
+    ],
+    [
+     "Neutro",
+     "-о, -е",
+     "э́то окно́"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Э́тот зал большо́й.",
+    "it": "Questa palestra è grande."
+   },
+   {
+    "t": "Э́та су́мка но́вая.",
+    "it": "Questa borsa è nuova."
+   },
+   {
+    "t": "Э́то окно́ откры́то.",
+    "it": "Questa finestra è aperta."
+   },
+   {
+    "t": "Э́то мой тре́нер.",
+    "it": "Questo è il mio allenatore."
+   },
+   {
+    "t": "Э́то моя́ маши́на.",
+    "it": "Questa è la mia macchina."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Dov'è la palestra?",
+  "lines": [
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Извини́те, где здесь спортза́л?",
+    "it": "Scusi, dov'è la palestra qui?"
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Он там, ря́дом с па́рком.",
+    "it": "È là, vicino al parco."
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Спаси́бо! Когда́ он откры́т?",
+    "it": "Grazie! Quando apre?"
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Он откры́т ка́ждый день.",
+    "it": "È aperto ogni giorno."
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "А ско́лько сто́ит абонеме́нт?",
+    "it": "E quanto costa l'abbonamento?"
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Не зна́ю. Спроси́те у тре́нера.",
+    "it": "Non lo so. Chieda all'allenatore."
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Хорошо́. Вы там рабо́таете?",
+    "it": "Bene. Lavora lì?"
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Да, я там тре́нер. Приходи́те за́втра!",
+    "it": "Sì, lì sono allenatore. Venga domani!"
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Обяза́тельно! Вы всегда́ там?",
+    "it": "Certamente! È sempre lì?"
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Да, ка́ждый день с утра́.",
+    "it": "Sì, ogni giorno dalla mattina."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Где туале́т?",
+   "it": "Dov'è il bagno?"
+  },
+  {
+   "t": "Ско́лько э́то сто́ит?",
+   "it": "Quanto costa?"
+  },
+  {
+   "t": "Когда́ вы открыва́етесь?",
+   "it": "Quando aprite?"
+  },
+  {
+   "t": "Как дела́?",
+   "it": "Come va?"
+  },
+  {
+   "t": "Куда́ идти́?",
+   "it": "Dove si va?"
+  },
+  {
+   "t": "Почему́ нет?",
+   "it": "Perché no?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Dove sei adesso?»",
+   "a": "Где ты сейча́с?"
+  },
+  {
+   "q": "Traduci: «Quanto costa?»",
+   "a": "Ско́лько э́то сто́ит?"
+  },
+  {
+   "q": "Completa: ___ вы рабо́таете? (dove, stato)",
+   "a": "Где вы рабо́таете?"
+  },
+  {
+   "q": "Completa: ___ ты идёшь? (dove, moto)",
+   "a": "Куда́ ты идёшь?"
+  },
+  {
+   "q": "Scegli: ___ су́мка. (э́тот / э́та / э́то)",
+   "a": "Э́та су́мка."
+  },
+  {
+   "q": "Traduci: «Domani sono qui.»",
+   "a": "За́втра я здесь."
+  },
+  {
+   "q": "Traduci: «Non vado mai in palestra di sera.»",
+   "a": "Я никогда́ не иду́ в зал ве́чером."
+  },
+  {
+   "q": "Completa: Мне ___. (è ora)",
+   "a": "Мне пора́."
+  }
+ ],
+ "tip": "In russo si distingue tra stare e andare: где? e здесь, там per lo stato, куда́?, сюда́, туда́ per il movimento. Dire «Где ты идёшь?» è un errore tipico degli italiani: si dice «Куда́ ты идёшь?»."
+}

@@ -1,0 +1,597 @@
+{
+ "n": 26,
+ "title": "Comunicare",
+ "intro": "In questa lezione impari 50 parole per comunicare: telefonare, informare, chiacchierare, raccontare. Impari anche il superlativo: il più... e il moltissimo con -ísimo. Ti serve per dare notizie, scherzare e farti capire con più forza.",
+ "words": [
+  {
+   "w": "la razón",
+   "it": "ragione",
+   "pos": "n",
+   "note": "f. «Tener razón» = avere ragione",
+   "ex": "Tienes razón, me equivoqué.",
+   "ex_it": "Hai ragione, mi sono sbagliato."
+  },
+  {
+   "w": "la idea",
+   "it": "idea",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Es una idea muy buena.",
+   "ex_it": "È un'ottima idea."
+  },
+  {
+   "w": "justo",
+   "it": "giusto, equo",
+   "pos": "adj",
+   "note": "f. justa. Come avverbio: «appena»",
+   "ex": "Es un precio justo.",
+   "ex_it": "È un prezzo giusto."
+  },
+  {
+   "w": "la foto",
+   "it": "foto",
+   "pos": "n",
+   "note": "f. Abbreviazione di «fotografía». Femminile",
+   "ex": "Te mando una foto del gimnasio.",
+   "ex_it": "Ti mando una foto della palestra."
+  },
+  {
+   "w": "el secreto",
+   "it": "segreto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Es un secreto, no lo digas.",
+   "ex_it": "È un segreto, non dirlo."
+  },
+  {
+   "w": "la noticia",
+   "it": "notizia",
+   "pos": "n",
+   "note": "f. Si usa spesso al plurale: las noticias = il telegiornale",
+   "ex": "Tengo una buena noticia.",
+   "ex_it": "Ho una buona notizia."
+  },
+  {
+   "w": "la llamada",
+   "it": "chiamata",
+   "pos": "n",
+   "note": "f. «Hacer una llamada» = fare una telefonata",
+   "ex": "Recibí una llamada importante.",
+   "ex_it": "Ho ricevuto una chiamata importante."
+  },
+  {
+   "w": "presentar",
+   "it": "presentare",
+   "pos": "v",
+   "note": "presentarse = presentarsi",
+   "ex": "Te presento a mi hermana Ana.",
+   "ex_it": "Ti presento mia sorella Ana."
+  },
+  {
+   "w": "la carta",
+   "it": "lettera, carta da gioco",
+   "pos": "n",
+   "note": "f. Anche il menù del ristorante",
+   "ex": "Escribo una carta a mi abuela.",
+   "ex_it": "Scrivo una lettera a mia nonna."
+  },
+  {
+   "w": "mentir",
+   "it": "mentire",
+   "pos": "v",
+   "note": "irregolare: miento, mientes, miente",
+   "ex": "No me mientas, por favor.",
+   "ex_it": "Non mentirmi, per favore."
+  },
+  {
+   "w": "la cámara",
+   "it": "macchina fotografica, telecamera",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Mi cámara es muy cara.",
+   "ex_it": "La mia macchina fotografica è molto cara."
+  },
+  {
+   "w": "la broma",
+   "it": "scherzo",
+   "pos": "n",
+   "note": "f. «Gastar una broma» = fare uno scherzo",
+   "ex": "Fue solo una broma.",
+   "ex_it": "Era solo uno scherzo."
+  },
+  {
+   "w": "bromear",
+   "it": "scherzare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Mi padre siempre bromea con todos.",
+   "ex_it": "Mio padre scherza sempre con tutti."
+  },
+  {
+   "w": "el contacto",
+   "it": "contatto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Seguimos en contacto por mensaje.",
+   "ex_it": "Restiamo in contatto con messaggi."
+  },
+  {
+   "w": "gritar",
+   "it": "gridare",
+   "pos": "v",
+   "note": "—",
+   "ex": "No grites, te oigo bien.",
+   "ex_it": "Non gridare, ti sento bene."
+  },
+  {
+   "w": "la mentira",
+   "it": "bugia",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Eso es una mentira.",
+   "ex_it": "Questa è una bugia."
+  },
+  {
+   "w": "el silencio",
+   "it": "silenzio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Necesito silencio para estudiar.",
+   "ex_it": "Ho bisogno di silenzio per studiare."
+  },
+  {
+   "w": "discutir",
+   "it": "discutere, litigare",
+   "pos": "v",
+   "note": "Significa anche litigare, non solo conversare",
+   "ex": "No quiero discutir contigo.",
+   "ex_it": "Non voglio litigare con te."
+  },
+  {
+   "w": "mencionar",
+   "it": "menzionare, citare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Nunca mencionó su nombre.",
+   "ex_it": "Non ha mai citato il suo nome."
+  },
+  {
+   "w": "la imagen",
+   "it": "immagine",
+   "pos": "n",
+   "note": "f. Plurale: imágenes",
+   "ex": "Esta imagen es muy bonita.",
+   "ex_it": "Questa immagine è molto bella."
+  },
+  {
+   "w": "informar",
+   "it": "informare",
+   "pos": "v",
+   "note": "informarse = informarsi",
+   "ex": "Voy a informar al cliente.",
+   "ex_it": "Informerò il cliente."
+  },
+  {
+   "w": "la radio",
+   "it": "radio",
+   "pos": "n",
+   "note": "f. Femminile: la radio",
+   "ex": "Escucho la radio por la mañana.",
+   "ex_it": "Ascolto la radio la mattina."
+  },
+  {
+   "w": "el vídeo",
+   "it": "video",
+   "pos": "n",
+   "note": "m. Anche scritto «video» senza accento",
+   "ex": "Mira este vídeo de entrenamiento.",
+   "ex_it": "Guarda questo video di allenamento."
+  },
+  {
+   "w": "avisar",
+   "it": "avvisare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Avísame cuando llegues.",
+   "ex_it": "Avvisami quando arrivi."
+  },
+  {
+   "w": "la conversación",
+   "it": "conversazione",
+   "pos": "n",
+   "note": "f. Plurale: conversaciones",
+   "ex": "Tuvimos una conversación larga.",
+   "ex_it": "Abbiamo avuto una lunga conversazione."
+  },
+  {
+   "w": "el periódico",
+   "it": "giornale",
+   "pos": "n",
+   "note": "m. Anche «el diario»",
+   "ex": "Leo el periódico en el café.",
+   "ex_it": "Leggo il giornale al bar."
+  },
+  {
+   "w": "charlar",
+   "it": "chiacchierare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Nos gusta charlar después de entrenar.",
+   "ex_it": "Ci piace chiacchierare dopo l'allenamento."
+  },
+  {
+   "w": "conectar",
+   "it": "collegare, connettere",
+   "pos": "v",
+   "note": "conectarse = collegarsi",
+   "ex": "Me conecto al wifi del gimnasio.",
+   "ex_it": "Mi collego al wifi della palestra."
+  },
+  {
+   "w": "el cuento",
+   "it": "racconto, fiaba",
+   "pos": "n",
+   "note": "m. «Un cuento para niños» = una fiaba",
+   "ex": "Mi madre me leía un cuento cada noche.",
+   "ex_it": "Mia madre mi leggeva un racconto ogni sera."
+  },
+  {
+   "w": "la prensa",
+   "it": "stampa",
+   "pos": "n",
+   "note": "f. «La prensa» = i giornali in generale",
+   "ex": "La prensa habla de nuestro club.",
+   "ex_it": "La stampa parla del nostro club."
+  },
+  {
+   "w": "callar",
+   "it": "tacere",
+   "pos": "v",
+   "note": "callarse = stare zitto. «¡Cállate!» = zitto!",
+   "ex": "Es mejor callar ahora.",
+   "ex_it": "È meglio tacere adesso."
+  },
+  {
+   "w": "declarar",
+   "it": "dichiarare",
+   "pos": "v",
+   "note": "—",
+   "ex": "El testigo declaró ayer.",
+   "ex_it": "Il testimone ha dichiarato ieri."
+  },
+  {
+   "w": "la declaración",
+   "it": "dichiarazione",
+   "pos": "n",
+   "note": "f. Plurale: declaraciones",
+   "ex": "La declaración fue muy corta.",
+   "ex_it": "La dichiarazione è stata molto breve."
+  },
+  {
+   "w": "el discurso",
+   "it": "discorso",
+   "pos": "n",
+   "note": "m. Quello pubblico, non la conversazione",
+   "ex": "El presidente dio un discurso.",
+   "ex_it": "Il presidente ha tenuto un discorso."
+  },
+  {
+   "w": "la revista",
+   "it": "rivista",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Compro una revista de deporte.",
+   "ex_it": "Compro una rivista di sport."
+  },
+  {
+   "w": "el móvil",
+   "it": "cellulare",
+   "pos": "n",
+   "note": "m. In America Latina: «el celular»",
+   "ex": "Mi móvil no tiene batería.",
+   "ex_it": "Il mio cellulare è scarico."
+  },
+  {
+   "w": "la fotografía",
+   "it": "fotografia",
+   "pos": "n",
+   "note": "f. Abbreviazione: «foto»",
+   "ex": "Me gusta la fotografía.",
+   "ex_it": "Mi piace la fotografia."
+  },
+  {
+   "w": "interrumpir",
+   "it": "interrompere",
+   "pos": "v",
+   "note": "—",
+   "ex": "Perdona, no quiero interrumpir.",
+   "ex_it": "Scusa, non voglio interrompere."
+  },
+  {
+   "w": "la charla",
+   "it": "chiacchierata, conferenza",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Tuvimos una charla muy agradable.",
+   "ex_it": "Abbiamo fatto una chiacchierata molto piacevole."
+  },
+  {
+   "w": "contactar",
+   "it": "contattare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Voy a contactar con el proveedor.",
+   "ex_it": "Contatterò il fornitore."
+  },
+  {
+   "w": "el grito",
+   "it": "grido, urlo",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Oímos un grito en la calle.",
+   "ex_it": "Abbiamo sentito un grido in strada."
+  },
+  {
+   "w": "la comunicación",
+   "it": "comunicazione",
+   "pos": "n",
+   "note": "f.",
+   "ex": "La comunicación es muy importante.",
+   "ex_it": "La comunicazione è molto importante."
+  },
+  {
+   "w": "el chiste",
+   "it": "barzelletta",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Mi tío cuenta chistes muy malos.",
+   "ex_it": "Mio zio racconta barzellette molto brutte."
+  },
+  {
+   "w": "comunicar",
+   "it": "comunicare",
+   "pos": "v",
+   "note": "comunicarse = mettersi in contatto",
+   "ex": "Nos comunicamos por correo electrónico.",
+   "ex_it": "Comunichiamo per posta elettronica."
+  },
+  {
+   "w": "el aviso",
+   "it": "avviso",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Hay un aviso en la puerta.",
+   "ex_it": "C'è un avviso sulla porta."
+  },
+  {
+   "w": "describir",
+   "it": "descrivere",
+   "pos": "v",
+   "note": "Participio irregolare: descrito",
+   "ex": "¿Puedes describir al ladrón?",
+   "ex_it": "Puoi descrivere il ladro?"
+  },
+  {
+   "w": "el comentario",
+   "it": "commento",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Gracias por tu comentario.",
+   "ex_it": "Grazie per il tuo commento."
+  },
+  {
+   "w": "la discusión",
+   "it": "discussione, litigio",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Fue una discusión tonta.",
+   "ex_it": "È stata una discussione sciocca."
+  },
+  {
+   "w": "anunciar",
+   "it": "annunciare",
+   "pos": "v",
+   "note": "—",
+   "ex": "Voy a anunciar una gran noticia.",
+   "ex_it": "Annuncerò una grande notizia."
+  },
+  {
+   "w": "expresar",
+   "it": "esprimere",
+   "pos": "v",
+   "note": "expresarse = esprimersi",
+   "ex": "Es difícil expresar lo que siento.",
+   "ex_it": "È difficile esprimere quello che provo."
+  }
+ ],
+ "grammar": {
+  "title": "Il superlativo",
+  "text": [
+   "Il superlativo relativo si forma con l'articolo + «más» + aggettivo: «el más grande», «la más rápida». Dopo si mette «de» (non «di»): «Es el más alto de la clase». Con «menos» significa il meno: «el menos caro».",
+   "Il superlativo assoluto, cioè «molto, moltissimo», si forma in due modi: con «muy» («muy bueno») oppure aggiungendo -ísimo all'aggettivo: bueno → buenísimo, caro → carísimo, rápido → rapidísimo. Si toglie la vocale finale e si aggiunge -ísimo (-ísima, -ísimos, -ísimas).",
+   "Alcuni aggettivi cambiano ortografia: fácil → facilísimo, difícil → dificilísimo, rico → riquísimo, largo → larguísimo."
+  ],
+  "table": {
+   "head": [
+    "Aggettivo",
+    "Muy + aggettivo",
+    "Superlativo con -ísimo"
+   ],
+   "rows": [
+    [
+     "bueno",
+     "muy bueno",
+     "buenísimo"
+    ],
+    [
+     "caro",
+     "muy caro",
+     "carísimo"
+    ],
+    [
+     "rápido",
+     "muy rápido",
+     "rapidísimo"
+    ],
+    [
+     "difícil",
+     "muy difícil",
+     "dificilísimo"
+    ],
+    [
+     "rico",
+     "muy rico",
+     "riquísimo"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Es el gimnasio más grande de la ciudad.",
+    "it": "È la palestra più grande della città."
+   },
+   {
+    "t": "Esta es la noticia más importante.",
+    "it": "Questa è la notizia più importante."
+   },
+   {
+    "t": "La comida está riquísima.",
+    "it": "Il cibo è buonissimo."
+   },
+   {
+    "t": "Mi móvil es el más caro de todos.",
+    "it": "Il mio cellulare è il più caro di tutti."
+   },
+   {
+    "t": "Fue una charla larguísima.",
+    "it": "È stata una chiacchierata lunghissima."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Una telefonata importante",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Cristina",
+    "t": "Hola, Raúl. ¿Me escuchas bien? Tengo una noticia.",
+    "it": "Ciao, Raúl. Mi senti bene? Ho una notizia."
+   },
+   {
+    "s": "B",
+    "name": "Raúl",
+    "t": "Sí, te escucho. ¿Es una buena noticia?",
+    "it": "Sì, ti sento. È una buona notizia?"
+   },
+   {
+    "s": "A",
+    "name": "Cristina",
+    "t": "¡Buenísima! Salimos en la revista más famosa de deporte.",
+    "it": "Bellissima! Siamo sulla rivista sportiva più famosa."
+   },
+   {
+    "s": "B",
+    "name": "Raúl",
+    "t": "¿De verdad? No me mientas, ¡no es una broma!",
+    "it": "Davvero? Non mentirmi, non è uno scherzo!"
+   },
+   {
+    "s": "A",
+    "name": "Cristina",
+    "t": "No, es verdad. Una periodista me llamó esta mañana.",
+    "it": "No, è vero. Una giornalista mi ha chiamata stamattina."
+   },
+   {
+    "s": "B",
+    "name": "Raúl",
+    "t": "¡Qué increíble! ¿Qué dijo en su comentario?",
+    "it": "Che incredibile! Che cosa ha detto nel suo commento?"
+   },
+   {
+    "s": "A",
+    "name": "Cristina",
+    "t": "Quiere hacer fotos y un vídeo del gimnasio.",
+    "it": "Vuole fare foto e un video della palestra."
+   },
+   {
+    "s": "B",
+    "name": "Raúl",
+    "t": "Perfecto. Yo preparo un discurso corto para la entrevista.",
+    "it": "Perfetto. Io preparo un discorso breve per l'intervista."
+   },
+   {
+    "s": "A",
+    "name": "Cristina",
+    "t": "Muy bien. Pero no grites de alegría, ¡que estoy en la calle!",
+    "it": "Molto bene. Ma non gridare di gioia, che sono in strada!"
+   },
+   {
+    "s": "B",
+    "name": "Raúl",
+    "t": "Ja, ja. Tranquila, te aviso cuando tenga todo listo.",
+    "it": "Ah ah. Tranquilla, ti avviso quando ho tutto pronto."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "¿Me escuchas?",
+   "it": "Mi senti?"
+  },
+  {
+   "t": "Te llamo luego.",
+   "it": "Ti chiamo dopo."
+  },
+  {
+   "t": "Envíame una foto.",
+   "it": "Mandami una foto."
+  },
+  {
+   "t": "No te oigo bien.",
+   "it": "Non ti sento bene."
+  },
+  {
+   "t": "¿Puedes repetir, por favor?",
+   "it": "Puoi ripetere, per favore?"
+  },
+  {
+   "t": "Tengo una buena noticia.",
+   "it": "Ho una buona notizia."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «È la notizia più importante.»",
+   "a": "Es la noticia más importante."
+  },
+  {
+   "q": "Trasforma con -ísimo: «muy caro» →",
+   "a": "carísimo"
+  },
+  {
+   "q": "Trasforma con -ísimo: «muy fácil» →",
+   "a": "facilísimo"
+  },
+  {
+   "q": "Completa: Mi hermana es la más alta ___ la familia.",
+   "a": "de"
+  },
+  {
+   "q": "Traduci: «Non mentirmi, per favore.»",
+   "a": "No me mientas, por favor."
+  },
+  {
+   "q": "Completa con la parola giusta: Voy a leer el ___ (giornale).",
+   "a": "periódico"
+  },
+  {
+   "q": "Traduci: «Ho una conversazione lunghissima.»",
+   "a": "Tengo una conversación larguísima."
+  },
+  {
+   "q": "Completa: Es el ___ rápido de todos. (più)",
+   "a": "más"
+  }
+ ],
+ "tip": "Gli spagnoli amano il superlativo in -ísimo, soprattutto parlando: «¡Está buenísimo!», «¡Es guapísima!». Usalo per dare entusiasmo alle tue frasi. Per «cellulare» in Spagna si dice «móvil», in America Latina «celular»."
+}

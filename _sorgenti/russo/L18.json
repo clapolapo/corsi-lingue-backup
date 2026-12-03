@@ -1,0 +1,657 @@
+{
+ "n": 18,
+ "title": "Soldi e acquisti",
+ "intro": "In questa lezione impari le parole per parlare di soldi: comprare, vendere, pagare, prezzi, conto, stipendio. Sono utili in negozio, in cassa e quando parli con i clienti della palestra. Vedi anche il dativo, che serve per dire «mi piace», «mi serve», «ho freddo».",
+ "words": [
+  {
+   "w": "сто́ить",
+   "tr": "stòit'",
+   "it": "costare",
+   "pos": "v",
+   "note": "impf.; он сто́ит; non confonderlo con стои́т (sta in piedi)",
+   "ex": "Ско́лько сто́ит абонеме́нт?",
+   "ex_it": "Quanto costa l'abbonamento?"
+  },
+  {
+   "w": "де́ньги",
+   "tr": "dièn'ghi",
+   "it": "soldi",
+   "pos": "n",
+   "note": "solo plurale; gen. де́нег",
+   "ex": "У меня́ нет де́нег.",
+   "ex_it": "Non ho soldi."
+  },
+  {
+   "w": "купи́ть",
+   "tr": "kupìt'",
+   "it": "comprare",
+   "pos": "v",
+   "note": "pf. (impf. покупа́ть); я куплю́, ты ку́пишь",
+   "ex": "Я куплю́ вам ко́фе.",
+   "ex_it": "Vi offro un caffè."
+  },
+  {
+   "w": "дорого́й",
+   "tr": "daragòi",
+   "it": "caro, costoso",
+   "pos": "adj",
+   "note": "avv. до́рого",
+   "ex": "Э́то о́чень дорого́й абонеме́нт.",
+   "ex_it": "È un abbonamento molto caro."
+  },
+  {
+   "w": "счёт",
+   "tr": "sciòt",
+   "it": "conto",
+   "pos": "n",
+   "note": "m.; pl. счета́",
+   "ex": "Принеси́те, пожа́луйста, счёт.",
+   "ex_it": "Ci porti il conto, per favore."
+  },
+  {
+   "w": "заплати́ть",
+   "tr": "zaplatìt'",
+   "it": "pagare",
+   "pos": "v",
+   "note": "pf. (impf. плати́ть); я заплачу́, ты запла́тишь",
+   "ex": "Я заплачу́ за обе́д.",
+   "ex_it": "Pago io il pranzo."
+  },
+  {
+   "w": "снять",
+   "tr": "sniat'",
+   "it": "togliere, affittare",
+   "pos": "v",
+   "note": "pf. (impf. снима́ть); я сниму́, ты сни́мешь",
+   "ex": "Мы сня́ли кварти́ру.",
+   "ex_it": "Abbiamo affittato un appartamento."
+  },
+  {
+   "w": "клие́нт",
+   "tr": "kliènt",
+   "it": "cliente",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Клие́нт ждёт в за́ле.",
+   "ex_it": "Il cliente aspetta in sala."
+  },
+  {
+   "w": "до́ллар",
+   "tr": "dòllar",
+   "it": "dollaro",
+   "pos": "n",
+   "note": "m.; gen. pl. до́лларов",
+   "ex": "Э́то сто́ит пять до́лларов.",
+   "ex_it": "Costa cinque dollari."
+  },
+  {
+   "w": "пода́рок",
+   "tr": "padàrak",
+   "it": "regalo",
+   "pos": "n",
+   "note": "m.; pl. пода́рки; gen. pl. пода́рков",
+   "ex": "Э́то пода́рок для тебя́.",
+   "ex_it": "Questo è un regalo per te."
+  },
+  {
+   "w": "плати́ть",
+   "tr": "platìt'",
+   "it": "pagare",
+   "pos": "v",
+   "note": "impf. (pf. заплати́ть); я плачу́, ты пла́тишь",
+   "ex": "Я плачу́ ка́ртой.",
+   "ex_it": "Pago con la carta."
+  },
+  {
+   "w": "прода́ть",
+   "tr": "pradàt'",
+   "it": "vendere",
+   "pos": "v",
+   "note": "pf. (impf. продава́ть); я прода́м, ты прода́шь",
+   "ex": "Он про́дал маши́ну.",
+   "ex_it": "Ha venduto la macchina."
+  },
+  {
+   "w": "сде́лка",
+   "tr": "zdèlka",
+   "it": "affare, accordo",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то хоро́шая сде́лка.",
+   "ex_it": "È un buon affare."
+  },
+  {
+   "w": "снима́ть",
+   "tr": "snimàt'",
+   "it": "togliere, affittare",
+   "pos": "v",
+   "note": "impf. (pf. снять); я снима́ю, ты снима́ешь",
+   "ex": "Мы снима́ем зал на ве́чер.",
+   "ex_it": "Affittiamo la sala per la sera."
+  },
+  {
+   "w": "о́чередь",
+   "tr": "òcirit'",
+   "it": "fila, turno",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Здесь больша́я о́чередь.",
+   "ex_it": "Qui c'è una lunga fila."
+  },
+  {
+   "w": "долг",
+   "tr": "dolk",
+   "it": "dovere, debito",
+   "pos": "n",
+   "note": "m.; pl. долги́; gen. pl. долго́в",
+   "ex": "У меня́ нет долго́в.",
+   "ex_it": "Non ho debiti."
+  },
+  {
+   "w": "бе́дный",
+   "tr": "bièdnyi",
+   "it": "povero",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Он не бе́дный челове́к.",
+   "ex_it": "Non è una persona povera."
+  },
+  {
+   "w": "цена́",
+   "tr": "tsinà",
+   "it": "prezzo",
+   "pos": "n",
+   "note": "f.; pl. це́ны",
+   "ex": "Каки́е у вас це́ны?",
+   "ex_it": "Che prezzi avete?"
+  },
+  {
+   "w": "продава́ть",
+   "tr": "pradavàt'",
+   "it": "vendere",
+   "pos": "v",
+   "note": "impf. (pf. прода́ть); я продаю́, ты продаёшь",
+   "ex": "Вы продаёте абонеме́нты?",
+   "ex_it": "Vendete abbonamenti?"
+  },
+  {
+   "w": "покупа́ть",
+   "tr": "pakupàt'",
+   "it": "comprare",
+   "pos": "v",
+   "note": "impf. (pf. купи́ть); я покупа́ю, ты покупа́ешь",
+   "ex": "Я покупа́ю проду́кты в магази́не.",
+   "ex_it": "Compro i prodotti alimentari al negozio."
+  },
+  {
+   "w": "бога́тый",
+   "tr": "bagàtyi",
+   "it": "ricco",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Он бога́тый челове́к.",
+   "ex_it": "È un uomo ricco."
+  },
+  {
+   "w": "доста́вить",
+   "tr": "dastàvit'",
+   "it": "consegnare",
+   "pos": "v",
+   "note": "pf. (impf. доставля́ть); я доста́влю, ты доста́вишь",
+   "ex": "Мы доста́вим зака́з за́втра.",
+   "ex_it": "Consegneremo l'ordine domani."
+  },
+  {
+   "w": "услу́га",
+   "tr": "uslùga",
+   "it": "servizio",
+   "pos": "n",
+   "note": "f.; pl. услу́ги",
+   "ex": "Э́та услу́га беспла́тная.",
+   "ex_it": "Questo servizio è gratuito."
+  },
+  {
+   "w": "заказа́ть",
+   "tr": "zakazàt'",
+   "it": "ordinare",
+   "pos": "v",
+   "note": "pf. (impf. зака́зывать); я закажу́, ты зака́жешь",
+   "ex": "Я закажу́ пи́ццу.",
+   "ex_it": "Ordino una pizza."
+  },
+  {
+   "w": "тра́тить",
+   "tr": "tràtit'",
+   "it": "spendere",
+   "pos": "v",
+   "note": "impf. (pf. потра́тить); я тра́чу, ты тра́тишь",
+   "ex": "Я не люблю́ тра́тить де́ньги.",
+   "ex_it": "Non amo spendere soldi."
+  },
+  {
+   "w": "сдать",
+   "tr": "zdat'",
+   "it": "consegnare, affittare, superare",
+   "pos": "v",
+   "note": "pf. (impf. сдава́ть); я сдам, ты сдашь; сдать экза́мен = superare un esame",
+   "ex": "Он сдал экза́мен.",
+   "ex_it": "Ha superato l'esame."
+  },
+  {
+   "w": "подари́ть",
+   "tr": "padarìt'",
+   "it": "regalare",
+   "pos": "v",
+   "note": "pf. (impf. дари́ть); я подарю́, ты пода́ришь",
+   "ex": "Я подарю́ ма́ме цветы́.",
+   "ex_it": "Regalo dei fiori a mia mamma."
+  },
+  {
+   "w": "зарабо́тать",
+   "tr": "zarabòtat'",
+   "it": "guadagnare",
+   "pos": "v",
+   "note": "pf. (impf. зараба́тывать); я зарабо́таю, ты зарабо́таешь",
+   "ex": "Он зарабо́тал мно́го де́нег.",
+   "ex_it": "Ha guadagnato molti soldi."
+  },
+  {
+   "w": "потра́тить",
+   "tr": "patràtit'",
+   "it": "spendere",
+   "pos": "v",
+   "note": "pf. (impf. тра́тить); я потра́чу, ты потра́тишь",
+   "ex": "Я потра́тил сто до́лларов.",
+   "ex_it": "Ho speso cento dollari."
+  },
+  {
+   "w": "контра́кт",
+   "tr": "kantràkt",
+   "it": "contratto",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Я подпишу́ контра́кт сего́дня.",
+   "ex_it": "Firmo il contratto oggi."
+  },
+  {
+   "w": "прода́жа",
+   "tr": "pradàzha",
+   "it": "vendita",
+   "pos": "n",
+   "note": "f.; pl. прода́жи",
+   "ex": "Прода́жи расту́т.",
+   "ex_it": "Le vendite crescono."
+  },
+  {
+   "w": "чек",
+   "tr": "cek",
+   "it": "scontrino",
+   "pos": "n",
+   "note": "m.; pl. чеки",
+   "ex": "Вот ваш чек.",
+   "ex_it": "Ecco il suo scontrino."
+  },
+  {
+   "w": "ито́г",
+   "tr": "itòk",
+   "it": "risultato, totale",
+   "pos": "n",
+   "note": "m.; в ито́ге = alla fine",
+   "ex": "Како́й ито́г?",
+   "ex_it": "Qual è il totale?"
+  },
+  {
+   "w": "су́мма",
+   "tr": "sùmma",
+   "it": "somma",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то больша́я су́мма.",
+   "ex_it": "È una grossa somma."
+  },
+  {
+   "w": "проце́нт",
+   "tr": "pratsènt",
+   "it": "percento",
+   "pos": "n",
+   "note": "m.; gen. pl. проце́нтов",
+   "ex": "Ски́дка де́сять проце́нтов.",
+   "ex_it": "Sconto del dieci per cento."
+  },
+  {
+   "w": "ры́нок",
+   "tr": "rýnak",
+   "it": "mercato",
+   "pos": "n",
+   "note": "m.; gen. ры́нка",
+   "ex": "Я купи́л э́то на ры́нке.",
+   "ex_it": "L'ho comprato al mercato."
+  },
+  {
+   "w": "при́быль",
+   "tr": "prìbyl'",
+   "it": "profitto",
+   "pos": "n",
+   "note": "f.",
+   "ex": "В э́том году́ при́быль больша́я.",
+   "ex_it": "Quest'anno il profitto è alto."
+  },
+  {
+   "w": "зараба́тывать",
+   "tr": "zarabàtyvat'",
+   "it": "guadagnare",
+   "pos": "v",
+   "note": "impf. (pf. зарабо́тать); я зараба́тываю",
+   "ex": "Ско́лько вы зараба́тываете?",
+   "ex_it": "Quanto guadagna?"
+  },
+  {
+   "w": "до́ля",
+   "tr": "dòlia",
+   "it": "parte, quota",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Моя́ до́ля: со́рок проце́нтов.",
+   "ex_it": "La mia quota è del quaranta per cento."
+  },
+  {
+   "w": "награ́да",
+   "tr": "nagràda",
+   "it": "premio, ricompensa",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Э́то награ́да за побе́ду.",
+   "ex_it": "È un premio per la vittoria."
+  },
+  {
+   "w": "това́р",
+   "tr": "tavàr",
+   "it": "merce, prodotto",
+   "pos": "n",
+   "note": "m.; pl. това́ры",
+   "ex": "Э́тот това́р сто́ит до́рого.",
+   "ex_it": "Questa merce costa cara."
+  },
+  {
+   "w": "зака́з",
+   "tr": "zakàs",
+   "it": "ordine",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Мой зака́з гото́в?",
+   "ex_it": "Il mio ordine è pronto?"
+  },
+  {
+   "w": "паке́т",
+   "tr": "pakièt",
+   "it": "sacchetto, pacco",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Вам ну́жен паке́т?",
+   "ex_it": "Le serve un sacchetto?"
+  },
+  {
+   "w": "одолжи́ть",
+   "tr": "adalzhýt'",
+   "it": "prestare, prendere in prestito",
+   "pos": "v",
+   "note": "pf. (impf. одалжива́ть); я одолжу́, ты одолжи́шь",
+   "ex": "Мо́жешь одолжи́ть мне де́ньги?",
+   "ex_it": "Puoi prestarmi dei soldi?"
+  },
+  {
+   "w": "обме́н",
+   "tr": "abmièn",
+   "it": "scambio, cambio",
+   "pos": "n",
+   "note": "m.",
+   "ex": "Где обме́н валю́ты?",
+   "ex_it": "Dov'è il cambio valuta?"
+  },
+  {
+   "w": "проду́кт",
+   "tr": "pradùkt",
+   "it": "prodotto",
+   "pos": "n",
+   "note": "m.; проду́кты = alimentari",
+   "ex": "В э́том магази́не све́жие проду́кты.",
+   "ex_it": "In questo negozio ci sono prodotti freschi."
+  },
+  {
+   "w": "зарпла́та",
+   "tr": "zarplàta",
+   "it": "stipendio",
+   "pos": "n",
+   "note": "f.",
+   "ex": "Моя́ зарпла́та небольша́я.",
+   "ex_it": "Il mio stipendio non è alto."
+  },
+  {
+   "w": "беспла́тный",
+   "tr": "bisplàtnyi",
+   "it": "gratuito",
+   "pos": "adj",
+   "note": "adj",
+   "ex": "Пе́рвое заня́тие беспла́тное.",
+   "ex_it": "La prima lezione è gratuita."
+  },
+  {
+   "w": "соглаше́ние",
+   "tr": "saglashènie",
+   "it": "accordo, intesa",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Мы подписа́ли соглаше́ние.",
+   "ex_it": "Abbiamo firmato l'accordo."
+  },
+  {
+   "w": "откры́тие",
+   "tr": "atkrýtie",
+   "it": "apertura, scoperta",
+   "pos": "n",
+   "note": "n.",
+   "ex": "Откры́тие клу́ба в де́вять.",
+   "ex_it": "L'apertura del club è alle nove."
+  }
+ ],
+ "grammar": {
+  "title": "Il dativo: мне нра́вится, мне ну́жно, мне хо́лодно",
+  "text": [
+   "Il dativo risponde alle domande «a chi?» (кому́?). In russo lo usi moltissimo per dire cosa senti o ti serve: la persona va al dativo e non è il soggetto. Mi piace = «a me piace»: мне нра́вится.",
+   "Tre costruzioni da imparare subito: мне нра́вится + cosa che ti piace (Мне нра́вится спорт); мне ну́жно / на́до + infinito (Мне ну́жно рабо́тать = devo lavorare); мне хо́лодно, жа́рко, ве́село = ho freddo, caldo, mi diverto. Con un nome: ему́ ну́жен абонеме́нт (a lui serve un abbonamento).",
+   "I nomi cambiano così: -а diventa -е (Анна - А́нне), maschili duri prendono -у (тре́нер - тре́неру), -я diventa -е (Мари́я - Мари́и)."
+  ],
+  "table": {
+   "head": [
+    "Nominativo",
+    "Dativo",
+    "Italiano"
+   ],
+   "rows": [
+    [
+     "я",
+     "мне",
+     "a me"
+    ],
+    [
+     "ты",
+     "тебе́",
+     "a te"
+    ],
+    [
+     "он",
+     "ему́",
+     "a lui"
+    ],
+    [
+     "она́",
+     "ей",
+     "a lei"
+    ],
+    [
+     "мы",
+     "нам",
+     "a noi"
+    ],
+    [
+     "вы",
+     "вам",
+     "a voi, a Lei"
+    ],
+    [
+     "они́",
+     "им",
+     "a loro"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Мне нра́вится э́тот спортза́л.",
+    "it": "Mi piace questa palestra."
+   },
+   {
+    "t": "Ей ну́жен абонеме́нт.",
+    "it": "A lei serve un abbonamento."
+   },
+   {
+    "t": "Нам сего́дня хо́лодно.",
+    "it": "Oggi abbiamo freddo."
+   },
+   {
+    "t": "Тебе́ на́до отдохну́ть.",
+    "it": "Devi riposarti."
+   },
+   {
+    "t": "Я даю́ тре́неру чек.",
+    "it": "Do lo scontrino all'allenatore."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Alla cassa del centro sportivo",
+  "lines": [
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Здра́вствуйте! Ско́лько сто́ит годово́й абонеме́нт?",
+    "it": "Buongiorno! Quanto costa l'abbonamento annuale?"
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Здра́вствуйте! Де́вять ты́сяч рубле́й.",
+    "it": "Buongiorno! Novemila rubli."
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Э́то до́рого. У вас есть ски́дки?",
+    "it": "È caro. Avete degli sconti?"
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Да, для но́вых клие́нтов де́сять проце́нтов.",
+    "it": "Sì, per i nuovi clienti il dieci per cento."
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Хорошо́. Мне нра́вится ваш клуб.",
+    "it": "Bene. Mi piace il vostro club."
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Как вы бу́дете плати́ть: ка́ртой и́ли нали́чными?",
+    "it": "Come pagherà: con la carta o in contanti?"
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Ка́ртой. И мне ну́жен чек.",
+    "it": "Con la carta. E mi serve lo scontrino."
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Вот ваш чек. И пода́рок: беспла́тная трениро́вка!",
+    "it": "Ecco lo scontrino. E un regalo: un allenamento gratuito!"
+   },
+   {
+    "s": "A",
+    "name": "О́льга",
+    "t": "Спаси́бо большо́е!",
+    "it": "Grazie mille!"
+   },
+   {
+    "s": "B",
+    "name": "Макси́м",
+    "t": "Пожа́луйста. Всего́ до́брого!",
+    "it": "Prego. Tanti saluti!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Ско́лько э́то сто́ит?",
+   "it": "Quanto costa?"
+  },
+  {
+   "t": "Мо́жно плати́ть ка́ртой?",
+   "it": "Posso pagare con la carta?"
+  },
+  {
+   "t": "Да́йте, пожа́луйста, чек.",
+   "it": "Mi dia lo scontrino, per favore."
+  },
+  {
+   "t": "Э́то сли́шком до́рого.",
+   "it": "È troppo caro."
+  },
+  {
+   "t": "У вас есть ски́дки?",
+   "it": "Avete degli sconti?"
+  },
+  {
+   "t": "Мне ну́жен паке́т.",
+   "it": "Mi serve un sacchetto."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Quanto costa l'abbonamento?»",
+   "a": "Ско́лько сто́ит абонеме́нт?"
+  },
+  {
+   "q": "Completa con il dativo: ___ нра́вится спорт. (io)",
+   "a": "Мне нра́вится спорт."
+  },
+  {
+   "q": "Traduci: «Oggi abbiamo freddo.»",
+   "a": "Нам сего́дня хо́лодно."
+  },
+  {
+   "q": "Completa: Ей ___ абонеме́нт. (ну́жен / ну́жно)",
+   "a": "Ей ну́жен абонеме́нт."
+  },
+  {
+   "q": "Traduci: «Pago con la carta.»",
+   "a": "Я плачу́ ка́ртой."
+  },
+  {
+   "q": "Scegli la forma giusta: Э́то пода́рок для ___ (ты): тебя́ / тебе́?",
+   "a": "Э́то пода́рок для тебя́."
+  },
+  {
+   "q": "Traduci: «Non ho soldi.»",
+   "a": "У меня́ нет де́нег."
+  },
+  {
+   "q": "Traduci: «Devo lavorare.» (con мне)",
+   "a": "Мне на́до рабо́тать."
+  }
+ ],
+ "tip": "Per dire il prezzo in russo si usano i numeri del genitivo plurale: пять рубле́й, де́сять до́лларов. Quando paghi, ti chiederanno «нали́чными и́ли ка́ртой?» (in contanti o con la carta?): rispondi con una parola sola."
+}

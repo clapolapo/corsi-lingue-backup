@@ -1,0 +1,602 @@
+{
+ "n": 15,
+ "title": "Ufficio e affari",
+ "intro": "Impari le parole dell'ufficio e degli affari: email, documenti, contratti, decisioni e computer. Impari anche i verbi riflessivi, come «me llamo» e «me levanto». Ti servono per scrivere e parlare di lavoro.",
+ "words": [
+  {
+   "w": "el negocio",
+   "it": "affare, attività commerciale",
+   "pos": "n",
+   "note": "",
+   "ex": "Tengo un negocio pequeño.",
+   "ex_it": "Ho un'attività piccola."
+  },
+  {
+   "w": "aceptar",
+   "it": "accettare",
+   "pos": "v",
+   "note": "",
+   "ex": "Acepto la oferta.",
+   "ex_it": "Accetto l'offerta."
+  },
+  {
+   "w": "el mensaje",
+   "it": "messaggio",
+   "pos": "n",
+   "note": "",
+   "ex": "Te mando un mensaje ahora.",
+   "ex_it": "Ti mando un messaggio adesso."
+  },
+  {
+   "w": "el error",
+   "it": "errore",
+   "pos": "n",
+   "note": "",
+   "ex": "Hay un error en la factura.",
+   "ex_it": "C'è un errore nella fattura."
+  },
+  {
+   "w": "el grupo",
+   "it": "gruppo",
+   "pos": "n",
+   "note": "",
+   "ex": "Somos un grupo de diez personas.",
+   "ex_it": "Siamo un gruppo di dieci persone."
+  },
+  {
+   "w": "la información",
+   "it": "informazione",
+   "pos": "n",
+   "note": "",
+   "ex": "Necesito más información.",
+   "ex_it": "Mi serve più informazione."
+  },
+  {
+   "w": "el control",
+   "it": "controllo",
+   "pos": "n",
+   "note": "",
+   "ex": "El control de entrada es rápido.",
+   "ex_it": "Il controllo all'ingresso è veloce."
+  },
+  {
+   "w": "el sistema",
+   "it": "sistema",
+   "pos": "n",
+   "note": "",
+   "ex": "El sistema no funciona hoy.",
+   "ex_it": "Il sistema oggi non funziona."
+  },
+  {
+   "w": "el papel",
+   "it": "carta, ruolo",
+   "pos": "n",
+   "note": "",
+   "ex": "Necesito papel para imprimir.",
+   "ex_it": "Mi serve carta per stampare."
+  },
+  {
+   "w": "la ley",
+   "it": "legge",
+   "pos": "n",
+   "note": "",
+   "ex": "La ley es muy clara.",
+   "ex_it": "La legge è molto chiara."
+  },
+  {
+   "w": "la decisión",
+   "it": "decisione",
+   "pos": "n",
+   "note": "",
+   "ex": "Tomo la decisión mañana.",
+   "ex_it": "Prendo la decisione domani."
+  },
+  {
+   "w": "revisar",
+   "it": "controllare, rivedere",
+   "pos": "v",
+   "note": "",
+   "ex": "Voy a revisar el contrato.",
+   "ex_it": "Controllo il contratto."
+  },
+  {
+   "w": "controlar",
+   "it": "controllare, tenere sotto controllo",
+   "pos": "v",
+   "note": "",
+   "ex": "Tengo que controlar los gastos.",
+   "ex_it": "Devo tenere sotto controllo le spese."
+  },
+  {
+   "w": "resolver",
+   "it": "risolvere",
+   "pos": "v",
+   "note": "irregolare: resuelvo, resuelves",
+   "ex": "Podemos resolver el problema.",
+   "ex_it": "Possiamo risolvere il problema."
+  },
+  {
+   "w": "el permiso",
+   "it": "permesso",
+   "pos": "n",
+   "note": "",
+   "ex": "Necesito un permiso especial.",
+   "ex_it": "Mi serve un permesso speciale."
+  },
+  {
+   "w": "la opción",
+   "it": "opzione",
+   "pos": "n",
+   "note": "",
+   "ex": "Esta es la mejor opción.",
+   "ex_it": "Questa è l'opzione migliore."
+  },
+  {
+   "w": "el informe",
+   "it": "rapporto, relazione",
+   "pos": "n",
+   "note": "",
+   "ex": "Escribo el informe esta tarde.",
+   "ex_it": "Scrivo la relazione questo pomeriggio."
+  },
+  {
+   "w": "el resultado",
+   "it": "risultato",
+   "pos": "n",
+   "note": "",
+   "ex": "El resultado es muy bueno.",
+   "ex_it": "Il risultato è molto buono."
+  },
+  {
+   "w": "la banda",
+   "it": "banda, fascia",
+   "pos": "n",
+   "note": "",
+   "ex": "La banda toca en la plaza.",
+   "ex_it": "La banda suona in piazza."
+  },
+  {
+   "w": "el miembro",
+   "it": "membro, socio",
+   "pos": "n",
+   "note": "",
+   "ex": "Soy miembro de este club.",
+   "ex_it": "Sono socio di questo club."
+  },
+  {
+   "w": "el éxito",
+   "it": "successo",
+   "pos": "n",
+   "note": "FALSO AMICO: non significa \"uscita\"",
+   "ex": "El gimnasio tiene mucho éxito.",
+   "ex_it": "La palestra ha molto successo."
+  },
+  {
+   "w": "firmar",
+   "it": "firmare",
+   "pos": "v",
+   "note": "",
+   "ex": "Firmo el contrato hoy.",
+   "ex_it": "Firmo il contratto oggi."
+  },
+  {
+   "w": "la empresa",
+   "it": "azienda, impresa",
+   "pos": "n",
+   "note": "",
+   "ex": "Trabajo en una empresa grande.",
+   "ex_it": "Lavoro in un'azienda grande."
+  },
+  {
+   "w": "el riesgo",
+   "it": "rischio",
+   "pos": "n",
+   "note": "",
+   "ex": "Hay un riesgo pequeño.",
+   "ex_it": "C'è un piccolo rischio."
+  },
+  {
+   "w": "el registro",
+   "it": "registro",
+   "pos": "n",
+   "note": "",
+   "ex": "Abro el registro de clientes.",
+   "ex_it": "Apro il registro dei clienti."
+  },
+  {
+   "w": "comprobar",
+   "it": "verificare",
+   "pos": "v",
+   "note": "irregolare: compruebo, compruebas",
+   "ex": "Voy a comprobar el pago.",
+   "ex_it": "Verifico il pagamento."
+  },
+  {
+   "w": "el código",
+   "it": "codice",
+   "pos": "n",
+   "note": "",
+   "ex": "¿Cuál es el código?",
+   "ex_it": "Qual è il codice?"
+  },
+  {
+   "w": "el archivo",
+   "it": "file, archivio",
+   "pos": "n",
+   "note": "",
+   "ex": "Te mando el archivo por correo.",
+   "ex_it": "Ti mando il file per email."
+  },
+  {
+   "w": "el correo",
+   "it": "posta, email",
+   "pos": "n",
+   "note": "\"correo electrónico\" = email",
+   "ex": "Escribo un correo al cliente.",
+   "ex_it": "Scrivo un'email al cliente."
+  },
+  {
+   "w": "el dato",
+   "it": "dato",
+   "pos": "n",
+   "note": "",
+   "ex": "Necesito sus datos, por favor.",
+   "ex_it": "Mi servono i suoi dati, per favore."
+  },
+  {
+   "w": "confirmar",
+   "it": "confermare",
+   "pos": "v",
+   "note": "",
+   "ex": "¿Puedes confirmar la cita?",
+   "ex_it": "Puoi confermare l'appuntamento?"
+  },
+  {
+   "w": "la sociedad",
+   "it": "società",
+   "pos": "n",
+   "note": "",
+   "ex": "Tenemos una sociedad con otro gimnasio.",
+   "ex_it": "Abbiamo una società con un'altra palestra."
+  },
+  {
+   "w": "rechazar",
+   "it": "rifiutare",
+   "pos": "v",
+   "note": "",
+   "ex": "No quiero rechazar su oferta.",
+   "ex_it": "Non voglio rifiutare la sua offerta."
+  },
+  {
+   "w": "la conexión",
+   "it": "collegamento, connessione",
+   "pos": "n",
+   "note": "",
+   "ex": "La conexión es muy lenta.",
+   "ex_it": "La connessione è molto lenta."
+  },
+  {
+   "w": "el acceso",
+   "it": "accesso",
+   "pos": "n",
+   "note": "",
+   "ex": "El acceso es solo con tarjeta.",
+   "ex_it": "L'accesso è solo con la tessera."
+  },
+  {
+   "w": "la firma",
+   "it": "firma",
+   "pos": "n",
+   "note": "",
+   "ex": "Falta su firma aquí.",
+   "ex_it": "Qui manca la sua firma."
+  },
+  {
+   "w": "legal",
+   "it": "legale",
+   "pos": "adj",
+   "note": "vale per maschile e femminile",
+   "ex": "Es un contrato legal.",
+   "ex_it": "È un contratto legale."
+  },
+  {
+   "w": "el documento",
+   "it": "documento",
+   "pos": "n",
+   "note": "",
+   "ex": "Traigo todos los documentos.",
+   "ex_it": "Porto tutti i documenti."
+  },
+  {
+   "w": "el internet",
+   "it": "internet",
+   "pos": "n",
+   "note": "si usa spesso senza articolo",
+   "ex": "No tengo internet en casa.",
+   "ex_it": "Non ho internet a casa."
+  },
+  {
+   "w": "cancelar",
+   "it": "annullare, cancellare",
+   "pos": "v",
+   "note": "",
+   "ex": "Quiero cancelar mi reserva.",
+   "ex_it": "Voglio annullare la mia prenotazione."
+  },
+  {
+   "w": "la solución",
+   "it": "soluzione",
+   "pos": "n",
+   "note": "",
+   "ex": "Tenemos una solución rápida.",
+   "ex_it": "Abbiamo una soluzione veloce."
+  },
+  {
+   "w": "la tecnología",
+   "it": "tecnologia",
+   "pos": "n",
+   "note": "",
+   "ex": "Me gusta la tecnología nueva.",
+   "ex_it": "Mi piace la tecnologia nuova."
+  },
+  {
+   "w": "la comunidad",
+   "it": "comunità",
+   "pos": "n",
+   "note": "",
+   "ex": "Vivo en una comunidad pequeña.",
+   "ex_it": "Vivo in una piccola comunità."
+  },
+  {
+   "w": "proponer",
+   "it": "proporre",
+   "pos": "v",
+   "note": "irregolare: propongo, propones",
+   "ex": "Les propongo una reunión.",
+   "ex_it": "Vi propongo una riunione."
+  },
+  {
+   "w": "la clave",
+   "it": "chiave, password",
+   "pos": "n",
+   "note": "",
+   "ex": "¿Cuál es la clave de internet?",
+   "ex_it": "Qual è la password di internet?"
+  },
+  {
+   "w": "la agencia",
+   "it": "agenzia",
+   "pos": "n",
+   "note": "",
+   "ex": "La agencia abre a las nueve.",
+   "ex_it": "L'agenzia apre alle nove."
+  },
+  {
+   "w": "publicar",
+   "it": "pubblicare",
+   "pos": "v",
+   "note": "",
+   "ex": "Vamos a publicar el horario.",
+   "ex_it": "Pubblichiamo l'orario."
+  },
+  {
+   "w": "el anuncio",
+   "it": "annuncio",
+   "pos": "n",
+   "note": "",
+   "ex": "Leo el anuncio en el periódico.",
+   "ex_it": "Leggo l'annuncio sul giornale."
+  },
+  {
+   "w": "el botón",
+   "it": "pulsante, bottone",
+   "pos": "n",
+   "note": "",
+   "ex": "Pulsa este botón, por favor.",
+   "ex_it": "Premi questo pulsante, per favore."
+  },
+  {
+   "w": "el despacho",
+   "it": "studio, ufficio",
+   "pos": "n",
+   "note": "",
+   "ex": "El director está en su despacho.",
+   "ex_it": "Il direttore è nel suo studio."
+  }
+ ],
+ "grammar": {
+  "title": "I verbi riflessivi",
+  "text": [
+   "I verbi riflessivi indicano che l'azione ricade su chi la compie: levantarse (alzarsi), llamarse (chiamarsi), ducharse (farsi la doccia). Hanno un pronome prima del verbo: me, te, se, nos, os, se.",
+   "Il verbo cambia come al solito, il pronome no. In italiano è uguale: «mi alzo, ti alzi, si alza». Con l'infinito il pronome si attacca alla fine: «Voy a levantarme» o «Me voy a levantar».",
+   "Molti verbi riflessivi parlano della giornata: me levanto, me ducho, me visto, me acuesto. Ricorda: «Me llamo Marco» = «Mi chiamo Marco»."
+  ],
+  "table": {
+   "head": [
+    "Persona",
+    "levantarse",
+    "llamarse"
+   ],
+   "rows": [
+    [
+     "yo",
+     "me levanto",
+     "me llamo"
+    ],
+    [
+     "tú",
+     "te levantas",
+     "te llamas"
+    ],
+    [
+     "él, ella, usted",
+     "se levanta",
+     "se llama"
+    ],
+    [
+     "nosotros",
+     "nos levantamos",
+     "nos llamamos"
+    ],
+    [
+     "vosotros",
+     "os levantáis",
+     "os llamáis"
+    ],
+    [
+     "ellos, ustedes",
+     "se levantan",
+     "se llaman"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Me llamo Marco y soy italiano.",
+    "it": "Mi chiamo Marco e sono italiano."
+   },
+   {
+    "t": "Me levanto a las seis y media.",
+    "it": "Mi alzo alle sei e mezza."
+   },
+   {
+    "t": "¿Cómo te llamas?",
+    "it": "Come ti chiami?"
+   },
+   {
+    "t": "Mis empleados se van a las ocho.",
+    "it": "I miei dipendenti se ne vanno alle otto."
+   },
+   {
+    "t": "Nos reunimos todos los lunes.",
+    "it": "Ci riuniamo ogni lunedì."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "In ufficio",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Buenos días, Carlos. ¿Revisaste el informe de ayer?",
+    "it": "Buongiorno, Carlos. Hai controllato il rapporto di ieri?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Sí, lo revisé esta mañana. Hay un error en los datos.",
+    "it": "Sì, l'ho controllato stamattina. C'è un errore nei dati."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "¿Qué error? ¿Puedes mostrármelo?",
+    "it": "Quale errore? Puoi mostrarmelo?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Claro. Mira, aquí falta una firma.",
+    "it": "Certo. Guarda, qui manca una firma."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Entonces tengo que pedir el documento otra vez.",
+    "it": "Allora devo chiedere di nuovo il documento."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Sí, y también confirmar el pago del cliente.",
+    "it": "Sì, e anche confermare il pagamento del cliente."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Vale. ¿Me mandas el archivo por correo?",
+    "it": "Va bene. Mi mandi il file per email?"
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Ahora mismo te lo mando.",
+    "it": "Adesso te lo mando."
+   },
+   {
+    "s": "A",
+    "name": "Lucía",
+    "t": "Gracias. Después vamos a resolver el problema.",
+    "it": "Grazie. Dopo risolviamo il problema."
+   },
+   {
+    "s": "B",
+    "name": "Carlos",
+    "t": "Perfecto, me voy a mi despacho.",
+    "it": "Perfetto, vado nel mio ufficio."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Me llamo Marco.",
+   "it": "Mi chiamo Marco."
+  },
+  {
+   "t": "¿Me manda un correo, por favor?",
+   "it": "Mi manda un'email, per favore?"
+  },
+  {
+   "t": "Necesito su firma aquí.",
+   "it": "Mi serve la sua firma qui."
+  },
+  {
+   "t": "Voy a revisar los documentos.",
+   "it": "Controllo i documenti."
+  },
+  {
+   "t": "¿Cuál es la clave de internet?",
+   "it": "Qual è la password di internet?"
+  },
+  {
+   "t": "Gracias por la información.",
+   "it": "Grazie per l'informazione."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Mi chiamo Marco.»",
+   "a": "Me llamo Marco."
+  },
+  {
+   "q": "Completa: «Ella ___ levanta a las siete.»",
+   "a": "Ella se levanta a las siete."
+  },
+  {
+   "q": "Scegli: «Nosotros (nos / se) levantamos temprano.»",
+   "a": "Nosotros nos levantamos temprano."
+  },
+  {
+   "q": "Traduci: «Come ti chiami?»",
+   "a": "¿Cómo te llamas?"
+  },
+  {
+   "q": "Traduci: «Devo controllare il contratto.»",
+   "a": "Tengo que revisar el contrato."
+  },
+  {
+   "q": "Completa: «Falta su ___.» (firma)",
+   "a": "Falta su firma."
+  },
+  {
+   "q": "Traduci: «Ti mando l'email adesso.»",
+   "a": "Te mando el correo ahora."
+  },
+  {
+   "q": "Traduci: «Io mi alzo alle sei.»",
+   "a": "Me levanto a las seis."
+  }
+ ],
+ "tip": "In Spagna le email di lavoro si aprono spesso con «Estimado/a» e si chiudono con «Un saludo» oppure «Atentamente». Nei messaggi tra colleghi è normale dare del tú."
+}

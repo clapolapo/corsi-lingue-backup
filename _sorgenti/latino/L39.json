@@ -1,0 +1,586 @@
+{
+ "n": 39,
+ "title": "Leggere testi veri I (Vulgata e sentenze)",
+ "intro": "Ci siamo: si legge latino vero. Partiamo dalla Vulgata (la Bibbia latina di San Girolamo) e dalle sentenze celebri, perché sono latino autentico ma volutamente semplice — frasi corte legate da «et», lessico che si ripete. È il banco di prova ideale: trovi il verbo, poi il soggetto al nominativo, poi disponi gli altri casi attorno. Le parole qui sotto sono quelle che incontri nei brani di questa lezione.",
+ "words": [
+  {
+   "w": "prīncipium, -iī",
+   "it": "principio, inizio",
+   "pos": "sost. n.",
+   "note": "«in prīncipiō» = in principio",
+   "ex": "In prīncipiō erat Verbum.",
+   "ex_it": "In principio era il Verbo."
+  },
+  {
+   "w": "verbum, -ī",
+   "it": "parola; (il) Verbo",
+   "pos": "sost. n.",
+   "note": "",
+   "ex": "Verbum erat apud Deum.",
+   "ex_it": "Il Verbo era presso Dio."
+  },
+  {
+   "w": "apud",
+   "it": "presso, vicino a; da",
+   "pos": "prep. + acc.",
+   "note": "",
+   "ex": "Apud Deum erat.",
+   "ex_it": "Era presso Dio."
+  },
+  {
+   "w": "lūx, lūcis",
+   "it": "luce",
+   "pos": "sost. f.",
+   "note": "",
+   "ex": "Fīat lūx.",
+   "ex_it": "Sia (fatta) la luce."
+  },
+  {
+   "w": "lūceō, -ēre, lūxī",
+   "it": "splendere, brillare, far luce",
+   "pos": "v. II",
+   "note": "",
+   "ex": "Lūx in tenebrīs lūcet.",
+   "ex_it": "La luce splende nelle tenebre."
+  },
+  {
+   "w": "tenebrae, -ārum",
+   "it": "tenebre, buio, oscurità",
+   "pos": "sost. f. pl.",
+   "note": "solo plurale",
+   "ex": "Tenebrae eam nōn comprehendērunt.",
+   "ex_it": "Le tenebre non l'hanno accolta."
+  },
+  {
+   "w": "dīligō, -ere, -lēxī, -lēctum",
+   "it": "amare, prediligere, voler bene",
+   "pos": "v. III",
+   "note": "amore di scelta",
+   "ex": "Dīligēs proximum tuum.",
+   "ex_it": "Amerai il tuo prossimo."
+  },
+  {
+   "w": "proximus, -a, -um",
+   "it": "vicinissimo; (sost.) il prossimo",
+   "pos": "agg. (superl.)",
+   "note": "",
+   "ex": "Proximum sīcut tē ipsum.",
+   "ex_it": "Il prossimo come te stesso."
+  },
+  {
+   "w": "sīcut",
+   "it": "come, così come, allo stesso modo di",
+   "pos": "avv./cong.",
+   "note": "",
+   "ex": "Sīcut in caelō et in terrā.",
+   "ex_it": "Come in cielo così in terra."
+  },
+  {
+   "w": "beātus, -a, -um",
+   "it": "beato, felice",
+   "pos": "agg.",
+   "note": "«beātī» = beati",
+   "ex": "Beātī pauperēs spīritū.",
+   "ex_it": "Beati i poveri in spirito."
+  },
+  {
+   "w": "pauper, pauperis",
+   "it": "povero",
+   "pos": "agg./sost.",
+   "note": "",
+   "ex": "Pauperēs semper habēbitis.",
+   "ex_it": "I poveri li avrete sempre."
+  },
+  {
+   "w": "spīritus, -ūs",
+   "it": "spirito, soffio, respiro",
+   "pos": "sost. m. (IV)",
+   "note": "«spīritū» abl.",
+   "ex": "Spīritus pauper.",
+   "ex_it": "Povero di spirito."
+  },
+  {
+   "w": "quoniam",
+   "it": "poiché, dato che, dacché",
+   "pos": "cong.",
+   "note": "causale",
+   "ex": "Beātī, quoniam ipsōrum est rēgnum.",
+   "ex_it": "Beati, poiché loro è il regno."
+  },
+  {
+   "w": "rēgnum, -ī",
+   "it": "regno, potere regale",
+   "pos": "sost. n.",
+   "note": "«rēgnum caelōrum»",
+   "ex": "Adveniat rēgnum tuum.",
+   "ex_it": "Venga il tuo regno."
+  },
+  {
+   "w": "caelum, -ī",
+   "it": "cielo",
+   "pos": "sost. n.",
+   "note": "pl. «caelī/caelōrum»",
+   "ex": "Pater noster, quī es in caelīs.",
+   "ex_it": "Padre nostro, che sei nei cieli."
+  },
+  {
+   "w": "via, -ae",
+   "it": "via, strada, cammino",
+   "pos": "sost. f.",
+   "note": "",
+   "ex": "Ego sum via.",
+   "ex_it": "Io sono la via."
+  },
+  {
+   "w": "vēritās, -ātis",
+   "it": "verità",
+   "pos": "sost. f.",
+   "note": "",
+   "ex": "Vēritās līberābit vōs.",
+   "ex_it": "La verità vi renderà liberi."
+  },
+  {
+   "w": "vīta, -ae",
+   "it": "vita",
+   "pos": "sost. f.",
+   "note": "",
+   "ex": "Ego sum via, vēritās et vīta.",
+   "ex_it": "Io sono la via, la verità e la vita."
+  },
+  {
+   "w": "nōlīte (+ inf.)",
+   "it": "non... (imperativo negativo, voi)",
+   "pos": "forma verbale",
+   "note": "«nōlī» (tu), «nōlīte» (voi) + infinito",
+   "ex": "Nōlīte timēre.",
+   "ex_it": "Non temete."
+  },
+  {
+   "w": "sānctificō, -āre",
+   "it": "santificare, rendere santo",
+   "pos": "v. I",
+   "note": "«sānctificētur» cong.",
+   "ex": "Sānctificētur nōmen tuum.",
+   "ex_it": "Sia santificato il tuo nome."
+  },
+  {
+   "w": "nōmen, nōminis",
+   "it": "nome",
+   "pos": "sost. n.",
+   "note": "",
+   "ex": "Nōmen tuum.",
+   "ex_it": "Il tuo nome."
+  },
+  {
+   "w": "pānis, -is",
+   "it": "pane",
+   "pos": "sost. m.",
+   "note": "",
+   "ex": "Pānem nostrum cotīdiānum dā nōbīs.",
+   "ex_it": "Dacci il nostro pane quotidiano."
+  },
+  {
+   "w": "cotīdiānus, -a, -um",
+   "it": "quotidiano, di ogni giorno",
+   "pos": "agg.",
+   "note": "anche «quotīdiānus»",
+   "ex": "Pānis cotīdiānus.",
+   "ex_it": "Il pane quotidiano."
+  },
+  {
+   "w": "dēbitum, -ī",
+   "it": "debito; colpa",
+   "pos": "sost. n.",
+   "note": "",
+   "ex": "Dīmitte nōbīs dēbita nostra.",
+   "ex_it": "Rimetti a noi i nostri debiti."
+  },
+  {
+   "w": "dīmittō, -ere, -mīsī, -missum",
+   "it": "rimettere, perdonare; lasciare andare, congedare",
+   "pos": "v. III",
+   "note": "",
+   "ex": "Dīmitte dēbita nostra.",
+   "ex_it": "Rimetti i nostri debiti."
+  },
+  {
+   "w": "tentātiō, -ōnis",
+   "it": "tentazione, prova",
+   "pos": "sost. f.",
+   "note": "anche «temptātiō»",
+   "ex": "Nē nōs indūcās in tentātiōnem.",
+   "ex_it": "Non indurci in tentazione."
+  },
+  {
+   "w": "malum, -ī",
+   "it": "male, sventura",
+   "pos": "sost. n.",
+   "note": "",
+   "ex": "Līberā nōs ā malō.",
+   "ex_it": "Liberaci dal male."
+  },
+  {
+   "w": "līberō, -āre",
+   "it": "liberare, affrancare",
+   "pos": "v. I",
+   "note": "+ ā/ab + abl.",
+   "ex": "Vēritās vōs līberābit.",
+   "ex_it": "La verità vi libererà."
+  },
+  {
+   "w": "glōria, -ae",
+   "it": "gloria, fama, splendore",
+   "pos": "sost. f.",
+   "note": "",
+   "ex": "Glōria in excelsīs Deō.",
+   "ex_it": "Gloria a Dio nel più alto dei cieli."
+  },
+  {
+   "w": "saeculum, -ī",
+   "it": "secolo, epoca, mondo",
+   "pos": "sost. n.",
+   "note": "«in saecula saeculōrum» = nei secoli dei secoli",
+   "ex": "In saecula saeculōrum.",
+   "ex_it": "Nei secoli dei secoli."
+  },
+  {
+   "w": "āmēn",
+   "it": "amen, così sia; in verità",
+   "pos": "indecl.",
+   "note": "ebraico",
+   "ex": "Āmēn dīcō vōbīs.",
+   "ex_it": "In verità vi dico."
+  },
+  {
+   "w": "crēdō, -ere, crēdidī, crēditum",
+   "it": "credere, prestar fede; affidare",
+   "pos": "v. III",
+   "note": "+ dat. della persona",
+   "ex": "Crēdō in ūnum Deum.",
+   "ex_it": "Credo in un solo Dio."
+  },
+  {
+   "w": "salvō, -āre",
+   "it": "salvare",
+   "pos": "v. I",
+   "note": "tardo/eccles.",
+   "ex": "Fidēs tua tē salvum fēcit.",
+   "ex_it": "La tua fede ti ha salvato."
+  },
+  {
+   "w": "peccātum, -ī",
+   "it": "peccato, colpa",
+   "pos": "sost. n.",
+   "note": "",
+   "ex": "Dīmittuntur peccāta.",
+   "ex_it": "I peccati sono perdonati."
+  },
+  {
+   "w": "misericordia, -ae",
+   "it": "misericordia, compassione, pietà",
+   "pos": "sost. f.",
+   "note": "",
+   "ex": "Misericordia Dominī plēna est terra.",
+   "ex_it": "La terra è piena della misericordia del Signore."
+  },
+  {
+   "w": "dominus, -ī",
+   "it": "signore, padrone; il Signore",
+   "pos": "sost. m.",
+   "note": "voc. «Domine»",
+   "ex": "Dominus pāstor meus.",
+   "ex_it": "Il Signore è il mio pastore."
+  },
+  {
+   "w": "diēs, diēī",
+   "it": "giorno",
+   "pos": "sost. m. (V)",
+   "note": "«carpe diem»",
+   "ex": "Carpe diem.",
+   "ex_it": "Cogli l'attimo (il giorno)."
+  },
+  {
+   "w": "carpō, -ere, carpsī, carptum",
+   "it": "cogliere, strappare; godere",
+   "pos": "v. III",
+   "note": "",
+   "ex": "Carpe diem.",
+   "ex_it": "Cogli l'attimo."
+  },
+  {
+   "w": "ālea, -ae",
+   "it": "dado (da gioco); azzardo, rischio",
+   "pos": "sost. f.",
+   "note": "«ālea iacta est»",
+   "ex": "Ālea iacta est.",
+   "ex_it": "Il dado è tratto."
+  },
+  {
+   "w": "iaciō, -ere, iēcī, iactum",
+   "it": "gettare, lanciare",
+   "pos": "v. III",
+   "note": "",
+   "ex": "Iacta est ālea.",
+   "ex_it": "Il dado è tratto (lanciato)."
+  },
+  {
+   "w": "spērō, -āre",
+   "it": "sperare, attendersi",
+   "pos": "v. I",
+   "note": "",
+   "ex": "Dum spīrō, spērō.",
+   "ex_it": "Finché respiro, spero."
+  },
+  {
+   "w": "spīrō, -āre",
+   "it": "respirare, soffiare; vivere",
+   "pos": "v. I",
+   "note": "",
+   "ex": "Dum spīrō, spērō.",
+   "ex_it": "Finché respiro, spero."
+  },
+  {
+   "w": "audeō, -ēre, ausus sum",
+   "it": "osare, avere il coraggio di",
+   "pos": "v. semidep.",
+   "note": "perfetto passivo-deponente",
+   "ex": "Sapere audē.",
+   "ex_it": "Abbi il coraggio di sapere."
+  },
+  {
+   "w": "sapiō, -ere, -īvī",
+   "it": "aver senno, essere saggio; aver sapore",
+   "pos": "v. III",
+   "note": "da cui «sapiēns»",
+   "ex": "Sapere audē.",
+   "ex_it": "Osa pensare con la tua testa."
+  },
+  {
+   "w": "fortis, -e",
+   "it": "forte, coraggioso, valoroso",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Fortēs fortūna adiuvat.",
+   "ex_it": "La fortuna aiuta i forti."
+  },
+  {
+   "w": "adiuvō, -āre, -iūvī, -iūtum",
+   "it": "aiutare, soccorrere, favorire",
+   "pos": "v. I",
+   "note": "+ acc.",
+   "ex": "Fortēs fortūna adiuvat.",
+   "ex_it": "La fortuna aiuta gli audaci."
+  },
+  {
+   "w": "discō, -ere, didicī",
+   "it": "imparare, apprendere",
+   "pos": "v. III",
+   "note": "",
+   "ex": "Nōn scholae sed vītae discimus.",
+   "ex_it": "Impariamo non per la scuola ma per la vita."
+  },
+  {
+   "w": "vincō, -ere, vīcī, victum",
+   "it": "vincere, sconfiggere",
+   "pos": "v. III",
+   "note": "«vēnī, vīdī, vīcī»",
+   "ex": "Omnia vincit amor.",
+   "ex_it": "L'amore vince tutto."
+  },
+  {
+   "w": "fidēs, fideī",
+   "it": "fede, fiducia; lealtà",
+   "pos": "sost. f. (V)",
+   "note": "",
+   "ex": "Fidē, nōn armīs.",
+   "ex_it": "Con la fede, non con le armi."
+  },
+  {
+   "w": "ūnus, -a, -um",
+   "it": "uno, uno solo; un unico",
+   "pos": "agg. num.",
+   "note": "gen. «ūnīus», dat. «ūnī»",
+   "ex": "Crēdō in ūnum Deum.",
+   "ex_it": "Credo in un solo Dio."
+  }
+ ],
+ "grammar": {
+  "title": "Un metodo per leggere una frase vera",
+  "text": "Davanti a una frase latina reale, procedi così.\n1) TROVA IL VERBO (spesso in fondo): ti dà persona e numero, cioè chi agisce. 2) TROVA IL SOGGETTO al nominativo (può essere sottinteso nel verbo). 3) DISPONI I CASI attorno al verbo: accusativo = oggetto (chi/che cosa), dativo = a chi, ablativo = con/da/mezzo/luogo, genitivo = di chi. 4) USA I CONNETTIVI (et, sed, nam, quoniam) come segnali del filo. 5) NON FORZARE L'ORDINE: il latino mette per primo ciò che conta, e il verbo spesso è ultimo. 6) RICONOSCI LE FORMULE: «fīat» = sia fatto/avvenga (cong. ottativo); «sānctificētur, adveniat» = sia... /venga... (cong. esortativo); «in saecula saeculōrum» = per sempre.\n\nLA VULGATA è il testo giusto per cominciare: latino autentico ma semplice, con frasi brevi coordinate da «et» e vocabolario ripetuto. Nota due cose frequenti: il VOCATIVO di invocazione («Pater noster», «Domine») e il CONGIUNTIVO con valore di augurio/comando («fīat lūx», «sānctificētur nōmen tuum»). Le SENTENZE celebri (Carpe diem; Ālea iacta est; Dum spīrō spērō) sono micro-testi perfetti per allenare l'analisi.",
+  "table": {
+   "head": [
+    "Parola",
+    "Analisi",
+    "Resa"
+   ],
+   "rows": [
+    [
+     "Ego",
+     "pron. pers., nom.",
+     "io"
+    ],
+    [
+     "sum",
+     "sum, indic. pres. 1ª sg.",
+     "sono"
+    ],
+    [
+     "via",
+     "nom. f. sg.",
+     "la via"
+    ],
+    [
+     "et … et",
+     "correlativa",
+     "e … e"
+    ],
+    [
+     "vēritās",
+     "nom. f. sg.",
+     "la verità"
+    ],
+    [
+     "vīta",
+     "nom. f. sg.",
+     "la vita"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "In prīncipiō erat Verbum.",
+    "it": "In principio era il Verbo. (erat = imperf. di sum)"
+   },
+   {
+    "t": "Fīat lūx. Et facta est lūx.",
+    "it": "Sia fatta la luce. E la luce fu fatta."
+   },
+   {
+    "t": "Nōlīte timēre.",
+    "it": "Non temete. (imperativo negativo + infinito)"
+   },
+   {
+    "t": "Beātī pauperēs spīritū.",
+    "it": "Beati i poveri in spirito. (spīritū = abl. di limitazione)"
+   },
+   {
+    "t": "Dum spīrō, spērō.",
+    "it": "Finché respiro, spero. (dum + indicativo)"
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Leggiamo insieme (Vulgata e sentenze)",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Magister",
+    "t": "Legāmus: «In prīncipiō erat Verbum». Quod est verbum?",
+    "it": "Leggiamo: «In principio era il Verbo». Qual è il verbo (della frase)?"
+   },
+   {
+    "s": "B",
+    "name": "Discipulus",
+    "t": "«Erat»: imperfectum verbī «sum», tertia persōna.",
+    "it": "«Erat»: imperfetto di «sum», terza persona."
+   },
+   {
+    "s": "A",
+    "name": "Magister",
+    "t": "Et subiectum?",
+    "it": "E il soggetto?"
+   },
+   {
+    "s": "B",
+    "name": "Discipulus",
+    "t": "«Verbum», nōminātīvus: «Il Verbo era».",
+    "it": "«Verbum», nominativo: «Il Verbo era»."
+   },
+   {
+    "s": "A",
+    "name": "Magister",
+    "t": "Nunc: «Fīat lūx». Quis modus est «fīat»?",
+    "it": "Ora: «Fīat lūx». Che modo è «fīat»?"
+   },
+   {
+    "s": "B",
+    "name": "Discipulus",
+    "t": "Coniūnctīvus: «Sia fatta la luce».",
+    "it": "Congiuntivo (ottativo): «Sia fatta la luce»."
+   },
+   {
+    "s": "A",
+    "name": "Magister",
+    "t": "Optimē! Et sententia «Dum spīrō, spērō»?",
+    "it": "Benissimo! E la sentenza «Dum spīrō, spērō»?"
+   },
+   {
+    "s": "B",
+    "name": "Discipulus",
+    "t": "«Finché respiro, spero»: dum temporāle cum indicātīvō.",
+    "it": "«Finché respiro, spero»: dum temporale con l'indicativo."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "In prīncipiō erat Verbum.",
+   "it": "In principio era il Verbo."
+  },
+  {
+   "t": "Fīat lūx.",
+   "it": "Sia la luce."
+  },
+  {
+   "t": "Ego sum via, vēritās et vīta.",
+   "it": "Io sono la via, la verità e la vita."
+  },
+  {
+   "t": "Carpe diem.",
+   "it": "Cogli l'attimo."
+  },
+  {
+   "t": "Dum spīrō, spērō.",
+   "it": "Finché respiro, spero."
+  },
+  {
+   "t": "Vēnī, vīdī, vīcī.",
+   "it": "Venni, vidi, vinsi."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "In «In prīncipiō erat Verbum», analizza «erat»: tempo e persona?",
+   "a": "Imperfetto, 3ª sg. di sum: «era»."
+  },
+  {
+   "q": "«Fīat» che modo è e come si rende?",
+   "a": "Congiuntivo (esortativo/ottativo) di fīō: «sia fatto, avvenga»."
+  },
+  {
+   "q": "Traduci «Nōlīte timēre».",
+   "a": "Non temete. (imperativo negativo: nōlīte + infinito)"
+  },
+  {
+   "q": "In «Dīligēs proximum tuum», che tempo è «dīligēs» e che valore ha?",
+   "a": "Futuro semplice, con valore di comando: «amerai»."
+  },
+  {
+   "q": "Cosa significa «in saecula saeculōrum»?",
+   "a": "«Nei secoli dei secoli», cioè per sempre."
+  },
+  {
+   "q": "In «Beātī pauperēs spīritū», che caso è «spīritū» e che valore?",
+   "a": "Ablativo (di limitazione): «quanto allo spirito, in spirito»."
+  },
+  {
+   "q": "Da quale verbo viene «vīcī» e che tempo è?",
+   "a": "Da vincō; perfetto, 1ª sg.: «vinsi»."
+  },
+  {
+   "q": "In «Dum spīrō, spērō», che valore ha «dum» + indicativo?",
+   "a": "Temporale: «finché, mentre»."
+  }
+ ],
+ "tip": "Comincia dalla Vulgata: è latino vero ma gentile, fatto di frasi corte unite da «et» e di parole che tornano. Il metodo è sempre lo stesso: prima il verbo, poi il soggetto al nominativo, poi gli altri casi intorno; e riconosci le formule liturgiche («fīat», «in saecula saeculōrum»). Quando ti senti sicuro, passa alla L40: Cesare e Fedro."
+}

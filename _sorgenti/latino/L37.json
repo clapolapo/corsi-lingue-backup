@@ -1,0 +1,586 @@
+{
+ "n": 37,
+ "title": "Particelle e congiunzioni: i connettivi della lettura",
+ "intro": "La prosa latina è tenuta insieme da piccole parole-cerniera: congiunzioni e particelle che indicano «e / ma / infatti / dunque». Saperle leggere significa seguire il filo del ragionamento. Due trappole frequenti: le enclitiche (-que, -ve, -ne) si attaccano alla parola seguente; e le particelle posposte (autem, enim, igitur, vērō, quidem) non stanno mai in prima posizione, ma vanno tradotte come se lo fossero.",
+ "words": [
+  {
+   "w": "et",
+   "it": "e; anche",
+   "pos": "cong.",
+   "note": "copulativa; «et … et» = sia … sia",
+   "ex": "Pater et fīlius.",
+   "ex_it": "Il padre e il figlio."
+  },
+  {
+   "w": "-que (enclitica)",
+   "it": "e (unisce strettamente)",
+   "pos": "cong. encl.",
+   "note": "si attacca alla parola seguente",
+   "ex": "Senātus populusque.",
+   "ex_it": "Il senato e il popolo."
+  },
+  {
+   "w": "atque / ac",
+   "it": "e, e precisamente, e anzi",
+   "pos": "cong.",
+   "note": "«ac» non davanti a vocale",
+   "ex": "Fortis atque fidēlis.",
+   "ex_it": "Forte e (per giunta) fedele."
+  },
+  {
+   "w": "nec / neque",
+   "it": "e non, né; e neppure",
+   "pos": "cong.",
+   "note": "«nec … nec» = né … né",
+   "ex": "Nec vīdī nec audīvī.",
+   "ex_it": "Non ho né visto né sentito."
+  },
+  {
+   "w": "aut",
+   "it": "o, oppure (alternativa esclusiva)",
+   "pos": "cong.",
+   "note": "«aut … aut» = o … o",
+   "ex": "Vincere aut morī.",
+   "ex_it": "Vincere o morire."
+  },
+  {
+   "w": "vel",
+   "it": "o (alternativa indifferente); anche, perfino",
+   "pos": "cong.",
+   "note": "da velle; «vel maximus» = il più grande in assoluto",
+   "ex": "Duōs vel trēs diēs.",
+   "ex_it": "Due o tre giorni."
+  },
+  {
+   "w": "-ve (enclitica)",
+   "it": "o, oppure",
+   "pos": "cong. encl.",
+   "note": "si attacca alla parola",
+   "ex": "Bis terve.",
+   "ex_it": "Due o tre volte."
+  },
+  {
+   "w": "sed",
+   "it": "ma, però",
+   "pos": "cong.",
+   "note": "avversativa",
+   "ex": "Pauper sed honestus.",
+   "ex_it": "Povero ma onesto."
+  },
+  {
+   "w": "autem",
+   "it": "ma, d'altra parte; poi, dunque",
+   "pos": "cong.",
+   "note": "POSPOSTA: mai in prima posizione",
+   "ex": "Ego autem maneō.",
+   "ex_it": "Io, invece, resto."
+  },
+  {
+   "w": "vērum",
+   "it": "ma, però, tuttavia",
+   "pos": "cong.",
+   "note": "avversativa forte",
+   "ex": "Vērum hoc aliud est.",
+   "ex_it": "Ma questo è un'altra cosa."
+  },
+  {
+   "w": "at",
+   "it": "ma, invece (obiezione vivace)",
+   "pos": "cong.",
+   "note": "introduce un'obiezione",
+   "ex": "At ego aliter sentiō.",
+   "ex_it": "Ma io penso diversamente."
+  },
+  {
+   "w": "tamen",
+   "it": "tuttavia, nondimeno",
+   "pos": "avv./cong.",
+   "note": "spesso con quamquam/cum",
+   "ex": "Aeger erat; vēnit tamen.",
+   "ex_it": "Era malato; venne tuttavia."
+  },
+  {
+   "w": "enim",
+   "it": "infatti, poiché",
+   "pos": "cong.",
+   "note": "POSPOSTA; spiega ciò che precede",
+   "ex": "Nōn vēnit; aeger enim erat.",
+   "ex_it": "Non venne; era infatti malato."
+  },
+  {
+   "w": "etenim",
+   "it": "e infatti, e invero",
+   "pos": "cong.",
+   "note": "in prima posizione",
+   "ex": "Etenim quis dubitat?",
+   "ex_it": "E infatti, chi dubita?"
+  },
+  {
+   "w": "namque",
+   "it": "infatti (rafforzato)",
+   "pos": "cong.",
+   "note": "in prima posizione",
+   "ex": "Namque ita rēs sē habet.",
+   "ex_it": "La cosa infatti sta così."
+  },
+  {
+   "w": "ergō",
+   "it": "dunque, perciò",
+   "pos": "cong.",
+   "note": "conclusiva",
+   "ex": "Cōgitō, ergō sum.",
+   "ex_it": "Penso, dunque sono."
+  },
+  {
+   "w": "quōcircā",
+   "it": "perciò, per la qual cosa",
+   "pos": "cong.",
+   "note": "conclusiva",
+   "ex": "Quōcircā abeāmus.",
+   "ex_it": "Perciò andiamocene."
+  },
+  {
+   "w": "hinc",
+   "it": "di qui; da ciò, da questo",
+   "pos": "avv.",
+   "note": "«hinc … hinc» = da una parte … dall'altra",
+   "ex": "Hinc timor, hinc spēs.",
+   "ex_it": "Da una parte la paura, dall'altra la speranza."
+  },
+  {
+   "w": "inde",
+   "it": "di lì; da allora; perciò",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Inde orta est contentiō.",
+   "ex_it": "Di lì nacque la lite."
+  },
+  {
+   "w": "tum",
+   "it": "allora, in quel momento; poi",
+   "pos": "avv.",
+   "note": "«cum … tum» = sia … sia (e specialmente)",
+   "ex": "Tum dēmum intellēxit.",
+   "ex_it": "Solo allora capì."
+  },
+  {
+   "w": "tunc",
+   "it": "allora, in quel tempo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Tunc cōnsul erat.",
+   "ex_it": "Allora era console."
+  },
+  {
+   "w": "prīmum",
+   "it": "dapprima, in primo luogo; per la prima volta",
+   "pos": "avv.",
+   "note": "«cum prīmum» = appena",
+   "ex": "Prīmum hoc, deinde illud.",
+   "ex_it": "Prima questo, poi quello."
+  },
+  {
+   "w": "deinceps",
+   "it": "poi, di seguito, successivamente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Deinceps omnēs locūtī sunt.",
+   "ex_it": "Poi parlarono tutti, uno dopo l'altro."
+  },
+  {
+   "w": "postrēmō",
+   "it": "infine, in ultimo, da ultimo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Postrēmō omnia perdidit.",
+   "ex_it": "Infine perse tutto."
+  },
+  {
+   "w": "quoque",
+   "it": "anche, pure",
+   "pos": "avv.",
+   "note": "POSPOSTA: segue la parola a cui si riferisce",
+   "ex": "Ego quoque veniam.",
+   "ex_it": "Verrò anch'io."
+  },
+  {
+   "w": "etiam",
+   "it": "anche, perfino; ancora; sì",
+   "pos": "avv.",
+   "note": "«nōn sōlum … sed etiam»",
+   "ex": "Etiam puerī sciunt.",
+   "ex_it": "Lo sanno perfino i bambini."
+  },
+  {
+   "w": "saltem",
+   "it": "almeno, perlomeno",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Ūnum saltem dā.",
+   "ex_it": "Dammene almeno uno."
+  },
+  {
+   "w": "praecipuē",
+   "it": "specialmente, soprattutto",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Praecipuē hoc timeō.",
+   "ex_it": "Temo soprattutto questo."
+  },
+  {
+   "w": "imprīmīs",
+   "it": "soprattutto, in primo luogo",
+   "pos": "avv.",
+   "note": "anche «in prīmīs»",
+   "ex": "Imprīmīs valēre cūrā.",
+   "ex_it": "Bada soprattutto a star bene."
+  },
+  {
+   "w": "īnsuper",
+   "it": "inoltre, per di più; sopra",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Īnsuper haec addidit.",
+   "ex_it": "Inoltre aggiunse questo."
+  },
+  {
+   "w": "porrō",
+   "it": "inoltre, poi; d'altra parte",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Porrō cōnsīderēmus.",
+   "ex_it": "Consideriamo poi (quest'altra cosa)."
+  },
+  {
+   "w": "contrā",
+   "it": "al contrario, di fronte; contro",
+   "pos": "avv./prep.",
+   "note": "«contrā atque» = al contrario di",
+   "ex": "Ego contrā sentiō.",
+   "ex_it": "Io penso il contrario."
+  },
+  {
+   "w": "vicissim",
+   "it": "a sua volta, vicendevolmente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Tū vicissim audī.",
+   "ex_it": "Tu a tua volta ascolta."
+  },
+  {
+   "w": "invicem",
+   "it": "a vicenda, l'un l'altro; a turno",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Invicem sē adiuvant.",
+   "ex_it": "Si aiutano a vicenda."
+  },
+  {
+   "w": "utpote",
+   "it": "in quanto, siccome, dato che",
+   "pos": "avv.",
+   "note": "«utpote quī» + cong.",
+   "ex": "Utpote puer, nescīvit.",
+   "ex_it": "Da ragazzo qual era, non sapeva."
+  },
+  {
+   "w": "quippe",
+   "it": "poiché, certo, s'intende; infatti",
+   "pos": "avv./cong.",
+   "note": "«quippe quī» + cong. = dato che",
+   "ex": "Quippe rēs clāra est.",
+   "ex_it": "La cosa, certo, è chiara."
+  },
+  {
+   "w": "tantummodo",
+   "it": "soltanto, solamente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Tantummodo spectāvit.",
+   "ex_it": "Si limitò a guardare."
+  },
+  {
+   "w": "nōndum",
+   "it": "non ancora",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Nōndum vēnit.",
+   "ex_it": "Non è ancora venuto."
+  },
+  {
+   "w": "eāpropter",
+   "it": "per questo, perciò",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Eāpropter tacuī.",
+   "ex_it": "Per questo ho taciuto."
+  },
+  {
+   "w": "quāmobrem",
+   "it": "per la qual cosa, perciò; (interr.) perché?",
+   "pos": "avv.",
+   "note": "anche «quam ob rem»",
+   "ex": "Quāmobrem haec dīcis?",
+   "ex_it": "Perché dici queste cose?"
+  },
+  {
+   "w": "hāctenus",
+   "it": "fin qui, fino a questo punto; basta",
+   "pos": "avv.",
+   "note": "chiude un argomento",
+   "ex": "Hāctenus dē amīcitiā.",
+   "ex_it": "Fin qui sull'amicizia (basta così)."
+  },
+  {
+   "w": "etiamnum",
+   "it": "ancora adesso, tuttora",
+   "pos": "avv.",
+   "note": "anche etiamnunc",
+   "ex": "Etiamnum dubitās?",
+   "ex_it": "Dubiti ancora?"
+  },
+  {
+   "w": "iamdūdum",
+   "it": "già da tempo, da un pezzo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Iamdūdum tē exspectō.",
+   "ex_it": "Ti aspetto già da un pezzo."
+  },
+  {
+   "w": "dumtaxat",
+   "it": "soltanto, almeno; per quanto",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Verbīs dumtaxat.",
+   "ex_it": "A parole soltanto."
+  },
+  {
+   "w": "et … et",
+   "it": "sia … sia, e … e",
+   "pos": "corr.",
+   "note": "copulativa correlativa",
+   "ex": "Et mārī et terrā.",
+   "ex_it": "Sia per mare sia per terra."
+  },
+  {
+   "w": "nec … nec",
+   "it": "né … né",
+   "pos": "corr.",
+   "note": "anche neque … neque",
+   "ex": "Nec deōs nec hominēs timet.",
+   "ex_it": "Non teme né gli dèi né gli uomini."
+  },
+  {
+   "w": "aut … aut",
+   "it": "o … o (aut-aut)",
+   "pos": "corr.",
+   "note": "",
+   "ex": "Aut vincēmus aut cadēmus.",
+   "ex_it": "O vinceremo o cadremo."
+  },
+  {
+   "w": "cum … tum",
+   "it": "sia … sia (e specialmente)",
+   "pos": "corr.",
+   "note": "mette in rilievo il secondo membro",
+   "ex": "Cum virtūte tum fortūnā.",
+   "ex_it": "Sia per valore sia (soprattutto) per fortuna."
+  },
+  {
+   "w": "nōn sōlum … sed etiam",
+   "it": "non solo … ma anche",
+   "pos": "corr.",
+   "note": "anche «nōn modo … sed etiam»",
+   "ex": "Nōn sōlum fortis sed etiam sapiēns.",
+   "ex_it": "Non solo forte ma anche saggio."
+  },
+  {
+   "w": "tum … tum",
+   "it": "ora … ora, talvolta … talvolta",
+   "pos": "corr.",
+   "note": "",
+   "ex": "Tum hōc tum illō.",
+   "ex_it": "Ora con questo, ora con quello."
+  }
+ ],
+ "grammar": {
+  "title": "La sintassi dei connettivi",
+  "text": "I connettivi segnalano i rapporti logici del testo. Conviene classificarli.\n\nCOPULATIVE (aggiungono): et, -que (enclitica, unisce strettamente), atque/ac (e per di più); «anche» = etiam, quoque. DISGIUNTIVE (alternativa): aut (esclusiva: l'una esclude l'altra), vel e -ve (indifferente). AVVERSATIVE (oppongono): sed, vērum (ma), at (obiezione vivace), autem (ma, d'altra parte); concessiva tamen (tuttavia). CAUSALI-ESPLICATIVE (spiegano): nam, namque, etenim (in prima posizione); enim (posposta). CONCLUSIVE (deducono): ergō, igitur, itaque, proinde, quōcircā (dunque, perciò).\n\nDUE REGOLE D'ORO DI POSIZIONE. 1) Le ENCLITICHE -que, -ve, -ne si scrivono attaccate alla parola che segue il «buco» logico: «armavirumque» = «arma virumque» (le armi e l'uomo). 2) Alcune particelle sono POSPOSTE: autem, enim, vērō, quidem, igitur non si mettono mai per prime; compaiono in seconda (o terza) posizione, ma vanno tradotte all'inizio della proposizione italiana: «ego autem» = «io, però».\n\nCORRELATIVE (a coppia): et … et (sia … sia), nec … nec (né … né), aut … aut, vel … vel, cum … tum (sia … sia, e soprattutto), tum … tum (ora … ora), nōn sōlum … sed etiam (non solo … ma anche). Riconoscere il primo membro ti fa già prevedere il secondo.",
+  "table": {
+   "head": [
+    "Tipo",
+    "Esempi",
+    "Senso"
+   ],
+   "rows": [
+    [
+     "Copulative",
+     "et, -que, atque/ac",
+     "e, e inoltre"
+    ],
+    [
+     "\"Anche\"",
+     "etiam, quoque",
+     "anche, perfino"
+    ],
+    [
+     "Disgiuntive",
+     "aut; vel, -ve",
+     "o (escl.); o (indiff.)"
+    ],
+    [
+     "Avversative",
+     "sed, at, autem, vērum, tamen",
+     "ma, invece, tuttavia"
+    ],
+    [
+     "Causali",
+     "nam, namque / enim (posp.)",
+     "infatti, poiché"
+    ],
+    [
+     "Conclusive",
+     "ergō, igitur, itaque, proinde",
+     "dunque, perciò"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Senātus populusque Rōmānus.",
+    "it": "Il senato e il popolo romano. (-que enclitico)"
+   },
+   {
+    "t": "Nōn vēnit; aeger enim erat.",
+    "it": "Non venne; era infatti malato. (enim posposto)"
+   },
+   {
+    "t": "Et mārī et terrā pugnātum est.",
+    "it": "Si combatté sia per mare sia per terra."
+   },
+   {
+    "t": "Nōn sōlum fortis sed etiam prūdēns est.",
+    "it": "Non è solo coraggioso ma anche assennato."
+   },
+   {
+    "t": "Prīmum timor, deinde spēs, postrēmō gaudium.",
+    "it": "Prima la paura, poi la speranza, infine la gioia."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: et … sed … ergō",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Et tū et frāter tuus invītātī estis.",
+    "it": "Sia tu sia tuo fratello siete stati invitati."
+   },
+   {
+    "s": "B",
+    "name": "Lūcius",
+    "t": "Ego veniam; frāter autem aberit.",
+    "it": "Io verrò; mio fratello, invece, sarà assente."
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Cūr? Aeger enim est?",
+    "it": "Perché? È forse malato?"
+   },
+   {
+    "s": "B",
+    "name": "Lūcius",
+    "t": "Nōn aeger, sed occupātus; quippe multa agenda habet.",
+    "it": "Non malato, ma occupato; infatti ha molto da fare."
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Vel sōlus venī; nec enim multī aderunt.",
+    "it": "Vieni anche da solo; del resto non saranno in molti."
+   },
+   {
+    "s": "B",
+    "name": "Lūcius",
+    "t": "Ergō veniam, atque dōnum feram.",
+    "it": "Dunque verrò, e porterò un dono."
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Nōn sōlum tē sed etiam amīcōs tuōs exspectō.",
+    "it": "Aspetto non solo te ma anche i tuoi amici."
+   },
+   {
+    "s": "B",
+    "name": "Lūcius",
+    "t": "Grātiās; tum dē omnibus rēbus loquēmur.",
+    "it": "Grazie; allora parleremo di ogni cosa."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Senātus populusque Rōmānus (SPQR).",
+   "it": "Il senato e il popolo romano."
+  },
+  {
+   "t": "Arma virumque canō.",
+   "it": "Canto le armi e l'uomo."
+  },
+  {
+   "t": "Errāre hūmānum est, sed persevērāre diabolicum.",
+   "it": "Sbagliare è umano, ma perseverare è diabolico."
+  },
+  {
+   "t": "Nōn scholae sed vītae.",
+   "it": "Non per la scuola ma per la vita."
+  },
+  {
+   "t": "Aut Caesar aut nihil.",
+   "it": "O (essere) Cesare o niente."
+  },
+  {
+   "t": "Ergō bibāmus.",
+   "it": "Dunque beviamo."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Dove si collocano le enclitiche -que, -ve, -ne?",
+   "a": "Attaccate alla parola che segue (senātus populusque = il senato e il popolo)."
+  },
+  {
+   "q": "Quali particelle sono «posposte» e come si traducono?",
+   "a": "autem, enim, vērō, quidem, igitur: non stanno mai per prime, ma si traducono all'inizio della frase italiana."
+  },
+  {
+   "q": "Che differenza c'è tra «aut» e «vel»?",
+   "a": "aut = alternativa esclusiva (l'una esclude l'altra); vel = alternativa indifferente (= «o, se preferisci»)."
+  },
+  {
+   "q": "A quale classe appartengono nam, enim, namque, e cosa indicano?",
+   "a": "Sono causali-esplicative: indicano «infatti, poiché» (enim è posposta; nam/namque in prima posizione)."
+  },
+  {
+   "q": "Traduci: «Et mārī et terrā vīcērunt.»",
+   "a": "Vinsero sia per mare sia per terra."
+  },
+  {
+   "q": "Completa la correlativa: «nōn sōlum … sed …».",
+   "a": "nōn sōlum … sed etiam (non solo … ma anche)."
+  },
+  {
+   "q": "Traduci rispettando la posizione: «Hoc autem vērum est.»",
+   "a": "Questo, però, è vero."
+  },
+  {
+   "q": "Che valore conclusivo hanno ergō, igitur, itaque?",
+   "a": "«dunque, perciò»: introducono la conseguenza di quanto detto."
+  }
+ ],
+ "tip": "Leggendo, usa i connettivi come segnali stradali: et/-que/atque «si aggiunge», sed/at/autem «si oppone», nam/enim «si spiega», ergō/igitur «si conclude». E ricorda le due trappole di posizione: le enclitiche (-que) stanno in coda alla parola, le posposte (autem, enim, igitur) vanno riportate all'inizio nella traduzione."
+}

@@ -1,0 +1,579 @@
+{
+ "n": 11,
+ "title": "Il futuro semplice",
+ "intro": "Il tempo di ciò che avverrà. In latino il futuro ha due modelli: 1ª e 2ª coniugazione usano la spia -b- (amābō, monēbō); 3ª e 4ª usano le vocali -a-/-e- (dūcam, dūcēs; audiam, audiēs). Attenzione: la 3ª «dūcam» somiglia a un congiuntivo e «dūcēs» si distingue dal presente «dūcis» solo per la vocale lunga.",
+ "words": [
+  {
+   "w": "spērō, spērāre",
+   "it": "sperare, attendersi",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Meliōra spērābimus.",
+   "ex_it": "Spereremo in cose migliori."
+  },
+  {
+   "w": "optō, optāre",
+   "it": "desiderare, scegliere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Pācem optābunt.",
+   "ex_it": "Desidereranno la pace."
+  },
+  {
+   "w": "mandō, mandāre",
+   "it": "affidare, ordinare",
+   "pos": "v. (1ª)",
+   "note": "«litterīs mandāre» = mettere per iscritto",
+   "ex": "Tibi hoc mandābō.",
+   "ex_it": "Ti affiderò questo."
+  },
+  {
+   "w": "vetō, vetāre",
+   "it": "vietare, proibire",
+   "pos": "v. (1ª)",
+   "note": "perf. vetuī",
+   "ex": "Lēx hoc vetābit.",
+   "ex_it": "La legge lo vieterà."
+  },
+  {
+   "w": "iuvō, iuvāre",
+   "it": "aiutare; giovare, piacere",
+   "pos": "v. (1ª)",
+   "note": "+ acc.; perf. iūvī",
+   "ex": "Deus nōs iuvābit.",
+   "ex_it": "Dio ci aiuterà."
+  },
+  {
+   "w": "creō, creāre",
+   "it": "creare; eleggere, nominare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Novum cōnsulem creābunt.",
+   "ex_it": "Eleggeranno un nuovo console."
+  },
+  {
+   "w": "cēnō, cēnāre",
+   "it": "cenare, pranzare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Hodiē apud amīcum cēnābō.",
+   "ex_it": "Oggi cenerò a casa dell'amico."
+  },
+  {
+   "w": "adiuvō, adiuvāre",
+   "it": "aiutare, assistere",
+   "pos": "v. (1ª)",
+   "note": "+ acc.",
+   "ex": "Tē semper adiuvābimus.",
+   "ex_it": "Ti aiuteremo sempre."
+  },
+  {
+   "w": "cōnservō, cōnservāre",
+   "it": "conservare, salvare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Pācem cōnservābunt.",
+   "ex_it": "Conserveranno la pace."
+  },
+  {
+   "w": "exīstimō, exīstimāre",
+   "it": "ritenere, giudicare, stimare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Tē sapientem exīstimābō.",
+   "ex_it": "Ti riterrò saggio."
+  },
+  {
+   "w": "soleō, solēre",
+   "it": "essere solito, solere",
+   "pos": "v. (2ª)",
+   "note": "semideponente (perf. solitus sum)",
+   "ex": "Māne venīre solēbit.",
+   "ex_it": "Sarà solito venire di mattina."
+  },
+  {
+   "w": "audeō, audēre",
+   "it": "osare, avere il coraggio",
+   "pos": "v. (2ª)",
+   "note": "semideponente (perf. ausus sum)",
+   "ex": "Nēmō resistere audēbit.",
+   "ex_it": "Nessuno oserà resistere."
+  },
+  {
+   "w": "mereō, merēre",
+   "it": "meritare; guadagnare",
+   "pos": "v. (2ª)",
+   "note": "«stīpendia merēre» = fare il soldato",
+   "ex": "Praemium merēbit.",
+   "ex_it": "Meriterà un premio."
+  },
+  {
+   "w": "dēleō, dēlēre",
+   "it": "distruggere, cancellare",
+   "pos": "v. (2ª)",
+   "note": "perf. dēlēvī",
+   "ex": "Ignis urbem dēlēbit.",
+   "ex_it": "Il fuoco distruggerà la città."
+  },
+  {
+   "w": "impleō, implēre",
+   "it": "riempire, compiere",
+   "pos": "v. (2ª)",
+   "note": "+ abl. o gen.",
+   "ex": "Pōculum vīnō implēbit.",
+   "ex_it": "Riempirà la coppa di vino."
+  },
+  {
+   "w": "misceō, miscēre",
+   "it": "mescolare, mischiare",
+   "pos": "v. (2ª)",
+   "note": "perf. miscuī",
+   "ex": "Aquam vīnō miscēbunt.",
+   "ex_it": "Mescoleranno l'acqua col vino."
+  },
+  {
+   "w": "augeō, augēre",
+   "it": "accrescere, aumentare",
+   "pos": "v. (2ª)",
+   "note": "perf. auxī",
+   "ex": "Cōpiās augēbit.",
+   "ex_it": "Accrescerà le truppe."
+  },
+  {
+   "w": "cēnseō, cēnsēre",
+   "it": "stimare, ritenere; votare",
+   "pos": "v. (2ª)",
+   "note": "perf. cēnsuī",
+   "ex": "Senātus bellum cēnsēbit.",
+   "ex_it": "Il senato voterà la guerra."
+  },
+  {
+   "w": "dēfendō, dēfendere",
+   "it": "difendere, respingere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Patriam dēfendēmus.",
+   "ex_it": "Difenderemo la patria."
+  },
+  {
+   "w": "vertō, vertere",
+   "it": "volgere, girare, mutare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Terga vertent.",
+   "ex_it": "Volgeranno le spalle (fuggiranno)."
+  },
+  {
+   "w": "solvō, solvere",
+   "it": "sciogliere; pagare; salpare",
+   "pos": "v. (3ª)",
+   "note": "«nāvem solvere» = salpare",
+   "ex": "Nāvem solvent.",
+   "ex_it": "Salperanno."
+  },
+  {
+   "w": "tollō, tollere",
+   "it": "sollevare; togliere, eliminare",
+   "pos": "v. (3ª)",
+   "note": "perf. sustulī",
+   "ex": "Signum tollet.",
+   "ex_it": "Alzerà l'insegna."
+  },
+  {
+   "w": "ūrō, ūrere",
+   "it": "bruciare, incendiare",
+   "pos": "v. (3ª)",
+   "note": "perf. ussī",
+   "ex": "Agrōs ūrent.",
+   "ex_it": "Bruceranno i campi."
+  },
+  {
+   "w": "surgō, surgere",
+   "it": "alzarsi, sorgere",
+   "pos": "v. (3ª)",
+   "note": "perf. surrēxī",
+   "ex": "Sōl mox surget.",
+   "ex_it": "Il sole sorgerà presto."
+  },
+  {
+   "w": "tegō, tegere",
+   "it": "coprire, proteggere, nascondere",
+   "pos": "v. (3ª)",
+   "note": "perf. tēxī",
+   "ex": "Scūtum corpus teget.",
+   "ex_it": "Lo scudo proteggerà il corpo."
+  },
+  {
+   "w": "spargō, spargere",
+   "it": "spargere, disperdere",
+   "pos": "v. (3ª)",
+   "note": "perf. sparsī",
+   "ex": "Sēmina in agrō spargent.",
+   "ex_it": "Spargeranno i semi nel campo."
+  },
+  {
+   "w": "reperiō, reperīre",
+   "it": "trovare, scoprire",
+   "pos": "v. (4ª)",
+   "note": "perf. repperī",
+   "ex": "Novam viam reperiēmus.",
+   "ex_it": "Troveremo una nuova via."
+  },
+  {
+   "w": "saliō, salīre",
+   "it": "saltare, balzare",
+   "pos": "v. (4ª)",
+   "note": "perf. saluī",
+   "ex": "Trāns mūrum saliet.",
+   "ex_it": "Salterà oltre il muro."
+  },
+  {
+   "w": "hauriō, haurīre",
+   "it": "attingere, bere, esaurire",
+   "pos": "v. (4ª)",
+   "note": "perf. hausī",
+   "ex": "Aquam ē fonte hauriet.",
+   "ex_it": "Attingerà l'acqua dalla fonte."
+  },
+  {
+   "w": "vinciō, vincīre",
+   "it": "legare, incatenare",
+   "pos": "v. (4ª)",
+   "note": "non confondere con vincō (vincere); perf. vīnxī",
+   "ex": "Captīvōs vincient.",
+   "ex_it": "Incateneranno i prigionieri."
+  },
+  {
+   "w": "vōtum, -ī",
+   "it": "voto, promessa; desiderio",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Vōtum deō solvet.",
+   "ex_it": "Scioglierà il voto al dio."
+  },
+  {
+   "w": "ōmen, ōminis",
+   "it": "presagio, auspicio",
+   "pos": "n.n.",
+   "note": "3ª decl., neutro",
+   "ex": "Bonum ōmen est.",
+   "ex_it": "È un buon presagio."
+  },
+  {
+   "w": "cāsus, -ūs",
+   "it": "caso, sorte; caduta; disgrazia",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Cāsus bellī varius est.",
+   "ex_it": "La sorte della guerra è varia."
+  },
+  {
+   "w": "ēventus, -ūs",
+   "it": "esito, risultato",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Ēventus incertus erit.",
+   "ex_it": "L'esito sarà incerto."
+  },
+  {
+   "w": "exitus, -ūs",
+   "it": "uscita; esito; morte",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Exitus rērum timētur.",
+   "ex_it": "Si teme l'esito delle cose."
+  },
+  {
+   "w": "prīncipium, -ī",
+   "it": "inizio, principio",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "In prīncipiō erat verbum.",
+   "ex_it": "In principio era il verbo."
+  },
+  {
+   "w": "posterī, -ōrum",
+   "it": "i posteri, i discendenti",
+   "pos": "n.m. (pl.)",
+   "note": "",
+   "ex": "Posterī nōs laudābunt.",
+   "ex_it": "I posteri ci loderanno."
+  },
+  {
+   "w": "māiōrēs, -um",
+   "it": "gli antenati, gli avi",
+   "pos": "n.m. (pl.)",
+   "note": "lett. «i più grandi»",
+   "ex": "Mōrēs māiōrum servābimus.",
+   "ex_it": "Conserveremo i costumi degli avi."
+  },
+  {
+   "w": "nepōs, nepōtis",
+   "it": "nipote; discendente",
+   "pos": "n.m.",
+   "note": "3ª decl.",
+   "ex": "Nepōs avum amat.",
+   "ex_it": "Il nipote ama il nonno."
+  },
+  {
+   "w": "spēs, speī",
+   "it": "speranza, attesa",
+   "pos": "n.f.",
+   "note": "5ª decl.",
+   "ex": "Spēs ultima moritur.",
+   "ex_it": "La speranza muore per ultima."
+  },
+  {
+   "w": "metus, -ūs",
+   "it": "paura, timore",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Metū tenentur.",
+   "ex_it": "Sono tenuti dalla paura."
+  },
+  {
+   "w": "arbitrium, -ī",
+   "it": "giudizio, arbitrio, volontà",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Līberum arbitrium habēmus.",
+   "ex_it": "Abbiamo il libero arbitrio."
+  },
+  {
+   "w": "futūrus, -a, -um",
+   "it": "futuro, venturo",
+   "pos": "agg.",
+   "note": "participio futuro di sum; «futūra» = il futuro",
+   "ex": "Futūra incerta sunt.",
+   "ex_it": "Il futuro è incerto."
+  },
+  {
+   "w": "certus, -a, -um",
+   "it": "certo, sicuro, deciso",
+   "pos": "agg.",
+   "note": "«certiōrem facere» = informare",
+   "ex": "Nihil certī scīmus.",
+   "ex_it": "Non sappiamo nulla di certo."
+  },
+  {
+   "w": "incertus, -a, -um",
+   "it": "incerto, dubbio",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Via incerta est.",
+   "ex_it": "La via è incerta."
+  },
+  {
+   "w": "secundus, -a, -um",
+   "it": "secondo; favorevole, propizio",
+   "pos": "agg.",
+   "note": "«rēs secundae» = la prosperità",
+   "ex": "Ventō secundō nāvigābunt.",
+   "ex_it": "Navigheranno col vento favorevole."
+  },
+  {
+   "w": "adversus, -a, -um",
+   "it": "contrario, avverso; di fronte",
+   "pos": "agg.",
+   "note": "«rēs adversae» = le avversità",
+   "ex": "Rēbus adversīs fortis estō.",
+   "ex_it": "Nelle avversità sii forte."
+  },
+  {
+   "w": "varius, -a, -um",
+   "it": "vario, diverso, mutevole",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Fortūna varia est.",
+   "ex_it": "La sorte è mutevole."
+  },
+  {
+   "w": "crās",
+   "it": "domani",
+   "pos": "avv.",
+   "note": "contrario di herī (ieri)",
+   "ex": "Crās redībimus.",
+   "ex_it": "Domani torneremo."
+  },
+  {
+   "w": "posthāc",
+   "it": "d'ora in poi, in futuro",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Posthāc sapientiōrēs erimus.",
+   "ex_it": "D'ora in poi saremo più saggi."
+  }
+ ],
+ "grammar": {
+  "title": "Il futuro semplice: due modelli",
+  "text": "Il futuro indica ciò che accadrà. Il latino lo forma in due modi diversi secondo la coniugazione.\n\n1ª e 2ª coniugazione: usano la spia -b-, con le desinenze -ō, -is, -it, -imus, -itis, -unt → amābō, amābis, amābit, amābimus, amābitis, amābunt; monēbō, monēbis… La -b- è il segnale inconfondibile.\n\n3ª e 4ª coniugazione (e i verbi in -iō): non hanno la -b-; usano le vocali -a- alla 1ª persona ed -ē- nelle altre: dūcam, dūcēs, dūcet, dūcēmus, dūcētis, dūcent; audiam, audiēs, audiet… Due trappole per chi legge: «dūcam» ha la stessa forma del congiuntivo presente (il contesto decide), e «dūcēs» (futuro) si distingue da «dūcis» (presente) solo per la ē lunga. Qui i macron valgono oro.\n\nIl verbo «sum» fa: erō, eris, erit, erimus, eritis, erunt.",
+  "table": {
+   "head": [
+    "Coniugazione",
+    "Futuro (io / tu)"
+   ],
+   "rows": [
+    [
+     "1ª  amāre",
+     "amābō / amābis"
+    ],
+    [
+     "2ª  monēre",
+     "monēbō / monēbis"
+    ],
+    [
+     "3ª  dūcere",
+     "dūcam / dūcēs"
+    ],
+    [
+     "3ª -iō  capere",
+     "capiam / capiēs"
+    ],
+    [
+     "4ª  audīre",
+     "audiam / audiēs"
+    ],
+    [
+     "sum  (essere)",
+     "erō / eris"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Crās ad urbem veniēmus.",
+    "it": "Domani verremo in città."
+   },
+   {
+    "t": "Rōmānī hostēs vincent et pācem dabunt.",
+    "it": "I Romani vinceranno i nemici e daranno la pace."
+   },
+   {
+    "t": "Quid faciēs, sī bellum erit?",
+    "it": "Cosa farai, se ci sarà la guerra?"
+   },
+   {
+    "t": "Nōmen tuum semper manēbit.",
+    "it": "Il tuo nome resterà per sempre."
+   },
+   {
+    "t": "Posthāc sapientēs erimus.",
+    "it": "D'ora in poi saremo saggi."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: crās quid faciēmus?",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Crās, sī caelum serēnum erit, ad mare ībimus.",
+    "it": "Domani, se il cielo sarà sereno, andremo al mare."
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Nāvemne solvēmus?",
+    "it": "Salperemo con la barca?"
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Ita, sī ventus secundus erit. Piscēs capiēmus.",
+    "it": "Sì, se il vento sarà favorevole. Prenderemo pesci."
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Et sī tempestās veniet?",
+    "it": "E se verrà una tempesta?"
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Tum domī manēbimus et librōs legēmus.",
+    "it": "Allora resteremo a casa e leggeremo libri."
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Bene. Ego cēnam parābō; tū vīnum emēs.",
+    "it": "Bene. Io preparerò la cena; tu comprerai il vino."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Amīcōs quoque vocābimus. Laetī erimus.",
+    "it": "Chiameremo anche gli amici. Saremo felici."
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Ita fīet. Posthāc saepe ita faciēmus.",
+    "it": "Così sarà. D'ora in poi faremo spesso così."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Dum vīta est, spēs est.",
+   "it": "Finché c'è vita, c'è speranza."
+  },
+  {
+   "t": "Nēmō ante mortem beātus.",
+   "it": "Nessuno è felice prima della morte."
+  },
+  {
+   "t": "Vincit quī sē vincit.",
+   "it": "Vince chi vince sé stesso."
+  },
+  {
+   "t": "Veniet tempus.",
+   "it": "Verrà il tempo (verrà il momento)."
+  },
+  {
+   "t": "Rīdēbis.",
+   "it": "Riderai (te ne accorgerai e riderai)."
+  },
+  {
+   "t": "Ad maiōra.",
+   "it": "Verso cose più grandi."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Come distingui a colpo d'occhio il futuro di 1ª/2ª da quello di 3ª/4ª?",
+   "a": "1ª e 2ª hanno la spia -b- (amābō, monēbit); 3ª e 4ª no, usano -a-/-ē- (dūcam, dūcēs, audiet)."
+  },
+  {
+   "q": "Coniuga «portāre» al futuro (io, tu, egli, noi, voi, essi).",
+   "a": "portābō, portābis, portābit, portābimus, portābitis, portābunt."
+  },
+  {
+   "q": "Qual è il tranello tra «dūcis» e «dūcēs»? Traduci entrambi.",
+   "a": "«dūcis» (i breve) = conduci, presente; «dūcēs» (ē lunga) = condurrai, futuro."
+  },
+  {
+   "q": "Coniuga «esse» al futuro.",
+   "a": "erō, eris, erit, erimus, eritis, erunt."
+  },
+  {
+   "q": "Traduci: «Sī venient, urbem dēfendēmus.»",
+   "a": "Se verranno, difenderemo la città."
+  },
+  {
+   "q": "Perché «dūcam» è ambiguo?",
+   "a": "Perché la forma coincide col congiuntivo presente: solo il contesto dice se è «condurrò» (futuro) o «conduca» (congiuntivo)."
+  },
+  {
+   "q": "Traduci in latino: «Domani vedremo l'amico.»",
+   "a": "Crās amīcum vidēbimus."
+  },
+  {
+   "q": "Metti al futuro (3ª sing.) i verbi: amat, monet, dūcit, audit.",
+   "a": "amābit, monēbit, dūcet, audiet."
+  }
+ ],
+ "tip": "Due spie per il futuro: la -b- (1ª/2ª) e la coppia -am/-ēs (3ª/4ª). Se vedi -bit/-bunt è sicuramente futuro. Con la 3ª, controlla la vocale: -et/-ent è futuro, -it/-unt è presente."
+}

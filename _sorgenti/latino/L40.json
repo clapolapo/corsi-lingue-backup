@@ -1,0 +1,586 @@
+{
+ "n": 40,
+ "title": "Leggere testi veri II (Cesare e Fedro, adattati)",
+ "intro": "Ultima lezione: prosa classica. Cesare scrive un latino militare limpido e ordinato — ideale per allenarsi — e Fedro racconta favole brevi con una morale. Leggiamo brani adattati de «La guerra gallica» e la favola del lupo e dell'agnello. Due strumenti ti servono qui a ogni riga: l'ablativo assoluto (la circostanza «fatta X…») e le espressioni militari fisse (castra pōnere, proelium committere). Le parole qui sotto vengono da questi testi.",
+ "words": [
+  {
+   "w": "Gallia, -ae",
+   "it": "la Gallia",
+   "pos": "sost. f.",
+   "note": "",
+   "ex": "Gallia est omnis dīvīsa.",
+   "ex_it": "La Gallia è tutta divisa."
+  },
+  {
+   "w": "omnis, -e",
+   "it": "tutto, ogni; (pl.) tutti",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Gallia est omnis dīvīsa in partēs trēs.",
+   "ex_it": "La Gallia è tutta divisa in tre parti."
+  },
+  {
+   "w": "dīvidō, -ere, -vīsī, -vīsum",
+   "it": "dividere, separare",
+   "pos": "v. III",
+   "note": "",
+   "ex": "In partēs dīvīsa est.",
+   "ex_it": "È divisa in parti."
+  },
+  {
+   "w": "pars, partis",
+   "it": "parte, porzione; direzione",
+   "pos": "sost. f.",
+   "note": "«in partēs trēs»",
+   "ex": "Trēs partēs.",
+   "ex_it": "Tre parti."
+  },
+  {
+   "w": "cōpiae, -ārum",
+   "it": "truppe, forze militari",
+   "pos": "sost. f. pl.",
+   "note": "sing. «cōpia» = abbondanza",
+   "ex": "Cōpiās trādūxit.",
+   "ex_it": "Fece passare le truppe."
+  },
+  {
+   "w": "trādūcō, -ere, -dūxī, -ductum",
+   "it": "far passare, condurre oltre",
+   "pos": "v. III",
+   "note": "«flūmen trādūcere»",
+   "ex": "Exercitum flūmen trādūxit.",
+   "ex_it": "Fece attraversare il fiume all'esercito."
+  },
+  {
+   "w": "hostis, -is",
+   "it": "nemico (pubblico), nemici",
+   "pos": "sost. m.",
+   "note": "pl. «hostēs» = il nemico",
+   "ex": "Hostēs vincēbantur.",
+   "ex_it": "I nemici venivano sconfitti."
+  },
+  {
+   "w": "proelium, -iī",
+   "it": "battaglia, combattimento, scontro",
+   "pos": "sost. n.",
+   "note": "",
+   "ex": "Proelium ācre fuit.",
+   "ex_it": "La battaglia fu aspra."
+  },
+  {
+   "w": "committō, -ere, -mīsī, -missum",
+   "it": "ingaggiare, iniziare; affidare",
+   "pos": "v. III",
+   "note": "«proelium committere» = attaccar battaglia",
+   "ex": "Proelium commīsērunt.",
+   "ex_it": "Attaccarono battaglia."
+  },
+  {
+   "w": "castra, -ōrum",
+   "it": "accampamento, campo militare",
+   "pos": "sost. n. pl.",
+   "note": "sing. «castrum» = fortino",
+   "ex": "Castra posuit.",
+   "ex_it": "Pose il campo (si accampò)."
+  },
+  {
+   "w": "pōnō, -ere, posuī, positum",
+   "it": "porre, collocare, deporre",
+   "pos": "v. III",
+   "note": "«castra pōnere»",
+   "ex": "Castra in colle posuit.",
+   "ex_it": "Pose il campo sul colle."
+  },
+  {
+   "w": "mūniō, -īre",
+   "it": "fortificare, munire; costruire (strade)",
+   "pos": "v. IV",
+   "note": "«castra mūnīre»",
+   "ex": "Castra mūnīvērunt.",
+   "ex_it": "Fortificarono l'accampamento."
+  },
+  {
+   "w": "lēgātus, -ī",
+   "it": "legato, luogotenente; ambasciatore",
+   "pos": "sost. m.",
+   "note": "",
+   "ex": "Lēgātōs ad Caesarem mīsērunt.",
+   "ex_it": "Mandarono ambasciatori da Cesare."
+  },
+  {
+   "w": "mittō, -ere, mīsī, missum",
+   "it": "mandare, inviare; lasciare",
+   "pos": "v. III",
+   "note": "",
+   "ex": "Nūntiōs mīsit.",
+   "ex_it": "Mandò messaggeri."
+  },
+  {
+   "w": "flūmen, flūminis",
+   "it": "fiume, corrente",
+   "pos": "sost. n.",
+   "note": "",
+   "ex": "Flūmen altum erat.",
+   "ex_it": "Il fiume era profondo."
+  },
+  {
+   "w": "trānseō, -īre, -iī, -itum",
+   "it": "attraversare, passare oltre",
+   "pos": "v. irr. (eō)",
+   "note": "",
+   "ex": "Flūmen trānsiit.",
+   "ex_it": "Attraversò il fiume."
+  },
+  {
+   "w": "pōns, pontis",
+   "it": "ponte",
+   "pos": "sost. m.",
+   "note": "«pontem facere» = gettare un ponte",
+   "ex": "Pontem in flūmine fēcit.",
+   "ex_it": "Costruì un ponte sul fiume."
+  },
+  {
+   "w": "obses, obsidis",
+   "it": "ostaggio",
+   "pos": "sost. m./f.",
+   "note": "",
+   "ex": "Obsidēs poposcit.",
+   "ex_it": "Chiese ostaggi."
+  },
+  {
+   "w": "imperō, -āre",
+   "it": "comandare, ordinare; imporre",
+   "pos": "v. I",
+   "note": "+ dat. della persona",
+   "ex": "Mīlitibus imperāvit.",
+   "ex_it": "Diede ordini ai soldati."
+  },
+  {
+   "w": "bellum, -ī",
+   "it": "guerra",
+   "pos": "sost. n.",
+   "note": "«bellum gerere»",
+   "ex": "Bellum gessērunt.",
+   "ex_it": "Fecero la guerra."
+  },
+  {
+   "w": "gerō, -ere, gessī, gestum",
+   "it": "portare, condurre; compiere",
+   "pos": "v. III",
+   "note": "«bellum gerere» = fare la guerra",
+   "ex": "Bellum cum Gallīs gessit.",
+   "ex_it": "Fece guerra ai Galli."
+  },
+  {
+   "w": "superō, -āre",
+   "it": "superare, vincere, sopraffare",
+   "pos": "v. I",
+   "note": "",
+   "ex": "Hostēs superāvit.",
+   "ex_it": "Sconfisse i nemici."
+  },
+  {
+   "w": "fuga, -ae",
+   "it": "fuga",
+   "pos": "sost. f.",
+   "note": "«in fugam dare» = mettere in fuga",
+   "ex": "In fugam datī sunt.",
+   "ex_it": "Furono messi in fuga."
+  },
+  {
+   "w": "fugiō, -ere, fūgī",
+   "it": "fuggire, scappare; evitare",
+   "pos": "v. III",
+   "note": "",
+   "ex": "Hostēs fūgērunt.",
+   "ex_it": "I nemici fuggirono."
+  },
+  {
+   "w": "oppidum, -ī",
+   "it": "città fortificata, borgo",
+   "pos": "sost. n.",
+   "note": "",
+   "ex": "Oppidum expugnāvit.",
+   "ex_it": "Espugnò la città."
+  },
+  {
+   "w": "expugnō, -āre",
+   "it": "espugnare, prendere d'assalto",
+   "pos": "v. I",
+   "note": "",
+   "ex": "Oppidum expugnātum est.",
+   "ex_it": "La città fu espugnata."
+  },
+  {
+   "w": "mīles, mīlitis",
+   "it": "soldato",
+   "pos": "sost. m.",
+   "note": "coll. «mīlitēs» = la truppa",
+   "ex": "Mīlitēs fortiter pugnāvērunt.",
+   "ex_it": "I soldati combatterono con coraggio."
+  },
+  {
+   "w": "equitātus, -ūs",
+   "it": "cavalleria",
+   "pos": "sost. m. (IV)",
+   "note": "da «eques»",
+   "ex": "Equitātum praemīsit.",
+   "ex_it": "Mandò avanti la cavalleria."
+  },
+  {
+   "w": "pedes, peditis",
+   "it": "fante; (pl.) fanteria",
+   "pos": "sost. m.",
+   "note": "opposto a «eques»",
+   "ex": "Peditēs in aciē stābant.",
+   "ex_it": "I fanti stavano in schiera."
+  },
+  {
+   "w": "virtūs, -ūtis",
+   "it": "valore, coraggio; virtù",
+   "pos": "sost. f.",
+   "note": "",
+   "ex": "Magnā virtūte pugnāvērunt.",
+   "ex_it": "Combatterono con gran valore."
+  },
+  {
+   "w": "celeriter",
+   "it": "rapidamente, in fretta",
+   "pos": "avv.",
+   "note": "comp. «celerius»",
+   "ex": "Celeriter vēnērunt.",
+   "ex_it": "Vennero rapidamente."
+  },
+  {
+   "w": "rīvus, -ī",
+   "it": "ruscello, rivo, corso d'acqua",
+   "pos": "sost. m.",
+   "note": "",
+   "ex": "Ad rīvum eundem vēnerant.",
+   "ex_it": "Erano giunti allo stesso ruscello."
+  },
+  {
+   "w": "lupus, -ī",
+   "it": "lupo",
+   "pos": "sost. m.",
+   "note": "",
+   "ex": "Superior stābat lupus.",
+   "ex_it": "Più in alto stava il lupo."
+  },
+  {
+   "w": "agnus, -ī",
+   "it": "agnello",
+   "pos": "sost. m.",
+   "note": "",
+   "ex": "Īnferior erat agnus.",
+   "ex_it": "Più in basso era l'agnello."
+  },
+  {
+   "w": "dēvorō, -āre",
+   "it": "divorare, inghiottire",
+   "pos": "v. I",
+   "note": "",
+   "ex": "Agnum dēvorāre cupiēbat.",
+   "ex_it": "Voleva divorare l'agnello."
+  },
+  {
+   "w": "superior, -ius",
+   "it": "più in alto, superiore; precedente",
+   "pos": "agg. comp.",
+   "note": "da «superus»",
+   "ex": "Superior locus.",
+   "ex_it": "La posizione più alta."
+  },
+  {
+   "w": "īnferior, -ius",
+   "it": "più in basso, inferiore",
+   "pos": "agg. comp.",
+   "note": "da «īnferus»",
+   "ex": "Īnferior stābat.",
+   "ex_it": "Stava più in basso."
+  },
+  {
+   "w": "bibō, -ere, bibī",
+   "it": "bere",
+   "pos": "v. III",
+   "note": "",
+   "ex": "Aquam bibēbat.",
+   "ex_it": "Beveva l'acqua."
+  },
+  {
+   "w": "turbō, -āre",
+   "it": "intorbidare, turbare, scompigliare",
+   "pos": "v. I",
+   "note": "",
+   "ex": "Aquam turbāvistī.",
+   "ex_it": "Hai intorbidato l'acqua."
+  },
+  {
+   "w": "queror, querī, questus sum",
+   "it": "lamentarsi, protestare",
+   "pos": "v. dep. III",
+   "note": "",
+   "ex": "Agnus questus est.",
+   "ex_it": "L'agnello protestò."
+  },
+  {
+   "w": "innocēns, -entis",
+   "it": "innocente, incolpevole",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Innocentēs opprimuntur.",
+   "ex_it": "Gli innocenti vengono oppressi."
+  },
+  {
+   "w": "opprimō, -ere, -pressī, -pressum",
+   "it": "opprimere, schiacciare, sopraffare",
+   "pos": "v. III",
+   "note": "",
+   "ex": "Innocentem oppressit.",
+   "ex_it": "Oppresse l'innocente."
+  },
+  {
+   "w": "fictus, -a, -um",
+   "it": "finto, inventato, falso",
+   "pos": "agg. (part. di fingō)",
+   "note": "«fictīs causīs»",
+   "ex": "Fictīs causīs.",
+   "ex_it": "Con falsi pretesti."
+  },
+  {
+   "w": "causa, -ae",
+   "it": "causa, motivo; pretesto; processo",
+   "pos": "sost. f.",
+   "note": "«causā» + gen. = a causa di",
+   "ex": "Fictā causā.",
+   "ex_it": "Con un falso pretesto."
+  },
+  {
+   "w": "fābula, -ae",
+   "it": "favola, racconto; diceria",
+   "pos": "sost. f.",
+   "note": "",
+   "ex": "Fābula docet.",
+   "ex_it": "La favola insegna (morale)."
+  },
+  {
+   "w": "praeda, -ae",
+   "it": "preda, bottino",
+   "pos": "sost. f.",
+   "note": "",
+   "ex": "Praedam cēpit.",
+   "ex_it": "Prese il bottino."
+  },
+  {
+   "w": "iūre",
+   "it": "a buon diritto, giustamente, legittimamente",
+   "pos": "avv. (abl. di iūs)",
+   "note": "",
+   "ex": "Iūre damnātus est.",
+   "ex_it": "Fu condannato a buon diritto."
+  },
+  {
+   "w": "timidus, -a, -um",
+   "it": "timoroso, pauroso, timido",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Agnus timidus erat.",
+   "ex_it": "L'agnello era pauroso."
+  },
+  {
+   "w": "audāx, -ācis",
+   "it": "audace, temerario, sfrontato",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Lupus audāx.",
+   "ex_it": "Il lupo sfrontato."
+  },
+  {
+   "w": "dolus, -ī",
+   "it": "inganno, astuzia, frode",
+   "pos": "sost. m.",
+   "note": "",
+   "ex": "Dolō vīcit.",
+   "ex_it": "Vinse con l'inganno."
+  }
+ ],
+ "grammar": {
+  "title": "Leggere Cesare e Fedro: ablativo assoluto, idiomi, morale",
+  "text": "Nella PROSA NARRATIVA due costrutti tornano a ogni passo.\n\n1) ABLATIVO ASSOLUTO: un nome + un participio in ablativo, staccati dal resto, che danno la circostanza di sfondo. «Hōc proeliō factō» = «fatta questa battaglia / dopo questa battaglia»; «urbe captā» = «presa la città». Reso in italiano con «dopo che…», «poiché…», un gerundio («avendo…») o «con + nome».\n\n2) INFINITIVA (acc. + inf.): dopo verbi di dire/sapere/ritenere, il latino mette il soggetto in accusativo e il verbo all'infinito. «Fābula docet innocentēs opprimī» = «la favola insegna che gli innocenti sono oppressi».\n\nIDIOMI MILITARI da imparare come blocchi unici: castra pōnere (accamparsi), castra mūnīre (trincerarsi), bellum gerere (far guerra), proelium committere (attaccar battaglia), iter facere (marciare), in fugam dare (mettere in fuga).\n\nIn CESARE il soggetto spesso è ritardato e il verbo è in fondo: trova prima il verbo e gli ablativi assoluti che fanno da sfondo. In FEDRO l'ordine è più libero (è poesia), ma la MORALE è di solito una relativa: individua il «quī» e il suo antecedente — «…hominēs, quī fictīs causīs innocentēs opprimunt» = «gli uomini che con falsi pretesti opprimono gli innocenti».",
+  "table": {
+   "head": [
+    "Espressione",
+    "Alla lettera",
+    "Resa"
+   ],
+   "rows": [
+    [
+     "castra pōnere",
+     "porre l'accampamento",
+     "accamparsi"
+    ],
+    [
+     "castra mūnīre",
+     "fortificare il campo",
+     "trincerarsi"
+    ],
+    [
+     "bellum gerere",
+     "portare la guerra",
+     "fare la guerra"
+    ],
+    [
+     "proelium committere",
+     "affidare la battaglia",
+     "attaccar battaglia"
+    ],
+    [
+     "iter facere",
+     "fare cammino",
+     "marciare"
+    ],
+    [
+     "in fugam dare",
+     "dare alla fuga",
+     "mettere in fuga"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Gallia est omnis dīvīsa in partēs trēs.",
+    "it": "La Gallia è tutta divisa in tre parti."
+   },
+   {
+    "t": "Hōc proeliō factō, Caesar cōpiās trādūxit.",
+    "it": "Fatta questa battaglia, Cesare fece passare le truppe. (abl. assoluto)"
+   },
+   {
+    "t": "Hostēs proelium committere nōn ausī sunt.",
+    "it": "I nemici non osarono attaccar battaglia."
+   },
+   {
+    "t": "Ad rīvum eundem lupus et agnus vēnerant.",
+    "it": "Allo stesso ruscello erano giunti un lupo e un agnello."
+   },
+   {
+    "t": "Fābula docet innocentēs fictīs causīs opprimī.",
+    "it": "La favola insegna che gli innocenti sono oppressi con falsi pretesti. (infinitiva)"
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Leggiamo Cesare e la favola del lupo",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Magister",
+    "t": "«Gallia est omnis dīvīsa in partēs trēs». Quod est subiectum?",
+    "it": "«La Gallia è tutta divisa in tre parti». Qual è il soggetto?"
+   },
+   {
+    "s": "B",
+    "name": "Discipulus",
+    "t": "«Gallia»; «dīvīsa est» = «è (stata) divisa».",
+    "it": "«Gallia»; «dīvīsa est» = «è (stata) divisa»."
+   },
+   {
+    "s": "A",
+    "name": "Magister",
+    "t": "Bene. «Hōc proeliō factō» quid est?",
+    "it": "Bene. «Hōc proeliō factō» che cos'è?"
+   },
+   {
+    "s": "B",
+    "name": "Discipulus",
+    "t": "Ablātīvus absolūtus: «fatta questa battaglia».",
+    "it": "Ablativo assoluto: «fatta questa battaglia»."
+   },
+   {
+    "s": "A",
+    "name": "Magister",
+    "t": "Ēgregiē. Nunc fābula: «Superior stābat lupus». Quis gradus?",
+    "it": "Ottimo. Ora la favola: «Superior stābat lupus». Che grado (è superior)?"
+   },
+   {
+    "s": "B",
+    "name": "Discipulus",
+    "t": "Comparātīvus: «più in alto stava il lupo».",
+    "it": "Comparativo: «più in alto stava il lupo»."
+   },
+   {
+    "s": "A",
+    "name": "Magister",
+    "t": "Et mōrālis: «…quī fictīs causīs innocentēs opprimunt»?",
+    "it": "E la morale: «…che con falsi pretesti opprimono gli innocenti»?"
+   },
+   {
+    "s": "B",
+    "name": "Discipulus",
+    "t": "«Quī» spectat ad «hominēs». Iam textūs vērōs legere possum!",
+    "it": "«Quī» si riferisce a «hominēs». Ormai so leggere i testi veri!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Gallia est omnis dīvīsa in partēs trēs.",
+   "it": "La Gallia è tutta divisa in tre parti."
+  },
+  {
+   "t": "Ālea iacta est.",
+   "it": "Il dado è tratto."
+  },
+  {
+   "t": "Castra mūnīvērunt.",
+   "it": "Fortificarono l'accampamento."
+  },
+  {
+   "t": "Lupus et agnus.",
+   "it": "Il lupo e l'agnello."
+  },
+  {
+   "t": "Fābula docet.",
+   "it": "La favola insegna (ecco la morale)."
+  },
+  {
+   "t": "Vae victīs!",
+   "it": "Guai ai vinti!"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "In «Gallia est omnis dīvīsa», qual è il soggetto e come si rende «dīvīsa est»?",
+   "a": "Soggetto: Gallia; «dīvīsa est» = «è (stata) divisa» (perfetto passivo)."
+  },
+  {
+   "q": "Cosa significa l'espressione militare «proelium committere»?",
+   "a": "Attaccar battaglia, dare battaglia."
+  },
+  {
+   "q": "«Hōc proeliō factō»: che costrutto è e come si rende?",
+   "a": "Ablativo assoluto: «fatta questa battaglia / dopo questa battaglia»."
+  },
+  {
+   "q": "Traduci «castra posuit».",
+   "a": "Pose l'accampamento (si accampò)."
+  },
+  {
+   "q": "Nella favola «superior stābat lupus», che grado è «superior» e che senso?",
+   "a": "Comparativo: «più in alto stava il lupo»."
+  },
+  {
+   "q": "In «quī fictīs causīs innocentēs opprimunt», che pronome apre la relativa e a chi si riferisce?",
+   "a": "«Quī» (nom. pl.), riferito a «hominēs»: gli uomini che…"
+  },
+  {
+   "q": "Da quale verbo deponente viene «questus est» e cosa significa?",
+   "a": "Da queror: «si lamentò, protestò»."
+  },
+  {
+   "q": "Che cos'è l'«equitātus» e a che cosa si oppone?",
+   "a": "La cavalleria, opposta a «pedes/peditēs» (la fanteria)."
+  }
+ ],
+ "tip": "Hai finito il corso: ora apri un testo vero. In Cesare cerca prima il verbo (spesso ultimo) e gli ablativi assoluti che fanno da sfondo («fatta X…»); impara gli idiomi militari come blocchi. In Fedro l'ordine è più libero, ma la morale è una relativa: trova «quī» e il suo antecedente. Da qui in poi si impara leggendo: un brano al giorno, dizionario a fianco, e le 2000 parole diventano una lingua viva."
+}

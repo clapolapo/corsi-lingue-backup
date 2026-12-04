@@ -1,0 +1,599 @@
+{
+ "n": 14,
+ "title": "Gli aggettivi della seconda classe",
+ "intro": "Gli aggettivi che seguono la terza declinazione. Si dividono in tre tipi secondo quante uscite hanno al nominativo: tre (ācer, ācris, ācre), due (fortis, forte) o una sola (fēlīx per tutti i generi). Declinano come i nomi i-stem: ablativo singolare in -ī, genitivo plurale in -ium, neutri plurali in -ia.",
+ "words": [
+  {
+   "w": "fortis, forte",
+   "it": "forte, coraggioso",
+   "pos": "agg. (2 usc.)",
+   "note": "modello a due uscite",
+   "ex": "Mīlitēs fortēs sunt.",
+   "ex_it": "I soldati sono coraggiosi."
+  },
+  {
+   "w": "omnis, omne",
+   "it": "ogni, tutto; (pl.) tutti",
+   "pos": "agg. (2 usc.)",
+   "note": "frequentissimo",
+   "ex": "Omnēs hominēs errant.",
+   "ex_it": "Tutti gli uomini sbagliano."
+  },
+  {
+   "w": "brevis, breve",
+   "it": "breve, corto",
+   "pos": "agg. (2 usc.)",
+   "note": "",
+   "ex": "Vīta brevis est.",
+   "ex_it": "La vita è breve."
+  },
+  {
+   "w": "gravis, grave",
+   "it": "pesante; grave, serio",
+   "pos": "agg. (2 usc.)",
+   "note": "",
+   "ex": "Vulnus grave est.",
+   "ex_it": "La ferita è grave."
+  },
+  {
+   "w": "levis, leve",
+   "it": "leggero; lieve, incostante",
+   "pos": "agg. (2 usc.)",
+   "note": "",
+   "ex": "Onus leve est.",
+   "ex_it": "Il carico è leggero."
+  },
+  {
+   "w": "facilis, facile",
+   "it": "facile",
+   "pos": "agg. (2 usc.)",
+   "note": "",
+   "ex": "Opus facile est.",
+   "ex_it": "Il lavoro è facile."
+  },
+  {
+   "w": "difficilis, difficile",
+   "it": "difficile",
+   "pos": "agg. (2 usc.)",
+   "note": "",
+   "ex": "Iter difficile erat.",
+   "ex_it": "Il viaggio era difficile."
+  },
+  {
+   "w": "trīstis, trīste",
+   "it": "triste, mesto; funesto",
+   "pos": "agg. (2 usc.)",
+   "note": "",
+   "ex": "Nūntius trīstis vēnit.",
+   "ex_it": "Giunse una triste notizia."
+  },
+  {
+   "w": "mītis, mīte",
+   "it": "mite, dolce, mansueto",
+   "pos": "agg. (2 usc.)",
+   "note": "",
+   "ex": "Rēx mītis erat.",
+   "ex_it": "Il re era mite."
+  },
+  {
+   "w": "dulcis, dulce",
+   "it": "dolce, gradevole",
+   "pos": "agg. (2 usc.)",
+   "note": "",
+   "ex": "Dulce est amīcitia.",
+   "ex_it": "L'amicizia è dolce."
+  },
+  {
+   "w": "suāvis, suāve",
+   "it": "soave, piacevole",
+   "pos": "agg. (2 usc.)",
+   "note": "",
+   "ex": "Vōx suāvis est.",
+   "ex_it": "La voce è soave."
+  },
+  {
+   "w": "nōbilis, nōbile",
+   "it": "nobile; famoso, illustre",
+   "pos": "agg. (2 usc.)",
+   "note": "",
+   "ex": "Familia nōbilis erat.",
+   "ex_it": "La famiglia era nobile."
+  },
+  {
+   "w": "crūdēlis, crūdēle",
+   "it": "crudele, spietato",
+   "pos": "agg. (2 usc.)",
+   "note": "",
+   "ex": "Tyrannus crūdēlis fuit.",
+   "ex_it": "Il tiranno fu crudele."
+  },
+  {
+   "w": "fidēlis, fidēle",
+   "it": "fedele, leale",
+   "pos": "agg. (2 usc.)",
+   "note": "",
+   "ex": "Canis fidēlis est.",
+   "ex_it": "Il cane è fedele."
+  },
+  {
+   "w": "mortālis, mortāle",
+   "it": "mortale, caduco",
+   "pos": "agg. (2 usc.)",
+   "note": "",
+   "ex": "Omnēs mortālēs sumus.",
+   "ex_it": "Siamo tutti mortali."
+  },
+  {
+   "w": "immortālis, immortāle",
+   "it": "immortale, eterno",
+   "pos": "agg. (2 usc.)",
+   "note": "",
+   "ex": "Deī immortālēs sunt.",
+   "ex_it": "Gli dèi sono immortali."
+  },
+  {
+   "w": "commūnis, commūne",
+   "it": "comune, condiviso",
+   "pos": "agg. (2 usc.)",
+   "note": "+ dat. o gen.",
+   "ex": "Mors omnibus commūnis est.",
+   "ex_it": "La morte è comune a tutti."
+  },
+  {
+   "w": "vīlis, vīle",
+   "it": "di poco valore, vile, a buon mercato",
+   "pos": "agg. (2 usc.)",
+   "note": "",
+   "ex": "Merx vīlis est.",
+   "ex_it": "La merce costa poco."
+  },
+  {
+   "w": "turpis, turpe",
+   "it": "turpe, vergognoso, brutto",
+   "pos": "agg. (2 usc.)",
+   "note": "contrario di honestus",
+   "ex": "Fuga turpis est.",
+   "ex_it": "La fuga è vergognosa."
+  },
+  {
+   "w": "humilis, humile",
+   "it": "umile, basso",
+   "pos": "agg. (2 usc.)",
+   "note": "da humus (terra)",
+   "ex": "Casa humilis erat.",
+   "ex_it": "La casa era umile."
+  },
+  {
+   "w": "illūstris, illūstre",
+   "it": "illustre, famoso; luminoso",
+   "pos": "agg. (2 usc.)",
+   "note": "",
+   "ex": "Vir illūstris erat.",
+   "ex_it": "Era un uomo illustre."
+  },
+  {
+   "w": "cīvīlis, cīvīle",
+   "it": "civile, dei cittadini",
+   "pos": "agg. (2 usc.)",
+   "note": "«bellum cīvīle» = guerra civile",
+   "ex": "Bellum cīvīle ortum est.",
+   "ex_it": "Scoppiò una guerra civile."
+  },
+  {
+   "w": "similis, simile",
+   "it": "simile",
+   "pos": "agg. (2 usc.)",
+   "note": "+ dat. o gen.",
+   "ex": "Fīlius patrī similis est.",
+   "ex_it": "Il figlio è simile al padre."
+  },
+  {
+   "w": "dissimilis, dissimile",
+   "it": "dissimile, diverso",
+   "pos": "agg. (2 usc.)",
+   "note": "+ dat. o gen.",
+   "ex": "Frātrēs dissimilēs sunt.",
+   "ex_it": "I fratelli sono diversi."
+  },
+  {
+   "w": "fēlīx, fēlīcis",
+   "it": "felice, fortunato; fecondo",
+   "pos": "agg. (1 usc.)",
+   "note": "una sola uscita; gen. fēlīcis",
+   "ex": "Fēlīx est quī bene vīvit.",
+   "ex_it": "È felice chi vive bene."
+  },
+  {
+   "w": "audāx, audācis",
+   "it": "audace, temerario",
+   "pos": "agg. (1 usc.)",
+   "note": "gen. audācis",
+   "ex": "Audāx cōnsilium cēpit.",
+   "ex_it": "Prese una decisione audace."
+  },
+  {
+   "w": "ferōx, ferōcis",
+   "it": "feroce, fiero, indomito",
+   "pos": "agg. (1 usc.)",
+   "note": "gen. ferōcis",
+   "ex": "Gēns ferōx erat.",
+   "ex_it": "Era un popolo fiero."
+  },
+  {
+   "w": "atrōx, atrōcis",
+   "it": "atroce, terribile",
+   "pos": "agg. (1 usc.)",
+   "note": "gen. atrōcis",
+   "ex": "Proelium atrōx fuit.",
+   "ex_it": "La battaglia fu atroce."
+  },
+  {
+   "w": "vēlōx, vēlōcis",
+   "it": "veloce, rapido",
+   "pos": "agg. (1 usc.)",
+   "note": "gen. vēlōcis",
+   "ex": "Equus vēlōx est.",
+   "ex_it": "Il cavallo è veloce."
+  },
+  {
+   "w": "simplex, simplicis",
+   "it": "semplice, schietto",
+   "pos": "agg. (1 usc.)",
+   "note": "gen. simplicis",
+   "ex": "Vēritās simplex est.",
+   "ex_it": "La verità è semplice."
+  },
+  {
+   "w": "duplex, duplicis",
+   "it": "doppio, duplice",
+   "pos": "agg. (1 usc.)",
+   "note": "gen. duplicis",
+   "ex": "Duplex mūrus erat.",
+   "ex_it": "Il muro era doppio."
+  },
+  {
+   "w": "capāx, capācis",
+   "it": "capace, ampio",
+   "pos": "agg. (1 usc.)",
+   "note": "+ genitivo",
+   "ex": "Portus capāx est.",
+   "ex_it": "Il porto è capiente."
+  },
+  {
+   "w": "tenāx, tenācis",
+   "it": "tenace, aggrappato, avaro",
+   "pos": "agg. (1 usc.)",
+   "note": "+ genitivo",
+   "ex": "Memoria tenāx est.",
+   "ex_it": "La memoria è tenace."
+  },
+  {
+   "w": "ingēns, ingentis",
+   "it": "enorme, immenso",
+   "pos": "agg. (1 usc.)",
+   "note": "gen. ingentis",
+   "ex": "Ingēns exercitus vēnit.",
+   "ex_it": "Giunse un esercito enorme."
+  },
+  {
+   "w": "potēns, potentis",
+   "it": "potente",
+   "pos": "agg. (1 usc.)",
+   "note": "+ genitivo; gen. potentis",
+   "ex": "Rēx potēns erat.",
+   "ex_it": "Il re era potente."
+  },
+  {
+   "w": "sapiēns, sapientis",
+   "it": "saggio, sapiente",
+   "pos": "agg. (1 usc.)",
+   "note": "anche sostantivato: il saggio",
+   "ex": "Sapiēns nihil timet.",
+   "ex_it": "Il saggio non teme nulla."
+  },
+  {
+   "w": "prūdēns, prūdentis",
+   "it": "prudente, accorto, esperto",
+   "pos": "agg. (1 usc.)",
+   "note": "gen. prūdentis",
+   "ex": "Dux prūdēns erat.",
+   "ex_it": "Il comandante era accorto."
+  },
+  {
+   "w": "dīligēns, dīligentis",
+   "it": "diligente, scrupoloso",
+   "pos": "agg. (1 usc.)",
+   "note": "gen. dīligentis",
+   "ex": "Discipulus dīligēns est.",
+   "ex_it": "L'allievo è diligente."
+  },
+  {
+   "w": "clēmēns, clēmentis",
+   "it": "clemente, mite, indulgente",
+   "pos": "agg. (1 usc.)",
+   "note": "gen. clēmentis",
+   "ex": "Victor clēmēns fuit.",
+   "ex_it": "Il vincitore fu clemente."
+  },
+  {
+   "w": "recēns, recentis",
+   "it": "recente, fresco, nuovo",
+   "pos": "agg. (1 usc.)",
+   "note": "gen. recentis",
+   "ex": "Victōria recēns erat.",
+   "ex_it": "La vittoria era recente."
+  },
+  {
+   "w": "vigil, vigilis",
+   "it": "sveglio, vigile; (sost.) sentinella",
+   "pos": "agg. (1 usc.)",
+   "note": "gen. vigilis",
+   "ex": "Custōs vigil manēbat.",
+   "ex_it": "La guardia restava vigile."
+  },
+  {
+   "w": "pauper, pauperis",
+   "it": "povero",
+   "pos": "agg. (1 usc.)",
+   "note": "gen. pauperis",
+   "ex": "Homō pauper sed probus erat.",
+   "ex_it": "Era un uomo povero ma onesto."
+  },
+  {
+   "w": "dīves, dīvitis",
+   "it": "ricco",
+   "pos": "agg. (1 usc.)",
+   "note": "gen. dīvitis; «dīvitiae» = le ricchezze",
+   "ex": "Dīves nōn semper beātus est.",
+   "ex_it": "Il ricco non è sempre felice."
+  },
+  {
+   "w": "vetus, veteris",
+   "it": "vecchio, antico",
+   "pos": "agg. (1 usc.)",
+   "note": "gen. veteris; abl. vetere",
+   "ex": "Vīnum vetus bonum est.",
+   "ex_it": "Il vino vecchio è buono."
+  },
+  {
+   "w": "inops, inopis",
+   "it": "privo, bisognoso, povero",
+   "pos": "agg. (1 usc.)",
+   "note": "+ gen.; gen. inopis",
+   "ex": "Inops cōnsiliī erat.",
+   "ex_it": "Era privo di risorse (senza idee)."
+  },
+  {
+   "w": "ācer, ācris, ācre",
+   "it": "acuto, aspro; accanito, ardente",
+   "pos": "agg. (3 usc.)",
+   "note": "modello a tre uscite",
+   "ex": "Ācre proelium fuit.",
+   "ex_it": "La battaglia fu accanita."
+  },
+  {
+   "w": "celer, celeris, celere",
+   "it": "veloce, rapido",
+   "pos": "agg. (3 usc.)",
+   "note": "",
+   "ex": "Celer nūntius vēnit.",
+   "ex_it": "Giunse un rapido messaggero."
+  },
+  {
+   "w": "salūber, salūbris, salūbre",
+   "it": "salubre, sano, salutare",
+   "pos": "agg. (3 usc.)",
+   "note": "",
+   "ex": "Āēr salūber est.",
+   "ex_it": "L'aria è salubre."
+  },
+  {
+   "w": "celeber, celebris, celebre",
+   "it": "celebre, frequentato, famoso",
+   "pos": "agg. (3 usc.)",
+   "note": "",
+   "ex": "Locus celeber erat.",
+   "ex_it": "Il luogo era frequentato."
+  },
+  {
+   "w": "alacer, alacris, alacre",
+   "it": "alacre, pronto, vivace",
+   "pos": "agg. (3 usc.)",
+   "note": "",
+   "ex": "Mīlitēs alacrēs erant.",
+   "ex_it": "I soldati erano pieni di slancio."
+  }
+ ],
+ "grammar": {
+  "title": "Gli aggettivi della seconda classe (terza declinazione)",
+  "text": "Questi aggettivi seguono la terza declinazione, nella variante dei temi in -i. Si classificano per il numero di uscite al nominativo singolare.\n\nA tre uscite: una forma per ciascun genere, m. -er, f. -ris, n. -re (ācer, ācris, ācre; celer, celeris, celere). A due uscite, le più numerose: una forma comune a maschile e femminile in -is, e una per il neutro in -e (fortis/forte, omnis/omne, gravis/grave). A una uscita: un'unica forma per tutti e tre i generi al nominativo (fēlīx, audāx, ingēns, vetus); per conoscere il tema devi guardare il genitivo singolare in -is (fēlīx → fēlīc-is, ingēns → ingent-is).\n\nLe desinenze sono quelle dei nomi i-stem: ablativo singolare in -ī (fortī, ācrī) — non -e —, genitivo plurale in -ium (fortium), e nei neutri nominativo/accusativo plurale in -ia (fortia, omnia). Fanno eccezione vetus e pauper e dīves, più «nominali»: ablativo in -e (vetere), gen. pl. -um.",
+  "table": {
+   "head": [
+    "Caso",
+    "fortis m./f.",
+    "fortis n.",
+    "ācer m."
+   ],
+   "rows": [
+    [
+     "Nom. sing.",
+     "fortis",
+     "forte",
+     "ācer"
+    ],
+    [
+     "Gen. sing.",
+     "fortis",
+     "fortis",
+     "ācris"
+    ],
+    [
+     "Dat. sing.",
+     "fortī",
+     "fortī",
+     "ācrī"
+    ],
+    [
+     "Acc. sing.",
+     "fortem",
+     "forte",
+     "ācrem"
+    ],
+    [
+     "Abl. sing.",
+     "fortī",
+     "fortī",
+     "ācrī"
+    ],
+    [
+     "Nom./Acc. pl.",
+     "fortēs / fortēs",
+     "fortia",
+     "ācrēs"
+    ],
+    [
+     "Gen. pl.",
+     "fortium",
+     "fortium",
+     "ācrium"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Mīles fortis urbem dēfendit.",
+    "it": "Il soldato coraggioso difende la città."
+   },
+   {
+    "t": "Omnēs hominēs mortālēs sunt.",
+    "it": "Tutti gli uomini sono mortali."
+   },
+   {
+    "t": "Ācrī proeliō hostēs vīcērunt.",
+    "it": "Con un'aspra battaglia vinsero i nemici."
+   },
+   {
+    "t": "Fēlīx quī potuit rērum cognōscere causās.",
+    "it": "Felice chi poté conoscere le cause delle cose."
+   },
+   {
+    "t": "Ingentem exercitum comparāvit.",
+    "it": "Allestì un esercito enorme."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: dē virō fortī",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Quālis erat ille mīles, Mārce?",
+    "it": "Com'era quel soldato, Marco?"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Fortis et audāx, sed etiam clēmēns.",
+    "it": "Forte e audace, ma anche clemente."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "In proeliō ācrī pugnāvit?",
+    "it": "Combatté in un'aspra battaglia?"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Ita. Omnēs hostēs vēlōcēs eum timēbant.",
+    "it": "Sì. Tutti i rapidi nemici lo temevano."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Nōnne crūdēlis erat cum victīs?",
+    "it": "Non era crudele con i vinti?"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Minimē. Victīs inopibus pepercit.",
+    "it": "Nient'affatto. Risparmiò i vinti bisognosi."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Vir nōbilis et sapiēns, ergō.",
+    "it": "Un uomo nobile e saggio, dunque."
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Vērum. Nōmen eius illūstre manēbit.",
+    "it": "Vero. Il suo nome resterà illustre."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Omnia vincit amor.",
+   "it": "L'amore vince ogni cosa."
+  },
+  {
+   "t": "Audentēs fortūna iuvat.",
+   "it": "La fortuna aiuta gli audaci."
+  },
+  {
+   "t": "Mēns sāna in corpore sānō.",
+   "it": "Mente sana in corpo sano."
+  },
+  {
+   "t": "Ō fortūnātōs nimium.",
+   "it": "O (voi) troppo fortunati!"
+  },
+  {
+   "t": "Omnia mea mēcum portō.",
+   "it": "Porto con me tutto ciò che è mio."
+  },
+  {
+   "t": "Dulce et decōrum est prō patriā morī.",
+   "it": "È dolce e onorevole morire per la patria."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Come distingui un aggettivo a tre uscite da uno a due?",
+   "a": "A tre uscite ha tre forme al nominativo (ācer, ācris, ācre); a due uscite ne ha due (fortis per m./f., forte per il neutro)."
+  },
+  {
+   "q": "Qual è l'ablativo singolare di «fortis» e «ācer»? E quello dei nomi come «rēx»?",
+   "a": "fortī, ācrī (aggettivi: -ī); rēge (nomi normali della 3ª: -e). Gli aggettivi seguono i temi in -i."
+  },
+  {
+   "q": "Come trovi il tema di «ingēns» e «fēlīx»?",
+   "a": "Dal genitivo singolare: ingent-is → tema ingent-; fēlīc-is → tema fēlīc-."
+  },
+  {
+   "q": "Accorda «omnis, omne» con: hominēs, bella, urbem (acc.).",
+   "a": "omnēs hominēs, omnia bella, omnem urbem."
+  },
+  {
+   "q": "Traduci: «Mīlitēs fortēs ingentia perīcula nōn timent.»",
+   "a": "I soldati coraggiosi non temono enormi pericoli."
+  },
+  {
+   "q": "Qual è il nom./acc. plurale neutro di «gravis»? E il gen. plurale?",
+   "a": "gravia (neutro pl.); gravium (gen. pl.)."
+  },
+  {
+   "q": "Traduci in latino: «una breve lettera» e «uomini saggi» (nom.).",
+   "a": "brevis epistula; sapientēs hominēs (o virī)."
+  },
+  {
+   "q": "Perché «vetus» è un po' diverso dagli altri aggettivi a una uscita?",
+   "a": "Perché declina come un nome «normale» della 3ª: abl. sing. in -e (vetere) e gen. pl. in -um, non in -ium."
+  }
+ ],
+ "tip": "Per gli aggettivi a una uscita (fēlīx, ingēns, audāx), impara sempre il genitivo: è lì il tema. E ricorda la firma di questa classe: abl. sing. -ī, neutro pl. -ia, gen. pl. -ium."
+}

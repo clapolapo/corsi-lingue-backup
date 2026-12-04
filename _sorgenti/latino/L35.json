@@ -1,0 +1,596 @@
+{
+ "n": 35,
+ "title": "Numeri, date e misure del tempo",
+ "intro": "Per leggere storie e cronache servono i numeri e il modo di dire «quando» e «per quanto». I cardinali 1-3 e i grandi numeri si declinano, dal 4 al 100 sono invariabili. Gli ordinali (prīmus, secundus…) sono normali aggettivi. Il tempo-quando va in ablativo (eō diē = quel giorno), la durata in accusativo (duōs annōs = per due anni). E il calendario romano ruota attorno a Kalendae, Nōnae e Īdūs.",
+ "words": [
+  {
+   "w": "ūnus, -a, -um",
+   "it": "uno",
+   "pos": "num. card.",
+   "note": "gen. ūnīus, dat. ūnī (pronominale)",
+   "ex": "Ūnus ē multīs.",
+   "ex_it": "Uno fra molti."
+  },
+  {
+   "w": "duo, duae, duo",
+   "it": "due",
+   "pos": "num. card.",
+   "note": "declinabile: duōrum, duōbus, duōs/duās",
+   "ex": "Duo cōnsulēs.",
+   "ex_it": "Due consoli."
+  },
+  {
+   "w": "trēs, tria",
+   "it": "tre",
+   "pos": "num. card.",
+   "note": "declinabile: trium, tribus",
+   "ex": "Trēs partēs.",
+   "ex_it": "Tre parti."
+  },
+  {
+   "w": "quattuor",
+   "it": "quattro",
+   "pos": "num. card. indecl.",
+   "note": "",
+   "ex": "Quattuor equī.",
+   "ex_it": "Quattro cavalli."
+  },
+  {
+   "w": "quīnque",
+   "it": "cinque",
+   "pos": "num. card. indecl.",
+   "note": "",
+   "ex": "Quīnque diēs.",
+   "ex_it": "Cinque giorni."
+  },
+  {
+   "w": "sex",
+   "it": "sei",
+   "pos": "num. card. indecl.",
+   "note": "",
+   "ex": "Sex hōrae.",
+   "ex_it": "Sei ore."
+  },
+  {
+   "w": "septem",
+   "it": "sette",
+   "pos": "num. card. indecl.",
+   "note": "«septem montēs» = i sette colli",
+   "ex": "Septem rēgēs.",
+   "ex_it": "Sette re."
+  },
+  {
+   "w": "octō",
+   "it": "otto",
+   "pos": "num. card. indecl.",
+   "note": "",
+   "ex": "Octō mīlia.",
+   "ex_it": "Ottomila."
+  },
+  {
+   "w": "novem",
+   "it": "nove",
+   "pos": "num. card. indecl.",
+   "note": "",
+   "ex": "Novem librī.",
+   "ex_it": "Nove libri."
+  },
+  {
+   "w": "decem",
+   "it": "dieci",
+   "pos": "num. card. indecl.",
+   "note": "",
+   "ex": "Decem annī.",
+   "ex_it": "Dieci anni."
+  },
+  {
+   "w": "ūndecim",
+   "it": "undici",
+   "pos": "num. card. indecl.",
+   "note": "",
+   "ex": "Ūndecim hōrae.",
+   "ex_it": "Undici ore."
+  },
+  {
+   "w": "duodecim",
+   "it": "dodici",
+   "pos": "num. card. indecl.",
+   "note": "«duodecim tabulae» = le XII tavole",
+   "ex": "Duodecim mēnsēs.",
+   "ex_it": "Dodici mesi."
+  },
+  {
+   "w": "vīgintī",
+   "it": "venti",
+   "pos": "num. card. indecl.",
+   "note": "",
+   "ex": "Vīgintī mīlitēs.",
+   "ex_it": "Venti soldati."
+  },
+  {
+   "w": "trīgintā",
+   "it": "trenta",
+   "pos": "num. card. indecl.",
+   "note": "",
+   "ex": "Trīgintā diēs.",
+   "ex_it": "Trenta giorni."
+  },
+  {
+   "w": "centum",
+   "it": "cento",
+   "pos": "num. card. indecl.",
+   "note": "ma ducentī, -ae, -a (200) si declina",
+   "ex": "Centum virī.",
+   "ex_it": "Cento uomini."
+  },
+  {
+   "w": "mīlle",
+   "it": "mille",
+   "pos": "num.",
+   "note": "sing. indecl.; plur. mīlia (n.) + gen.: tria mīlia mīlitum",
+   "ex": "Mīlle passūs.",
+   "ex_it": "Mille passi (un miglio)."
+  },
+  {
+   "w": "prīmus, -a, -um",
+   "it": "primo",
+   "pos": "num. ord.",
+   "note": "«in prīmīs» = soprattutto",
+   "ex": "Prīmā lūce.",
+   "ex_it": "Alle prime luci."
+  },
+  {
+   "w": "secundus, -a, -um",
+   "it": "secondo; favorevole",
+   "pos": "num. ord.",
+   "note": "«rēs secundae» = prosperità",
+   "ex": "Annō secundō.",
+   "ex_it": "Nel secondo anno."
+  },
+  {
+   "w": "tertius, -a, -um",
+   "it": "terzo",
+   "pos": "num. ord.",
+   "note": "«tertiō» = per la terza volta",
+   "ex": "Tertiā hōrā.",
+   "ex_it": "Alla terza ora."
+  },
+  {
+   "w": "quārtus, -a, -um",
+   "it": "quarto",
+   "pos": "num. ord.",
+   "note": "",
+   "ex": "Quārtā vigiliā.",
+   "ex_it": "Al quarto turno di guardia."
+  },
+  {
+   "w": "quīntus, -a, -um",
+   "it": "quinto",
+   "pos": "num. ord.",
+   "note": "nome proprio Quīntus",
+   "ex": "Quīntō diē.",
+   "ex_it": "Il quinto giorno."
+  },
+  {
+   "w": "decimus, -a, -um",
+   "it": "decimo",
+   "pos": "num. ord.",
+   "note": "«decimus quisque» = uno ogni dieci",
+   "ex": "Decimā legiōne.",
+   "ex_it": "Con la decima legione."
+  },
+  {
+   "w": "centēsimus, -a, -um",
+   "it": "centesimo",
+   "pos": "num. ord.",
+   "note": "",
+   "ex": "Annō centēsimō.",
+   "ex_it": "Nel centesimo anno."
+  },
+  {
+   "w": "mīllēsimus, -a, -um",
+   "it": "millesimo",
+   "pos": "num. ord.",
+   "note": "",
+   "ex": "Ab mīllēsimō annō.",
+   "ex_it": "Dal millesimo anno."
+  },
+  {
+   "w": "singulī, -ae, -a",
+   "it": "uno per ciascuno, uno alla volta",
+   "pos": "num. distrib.",
+   "note": "plurale",
+   "ex": "Singulīs diēbus.",
+   "ex_it": "Ogni singolo giorno."
+  },
+  {
+   "w": "bīnī, -ae, -a",
+   "it": "due per ciascuno, a due a due",
+   "pos": "num. distrib.",
+   "note": "",
+   "ex": "Bīna castra.",
+   "ex_it": "Due accampamenti (per parte)."
+  },
+  {
+   "w": "ternī, -ae, -a",
+   "it": "tre per ciascuno, a tre a tre",
+   "pos": "num. distrib.",
+   "note": "",
+   "ex": "Ternōs diēs.",
+   "ex_it": "Tre giorni per ciascuno."
+  },
+  {
+   "w": "semel",
+   "it": "una volta",
+   "pos": "avv. num.",
+   "note": "«semel in annō»",
+   "ex": "Semel in vītā.",
+   "ex_it": "Una volta nella vita."
+  },
+  {
+   "w": "bis",
+   "it": "due volte",
+   "pos": "avv. num.",
+   "note": "«bis in diē»",
+   "ex": "Bis terve.",
+   "ex_it": "Due o tre volte."
+  },
+  {
+   "w": "ter",
+   "it": "tre volte",
+   "pos": "avv. num.",
+   "note": "",
+   "ex": "Ter in annō.",
+   "ex_it": "Tre volte all'anno."
+  },
+  {
+   "w": "hōra, -ae",
+   "it": "ora (dodicesima parte del giorno)",
+   "pos": "n.f.",
+   "note": "le ore variavano con le stagioni",
+   "ex": "Quotā hōrā?",
+   "ex_it": "A che ora?"
+  },
+  {
+   "w": "mēnsis, mēnsis",
+   "it": "mese",
+   "pos": "n.m.",
+   "note": "3ª decl.",
+   "ex": "Paucīs mēnsibus.",
+   "ex_it": "In pochi mesi."
+  },
+  {
+   "w": "saeculum, -ī",
+   "it": "secolo; generazione, epoca",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Nostrō saeculō.",
+   "ex_it": "Nel nostro secolo."
+  },
+  {
+   "w": "aetās, aetātis",
+   "it": "età; epoca; vita",
+   "pos": "n.f.",
+   "note": "3ª decl.; «nostrā aetāte» = ai nostri tempi",
+   "ex": "Aureā aetāte.",
+   "ex_it": "Nell'età dell'oro."
+  },
+  {
+   "w": "Kalendae, -ārum",
+   "it": "le Calende (il 1° del mese)",
+   "pos": "n.f. pl.",
+   "note": "«Kalendīs Iānuāriīs» = il 1° gennaio",
+   "ex": "Kalendīs Mārtiīs.",
+   "ex_it": "Alle Calende di marzo (1° marzo)."
+  },
+  {
+   "w": "Nōnae, -ārum",
+   "it": "le None (il 5 o il 7 del mese)",
+   "pos": "n.f. pl.",
+   "note": "",
+   "ex": "Nōnīs Iūliīs.",
+   "ex_it": "Alle None di luglio."
+  },
+  {
+   "w": "Īdūs, Īduum",
+   "it": "le Idi (il 13 o il 15 del mese)",
+   "pos": "n.f. pl.",
+   "note": "4ª decl.; «Īdibus Mārtiīs» = alle Idi di marzo",
+   "ex": "Cavē Īdūs Mārtiās.",
+   "ex_it": "Guardati dalle Idi di marzo."
+  },
+  {
+   "w": "prīdiē",
+   "it": "il giorno prima, la vigilia",
+   "pos": "avv.",
+   "note": "«prīdiē Kalendās» = il giorno prima delle Calende",
+   "ex": "Prīdiē Īdūs.",
+   "ex_it": "Il giorno prima delle Idi."
+  },
+  {
+   "w": "postrīdiē",
+   "it": "il giorno dopo",
+   "pos": "avv.",
+   "note": "«postrīdiē eius diēī» = il giorno seguente",
+   "ex": "Postrīdiē profectus est.",
+   "ex_it": "Il giorno dopo partì."
+  },
+  {
+   "w": "mōmentum, -ī",
+   "it": "istante, momento; peso, importanza",
+   "pos": "n.n.",
+   "note": "«magnī mōmentī» = di grande peso",
+   "ex": "Ūnō mōmentō.",
+   "ex_it": "In un solo istante."
+  },
+  {
+   "w": "spatium, -ī",
+   "it": "spazio; intervallo di tempo; percorso",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Brevī spatiō.",
+   "ex_it": "In breve tempo."
+  },
+  {
+   "w": "intervallum, -ī",
+   "it": "intervallo, distanza (di tempo o spazio)",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Longō intervallō.",
+   "ex_it": "Dopo un lungo intervallo."
+  },
+  {
+   "w": "herī",
+   "it": "ieri",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Herī vēnit.",
+   "ex_it": "È venuto ieri."
+  },
+  {
+   "w": "hodiē",
+   "it": "oggi",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Hodiē abībit.",
+   "ex_it": "Oggi partirà."
+  },
+  {
+   "w": "crās",
+   "it": "domani",
+   "pos": "avv.",
+   "note": "«crās crēdō» = credo domani (mai)",
+   "ex": "Crās redībō.",
+   "ex_it": "Domani tornerò."
+  },
+  {
+   "w": "māne",
+   "it": "di mattina, al mattino",
+   "pos": "avv.",
+   "note": "anche sost. n. indecl.",
+   "ex": "Prīmō māne.",
+   "ex_it": "Di primo mattino."
+  },
+  {
+   "w": "vesperī",
+   "it": "di sera",
+   "pos": "avv.",
+   "note": "da vesper (sera)",
+   "ex": "Vesperī rediit.",
+   "ex_it": "Tornò di sera."
+  },
+  {
+   "w": "noctū",
+   "it": "di notte, durante la notte",
+   "pos": "avv.",
+   "note": "«noctū diūque» = notte e giorno",
+   "ex": "Noctū profectī sunt.",
+   "ex_it": "Partirono di notte."
+  },
+  {
+   "w": "interdiū",
+   "it": "di giorno, durante il giorno",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Interdiū quiēscunt.",
+   "ex_it": "Di giorno riposano."
+  },
+  {
+   "w": "quotannīs",
+   "it": "ogni anno, annualmente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Quotannīs redit.",
+   "ex_it": "Torna ogni anno."
+  }
+ ],
+ "grammar": {
+  "title": "Numeri e indicazioni di tempo",
+  "text": "CARDINALI. Solo alcuni si declinano: ūnus (come i pronominali: gen. ūnīus, dat. ūnī), duo (duo, duae, duo; gen. duōrum/duārum; dat./abl. duōbus/duābus; acc. duōs/duās), trēs (trēs m./f., tria n.; gen. trium; dat./abl. tribus). Dal quattuor al centum sono INVARIABILI. Si declinano di nuovo le centinaia (ducentī, -ae, -a…) e mīlia. mīlle al singolare è indeclinabile e fa da aggettivo (mīlle mīlitēs); al plurale è il sostantivo neutro mīlia, seguito dal genitivo partitivo: tria mīlia mīlitum = tremila soldati.\n\nORDINALI (prīmus, secundus, tertius…): normali aggettivi della 1ª/2ª classe.\n\nESPRESSIONI DI TEMPO. Il TEMPO DETERMINATO (quando?) si mette in ABLATIVO senza preposizione: eō diē (quel giorno), prīmā lūce (all'alba), aestāte (d'estate), paucīs diēbus (entro pochi giorni). La DURATA (per quanto tempo?) si mette in ACCUSATIVO: multōs annōs (per molti anni); così anche l'ETÀ: puer (nātus) annōs decem = un bambino di dieci anni.\n\nIL CALENDARIO ROMANO fissa tre giorni-cardine di ogni mese: le Kalendae (il 1°), le Nōnae (il 5, o il 7 in marzo, maggio, luglio, ottobre) e le Īdūs (il 13, o il 15 negli stessi mesi). Gli altri giorni si contano all'indietro a partire dal giorno-cardine seguente; «prīdiē» indica la vigilia. I numeri si scrivevano con le lettere (I, V, X, L, C, D, M).",
+  "table": {
+   "head": [
+    "N.",
+    "Cardinale",
+    "Ordinale"
+   ],
+   "rows": [
+    [
+     "I",
+     "ūnus, -a, -um",
+     "prīmus"
+    ],
+    [
+     "II",
+     "duo, duae, duo",
+     "secundus"
+    ],
+    [
+     "III",
+     "trēs, tria",
+     "tertius"
+    ],
+    [
+     "IV",
+     "quattuor",
+     "quārtus"
+    ],
+    [
+     "V",
+     "quīnque",
+     "quīntus"
+    ],
+    [
+     "X",
+     "decem",
+     "decimus"
+    ],
+    [
+     "C",
+     "centum",
+     "centēsimus"
+    ],
+    [
+     "M",
+     "mīlle",
+     "mīllēsimus"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Trēs puellae et duo puerī adsunt.",
+    "it": "Ci sono tre ragazze e due ragazzi."
+   },
+   {
+    "t": "Rōmulus trīgintā septem annōs rēgnāvit.",
+    "it": "Romolo regnò trentasette anni. (durata, acc.)"
+   },
+   {
+    "t": "Eō annō bellum ortum est.",
+    "it": "In quell'anno scoppiò la guerra. (tempo, abl.)"
+   },
+   {
+    "t": "Tria mīlia mīlitum missa sunt.",
+    "it": "Furono mandati tremila soldati."
+   },
+   {
+    "t": "Īdibus Mārtiīs Caesar periit.",
+    "it": "Alle Idi di marzo Cesare morì."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: quotā hōrā?",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Servus",
+    "t": "Domine, quotā hōrā proficīscēmur?",
+    "it": "Padrone, a che ora partiremo?"
+   },
+   {
+    "s": "B",
+    "name": "Dominus",
+    "t": "Prīmā lūce; iter trium diērum nōbīs est.",
+    "it": "All'alba; abbiamo un viaggio di tre giorni."
+   },
+   {
+    "s": "A",
+    "name": "Servus",
+    "t": "Trēs diēs? Longum spatium!",
+    "it": "Tre giorni? Un lungo tratto!"
+   },
+   {
+    "s": "B",
+    "name": "Dominus",
+    "t": "Ita: centum mīlia passuum ferē.",
+    "it": "Sì: quasi cento miglia."
+   },
+   {
+    "s": "A",
+    "name": "Servus",
+    "t": "Quandō redībimus? Ante Kalendās?",
+    "it": "Quando torneremo? Prima delle Calende?"
+   },
+   {
+    "s": "B",
+    "name": "Dominus",
+    "t": "Postrīdiē Īduum, sī dī volent.",
+    "it": "Il giorno dopo le Idi, se gli dèi vorranno."
+   },
+   {
+    "s": "A",
+    "name": "Servus",
+    "t": "Noctū quoque iter faciēmus?",
+    "it": "Viaggeremo anche di notte?"
+   },
+   {
+    "s": "B",
+    "name": "Dominus",
+    "t": "Interdiū tantum; noctū quiēscēmus.",
+    "it": "Solo di giorno; di notte riposeremo."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Annō Dominī (A.D.).",
+   "it": "Nell'anno del Signore."
+  },
+  {
+   "t": "Ab Urbe conditā (a.U.c.).",
+   "it": "Dalla fondazione di Roma."
+  },
+  {
+   "t": "Cavē Īdūs Mārtiās.",
+   "it": "Guardati dalle Idi di marzo."
+  },
+  {
+   "t": "Semel in annō licet īnsānīre.",
+   "it": "Una volta all'anno è lecito impazzire."
+  },
+  {
+   "t": "Ūnus diēs.",
+   "it": "Un solo giorno."
+  },
+  {
+   "t": "Tertium nōn datur.",
+   "it": "Non è data una terza possibilità."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Quali numeri cardinali si declinano?",
+   "a": "ūnus, duo, trēs (e le centinaia da ducentī in su, più mīlia); dal 4 al 100 sono invariabili."
+  },
+  {
+   "q": "Come funziona «mīlle» al singolare e al plurale?",
+   "a": "Al singolare è indeclinabile e fa da aggettivo (mīlle mīlitēs); al plurale è il neutro «mīlia» + genitivo partitivo (tria mīlia mīlitum)."
+  },
+  {
+   "q": "In che caso si mette il tempo determinato (quando)?",
+   "a": "In ablativo senza preposizione: eō diē, prīmā lūce, aestāte."
+  },
+  {
+   "q": "E la durata (per quanto tempo)?",
+   "a": "In accusativo: multōs annōs, trēs diēs."
+  },
+  {
+   "q": "Quali sono i tre giorni-cardine del mese romano?",
+   "a": "Kalendae (il 1°), Nōnae (il 5 o 7), Īdūs (il 13 o 15)."
+  },
+  {
+   "q": "Declina «duo» (nom., gen., dat., acc.).",
+   "a": "duo/duae/duo, duōrum/duārum, duōbus/duābus, duōs/duās/duo."
+  },
+  {
+   "q": "Traduci: «Decem annōs in exiliō fuit.»",
+   "a": "Rimase in esilio (per) dieci anni."
+  },
+  {
+   "q": "Cosa significano «semel», «bis», «ter»?",
+   "a": "Una volta, due volte, tre volte."
+  }
+ ],
+ "tip": "Due automatismi: 1) un numero da 4 a 100 non cambia mai forma, quindi non ti confonde; cerca il nome a cui si riferisce. 2) Per il tempo: ablativo = «quando» (eō diē), accusativo = «per quanto» (duōs annōs). Le date col calendario romano si contano all'indietro dai tre giorni-cardine (Kal., Nōn., Īd.)."
+}

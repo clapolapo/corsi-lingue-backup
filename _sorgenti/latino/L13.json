@@ -1,0 +1,581 @@
+{
+ "n": 13,
+ "title": "Piuccheperfetto e futuro anteriore",
+ "intro": "Due tempi «composti» che indicano un'azione anteriore a un'altra. Il piuccheperfetto («avevo fatto») sta prima di un fatto passato; il futuro anteriore («avrò fatto») prima di un fatto futuro, e si trova spesso nelle frasi con «sī», «cum», «ubi». Entrambi nascono dal tema del perfetto: riconoscerlo è metà del lavoro.",
+ "words": [
+  {
+   "w": "aequus, -a, -um",
+   "it": "uguale, giusto, equo; piano",
+   "pos": "agg.",
+   "note": "«aequō animō» = con animo sereno",
+   "ex": "Iūdex aequus erat.",
+   "ex_it": "Il giudice era giusto."
+  },
+  {
+   "w": "inīquus, -a, -um",
+   "it": "ingiusto, iniquo; sfavorevole",
+   "pos": "agg.",
+   "note": "contrario di aequus",
+   "ex": "Locus inīquus mīlitibus erat.",
+   "ex_it": "Il luogo era sfavorevole ai soldati."
+  },
+  {
+   "w": "dignus, -a, -um",
+   "it": "degno",
+   "pos": "agg.",
+   "note": "+ ablativo",
+   "ex": "Vir laude dignus erat.",
+   "ex_it": "L'uomo era degno di lode."
+  },
+  {
+   "w": "indignus, -a, -um",
+   "it": "indegno, immeritato",
+   "pos": "agg.",
+   "note": "+ ablativo",
+   "ex": "Rēs indigna erat.",
+   "ex_it": "Era una cosa indegna."
+  },
+  {
+   "w": "tūtus, -a, -um",
+   "it": "sicuro, al riparo",
+   "pos": "agg.",
+   "note": "«in tūtō» = al sicuro",
+   "ex": "Intrā moenia tūtī erant.",
+   "ex_it": "Dentro le mura erano al sicuro."
+  },
+  {
+   "w": "apertus, -a, -um",
+   "it": "aperto; scoperto, chiaro",
+   "pos": "agg.",
+   "note": "part. di aperiō",
+   "ex": "Porta aperta erat.",
+   "ex_it": "La porta era aperta."
+  },
+  {
+   "w": "aptus, -a, -um",
+   "it": "adatto, idoneo",
+   "pos": "agg.",
+   "note": "+ dativo o ad + acc.",
+   "ex": "Locus castrīs aptus erat.",
+   "ex_it": "Il luogo era adatto all'accampamento."
+  },
+  {
+   "w": "rēctus, -a, -um",
+   "it": "retto, diritto; giusto",
+   "pos": "agg.",
+   "note": "part. di regō",
+   "ex": "Via rēcta brevior est.",
+   "ex_it": "La via diritta è più breve."
+  },
+  {
+   "w": "prāvus, -a, -um",
+   "it": "storto; malvagio, perverso",
+   "pos": "agg.",
+   "note": "contrario di rēctus",
+   "ex": "Cōnsilium prāvum fuit.",
+   "ex_it": "Fu un piano malvagio."
+  },
+  {
+   "w": "pūrus, -a, -um",
+   "it": "puro, limpido, netto",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Aqua pūra erat.",
+   "ex_it": "L'acqua era pura."
+  },
+  {
+   "w": "vacuus, -a, -um",
+   "it": "vuoto, libero, privo",
+   "pos": "agg.",
+   "note": "+ ablativo",
+   "ex": "Urbs vacua erat.",
+   "ex_it": "La città era vuota."
+  },
+  {
+   "w": "beātus, -a, -um",
+   "it": "felice, beato; ricco",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Vīta beāta rāra est.",
+   "ex_it": "Una vita felice è rara."
+  },
+  {
+   "w": "molestus, -a, -um",
+   "it": "fastidioso, molesto, gravoso",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Labor molestus erat.",
+   "ex_it": "Il lavoro era gravoso."
+  },
+  {
+   "w": "idōneus, -a, -um",
+   "it": "idoneo, adatto",
+   "pos": "agg.",
+   "note": "+ dativo o ad + acc.",
+   "ex": "Diēs idōneus erat.",
+   "ex_it": "Il giorno era adatto."
+  },
+  {
+   "w": "proprius, -a, -um",
+   "it": "proprio, particolare, caratteristico",
+   "pos": "agg.",
+   "note": "+ genitivo",
+   "ex": "Ratiō propria hominis est.",
+   "ex_it": "La ragione è propria dell'uomo."
+  },
+  {
+   "w": "reliquus, -a, -um",
+   "it": "restante, rimanente",
+   "pos": "agg.",
+   "note": "«reliquī» = gli altri",
+   "ex": "Reliquī mīlitēs fūgerant.",
+   "ex_it": "I restanti soldati erano fuggiti."
+  },
+  {
+   "w": "cēterus, -a, -um",
+   "it": "l'altro, il restante",
+   "pos": "agg.",
+   "note": "quasi sempre al plurale (cēterī)",
+   "ex": "Cēterī tacuerant.",
+   "ex_it": "Gli altri avevano taciuto."
+  },
+  {
+   "w": "perpetuus, -a, -um",
+   "it": "perpetuo, ininterrotto",
+   "pos": "agg.",
+   "note": "«in perpetuum» = per sempre",
+   "ex": "Pācem perpetuam spērābant.",
+   "ex_it": "Speravano in una pace perpetua."
+  },
+  {
+   "w": "continuus, -a, -um",
+   "it": "continuo, ininterrotto",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Continuōs diēs pluit.",
+   "ex_it": "Piovve per giorni continui."
+  },
+  {
+   "w": "vulnus, vulneris",
+   "it": "ferita",
+   "pos": "n.n.",
+   "note": "3ª decl., neutro",
+   "ex": "Vulnus grave acceperat.",
+   "ex_it": "Aveva ricevuto una grave ferita."
+  },
+  {
+   "w": "scelus, sceleris",
+   "it": "delitto, misfatto",
+   "pos": "n.n.",
+   "note": "3ª decl., neutro",
+   "ex": "Scelus nefandum commīserat.",
+   "ex_it": "Aveva commesso un delitto nefando."
+  },
+  {
+   "w": "pectus, pectoris",
+   "it": "petto; cuore, animo",
+   "pos": "n.n.",
+   "note": "3ª decl., neutro",
+   "ex": "In pectore spēs manēbat.",
+   "ex_it": "Nel cuore restava la speranza."
+  },
+  {
+   "w": "sīdus, sīderis",
+   "it": "astro, stella, costellazione",
+   "pos": "n.n.",
+   "note": "3ª decl., neutro",
+   "ex": "Sīdera caelum ōrnant.",
+   "ex_it": "Gli astri ornano il cielo."
+  },
+  {
+   "w": "lītus, lītoris",
+   "it": "lido, spiaggia, riva",
+   "pos": "n.n.",
+   "note": "3ª decl., neutro",
+   "ex": "In lītore steterant.",
+   "ex_it": "Erano rimasti sulla spiaggia."
+  },
+  {
+   "w": "vulgus, -ī",
+   "it": "volgo, folla, gente comune",
+   "pos": "n.n.",
+   "note": "2ª decl. ma neutro",
+   "ex": "Vulgus mōbile est.",
+   "ex_it": "Il volgo è volubile."
+  },
+  {
+   "w": "odium, -ī",
+   "it": "odio",
+   "pos": "n.n.",
+   "note": "neutro; «odiō esse» = essere odiato",
+   "ex": "Odium magnum conceperat.",
+   "ex_it": "Aveva concepito un grande odio."
+  },
+  {
+   "w": "facinus, facinoris",
+   "it": "azione, impresa; misfatto",
+   "pos": "n.n.",
+   "note": "3ª decl., neutro",
+   "ex": "Audāx facinus fēcit.",
+   "ex_it": "Compì un'impresa audace."
+  },
+  {
+   "w": "foedus, foederis",
+   "it": "patto, alleanza, trattato",
+   "pos": "n.n.",
+   "note": "3ª decl., neutro",
+   "ex": "Foedus rūperant.",
+   "ex_it": "Avevano rotto il patto."
+  },
+  {
+   "w": "arma, -ōrum",
+   "it": "armi",
+   "pos": "n.n. (pl.)",
+   "note": "solo plurale, 2ª decl.",
+   "ex": "Arma cēperant.",
+   "ex_it": "Avevano preso le armi."
+  },
+  {
+   "w": "tēctum, -ī",
+   "it": "tetto; casa, dimora",
+   "pos": "n.n.",
+   "note": "neutro; part. di tegō",
+   "ex": "Sub tēctō manēbant.",
+   "ex_it": "Restavano al coperto."
+  },
+  {
+   "w": "līmen, līminis",
+   "it": "soglia; porta, casa",
+   "pos": "n.n.",
+   "note": "3ª decl., neutro",
+   "ex": "In līmine stābat.",
+   "ex_it": "Stava sulla soglia."
+  },
+  {
+   "w": "vestis, vestis",
+   "it": "veste, abito, vestito",
+   "pos": "n.f.",
+   "note": "3ª decl., i-stem",
+   "ex": "Vestem mūtāverat.",
+   "ex_it": "Aveva cambiato veste."
+  },
+  {
+   "w": "carmen, carminis",
+   "it": "canto, poesia, incantesimo",
+   "pos": "n.n.",
+   "note": "3ª decl., neutro",
+   "ex": "Carmen pulchrum cecinerat.",
+   "ex_it": "Aveva cantato una bella poesia."
+  },
+  {
+   "w": "agmen, agminis",
+   "it": "schiera, colonna in marcia",
+   "pos": "n.n.",
+   "note": "3ª decl., neutro",
+   "ex": "Agmen longum erat.",
+   "ex_it": "La colonna era lunga."
+  },
+  {
+   "w": "fulmen, fulminis",
+   "it": "fulmine",
+   "pos": "n.n.",
+   "note": "3ª decl., neutro",
+   "ex": "Fulmen arborem percusserat.",
+   "ex_it": "Il fulmine aveva colpito l'albero."
+  },
+  {
+   "w": "nūmen, nūminis",
+   "it": "volontà divina; divinità",
+   "pos": "n.n.",
+   "note": "3ª decl., neutro",
+   "ex": "Nūmen deōrum timēbant.",
+   "ex_it": "Temevano la potenza degli dèi."
+  },
+  {
+   "w": "lūmen, lūminis",
+   "it": "luce, lume; (pl.) occhi",
+   "pos": "n.n.",
+   "note": "3ª decl., neutro",
+   "ex": "Lūmen in tenebrīs lūcet.",
+   "ex_it": "La luce brilla nelle tenebre."
+  },
+  {
+   "w": "culmen, culminis",
+   "it": "cima, sommità, apice",
+   "pos": "n.n.",
+   "note": "3ª decl., neutro",
+   "ex": "Ad culmen montis vēnerant.",
+   "ex_it": "Erano giunti alla cima del monte."
+  },
+  {
+   "w": "sēmen, sēminis",
+   "it": "seme; origine, stirpe",
+   "pos": "n.n.",
+   "note": "3ª decl., neutro",
+   "ex": "Sēmina in agrō sēverat.",
+   "ex_it": "Aveva seminato nel campo."
+  },
+  {
+   "w": "occīdō, occīdere, occīdī",
+   "it": "uccidere, abbattere",
+   "pos": "v. (3ª)",
+   "note": "da ob + caedō; non confondere con occidō (tramontare)",
+   "ex": "Hostium ducem occīdit.",
+   "ex_it": "Uccise il comandante dei nemici."
+  },
+  {
+   "w": "perdō, perdere, perdidī",
+   "it": "perdere; rovinare, distruggere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Omnia bona perdiderat.",
+   "ex_it": "Aveva perso tutti i beni."
+  },
+  {
+   "w": "reddō, reddere, reddidī",
+   "it": "restituire, rendere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Pecūniam reddidit.",
+   "ex_it": "Restituì il denaro."
+  },
+  {
+   "w": "vendō, vendere, vendidī",
+   "it": "vendere",
+   "pos": "v. (3ª)",
+   "note": "passivo: vēneō",
+   "ex": "Equum vēndidit.",
+   "ex_it": "Vendette il cavallo."
+  },
+  {
+   "w": "trādō, trādere, trādidī",
+   "it": "consegnare; tramandare, narrare",
+   "pos": "v. (3ª)",
+   "note": "da trāns + dō",
+   "ex": "Urbem hostibus trādidērunt.",
+   "ex_it": "Consegnarono la città ai nemici."
+  },
+  {
+   "w": "addō, addere, addidī",
+   "it": "aggiungere, mettere accanto",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Verba pauca addidit.",
+   "ex_it": "Aggiunse poche parole."
+  },
+  {
+   "w": "abdō, abdere, abdidī",
+   "it": "nascondere, ritirare",
+   "pos": "v. (3ª)",
+   "note": "«sē abdere» = nascondersi",
+   "ex": "Sē in silvā abdiderat.",
+   "ex_it": "Si era nascosto nel bosco."
+  },
+  {
+   "w": "prōdō, prōdere, prōdidī",
+   "it": "tradire; tramandare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Patriam prōdidit.",
+   "ex_it": "Tradì la patria."
+  },
+  {
+   "w": "dēdō, dēdere, dēdidī",
+   "it": "consegnare; (sē) arrendersi",
+   "pos": "v. (3ª)",
+   "note": "«sē dēdere» = arrendersi",
+   "ex": "Sē Rōmānīs dēdidērunt.",
+   "ex_it": "Si arresero ai Romani."
+  },
+  {
+   "w": "vulnerō, vulnerāre, vulnerāvī",
+   "it": "ferire",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Multōs vulnerāverant.",
+   "ex_it": "Avevano ferito molti."
+  },
+  {
+   "w": "accendō, accendere, accendī",
+   "it": "accendere, incendiare; eccitare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Ignēs accenderant.",
+   "ex_it": "Avevano acceso i fuochi."
+  }
+ ],
+ "grammar": {
+  "title": "Piuccheperfetto e futuro anteriore: i tempi dell'anteriorità",
+  "text": "Questi due tempi indicano un'azione già compiuta rispetto a un'altra. Entrambi si costruiscono sul TEMA DEL PERFETTO (quello della 3ª forma del verbo, visto nella lezione 12).\n\nPiuccheperfetto («avevo amato»): tema del perfetto + le desinenze -eram, -erās, -erat, -erāmus, -erātis, -erant (come l'imperfetto di sum). Esprime un fatto anteriore a un altro fatto passato: «hostēs iam fūgerant, cum auxilium vēnit» = i nemici erano già fuggiti, quando arrivò l'aiuto.\n\nFuturo anteriore («avrò amato»): tema del perfetto + -erō, -eris, -erit, -erimus, -eritis, -erint. Indica un fatto anteriore a un altro fatto futuro, e in latino compare spessissimo nelle proposizioni con sī, cum, ubi, dove l'italiano usa il futuro semplice: «sī hoc fēceris, laudāberis» = se (avrai fatto =) farai questo, sarai lodato.\n\nAttenzione: la 1ª persona del futuro anteriore (amāverō) somiglia al congiuntivo perfetto (amāverim): si distinguono alle altre persone (amāveris vs amāverīs) e dal contesto.",
+  "table": {
+   "head": [
+    "Dal tema del perfetto",
+    "Piuccheperf. (io)",
+    "Fut. anteriore (io)"
+   ],
+   "rows": [
+    [
+     "amō → amāv-",
+     "amāveram",
+     "amāverō"
+    ],
+    [
+     "moneō → monu-",
+     "monueram",
+     "monuerō"
+    ],
+    [
+     "dūcō → dūx-",
+     "dūxeram",
+     "dūxerō"
+    ],
+    [
+     "capiō → cēp-",
+     "cēperam",
+     "cēperō"
+    ],
+    [
+     "sum → fu-",
+     "fueram",
+     "fuerō"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Hostēs iam fūgerant, cum auxilium vēnit.",
+    "it": "I nemici erano già fuggiti, quando arrivò l'aiuto."
+   },
+   {
+    "t": "Caesar quod cōnstituerat fēcit.",
+    "it": "Cesare fece ciò che aveva deciso."
+   },
+   {
+    "t": "Ubi hoc fēceris, līber eris.",
+    "it": "Quando avrai fatto questo, sarai libero."
+   },
+   {
+    "t": "Sī vēnerint, omnēs gaudēbimus.",
+    "it": "Se saranno venuti, gioiremo tutti."
+   },
+   {
+    "t": "Vulnus quod accēperat grave erat.",
+    "it": "La ferita che aveva ricevuto era grave."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: quod prōmīserat",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Vēnitne Mārcus? Librum prōmīserat.",
+    "it": "È venuto Marco? Aveva promesso un libro."
+   },
+   {
+    "s": "B",
+    "name": "Servus",
+    "t": "Nōndum, domina. Sed nūntium mīserat.",
+    "it": "Non ancora, signora. Ma aveva mandato un messaggero."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Quid nūntius dīxerat?",
+    "it": "Cosa aveva detto il messaggero?"
+   },
+   {
+    "s": "B",
+    "name": "Servus",
+    "t": "«Ubi opus cōnfēcerō, veniam», dīxerat.",
+    "it": "«Quando avrò finito il lavoro, verrò», aveva detto."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Bene. Cum vēnerit, ad mē dūc.",
+    "it": "Bene. Quando sarà venuto, conducilo da me."
+   },
+   {
+    "s": "B",
+    "name": "Servus",
+    "t": "Faciam. Sī quid aliud optāveris, dīc.",
+    "it": "Lo farò. Se desidererai qualcos'altro, dimmi."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Grātiās. Omnia iam parāveram.",
+    "it": "Grazie. Avevo già preparato tutto."
+   },
+   {
+    "s": "B",
+    "name": "Servus",
+    "t": "Ut semper, domina!",
+    "it": "Come sempre, signora!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Dīxerat.",
+   "it": "Aveva detto."
+  },
+  {
+   "t": "Quod scrīpsī, scrīpsī.",
+   "it": "Ciò che ho scritto, ho scritto."
+  },
+  {
+   "t": "Nōndum omnium diērum sōl occidit.",
+   "it": "Non è ancora tramontato il sole di tutti i giorni (c'è sempre speranza)."
+  },
+  {
+   "t": "Dulce bellum inexpertīs.",
+   "it": "La guerra è dolce per chi non l'ha provata."
+  },
+  {
+   "t": "Factum īnfectum fierī nequit.",
+   "it": "Ciò che è fatto non può essere disfatto."
+  },
+  {
+   "t": "Perdidī diem.",
+   "it": "Ho perso un giorno (senza far del bene)."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Su quale tema si costruiscono piuccheperfetto e futuro anteriore?",
+   "a": "Sul tema del perfetto (la 3ª forma del verbo), come il perfetto stesso."
+  },
+  {
+   "q": "Distingui le desinenze: quali per il piuccheperfetto e quali per il futuro anteriore?",
+   "a": "Piuccheperf.: -eram, -erās, -erat… ; fut. anteriore: -erō, -eris, -erit…"
+  },
+  {
+   "q": "Traduci: «Mīlitēs, quī fortiter pugnāverant, praemia accēpērunt.»",
+   "a": "I soldati, che avevano combattuto con valore, ricevettero dei premi."
+  },
+  {
+   "q": "Forma piuccheperfetto e futuro anteriore (io) da «scrībō» (tema scrīps-).",
+   "a": "scrīpseram (avevo scritto); scrīpserō (avrò scritto)."
+  },
+  {
+   "q": "Perché il latino usa «sī vēneris» dove l'italiano dice «se verrai»?",
+   "a": "Perché l'azione della subordinata è anteriore a quella della principale futura: il latino la segnala col futuro anteriore."
+  },
+  {
+   "q": "Traduci: «Urbem, quam cēperant, incenderant.»",
+   "a": "Avevano incendiato la città che avevano preso."
+  },
+  {
+   "q": "Che tempo è «fuerat» e da quale verbo viene?",
+   "a": "Piuccheperfetto di «sum»: «era stato / c'era stato»."
+  },
+  {
+   "q": "Traduci in latino: «Quando avrai letto il libro, me lo renderai.» (rendere = reddō)",
+   "a": "Cum librum lēgeris, mihi eum reddēs."
+  }
+ ],
+ "tip": "Il tema del perfetto è il motore di tre tempi: perfetto (-ī), piuccheperfetto (-eram) e futuro anteriore (-erō). Riconoscilo una volta e leggi tutto il passato. Ricorda: dopo sī/cum/ubi, il futuro anteriore si traduce con un futuro italiano."
+}

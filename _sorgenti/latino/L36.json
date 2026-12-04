@@ -1,0 +1,600 @@
+{
+ "n": 36,
+ "title": "I verbi irregolari (eō, ferō, volō, fīō)",
+ "intro": "Pochi verbi sfuggono alle coniugazioni regolari, ma sono tra i più usati in assoluto: perciò vanno riconosciuti a vista. I principali: sum (e i suoi composti), possum (potere), volō/nōlō/mālō (volere / non volere / preferire), eō (andare), ferō (portare), fīō (diventare, essere fatto; fa da passivo di faciō). Molti generano una nube di composti (abeō, redeō, afferō, referō…) che incontrerai ovunque.",
+ "words": [
+  {
+   "w": "possum, posse, potuī",
+   "it": "potere, essere capace",
+   "pos": "v. irr.",
+   "note": "pot- + sum; «potest» = può",
+   "ex": "Nōn possum venīre.",
+   "ex_it": "Non posso venire."
+  },
+  {
+   "w": "adsum, adesse, adfuī",
+   "it": "essere presente, assistere; aiutare (+ dat.)",
+   "pos": "v. irr.",
+   "note": "ad + sum",
+   "ex": "Amīcīs adsum.",
+   "ex_it": "Sono accanto agli amici."
+  },
+  {
+   "w": "absum, abesse, āfuī",
+   "it": "essere assente, mancare; distare",
+   "pos": "v. irr.",
+   "note": "ab + sum",
+   "ex": "Ā patriā abest.",
+   "ex_it": "È lontano dalla patria."
+  },
+  {
+   "w": "dēsum, dēesse, dēfuī",
+   "it": "mancare, venir meno (+ dat.)",
+   "pos": "v. irr.",
+   "note": "dē + sum",
+   "ex": "Nōn dēsunt vīrēs.",
+   "ex_it": "Non mancano le forze."
+  },
+  {
+   "w": "praesum, praeesse, praefuī",
+   "it": "essere a capo, comandare (+ dat.)",
+   "pos": "v. irr.",
+   "note": "prae + sum",
+   "ex": "Exercituī praeest.",
+   "ex_it": "È a capo dell'esercito."
+  },
+  {
+   "w": "prōsum, prōdesse, prōfuī",
+   "it": "giovare, essere utile (+ dat.)",
+   "pos": "v. irr.",
+   "note": "prōd- davanti a vocale",
+   "ex": "Hoc tibi prōderit.",
+   "ex_it": "Questo ti gioverà."
+  },
+  {
+   "w": "obsum, obesse, obfuī",
+   "it": "nuocere, essere d'ostacolo (+ dat.)",
+   "pos": "v. irr.",
+   "note": "ob + sum",
+   "ex": "Nēminī obest.",
+   "ex_it": "Non nuoce a nessuno."
+  },
+  {
+   "w": "intersum, interesse, interfuī",
+   "it": "prender parte (+ dat.); esserci differenza",
+   "pos": "v. irr.",
+   "note": "«interest» impers. = importa",
+   "ex": "Pugnae interfuit.",
+   "ex_it": "Prese parte alla battaglia."
+  },
+  {
+   "w": "supersum, superesse, superfuī",
+   "it": "sopravvivere, restare, avanzare",
+   "pos": "v. irr.",
+   "note": "",
+   "ex": "Paucī superfuērunt.",
+   "ex_it": "Pochi sopravvissero."
+  },
+  {
+   "w": "volō, velle, voluī",
+   "it": "volere, desiderare",
+   "pos": "v. irr.",
+   "note": "pres. volō, vīs, vult, volumus, vultis, volunt",
+   "ex": "Quid vīs?",
+   "ex_it": "Cosa vuoi?"
+  },
+  {
+   "w": "nōlō, nōlle, nōluī",
+   "it": "non volere, rifiutare",
+   "pos": "v. irr.",
+   "note": "nōn + volō; imperat. nōlī = non!",
+   "ex": "Venīre nōlunt.",
+   "ex_it": "Non vogliono venire."
+  },
+  {
+   "w": "mālō, mālle, māluī",
+   "it": "preferire, volere piuttosto",
+   "pos": "v. irr.",
+   "note": "magis + volō",
+   "ex": "Morī māluit quam cēdere.",
+   "ex_it": "Preferì morire piuttosto che cedere."
+  },
+  {
+   "w": "eō, īre, iī (īvī), itum",
+   "it": "andare",
+   "pos": "v. irr.",
+   "note": "pres. eō, īs, it, īmus, ītis, eunt",
+   "ex": "Rōmam eō.",
+   "ex_it": "Vado a Roma."
+  },
+  {
+   "w": "abeō, abīre, abiī",
+   "it": "andarsene, allontanarsi",
+   "pos": "v. irr.",
+   "note": "",
+   "ex": "Abī!",
+   "ex_it": "Vattene!"
+  },
+  {
+   "w": "adeō, adīre, adiī",
+   "it": "andare verso, recarsi da; affrontare",
+   "pos": "v. irr.",
+   "note": "+ acc.",
+   "ex": "Rēgem adiit.",
+   "ex_it": "Si recò dal re."
+  },
+  {
+   "w": "exeō, exīre, exiī",
+   "it": "uscire",
+   "pos": "v. irr.",
+   "note": "",
+   "ex": "Ex urbe exiit.",
+   "ex_it": "Uscì dalla città."
+  },
+  {
+   "w": "ineō, inīre, iniī",
+   "it": "entrare; cominciare, intraprendere",
+   "pos": "v. irr.",
+   "note": "«cōnsilium inīre» = prendere una decisione",
+   "ex": "Cōnsilium iniit.",
+   "ex_it": "Prese una decisione."
+  },
+  {
+   "w": "redeō, redīre, rediī",
+   "it": "ritornare, tornare indietro",
+   "pos": "v. irr.",
+   "note": "",
+   "ex": "Domum rediit.",
+   "ex_it": "Tornò a casa."
+  },
+  {
+   "w": "trānseō, trānsīre, trānsiī",
+   "it": "attraversare, passare oltre",
+   "pos": "v. irr.",
+   "note": "",
+   "ex": "Flūmen trānsiit.",
+   "ex_it": "Attraversò il fiume."
+  },
+  {
+   "w": "pereō, perīre, periī",
+   "it": "perire, morire; andare perduto",
+   "pos": "v. irr.",
+   "note": "fa da passivo di perdō",
+   "ex": "Multī periērunt.",
+   "ex_it": "Molti perirono."
+  },
+  {
+   "w": "intereō, interīre, interiī",
+   "it": "perire, morire, estinguersi",
+   "pos": "v. irr.",
+   "note": "",
+   "ex": "Memoria nōn interit.",
+   "ex_it": "Il ricordo non muore."
+  },
+  {
+   "w": "praetereō, praeterīre, praeteriī",
+   "it": "oltrepassare; tralasciare, omettere",
+   "pos": "v. irr.",
+   "note": "«praeteritum» = il passato",
+   "ex": "Hoc nōn praetereō.",
+   "ex_it": "Non tralascio questo."
+  },
+  {
+   "w": "subeō, subīre, subiī",
+   "it": "subentrare; affrontare, sostenere",
+   "pos": "v. irr.",
+   "note": "«perīculum subīre» = affrontare un pericolo",
+   "ex": "Labōrēs subiit.",
+   "ex_it": "Affrontò le fatiche."
+  },
+  {
+   "w": "circumeō, circumīre, circumiī",
+   "it": "girare attorno, aggirare",
+   "pos": "v. irr.",
+   "note": "",
+   "ex": "Castra circumiit.",
+   "ex_it": "Fece il giro dell'accampamento."
+  },
+  {
+   "w": "obeō, obīre, obiī",
+   "it": "andare incontro; morire; adempiere",
+   "pos": "v. irr.",
+   "note": "«mortem obīre» = morire; «mūnus obīre»",
+   "ex": "Diem suum obiit.",
+   "ex_it": "Morì (compì il suo giorno)."
+  },
+  {
+   "w": "coeō, coīre, coiī",
+   "it": "riunirsi, radunarsi; allearsi",
+   "pos": "v. irr.",
+   "note": "«societātem coīre» = allearsi",
+   "ex": "In ūnum coiērunt.",
+   "ex_it": "Si riunirono in un sol luogo."
+  },
+  {
+   "w": "ferō, ferre, tulī, lātus",
+   "it": "portare, recare; sopportare; riferire",
+   "pos": "v. irr.",
+   "note": "perfetto tulī, part. lātus (suppletivi)",
+   "ex": "Auxilium ferunt.",
+   "ex_it": "Portano aiuto."
+  },
+  {
+   "w": "afferō, afferre, attulī, allātus",
+   "it": "portare a, recare; apportare, riferire",
+   "pos": "v. irr.",
+   "note": "",
+   "ex": "Nūntium attulit.",
+   "ex_it": "Portò una notizia."
+  },
+  {
+   "w": "auferō, auferre, abstulī, ablātus",
+   "it": "portar via, togliere, sottrarre",
+   "pos": "v. irr.",
+   "note": "",
+   "ex": "Spem abstulit.",
+   "ex_it": "Tolse la speranza."
+  },
+  {
+   "w": "cōnferō, cōnferre, contulī, collātus",
+   "it": "radunare; paragonare; (sē) recarsi",
+   "pos": "v. irr.",
+   "note": "«sē cōnferre» = recarsi",
+   "ex": "Sē in fugam contulit.",
+   "ex_it": "Si diede alla fuga."
+  },
+  {
+   "w": "differō, differre, distulī, dīlātus",
+   "it": "differire, rinviare; essere diverso",
+   "pos": "v. irr.",
+   "note": "",
+   "ex": "Rem in crās distulit.",
+   "ex_it": "Rinviò la cosa a domani."
+  },
+  {
+   "w": "offerō, offerre, obtulī, oblātus",
+   "it": "offrire, presentare",
+   "pos": "v. irr.",
+   "note": "«sē offerre» = presentarsi",
+   "ex": "Auxilium obtulit.",
+   "ex_it": "Offrì aiuto."
+  },
+  {
+   "w": "referō, referre, rettulī, relātus",
+   "it": "riportare, riferire; registrare",
+   "pos": "v. irr.",
+   "note": "«grātiam referre» = ricambiare",
+   "ex": "Victōriam rettulit.",
+   "ex_it": "Riportò la vittoria."
+  },
+  {
+   "w": "īnferō, īnferre, intulī, illātus",
+   "it": "portare contro, infliggere; recare",
+   "pos": "v. irr.",
+   "note": "«bellum īnferre» = muovere guerra",
+   "ex": "Bellum intulit.",
+   "ex_it": "Mosse guerra."
+  },
+  {
+   "w": "perferō, perferre, pertulī, perlātus",
+   "it": "sopportare fino in fondo; recapitare",
+   "pos": "v. irr.",
+   "note": "",
+   "ex": "Omnia pertulit.",
+   "ex_it": "Sopportò ogni cosa."
+  },
+  {
+   "w": "praeferō, praeferre, praetulī, praelātus",
+   "it": "anteporre, preferire; mostrare",
+   "pos": "v. irr.",
+   "note": "",
+   "ex": "Ōtium labōrī praefert.",
+   "ex_it": "Antepone il riposo alla fatica."
+  },
+  {
+   "w": "trānsferō, trānsferre, trānstulī, trānslātus",
+   "it": "trasferire, trasportare; tradurre",
+   "pos": "v. irr.",
+   "note": "",
+   "ex": "Castra trānstulit.",
+   "ex_it": "Spostò l'accampamento."
+  },
+  {
+   "w": "efferō, efferre, extulī, ēlātus",
+   "it": "portar fuori; innalzare, esaltare",
+   "pos": "v. irr.",
+   "note": "«efferrī» = insuperbirsi",
+   "ex": "Sē glōriā extulit.",
+   "ex_it": "Si inorgoglì per la gloria."
+  },
+  {
+   "w": "prōferō, prōferre, prōtulī, prōlātus",
+   "it": "portare avanti, produrre; rinviare",
+   "pos": "v. irr.",
+   "note": "",
+   "ex": "Signa prōtulit.",
+   "ex_it": "Fece avanzare le insegne."
+  },
+  {
+   "w": "sufferō, sufferre, sustulī",
+   "it": "sopportare, reggere",
+   "pos": "v. irr.",
+   "note": "perf. in comune con tollō",
+   "ex": "Poenam sufferre dēbet.",
+   "ex_it": "Deve subire la pena."
+  },
+  {
+   "w": "fīō, fierī, factus sum",
+   "it": "diventare, essere fatto; accadere",
+   "pos": "v. irr.",
+   "note": "fa da passivo di faciō; «fit» = accade",
+   "ex": "Vesper fit.",
+   "ex_it": "Si fa sera."
+  },
+  {
+   "w": "edō, ēsse (edere), ēdī, ēsus",
+   "it": "mangiare",
+   "pos": "v. irr.",
+   "note": "forme sincopate: ēs, ēst (= mangi, mangia)",
+   "ex": "Ēsse oportet ut vīvās.",
+   "ex_it": "Bisogna mangiare per vivere."
+  },
+  {
+   "w": "queō, quīre, quīvī",
+   "it": "potere, essere in grado",
+   "pos": "v. irr. (dif.)",
+   "note": "spec. in frasi negative",
+   "ex": "Nōn queō hoc ferre.",
+   "ex_it": "Non riesco a sopportarlo."
+  },
+  {
+   "w": "nequeō, nequīre, nequīvī",
+   "it": "non potere, non riuscire",
+   "pos": "v. irr. (dif.)",
+   "note": "",
+   "ex": "Dormīre nequit.",
+   "ex_it": "Non riesce a dormire."
+  },
+  {
+   "w": "introeō, introīre, introiī",
+   "it": "entrare, penetrare",
+   "pos": "v. irr.",
+   "note": "",
+   "ex": "In aedēs introiit.",
+   "ex_it": "Entrò nella casa."
+  },
+  {
+   "w": "vēneō, vēnīre, vēniī",
+   "it": "essere venduto, essere messo in vendita",
+   "pos": "v. irr.",
+   "note": "fa da passivo di vēndō; non confondere con venīre (venire)",
+   "ex": "Magnō vēniit.",
+   "ex_it": "Fu venduto a caro prezzo."
+  },
+  {
+   "w": "aditus, -ūs",
+   "it": "accesso, ingresso; possibilità di avvicinarsi",
+   "pos": "n.m.",
+   "note": "4ª decl.; da adeō",
+   "ex": "Aditus facilis erat.",
+   "ex_it": "L'accesso era facile."
+  },
+  {
+   "w": "trānsitus, -ūs",
+   "it": "passaggio, transito, traversata",
+   "pos": "n.m.",
+   "note": "4ª decl.; da trānseō",
+   "ex": "Trānsitum negāvit.",
+   "ex_it": "Negò il passaggio."
+  },
+  {
+   "w": "interitus, -ūs",
+   "it": "morte, distruzione, rovina",
+   "pos": "n.m.",
+   "note": "4ª decl.; da intereō",
+   "ex": "Interitum effūgit.",
+   "ex_it": "Sfuggì alla morte."
+  },
+  {
+   "w": "iter, itineris",
+   "it": "viaggio, cammino; strada; marcia",
+   "pos": "n.n.",
+   "note": "3ª decl. (gen. itineris); «iter facere» = viaggiare",
+   "ex": "Longum iter fēcērunt.",
+   "ex_it": "Fecero un lungo viaggio."
+  }
+ ],
+ "grammar": {
+  "title": "I principali verbi irregolari",
+  "text": "Alcuni verbi non seguono le quattro coniugazioni e vanno imparati a parte. Sono però frequentissimi: riconoscerli a vista fa risparmiare tempo.\n\n• SUM e i suoi COMPOSTI (adsum, absum, dēsum, praesum, prōsum, obsum, intersum, supersum): si coniugano come sum, premettendo il prefisso. prōsum inserisce una -d- davanti a vocale (prōdest, prōdesse). Molti reggono il dativo (praeesse exercituī = comandare l'esercito).\n\n• POSSUM, posse, potuī (potere): da pot- + sum (potest, possumus, potuī).\n\n• VOLŌ (velle, voluī) «volere», NŌLŌ (nōlle, nōluī) «non volere», MĀLŌ (mālle, māluī) «preferire». Presente di volō: volō, vīs, vult, volumus, vultis, volunt. Da nōlō viene l'imperativo proibitivo nōlī / nōlīte.\n\n• EŌ, īre, iī (īvī), itum «andare»: eō, īs, it, īmus, ītis, eunt; imperfetto ībam, futuro ībō, perfetto iī. Tanti composti: abeō (andarsene), redeō (tornare), exeō, trānseō, pereō (perire, = passivo di perdō).\n\n• FERŌ, ferre, tulī, lātus «portare/sopportare»: ha un presente irregolare (fers, fert, fertis) e perfetto/supino suppletivi (tulī, lātum). Moltissimi composti con assimilazione: afferō (attulī), auferō (abstulī), cōnferō (contulī), offerō (obtulī), referō (rettulī), īnferō (intulī).\n\n• FĪŌ, fierī, factus sum «diventare, essere fatto, accadere»: serve da PASSIVO di faciō (fit = è fatto/accade; factus est = fu fatto). Attivo nelle forme, ma di senso passivo; il perfetto è quello di faciō al passivo.",
+  "table": {
+   "head": [
+    "Pers.",
+    "eō",
+    "ferō",
+    "volō",
+    "fīō"
+   ],
+   "rows": [
+    [
+     "1 sg",
+     "eō",
+     "ferō",
+     "volō",
+     "fīō"
+    ],
+    [
+     "2 sg",
+     "īs",
+     "fers",
+     "vīs",
+     "fīs"
+    ],
+    [
+     "3 sg",
+     "it",
+     "fert",
+     "vult",
+     "fit"
+    ],
+    [
+     "1 pl",
+     "īmus",
+     "ferimus",
+     "volumus",
+     "fīmus"
+    ],
+    [
+     "2 pl",
+     "ītis",
+     "fertis",
+     "vultis",
+     "fītis"
+    ],
+    [
+     "3 pl",
+     "eunt",
+     "ferunt",
+     "volunt",
+     "fīunt"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Rōmam īre volunt, sed nōn possunt.",
+    "it": "Vogliono andare a Roma, ma non possono."
+   },
+   {
+    "t": "Caesar bellum Gallīs intulit.",
+    "it": "Cesare mosse guerra ai Galli."
+   },
+   {
+    "t": "Morī mālō quam servīre.",
+    "it": "Preferisco morire che essere schiavo."
+   },
+   {
+    "t": "Repente vesper factus est.",
+    "it": "All'improvviso si fece sera."
+   },
+   {
+    "t": "Quī exierat nōn rediit.",
+    "it": "Chi era uscito non tornò."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: īre an manēre?",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Gāius",
+    "t": "Quō īs? Mēcum venīre vīsne?",
+    "it": "Dove vai? Vuoi venire con me?"
+   },
+   {
+    "s": "B",
+    "name": "Titus",
+    "t": "Īre volō, sed hodiē nōn possum.",
+    "it": "Voglio andare, ma oggi non posso."
+   },
+   {
+    "s": "A",
+    "name": "Gāius",
+    "t": "Cūr? Quid tibi obest?",
+    "it": "Perché? Cosa te lo impedisce?"
+   },
+   {
+    "s": "B",
+    "name": "Titus",
+    "t": "Pater abest; mihi domī manendum est.",
+    "it": "Mio padre è assente; devo restare a casa."
+   },
+   {
+    "s": "A",
+    "name": "Gāius",
+    "t": "Mālō tē adesse quam abīre.",
+    "it": "Preferisco che tu sia presente piuttosto che te ne vada."
+   },
+   {
+    "s": "B",
+    "name": "Titus",
+    "t": "Crās, sī fierī poterit, tēcum ībō.",
+    "it": "Domani, se sarà possibile, verrò con te."
+   },
+   {
+    "s": "A",
+    "name": "Gāius",
+    "t": "Bene. Nūntium mihi ferēs?",
+    "it": "Bene. Mi porterai una notizia?"
+   },
+   {
+    "s": "B",
+    "name": "Titus",
+    "t": "Feram, et omnia tibi referam.",
+    "it": "La porterò, e ti riferirò ogni cosa."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Quō vādis?",
+   "it": "Dove vai?"
+  },
+  {
+   "t": "Sīc ītur ad astra.",
+   "it": "Così si va verso le stelle."
+  },
+  {
+   "t": "Fīat lūx, et facta est lūx.",
+   "it": "Sia fatta la luce, e la luce fu fatta."
+  },
+  {
+   "t": "Nōlī mē tangere.",
+   "it": "Non toccarmi."
+  },
+  {
+   "t": "Odī et amō.",
+   "it": "Odio e amo."
+  },
+  {
+   "t": "Ferās, nōn culpēs, quod mūtārī nōn potest.",
+   "it": "Sopporta, non biasimare, ciò che non può essere mutato."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Come si coniugano i composti di sum, e quale caso reggono spesso?",
+   "a": "Come sum, con il prefisso davanti (adsum, absum, praesum…); molti reggono il dativo (praeesse + dat.)."
+  },
+  {
+   "q": "Qual è il presente di «volō» (tutte le persone)?",
+   "a": "volō, vīs, vult, volumus, vultis, volunt."
+  },
+  {
+   "q": "Che cosa significano nōlō e mālō, e da cosa derivano?",
+   "a": "nōlō = «non volere» (nōn+volō); mālō = «preferire» (magis+volō)."
+  },
+  {
+   "q": "Coniuga il presente di «eō» (andare), 1ª e 3ª persona sing. e plur.",
+   "a": "eō, it; īmus, eunt."
+  },
+  {
+   "q": "Quali sono il perfetto e il participio perfetto di «ferō»?",
+   "a": "Perfetto «tulī», participio «lātus» (forme suppletive)."
+  },
+  {
+   "q": "Che funzione svolge «fīō» rispetto a «faciō»?",
+   "a": "Fa da passivo di faciō: fit = è fatto/accade; factus est = fu fatto."
+  },
+  {
+   "q": "Traduci: «Bellum hostibus īnferre nōlumus.»",
+   "a": "Non vogliamo muovere guerra ai nemici."
+  },
+  {
+   "q": "Di che verbo è passivo «pereō», e cosa significa?",
+   "a": "È il passivo di «perdō»: significa «perire, andare perduto»."
+  }
+ ],
+ "tip": "Non spaventarti: questi verbi sono pochi ma ricorrono di continuo. Impara i presenti-chiave (sum/possum, volō/nōlō/mālō, eō, ferō, fīō) e riconosci i composti dal prefisso + la radice nota (ad-, ab-, re-, trāns-, in-, con-…). Ricorda due «trappole»: ferō ha perfetto tulī e participio lātus; fīō è attivo nella forma ma passivo nel senso."
+}

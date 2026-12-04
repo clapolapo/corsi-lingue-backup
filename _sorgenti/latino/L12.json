@@ -1,0 +1,579 @@
+{
+ "n": 12,
+ "title": "Il perfetto: l'azione compiuta",
+ "intro": "Il tempo-chiave per leggere i racconti: il perfetto esprime l'azione passata e conclusa («feci», «ho fatto»). Tutte le coniugazioni usano le stesse desinenze (-ī, -istī, -it…), ma si attaccano al TEMA DEL PERFETTO, la terza forma che devi imparare per ogni verbo. Qui 50 verbi col loro perfetto, ordinati per tipo di tema.",
+ "words": [
+  {
+   "w": "amō, amāre, amāvī",
+   "it": "amare",
+   "pos": "v. (1ª)",
+   "note": "perfetto in -vī (regolare della 1ª)",
+   "ex": "Patriam semper amāvī.",
+   "ex_it": "Ho sempre amato la patria."
+  },
+  {
+   "w": "audiō, audīre, audīvī",
+   "it": "udire, ascoltare",
+   "pos": "v. (4ª)",
+   "note": "perfetto in -vī (regolare della 4ª)",
+   "ex": "Vōcem audīvī.",
+   "ex_it": "Udii una voce."
+  },
+  {
+   "w": "dēleō, dēlēre, dēlēvī",
+   "it": "distruggere",
+   "pos": "v. (2ª)",
+   "note": "perfetto in -vī",
+   "ex": "Rōmānī Carthāginem dēlēvērunt.",
+   "ex_it": "I Romani distrussero Cartagine."
+  },
+  {
+   "w": "petō, petere, petīvī",
+   "it": "cercare, chiedere; assalire",
+   "pos": "v. (3ª)",
+   "note": "perfetto in -īvī",
+   "ex": "Auxilium petīvērunt.",
+   "ex_it": "Chiesero aiuto."
+  },
+  {
+   "w": "cognōscō, cognōscere, cognōvī",
+   "it": "conoscere, venire a sapere",
+   "pos": "v. (3ª)",
+   "note": "perfetto in -vī; al perf. «sapere, conoscere»",
+   "ex": "Vēritātem cognōvimus.",
+   "ex_it": "Abbiamo saputo la verità."
+  },
+  {
+   "w": "crēscō, crēscere, crēvī",
+   "it": "crescere",
+   "pos": "v. (3ª)",
+   "note": "perfetto in -vī",
+   "ex": "Rōma magnopere crēvit.",
+   "ex_it": "Roma crebbe moltissimo."
+  },
+  {
+   "w": "moneō, monēre, monuī",
+   "it": "avvertire, ammonire",
+   "pos": "v. (2ª)",
+   "note": "perfetto in -uī (tipico della 2ª)",
+   "ex": "Tē saepe monuī.",
+   "ex_it": "Ti ho avvertito spesso."
+  },
+  {
+   "w": "habeō, habēre, habuī",
+   "it": "avere, tenere",
+   "pos": "v. (2ª)",
+   "note": "perfetto in -uī",
+   "ex": "Multōs amīcōs habuit.",
+   "ex_it": "Ebbe molti amici."
+  },
+  {
+   "w": "teneō, tenēre, tenuī",
+   "it": "tenere, trattenere",
+   "pos": "v. (2ª)",
+   "note": "perfetto in -uī",
+   "ex": "Urbem diū tenuērunt.",
+   "ex_it": "Tennero a lungo la città."
+  },
+  {
+   "w": "doceō, docēre, docuī",
+   "it": "insegnare",
+   "pos": "v. (2ª)",
+   "note": "perfetto in -uī",
+   "ex": "Magister nōs docuit.",
+   "ex_it": "Il maestro ci istruì."
+  },
+  {
+   "w": "pōnō, pōnere, posuī",
+   "it": "porre, collocare",
+   "pos": "v. (3ª)",
+   "note": "perfetto in -uī",
+   "ex": "Castra posuērunt.",
+   "ex_it": "Posero l'accampamento (si accamparono)."
+  },
+  {
+   "w": "gignō, gignere, genuī",
+   "it": "generare, produrre",
+   "pos": "v. (3ª)",
+   "note": "perfetto in -uī",
+   "ex": "Terra flōrēs genuit.",
+   "ex_it": "La terra produsse fiori."
+  },
+  {
+   "w": "colō, colere, coluī",
+   "it": "coltivare; onorare; abitare",
+   "pos": "v. (3ª)",
+   "note": "perfetto in -uī",
+   "ex": "Agrōs coluērunt.",
+   "ex_it": "Coltivarono i campi."
+  },
+  {
+   "w": "aperiō, aperīre, aperuī",
+   "it": "aprire, scoprire",
+   "pos": "v. (4ª)",
+   "note": "perfetto in -uī",
+   "ex": "Portās aperuērunt.",
+   "ex_it": "Aprirono le porte."
+  },
+  {
+   "w": "dō, dare, dedī",
+   "it": "dare",
+   "pos": "v. (1ª)",
+   "note": "perfetto con raddoppiamento",
+   "ex": "Dōna mihi dedit.",
+   "ex_it": "Mi diede dei doni."
+  },
+  {
+   "w": "stō, stāre, stetī",
+   "it": "stare, stare in piedi",
+   "pos": "v. (1ª)",
+   "note": "perfetto con raddoppiamento",
+   "ex": "Diū in aciē stetērunt.",
+   "ex_it": "Rimasero a lungo in battaglia."
+  },
+  {
+   "w": "canō, canere, cecinī",
+   "it": "cantare; vaticinare",
+   "pos": "v. (3ª)",
+   "note": "perfetto con raddoppiamento",
+   "ex": "Poēta arma cecinit.",
+   "ex_it": "Il poeta cantò le armi (la guerra)."
+  },
+  {
+   "w": "tangō, tangere, tetigī",
+   "it": "toccare",
+   "pos": "v. (3ª)",
+   "note": "perfetto con raddoppiamento",
+   "ex": "Vix terram tetigit.",
+   "ex_it": "Toccò appena terra."
+  },
+  {
+   "w": "currō, currere, cucurrī",
+   "it": "correre",
+   "pos": "v. (3ª)",
+   "note": "perfetto con raddoppiamento",
+   "ex": "Celeriter cucurrērunt.",
+   "ex_it": "Corsero velocemente."
+  },
+  {
+   "w": "cadō, cadere, cecidī",
+   "it": "cadere",
+   "pos": "v. (3ª)",
+   "note": "perfetto con raddoppiamento; «in bellō cadere» = morire",
+   "ex": "Multī mīlitēs cecidērunt.",
+   "ex_it": "Molti soldati caddero."
+  },
+  {
+   "w": "poscō, poscere, poposcī",
+   "it": "esigere, reclamare",
+   "pos": "v. (3ª)",
+   "note": "perfetto con raddoppiamento",
+   "ex": "Pācem poposcērunt.",
+   "ex_it": "Chiesero (con insistenza) la pace."
+  },
+  {
+   "w": "fallō, fallere, fefellī",
+   "it": "ingannare, sfuggire",
+   "pos": "v. (3ª)",
+   "note": "perfetto con raddoppiamento",
+   "ex": "Spēs eum fefellit.",
+   "ex_it": "La speranza lo ingannò."
+  },
+  {
+   "w": "dūcō, dūcere, dūxī",
+   "it": "condurre, guidare",
+   "pos": "v. (3ª)",
+   "note": "perfetto in -xī (sigmatico)",
+   "ex": "Exercitum in Galliam dūxit.",
+   "ex_it": "Condusse l'esercito in Gallia."
+  },
+  {
+   "w": "dīcō, dīcere, dīxī",
+   "it": "dire",
+   "pos": "v. (3ª)",
+   "note": "perfetto in -xī",
+   "ex": "Vēritātem dīxit.",
+   "ex_it": "Disse la verità."
+  },
+  {
+   "w": "scrībō, scrībere, scrīpsī",
+   "it": "scrivere",
+   "pos": "v. (3ª)",
+   "note": "perfetto in -psī",
+   "ex": "Multōs librōs scrīpsit.",
+   "ex_it": "Scrisse molti libri."
+  },
+  {
+   "w": "mittō, mittere, mīsī",
+   "it": "mandare",
+   "pos": "v. (3ª)",
+   "note": "perfetto in -sī",
+   "ex": "Legātōs mīsērunt.",
+   "ex_it": "Mandarono gli ambasciatori."
+  },
+  {
+   "w": "regō, regere, rēxī",
+   "it": "reggere, governare",
+   "pos": "v. (3ª)",
+   "note": "perfetto in -xī",
+   "ex": "Diū rēgnum rēxit.",
+   "ex_it": "Resse a lungo il regno."
+  },
+  {
+   "w": "gerō, gerere, gessī",
+   "it": "portare; compiere; fare (guerra)",
+   "pos": "v. (3ª)",
+   "note": "perfetto in -ssī",
+   "ex": "Bellum cum Gallīs gessit.",
+   "ex_it": "Fece guerra ai Galli."
+  },
+  {
+   "w": "trahō, trahere, trāxī",
+   "it": "trascinare, tirare",
+   "pos": "v. (3ª)",
+   "note": "perfetto in -xī",
+   "ex": "Nāvēs in lītus trāxērunt.",
+   "ex_it": "Tirarono le navi sulla spiaggia."
+  },
+  {
+   "w": "maneō, manēre, mānsī",
+   "it": "restare, rimanere",
+   "pos": "v. (2ª)",
+   "note": "perfetto in -sī",
+   "ex": "In castrīs mānsērunt.",
+   "ex_it": "Rimasero nell'accampamento."
+  },
+  {
+   "w": "iubeō, iubēre, iussī",
+   "it": "ordinare, comandare",
+   "pos": "v. (2ª)",
+   "note": "perfetto in -ssī",
+   "ex": "Pontem fierī iussit.",
+   "ex_it": "Ordinò che si facesse un ponte."
+  },
+  {
+   "w": "rīdeō, rīdēre, rīsī",
+   "it": "ridere; deridere",
+   "pos": "v. (2ª)",
+   "note": "perfetto in -sī",
+   "ex": "Omnēs rīsērunt.",
+   "ex_it": "Tutti risero."
+  },
+  {
+   "w": "cingō, cingere, cīnxī",
+   "it": "cingere, circondare",
+   "pos": "v. (3ª)",
+   "note": "perfetto in -xī",
+   "ex": "Urbem mūrō cīnxērunt.",
+   "ex_it": "Circondarono la città con un muro."
+  },
+  {
+   "w": "agō, agere, ēgī",
+   "it": "fare, spingere, condurre",
+   "pos": "v. (3ª)",
+   "note": "perfetto con allungamento di vocale",
+   "ex": "Grātiās ēgērunt.",
+   "ex_it": "Ringraziarono."
+  },
+  {
+   "w": "legō, legere, lēgī",
+   "it": "leggere; raccogliere",
+   "pos": "v. (3ª)",
+   "note": "perfetto con allungamento",
+   "ex": "Epistulam lēgit.",
+   "ex_it": "Lesse la lettera."
+  },
+  {
+   "w": "emō, emere, ēmī",
+   "it": "comprare",
+   "pos": "v. (3ª)",
+   "note": "perfetto con allungamento",
+   "ex": "Agrum magnō (pretiō) ēmit.",
+   "ex_it": "Comprò il campo a caro prezzo."
+  },
+  {
+   "w": "videō, vidēre, vīdī",
+   "it": "vedere",
+   "pos": "v. (2ª)",
+   "note": "perfetto con allungamento",
+   "ex": "Vēnī, vīdī, vīcī.",
+   "ex_it": "Venni, vidi, vinsi."
+  },
+  {
+   "w": "veniō, venīre, vēnī",
+   "it": "venire, arrivare",
+   "pos": "v. (4ª)",
+   "note": "perfetto con allungamento",
+   "ex": "Hostēs ad urbem vēnērunt.",
+   "ex_it": "I nemici giunsero alla città."
+  },
+  {
+   "w": "capiō, capere, cēpī",
+   "it": "prendere, catturare",
+   "pos": "v. (3ª -iō)",
+   "note": "perfetto con allungamento",
+   "ex": "Urbem cēpērunt.",
+   "ex_it": "Conquistarono la città."
+  },
+  {
+   "w": "faciō, facere, fēcī",
+   "it": "fare, compiere",
+   "pos": "v. (3ª -iō)",
+   "note": "perfetto con allungamento",
+   "ex": "Quis hoc fēcit?",
+   "ex_it": "Chi ha fatto questo?"
+  },
+  {
+   "w": "iaciō, iacere, iēcī",
+   "it": "gettare, lanciare",
+   "pos": "v. (3ª -iō)",
+   "note": "perfetto con allungamento",
+   "ex": "Tēla in hostēs iēcērunt.",
+   "ex_it": "Scagliarono i dardi contro i nemici."
+  },
+  {
+   "w": "fugiō, fugere, fūgī",
+   "it": "fuggire",
+   "pos": "v. (3ª -iō)",
+   "note": "perfetto con allungamento",
+   "ex": "Hostēs ē castrīs fūgērunt.",
+   "ex_it": "I nemici fuggirono dall'accampamento."
+  },
+  {
+   "w": "vincō, vincere, vīcī",
+   "it": "vincere",
+   "pos": "v. (3ª)",
+   "note": "perfetto con allungamento",
+   "ex": "Caesar Pompēium vīcit.",
+   "ex_it": "Cesare vinse Pompeo."
+  },
+  {
+   "w": "rumpō, rumpere, rūpī",
+   "it": "rompere, spezzare",
+   "pos": "v. (3ª)",
+   "note": "perfetto con allungamento",
+   "ex": "Foedus rūpērunt.",
+   "ex_it": "Ruppero il patto."
+  },
+  {
+   "w": "frangō, frangere, frēgī",
+   "it": "spezzare, infrangere",
+   "pos": "v. (3ª)",
+   "note": "perfetto con allungamento",
+   "ex": "Hostium vīrēs frēgit.",
+   "ex_it": "Spezzò le forze dei nemici."
+  },
+  {
+   "w": "bibō, bibere, bibī",
+   "it": "bere",
+   "pos": "v. (3ª)",
+   "note": "perfetto senza cambiamento di tema",
+   "ex": "Totum vīnum bibērunt.",
+   "ex_it": "Bevvero tutto il vino."
+  },
+  {
+   "w": "vertō, vertere, vertī",
+   "it": "volgere, girare",
+   "pos": "v. (3ª)",
+   "note": "perfetto senza cambiamento",
+   "ex": "Terga vertērunt.",
+   "ex_it": "Volsero le spalle (fuggirono)."
+  },
+  {
+   "w": "solvō, solvere, solvī",
+   "it": "sciogliere; salpare; pagare",
+   "pos": "v. (3ª)",
+   "note": "perfetto senza cambiamento",
+   "ex": "Nāvēs solvērunt.",
+   "ex_it": "Salparono."
+  },
+  {
+   "w": "dēfendō, dēfendere, dēfendī",
+   "it": "difendere",
+   "pos": "v. (3ª)",
+   "note": "perfetto senza cambiamento",
+   "ex": "Urbem fortiter dēfendērunt.",
+   "ex_it": "Difesero coraggiosamente la città."
+  },
+  {
+   "w": "cōnstituō, cōnstituere, cōnstituī",
+   "it": "stabilire, decidere; collocare",
+   "pos": "v. (3ª)",
+   "note": "perfetto senza cambiamento di tema",
+   "ex": "Pontem facere cōnstituit.",
+   "ex_it": "Decise di costruire un ponte."
+  }
+ ],
+ "grammar": {
+  "title": "Il perfetto: desinenze uniche, tema variabile",
+  "text": "Il perfetto indica un'azione passata e conclusa. In italiano corrisponde al passato remoto (feci) o al passato prossimo (ho fatto): lo decidi dal contesto.\n\nLa buona notizia: le desinenze del perfetto sono UGUALI per tutti i verbi: -ī, -istī, -it, -imus, -istis, -ērunt (talvolta -ēre). La difficoltà è un'altra: si attaccano al TEMA DEL PERFETTO, che va imparato a memoria perché cambia molto. Per questo i verbi si citano con quattro «parti»: presente (dūcō), infinito (dūcere), perfetto (dūxī) e supino (lezioni più avanti).\n\nI principali modi di formare il tema del perfetto: 1) in -vī/-uī (amā-vī, monu-ī); 2) con raddoppiamento della sillaba iniziale (dō→de-dī, currō→cu-currī, tangō→te-tigī); 3) sigmatico in -sī/-xī (dūcō→dūx-ī, scrībō→scrīp-sī); 4) con allungamento o cambio di vocale (agō→ēg-ī, capiō→cēp-ī, vincō→vīc-ī); 5) senza cambiamento (bibō→bib-ī, vertō→vert-ī). Trovato il tema (togli la -ī finale: dūx-ī → dūx-), aggiungi le desinenze.",
+  "table": {
+   "head": [
+    "Persona",
+    "dūcō → tema dūx-"
+   ],
+   "rows": [
+    [
+     "io",
+     "dūxī"
+    ],
+    [
+     "tu",
+     "dūxistī"
+    ],
+    [
+     "egli / ella",
+     "dūxit"
+    ],
+    [
+     "noi",
+     "dūximus"
+    ],
+    [
+     "voi",
+     "dūxistis"
+    ],
+    [
+     "essi / esse",
+     "dūxērunt (o dūxēre)"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Vēnī, vīdī, vīcī.",
+    "it": "Venni, vidi, vinsi. (Cesare)"
+   },
+   {
+    "t": "Rōmulus Rōmam condidit.",
+    "it": "Romolo fondò Roma."
+   },
+   {
+    "t": "Epistulam scrīpsī et mīsī.",
+    "it": "Ho scritto e mandato la lettera."
+   },
+   {
+    "t": "Multī mīlitēs in proeliō cecidērunt.",
+    "it": "Molti soldati caddero in battaglia."
+   },
+   {
+    "t": "Quis hoc fēcit? Ego nōn fēcī.",
+    "it": "Chi ha fatto questo? Io non l'ho fatto."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: quid herī accidit?",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Mārce, ubi herī fuistī? Tē nōn vīdī.",
+    "it": "Marco, dove sei stato ieri? Non ti ho visto."
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Ad forum iī. Multa audīvī et cognōvī.",
+    "it": "Sono andato al foro. Ho sentito e saputo molte cose."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Quid accidit? Dīc!",
+    "it": "Cosa è successo? Dimmi!"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Lēgātī vēnērunt et pācem poposcērunt.",
+    "it": "Vennero gli ambasciatori e chiesero la pace."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Et senātus? Quid cēnsuit?",
+    "it": "E il senato? Cosa decise?"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Cōnsulem creāvit et exercitum mīsit.",
+    "it": "Elesse un console e mandò l'esercito."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Ergō bellum nōn fīnīvērunt.",
+    "it": "Dunque non finirono la guerra."
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Nōndum. Sed omnēs fortiter ēgērunt.",
+    "it": "Non ancora. Ma tutti agirono con coraggio."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Vēnī, vīdī, vīcī.",
+   "it": "Venni, vidi, vinsi."
+  },
+  {
+   "t": "Dīxī.",
+   "it": "Ho detto (ho finito di parlare)."
+  },
+  {
+   "t": "Fuimus Trōes, fuit Īlium.",
+   "it": "Fummo Troiani, Troia fu (è finita)."
+  },
+  {
+   "t": "Alea iacta est.",
+   "it": "Il dado è stato gettato."
+  },
+  {
+   "t": "Odī et amō.",
+   "it": "Odio e amo."
+  },
+  {
+   "t": "Fēcī quod potuī.",
+   "it": "Ho fatto ciò che ho potuto."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Quali sono le desinenze del perfetto, uguali per tutti i verbi?",
+   "a": "-ī, -istī, -it, -imus, -istis, -ērunt (o -ēre)."
+  },
+  {
+   "q": "Trova il tema del perfetto: dūxī, scrīpsī, cecinī, cēpī.",
+   "a": "dūx-, scrīps-, cecin-, cēp- (si toglie la -ī finale)."
+  },
+  {
+   "q": "Coniuga «vidēre» al perfetto (tema vīd-).",
+   "a": "vīdī, vīdistī, vīdit, vīdimus, vīdistis, vīdērunt."
+  },
+  {
+   "q": "Traduci: «Caesar Galliam vīcit et incolās superāvit.»",
+   "a": "Cesare vinse la Gallia e sottomise gli abitanti."
+  },
+  {
+   "q": "Che tipo di tema del perfetto hanno: amāvī, monuī, cucurrī, dūxī, cēpī?",
+   "a": "amāvī (-vī), monuī (-uī), cucurrī (raddoppiamento), dūxī (sigmatico -xī), cēpī (allungamento di vocale)."
+  },
+  {
+   "q": "Distingui il presente dal perfetto: «venit» e «vēnit».",
+   "a": "«venit» (e breve) = viene (presente); «vēnit» (ē lunga) = venne (perfetto). Il macron li distingue."
+  },
+  {
+   "q": "Traduci in latino: «Scrissero molte lettere.»",
+   "a": "Multās epistulās scrīpsērunt."
+  },
+  {
+   "q": "Perché per leggere conviene imparare la 3ª forma (il perfetto) di ogni verbo?",
+   "a": "Perché il tema del perfetto è imprevedibile; senza di esso non riconosci il passato del verbo nel testo."
+  }
+ ],
+ "tip": "Impara i verbi a «quattro parti»: la terza (il perfetto) è quella che sblocca tutti i tempi del passato. Nei testi, -ērunt/-it dopo un tema «strano» (dūx-, scrīps-, cēp-) grida: perfetto, è successo qualcosa."
+}

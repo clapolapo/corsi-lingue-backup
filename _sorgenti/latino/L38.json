@@ -1,0 +1,586 @@
+{
+ "n": 38,
+ "title": "Ripasso di pronomi e costrutti per leggere",
+ "intro": "Un «kit di sopravvivenza» per il lettore: le distinzioni pronominali e i modi di dire che più spesso mandano in confusione. Qui raccogliamo i costrutti idiomatici frequentissimi (id est, quā dē causā, haud sciō an, tantum abest ut…) e ripassiamo le spie pronominali (suus vs eius, sē, is, ipse, i correlativi). Non sono regole nuove: sono scorciatoie già pronte per sciogliere le frasi.",
+ "words": [
+  {
+   "w": "nesciō quis",
+   "it": "un tale, qualcuno (indefinito)",
+   "pos": "loc. pron.",
+   "note": "«nescioquis»; vale «un certo»",
+   "ex": "Nesciō quis vēnit.",
+   "ex_it": "È venuto un tale."
+  },
+  {
+   "w": "nōn nēmō",
+   "it": "più d'uno, parecchi, qualcuno",
+   "pos": "loc.",
+   "note": "doppia negazione = affermazione",
+   "ex": "Nōn nēmō hoc dīxit.",
+   "ex_it": "Più d'uno l'ha detto."
+  },
+  {
+   "w": "nōn nihil",
+   "it": "qualcosa, un po'",
+   "pos": "loc.",
+   "note": "",
+   "ex": "Nōn nihil timeō.",
+   "ex_it": "Qualcosa temo (un po' temo)."
+  },
+  {
+   "w": "nōn nūllī",
+   "it": "alcuni, non pochi",
+   "pos": "loc.",
+   "note": "",
+   "ex": "Nōn nūllī aberant.",
+   "ex_it": "Alcuni erano assenti."
+  },
+  {
+   "w": "quī (nesso relativo)",
+   "it": "e questo, ma questo (= et is)",
+   "pos": "pron. rel.",
+   "note": "relativo a inizio frase",
+   "ex": "Quae cum ita sint…",
+   "ex_it": "Stando così le cose…"
+  },
+  {
+   "w": "quod sī",
+   "it": "che se, ma se, se dunque",
+   "pos": "loc.",
+   "note": "lega al periodo precedente",
+   "ex": "Quod sī vēnerit, gaudēbō.",
+   "ex_it": "Che se verrà, mi rallegrerò."
+  },
+  {
+   "w": "id est",
+   "it": "cioè, vale a dire",
+   "pos": "loc.",
+   "note": "abbr. «i.e.»",
+   "ex": "Philosophia, id est amor sapientiae.",
+   "ex_it": "La filosofia, cioè l'amore del sapere."
+  },
+  {
+   "w": "quō … eō",
+   "it": "quanto più … tanto più",
+   "pos": "corr.",
+   "note": "+ comparativi",
+   "ex": "Quō plūra habēs, eō plūra cupis.",
+   "ex_it": "Quanto più hai, tanto più desideri."
+  },
+  {
+   "w": "alius alium",
+   "it": "l'un l'altro (fra molti); chi … chi",
+   "pos": "loc.",
+   "note": "reciprocità",
+   "ex": "Alius alium hortātur.",
+   "ex_it": "Si incoraggiano a vicenda."
+  },
+  {
+   "w": "alter alterum",
+   "it": "l'un l'altro (fra due)",
+   "pos": "loc.",
+   "note": "",
+   "ex": "Alter alterum adiuvat.",
+   "ex_it": "L'uno aiuta l'altro."
+  },
+  {
+   "w": "inter sē",
+   "it": "fra loro, a vicenda, reciprocamente",
+   "pos": "loc.",
+   "note": "",
+   "ex": "Inter sē dissentiunt.",
+   "ex_it": "Sono in disaccordo tra loro."
+  },
+  {
+   "w": "per sē",
+   "it": "di per sé, da solo, in sé",
+   "pos": "loc.",
+   "note": "",
+   "ex": "Rēs per sē clāra est.",
+   "ex_it": "La cosa è chiara di per sé."
+  },
+  {
+   "w": "quā dē causā",
+   "it": "per la qual cosa, per questo motivo",
+   "pos": "loc.",
+   "note": "nesso relativo",
+   "ex": "Quā dē causā abiit.",
+   "ex_it": "Per questo motivo se ne andò."
+  },
+  {
+   "w": "eō cōnsiliō ut",
+   "it": "con l'intenzione di, allo scopo di",
+   "pos": "loc.",
+   "note": "+ cong. (finale)",
+   "ex": "Eō cōnsiliō vēnit ut pācem peteret.",
+   "ex_it": "Venne con l'intenzione di chiedere la pace."
+  },
+  {
+   "w": "eā condiciōne ut",
+   "it": "a questa condizione che, a patto che",
+   "pos": "loc.",
+   "note": "+ cong.",
+   "ex": "Pācem dedit eā condiciōne ut obsidēs darent.",
+   "ex_it": "Concesse la pace a patto che dessero ostaggi."
+  },
+  {
+   "w": "tantī esse",
+   "it": "valere tanto, avere tale valore",
+   "pos": "loc.",
+   "note": "genitivo di stima",
+   "ex": "Nōn est tantī.",
+   "ex_it": "Non ne vale la pena."
+  },
+  {
+   "w": "quantī",
+   "it": "a quale prezzo, quanto (di valore)",
+   "pos": "gen. di stima",
+   "note": "«quantī cōnstat?» = quanto costa?",
+   "ex": "Quantī id ēmistī?",
+   "ex_it": "A quanto l'hai comprato?"
+  },
+  {
+   "w": "nihilī facere",
+   "it": "non dare valore, disprezzare",
+   "pos": "loc.",
+   "note": "genitivo di stima (nihilī = nulla)",
+   "ex": "Eum nihilī facit.",
+   "ex_it": "Non lo stima per niente."
+  },
+  {
+   "w": "quid multa?",
+   "it": "a farla breve, in breve, insomma",
+   "pos": "loc.",
+   "note": "formula di sintesi",
+   "ex": "Quid multa? Vīcimus.",
+   "ex_it": "A farla breve: abbiamo vinto."
+  },
+  {
+   "w": "ita sē habēre",
+   "it": "stare così, andare (in un certo modo)",
+   "pos": "loc.",
+   "note": "«rēs ita sē habet»",
+   "ex": "Sīc sē rēs habet.",
+   "ex_it": "La cosa sta così."
+  },
+  {
+   "w": "quō factō",
+   "it": "fatto ciò, dopo di che",
+   "pos": "loc. (abl. ass.)",
+   "note": "nesso relativo",
+   "ex": "Quō factō, discessērunt.",
+   "ex_it": "Fatto ciò, se ne andarono."
+  },
+  {
+   "w": "ob eam rem",
+   "it": "per questo motivo, per ciò",
+   "pos": "loc.",
+   "note": "",
+   "ex": "Ob eam rem īrātus est.",
+   "ex_it": "Per questo si adirò."
+  },
+  {
+   "w": "proptereā quod",
+   "it": "per il fatto che, perché",
+   "pos": "loc.",
+   "note": "causale esplicita",
+   "ex": "Tacuit proptereā quod timēbat.",
+   "ex_it": "Tacque perché aveva paura."
+  },
+  {
+   "w": "eō quod",
+   "it": "per il fatto che, poiché",
+   "pos": "loc.",
+   "note": "",
+   "ex": "Laudātur eō quod fortis est.",
+   "ex_it": "È lodato perché è coraggioso."
+  },
+  {
+   "w": "tantum … quantum",
+   "it": "tanto … quanto",
+   "pos": "corr.",
+   "note": "",
+   "ex": "Tantum scīmus quantum didicimus.",
+   "ex_it": "Sappiamo tanto quanto abbiamo imparato."
+  },
+  {
+   "w": "tālis … quālis",
+   "it": "tale … quale",
+   "pos": "corr.",
+   "note": "",
+   "ex": "Tālis est quālis vidērī vult.",
+   "ex_it": "È tale quale vuole apparire."
+  },
+  {
+   "w": "tot … quot",
+   "it": "tanti … quanti",
+   "pos": "corr.",
+   "note": "indeclinabili",
+   "ex": "Tot sunt quot stēllae.",
+   "ex_it": "Sono tanti quante le stelle."
+  },
+  {
+   "w": "īdem ac (atque)",
+   "it": "lo stesso che, il medesimo di",
+   "pos": "loc.",
+   "note": "«īdem … quī / ac / atque»",
+   "ex": "Eadem ac tū sentiō.",
+   "ex_it": "Penso le stesse cose di te."
+  },
+  {
+   "w": "nōn modo … sed etiam",
+   "it": "non solo … ma anche",
+   "pos": "corr.",
+   "note": "",
+   "ex": "Nōn modo dīxit sed etiam fēcit.",
+   "ex_it": "Non solo lo disse ma anche lo fece."
+  },
+  {
+   "w": "ut ita dīcam",
+   "it": "per così dire",
+   "pos": "loc.",
+   "note": "inciso",
+   "ex": "Pater, ut ita dīcam, patriae.",
+   "ex_it": "Padre, per così dire, della patria."
+  },
+  {
+   "w": "quantum ad",
+   "it": "per quanto riguarda, quanto a",
+   "pos": "loc.",
+   "note": "anche «quod ad … attinet»",
+   "ex": "Quantum ad mē (attinet).",
+   "ex_it": "Per quanto mi riguarda."
+  },
+  {
+   "w": "rēfert",
+   "it": "importa, interessa, è d'interesse",
+   "pos": "v. impers.",
+   "note": "«meā rēfert» = m'importa",
+   "ex": "Quid id meā rēfert?",
+   "ex_it": "Che m'importa di ciò?"
+  },
+  {
+   "w": "quō pactō",
+   "it": "in che modo, come",
+   "pos": "loc.",
+   "note": "«nescioquō pactō» = in qualche modo",
+   "ex": "Quō pactō hoc fierī potest?",
+   "ex_it": "In che modo può accadere ciò?"
+  },
+  {
+   "w": "perinde ac",
+   "it": "proprio come, allo stesso modo che",
+   "pos": "loc.",
+   "note": "«perinde ac sī» = proprio come se",
+   "ex": "Perinde ac dēbuit, ēgit.",
+   "ex_it": "Agì esattamente come doveva."
+  },
+  {
+   "w": "proinde ac sī",
+   "it": "come se, allo stesso modo che se",
+   "pos": "loc.",
+   "note": "+ cong.",
+   "ex": "Loquitur proinde ac sī sciat.",
+   "ex_it": "Parla come se sapesse."
+  },
+  {
+   "w": "tamquam",
+   "it": "come; come se, quasi che",
+   "pos": "cong./avv.",
+   "note": "«tamquam sī» + cong.",
+   "ex": "Tamquam pater eum amat.",
+   "ex_it": "Lo ama come un padre."
+  },
+  {
+   "w": "quasi",
+   "it": "come, quasi; come se",
+   "pos": "cong./avv.",
+   "note": "+ cong. = come se",
+   "ex": "Quasi nesciat!",
+   "ex_it": "Come se non lo sapesse!"
+  },
+  {
+   "w": "velut (velutī)",
+   "it": "come, quale ad esempio; come se",
+   "pos": "avv.",
+   "note": "introduce paragoni/esempi",
+   "ex": "Velut in somniō.",
+   "ex_it": "Come in sogno."
+  },
+  {
+   "w": "ac sī",
+   "it": "come se",
+   "pos": "loc.",
+   "note": "+ cong.",
+   "ex": "Loquitur ac sī rēx sit.",
+   "ex_it": "Parla come se fosse re."
+  },
+  {
+   "w": "haud sciō an",
+   "it": "non so se (forse, probabilmente sì)",
+   "pos": "loc.",
+   "note": "litote: attenua un'affermazione",
+   "ex": "Haud sciō an vērum sit.",
+   "ex_it": "Forse è vero (non saprei dire di no)."
+  },
+  {
+   "w": "nescioquō modō",
+   "it": "in qualche modo, chissà come",
+   "pos": "loc.",
+   "note": "",
+   "ex": "Nescioquō modō effūgit.",
+   "ex_it": "In qualche modo scappò."
+  },
+  {
+   "w": "prae sē ferre",
+   "it": "mostrare apertamente, ostentare",
+   "pos": "loc.",
+   "note": "",
+   "ex": "Dolōrem prae sē fert.",
+   "ex_it": "Mostra apertamente il dolore."
+  },
+  {
+   "w": "quid sibi vult?",
+   "it": "che cosa significa?, cosa intende?",
+   "pos": "loc.",
+   "note": "«sibi velle» = voler dire",
+   "ex": "Quid sibi vult haec vōx?",
+   "ex_it": "Che cosa significa questa parola?"
+  },
+  {
+   "w": "in eō est ut",
+   "it": "è sul punto di, è lì lì per",
+   "pos": "loc.",
+   "note": "+ cong.",
+   "ex": "In eō erat ut caperētur.",
+   "ex_it": "Era sul punto di essere catturato."
+  },
+  {
+   "w": "tantum abest ut",
+   "it": "tant'è lungi (dal) … che anzi",
+   "pos": "loc.",
+   "note": "«tantum abest ut … ut …»",
+   "ex": "Tantum abest ut timeat, ut etiam rīdeat.",
+   "ex_it": "Tanto è lungi dal temere, che anzi ride."
+  },
+  {
+   "w": "nēquīquam",
+   "it": "invano, inutilmente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Nēquīquam labōrāvit.",
+   "ex_it": "Faticò invano."
+  },
+  {
+   "w": "suus vs eius",
+   "it": "proprio (riflessivo) / di lui (altro)",
+   "pos": "spia",
+   "note": "suus = del soggetto; eius = di un altro",
+   "ex": "Fīlium suum, nōn eius, amat.",
+   "ex_it": "Ama il proprio figlio, non quello di un altro."
+  },
+  {
+   "w": "sē / sibi",
+   "it": "sé / a sé (rimanda al soggetto)",
+   "pos": "pron. rifl.",
+   "note": "sempre riferito al soggetto della frase",
+   "ex": "Sibi cōnsulit.",
+   "ex_it": "Provvede a sé stesso."
+  },
+  {
+   "w": "ipse, ipsa, ipsum",
+   "it": "stesso, in persona, proprio",
+   "pos": "pron.",
+   "note": "rafforza; «eō ipsō diē» = proprio quel giorno",
+   "ex": "Rēx ipse adfuit.",
+   "ex_it": "Il re in persona fu presente."
+  },
+  {
+   "w": "is quī",
+   "it": "colui che, quello che",
+   "pos": "loc.",
+   "note": "antecedente + relativo",
+   "ex": "Is quī tacet cōnsentit.",
+   "ex_it": "Chi tace acconsente."
+  }
+ ],
+ "grammar": {
+  "title": "Spie pronominali e costrutti idiomatici da riconoscere",
+  "text": "Questo è un ripasso mirato alla lettura. Tieni a mente poche distinzioni che decidono il senso.\n\nPRONOMI. 1) suus (riflessivo: del soggetto) ≠ eius (di un'altra persona): «Mārcus fīlium suum amat» (il proprio) vs «fīlium eius amat» (di un altro). 2) sē / sibi rimandano SEMPRE al soggetto della frase. 3) is, ea, id è il pronome di 3ª persona e anche «quello»; il suo genitivo eius e dativo eī sono spie frequenti. 4) ipse rafforza («in persona»); non confonderlo con sē. 5) Il RELATIVO DI COLLEGAMENTO (quī a inizio frase = et is): «quā dē causā» = «e per questo motivo»; «quō factō» = «fatto ciò».\n\nCORRELATIVI (il primo membro annuncia il secondo): tālis … quālis, tantus … quantus, tot … quot, tantum … quantum, quō … eō (quanto più … tanto più), īdem … ac/quī.\n\nGENITIVO/ABLATIVO DI STIMA E PREZZO: tantī, quantī, nihilī, magnī, parvī (valore); emere/vēndere con l'ablativo di prezzo.\n\nIDIOMI utilissimi: id est (cioè); quid multa? (in breve); haud sciō an (forse); tantum abest ut … ut (tanto è lungi che anzi); in eō est ut (è sul punto di); quid sibi vult? (che significa?). PARTICELLE DI PARAGONE: ut, velut, tamquam, quasi, perinde ac, ac sī (= «come», «come se» + congiuntivo).",
+  "table": {
+   "head": [
+    "Spia",
+    "Significa",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "suus / eius",
+     "proprio (rifl.) / di lui (altro)",
+     "fīlium suum ≠ eius"
+    ],
+    [
+     "sē, sibi",
+     "sé (rimanda al soggetto)",
+     "sē laudat"
+    ],
+    [
+     "is, ea, id",
+     "egli; quello (gen. eius)",
+     "is vēnit; eius liber"
+    ],
+    [
+     "ipse",
+     "egli stesso, in persona",
+     "rēx ipse"
+    ],
+    [
+     "quī (a inizio frase)",
+     "e questo (= et is)",
+     "quā rē = e per ciò"
+    ],
+    [
+     "correlativi",
+     "tālis…quālis, quō…eō",
+     "quō plūs, eō melius"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Haud sciō an hōc nihil sit melius.",
+    "it": "Forse niente è meglio di questo."
+   },
+   {
+    "t": "Quid sibi vult hoc verbum?",
+    "it": "Che cosa significa questa parola?"
+   },
+   {
+    "t": "Tantum abest ut mē paeniteat, ut etiam gaudeam.",
+    "it": "Tanto sono lontano dal pentirmi, che anzi mi rallegro."
+   },
+   {
+    "t": "Quā rē cognitā, cōnsul cōpiās redūxit.",
+    "it": "Saputa questa cosa, il console ritirò le truppe."
+   },
+   {
+    "t": "Quō plūra habēmus, eō plūra dēsīderāmus.",
+    "it": "Quanto più abbiamo, tanto più desideriamo."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: ripasso in dialogo",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Magister",
+    "t": "Dīc: quid interest inter «suum» et «eius»?",
+    "it": "Di': che differenza c'è tra «suum» ed «eius»?"
+   },
+   {
+    "s": "B",
+    "name": "Discipulus",
+    "t": "Suus rimanda al soggetto; eius a un altro.",
+    "it": "«suus» rimanda al soggetto; «eius» a un altro."
+   },
+   {
+    "s": "A",
+    "name": "Magister",
+    "t": "Rēctē. Et «quā dē causā» quid significat?",
+    "it": "Giusto. E «quā dē causā» cosa significa?"
+   },
+   {
+    "s": "B",
+    "name": "Discipulus",
+    "t": "«E per questo motivo»: est nexus relātīvus.",
+    "it": "«E per questo motivo»: è un nesso relativo."
+   },
+   {
+    "s": "A",
+    "name": "Magister",
+    "t": "Optimē. Quid sibi vult «haud sciō an»?",
+    "it": "Benissimo. Cosa vuol dire «haud sciō an»?"
+   },
+   {
+    "s": "B",
+    "name": "Discipulus",
+    "t": "Attenuat: «forse, probabilmente sì».",
+    "it": "Attenua: «forse, probabilmente sì»."
+   },
+   {
+    "s": "A",
+    "name": "Magister",
+    "t": "Iam parātus es. Quō plūra discēs, eō facilius legēs.",
+    "it": "Sei pronto. Quanto più imparerai, tanto più facilmente leggerai."
+   },
+   {
+    "s": "B",
+    "name": "Discipulus",
+    "t": "Quid multa? Textūs ipsōs legere cupiō!",
+    "it": "A farla breve: desidero leggere i testi veri!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Id est.",
+   "it": "Cioè."
+  },
+  {
+   "t": "Per sē.",
+   "it": "Di per sé."
+  },
+  {
+   "t": "Suum cuique.",
+   "it": "A ciascuno il suo."
+  },
+  {
+   "t": "Quā dē causā.",
+   "it": "Per la qual cosa."
+  },
+  {
+   "t": "Mūtātō nōmine, dē tē fābula nārrātur.",
+   "it": "Cambiato il nome, la storia parla di te."
+  },
+  {
+   "t": "Quid sibi vult?",
+   "it": "Che cosa vuol dire?"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Qual è la differenza-chiave tra «suus» ed «eius»?",
+   "a": "suus è riflessivo (del soggetto della frase); eius è il genitivo di is, indica un'altra persona (di lui/lei)."
+  },
+  {
+   "q": "A chi rimandano sempre «sē» e «sibi»?",
+   "a": "Al soggetto della propria frase."
+  },
+  {
+   "q": "Che cos'è il «nesso relativo» e come si traduce (es. «quā dē causā»)?",
+   "a": "È il relativo a inizio frase con valore di «et is»; «quā dē causā» = «e per questo motivo»."
+  },
+  {
+   "q": "Traduci: «Quō plūra habēs, eō plūra cupis.»",
+   "a": "Quanto più hai, tanto più desideri."
+  },
+  {
+   "q": "Cosa significa l'idiomatico «quid multa?»",
+   "a": "«A farla breve, insomma»: formula per riassumere."
+  },
+  {
+   "q": "Che sfumatura dà «haud sciō an»?",
+   "a": "Attenua un'affermazione: «forse, probabilmente (sì)»."
+  },
+  {
+   "q": "Traduci: «Tantum abest ut timeat, ut etiam rīdeat.»",
+   "a": "Tanto è lontano dal temere, che anzi ride."
+  },
+  {
+   "q": "Con quali particelle si rende «come / come se» (+ congiuntivo)?",
+   "a": "ut, velut, tamquam, quasi, perinde ac, ac sī."
+  }
+ ],
+ "tip": "Prima di affrontare i testi veri, fissa cinque spie: 1) suus (del soggetto) vs eius (di un altro); 2) sē/sibi = soggetto; 3) quī a inizio frase = «e questo»; 4) i correlativi (tālis…quālis, quō…eō); 5) gli idiomi (id est, quid multa?, haud sciō an, tantum abest ut). Con queste in tasca, la prosa diventa leggibile."
+}

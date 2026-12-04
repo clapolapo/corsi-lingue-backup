@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>I miei corsi di lingua</title>
+<meta name="theme-color" content="#0f1115">
+<style>
+  :root{
+    --bg:#0f1115; --card:#171a21; --ink:#f3f1ea;
+    --muted:#9aa0ab; --line:#2a2f3a; --accent:#d8b887;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0}
+  body{
+    background:radial-gradient(120% 120% at 50% -10%,#1a1e27 0%,#0f1115 55%);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    min-height:100dvh;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    padding:32px 20px calc(32px + env(safe-area-inset-bottom));
+    text-align:center;
+  }
+  .wrap{width:100%;max-width:440px}
+  .kicker{
+    font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--accent);margin:0 0 10px;font-weight:600;
+  }
+  h1{font-size:1.7rem;line-height:1.2;margin:0 0 6px;font-weight:650}
+  .sub{color:var(--muted);font-size:.95rem;margin:0 0 30px}
+  .cards{display:grid;gap:14px}
+  a.card{
+    display:flex;align-items:center;gap:16px;
+    background:var(--card);border:1px solid var(--line);border-radius:18px;
+    padding:18px 20px;text-decoration:none;color:var(--ink);
+    transition:transform .12s ease,border-color .12s ease,background .12s ease;
+  }
+  a.card:active{transform:scale(.98)}
+  a.card:hover{border-color:var(--accent);background:#1b1f28}
+  .flag{font-size:2.1rem;line-height:1;filter:saturate(1.1)}
+  .meta{text-align:left;flex:1}
+  .meta .lang{font-size:1.18rem;font-weight:650;margin:0}
+  .meta .desc{font-size:.85rem;color:var(--muted);margin:3px 0 0}
+  .chev{color:var(--muted);font-size:1.3rem}
+  .foot{margin-top:28px;color:var(--muted);font-size:.78rem;line-height:1.5}
+  .foot a{color:var(--muted)}
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="kicker">2000 parole &middot; con audio</p>
+    <h1>I miei corsi di lingua</h1>
+    <p class="sub">Scegli la lingua da studiare. Funziona anche offline, una volta aperta.</p>
+
+    <div class="cards">
+      <a class="card" href="./Russo-2000-parole/">
+        <span class="flag">🇷🇺</span>
+        <span class="meta">
+          <p class="lang">Russo</p>
+          <p class="desc">2000 parole, frasi ed esercizi con voce</p>
+        </span>
+        <span class="chev">›</span>
+      </a>
+      <a class="card" href="./Spagnolo-2000-parole/">
+        <span class="flag">🇪🇸</span>
+        <span class="meta">
+          <p class="lang">Spagnolo</p>
+          <p class="desc">2000 parole, frasi ed esercizi con voce</p>
+        </span>
+        <span class="chev">›</span>
+      </a>
+    </div>
+
+    <p class="foot">
+      Libri in PDF:
+      <a href="./Russo-2000-parole/Russo_2000_parole.pdf">Russo</a> &middot;
+      <a href="./Spagnolo-2000-parole/Spagnolo_2000_parole.pdf">Spagnolo</a>
+    </p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,593 @@
+{
+ "n": 24,
+ "title": "Il passivo (tempi del presente)",
+ "intro": "Nel passivo il soggetto SUBISCE l'azione: «il bambino è lodato». Il latino ha desinenze passive proprie (-r, -ris, -tur, -mur, -minī, -ntur) per i tre tempi dell'infectum: presente, imperfetto e futuro. Chi compie l'azione (il complemento d'agente) si esprime con ā/ab + ablativo se è una persona; il mezzo o lo strumento con il semplice ablativo.",
+ "words": [
+  {
+   "w": "laedō, laedere, laesī, laesus",
+   "it": "ferire, danneggiare, offendere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Nēmō ab eō laeditur.",
+   "ex_it": "Nessuno è offeso da lui."
+  },
+  {
+   "w": "cūstōdiō, cūstōdīre",
+   "it": "custodire, sorvegliare",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Urbs ā mīlitibus cūstōdītur.",
+   "ex_it": "La città è sorvegliata dai soldati."
+  },
+  {
+   "w": "pūniō, pūnīre",
+   "it": "punire, castigare",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Scelera pūniuntur.",
+   "ex_it": "I delitti vengono puniti."
+  },
+  {
+   "w": "ōrnō, ōrnāre",
+   "it": "ornare, adornare; equipaggiare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Forum statuīs ōrnātur.",
+   "ex_it": "Il foro è ornato di statue."
+  },
+  {
+   "w": "vāstō, vāstāre",
+   "it": "devastare, saccheggiare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Agrī ab hostibus vāstantur.",
+   "ex_it": "I campi sono devastati dai nemici."
+  },
+  {
+   "w": "oppugnō, oppugnāre",
+   "it": "assalire, assediare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Castra oppugnābantur.",
+   "ex_it": "L'accampamento veniva assalito."
+  },
+  {
+   "w": "expugnō, expugnāre",
+   "it": "espugnare, conquistare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Oppidum expugnātur.",
+   "ex_it": "La roccaforte viene espugnata."
+  },
+  {
+   "w": "incendō, incendere, incendī, incēnsus",
+   "it": "incendiare, dar fuoco; infiammare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Vīcī incenduntur.",
+   "ex_it": "I villaggi vengono incendiati."
+  },
+  {
+   "w": "vinciō, vincīre, vīnxī, vīnctus",
+   "it": "legare, incatenare",
+   "pos": "v. (4ª)",
+   "note": "non confondere con vincō (vincere)",
+   "ex": "Captīvī vinciuntur.",
+   "ex_it": "I prigionieri vengono incatenati."
+  },
+  {
+   "w": "cingō, cingere, cīnxī, cīnctus",
+   "it": "cingere, circondare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Urbs mūrō cingitur.",
+   "ex_it": "La città è cinta da un muro."
+  },
+  {
+   "w": "dēfendō, dēfendere, dēfendī, dēfēnsus",
+   "it": "difendere, respingere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Patria ā cīvibus dēfenditur.",
+   "ex_it": "La patria è difesa dai cittadini."
+  },
+  {
+   "w": "cōnservō, cōnservāre",
+   "it": "conservare, salvare, mantenere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Pāx cōnservātur.",
+   "ex_it": "La pace viene mantenuta."
+  },
+  {
+   "w": "neglegō, neglegere, neglēxī, neglēctus",
+   "it": "trascurare, non curarsi di",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Officia negleguntur.",
+   "ex_it": "I doveri vengono trascurati."
+  },
+  {
+   "w": "regnō, regnāre",
+   "it": "regnare, dominare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Tarquinius Rōmae regnābat.",
+   "ex_it": "Tarquinio regnava a Roma."
+  },
+  {
+   "w": "gubernō, gubernāre",
+   "it": "governare, dirigere, pilotare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Nāvis ā perītō gubernātur.",
+   "ex_it": "La nave è guidata da un esperto."
+  },
+  {
+   "w": "administrō, administrāre",
+   "it": "amministrare, dirigere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Rēs pūblica bene administrātur.",
+   "ex_it": "Lo Stato è ben amministrato."
+  },
+  {
+   "w": "iūdicō, iūdicāre",
+   "it": "giudicare, ritenere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Causa iūdicābitur.",
+   "ex_it": "La causa sarà giudicata."
+  },
+  {
+   "w": "absolvō, absolvere, absolvī, absolūtus",
+   "it": "assolvere, prosciogliere; completare",
+   "pos": "v. (3ª)",
+   "note": "+ abl./gen.",
+   "ex": "Reus absolvitur.",
+   "ex_it": "L'imputato viene assolto."
+  },
+  {
+   "w": "condemnō, condemnāre",
+   "it": "condannare",
+   "pos": "v. (1ª)",
+   "note": "+ gen. della colpa",
+   "ex": "Prōditiōnis condemnātus est.",
+   "ex_it": "Fu condannato per tradimento."
+  },
+  {
+   "w": "tractō, tractāre",
+   "it": "trattare, maneggiare, trattare di",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Rēs difficilis tractātur.",
+   "ex_it": "Si tratta una questione difficile."
+  },
+  {
+   "w": "vexō, vexāre",
+   "it": "tormentare, molestare, vessare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Populus tribūtīs vexātur.",
+   "ex_it": "Il popolo è tormentato dai tributi."
+  },
+  {
+   "w": "terreō, terrēre, terruī, territus",
+   "it": "spaventare, atterrire",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Hostēs clāmōre terrentur.",
+   "ex_it": "I nemici sono spaventati dal clamore."
+  },
+  {
+   "w": "dēterreō, dēterrēre",
+   "it": "distogliere (con la paura), dissuadere",
+   "pos": "v. (2ª)",
+   "note": "+ abl. o nē",
+   "ex": "Nūllō perīculō dēterrētur.",
+   "ex_it": "Non è dissuaso da alcun pericolo."
+  },
+  {
+   "w": "moneō, monēre, monuī, monitus",
+   "it": "ammonire, avvertire, esortare",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Ā patre monēmur.",
+   "ex_it": "Siamo avvertiti dal padre."
+  },
+  {
+   "w": "nūtriō, nūtrīre",
+   "it": "nutrire, allevare",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Īnfāns lacte nūtrītur.",
+   "ex_it": "Il neonato è nutrito con il latte."
+  },
+  {
+   "w": "īnstituō, īnstituere, īnstituī, īnstitūtus",
+   "it": "stabilire; istruire; intraprendere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Puerī bene īnstituuntur.",
+   "ex_it": "I fanciulli sono bene educati."
+  },
+  {
+   "w": "cēlō, cēlāre",
+   "it": "nascondere, tenere celato",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Vēritās nōn cēlātur.",
+   "ex_it": "La verità non si nasconde."
+  },
+  {
+   "w": "regō (pass. regor)",
+   "it": "essere retto, essere governato",
+   "pos": "v. (3ª)",
+   "note": "modello del passivo di 3ª",
+   "ex": "Lēgibus regimur.",
+   "ex_it": "Siamo governati dalle leggi."
+  },
+  {
+   "w": "audiō (pass. audior)",
+   "it": "essere udito, essere ascoltato",
+   "pos": "v. (4ª)",
+   "note": "modello del passivo di 4ª",
+   "ex": "Vōx eius audītur.",
+   "ex_it": "La sua voce si sente."
+  },
+  {
+   "w": "arma, armōrum",
+   "it": "armi; guerra",
+   "pos": "n.n. pl.",
+   "note": "solo plurale",
+   "ex": "Arma capiuntur.",
+   "ex_it": "Si prendono le armi."
+  },
+  {
+   "w": "gladius, -ī",
+   "it": "spada",
+   "pos": "n.m.",
+   "note": "strumento: abl. semplice",
+   "ex": "Gladiō vulnerātur.",
+   "ex_it": "È ferito con la spada."
+  },
+  {
+   "w": "tēlum, -ī",
+   "it": "dardo, arma da getto; colpo",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Tēlīs petītur.",
+   "ex_it": "È bersagliato di dardi."
+  },
+  {
+   "w": "sagitta, -ae",
+   "it": "freccia",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Sagittā trānsfīgitur.",
+   "ex_it": "È trafitto da una freccia."
+  },
+  {
+   "w": "mūrus, -ī",
+   "it": "muro, mura (di città)",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Mūrīs dēfenditur.",
+   "ex_it": "È difeso dalle mura."
+  },
+  {
+   "w": "custōs, custōdis",
+   "it": "guardiano, custode, sentinella",
+   "pos": "n.m./f.",
+   "note": "3ª decl.",
+   "ex": "Custōdēs pōnuntur.",
+   "ex_it": "Vengono poste delle sentinelle."
+  },
+  {
+   "w": "iūdex, iūdicis",
+   "it": "giudice",
+   "pos": "n.m.",
+   "note": "3ª decl.",
+   "ex": "Ā iūdice damnātur.",
+   "ex_it": "È condannato dal giudice."
+  },
+  {
+   "w": "testis, testis",
+   "it": "testimone",
+   "pos": "n.m./f.",
+   "note": "3ª decl.",
+   "ex": "Testibus probātur.",
+   "ex_it": "È provato dai testimoni."
+  },
+  {
+   "w": "praemium, -ī",
+   "it": "premio, ricompensa",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Praemiō dōnātur.",
+   "ex_it": "È ricompensato con un premio."
+  },
+  {
+   "w": "supplicium, -ī",
+   "it": "supplizio, pena capitale; castigo",
+   "pos": "n.n.",
+   "note": "«supplicium sūmere dē» = punire",
+   "ex": "Suppliciō afficitur.",
+   "ex_it": "È sottoposto al supplizio."
+  },
+  {
+   "w": "vinculum, -ī",
+   "it": "catena, legame, vincolo",
+   "pos": "n.n.",
+   "note": "spesso al pl. vincula = prigione",
+   "ex": "In vinculīs tenētur.",
+   "ex_it": "È tenuto in catene."
+  },
+  {
+   "w": "praesidium, -ī",
+   "it": "presidio, protezione; guarnigione",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Praesidiō mūnītur.",
+   "ex_it": "È protetto da una guarnigione."
+  },
+  {
+   "w": "ā / ab (+ abl.)",
+   "it": "da (parte di) — complemento d'agente",
+   "pos": "prep.",
+   "note": "con persone; «ab» davanti a vocale",
+   "ex": "Ā mīlitibus capitur.",
+   "ex_it": "È catturato dai soldati."
+  },
+  {
+   "w": "passim",
+   "it": "qua e là, dappertutto; alla rinfusa",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Passim fugitur.",
+   "ex_it": "Si fugge dappertutto."
+  },
+  {
+   "w": "impūne",
+   "it": "impunemente, senza castigo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Nēmō impūne peccat.",
+   "ex_it": "Nessuno sbaglia impunemente."
+  },
+  {
+   "w": "iūre",
+   "it": "a buon diritto, giustamente",
+   "pos": "avv. (abl.)",
+   "note": "da iūs",
+   "ex": "Iūre laudātur.",
+   "ex_it": "È lodato a buon diritto."
+  },
+  {
+   "w": "iniūriā",
+   "it": "ingiustamente, a torto",
+   "pos": "avv. (abl.)",
+   "note": "",
+   "ex": "Iniūriā accūsātur.",
+   "ex_it": "È accusato a torto."
+  },
+  {
+   "w": "meritō",
+   "it": "meritatamente, a ragione",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Meritō pūnītur.",
+   "ex_it": "È punito meritatamente."
+  },
+  {
+   "w": "scīlicet",
+   "it": "cioè, s'intende, naturalmente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Vēnit, scīlicet rogātus.",
+   "ex_it": "Venne, naturalmente invitato."
+  },
+  {
+   "w": "vidēlicet",
+   "it": "vale a dire, evidentemente",
+   "pos": "avv.",
+   "note": "abbr. «vid.»",
+   "ex": "Ūnum, vidēlicet, deest.",
+   "ex_it": "Una cosa, evidentemente, manca."
+  },
+  {
+   "w": "quō modō",
+   "it": "in che modo, come",
+   "pos": "loc.",
+   "note": "scritto anche quōmodo",
+   "ex": "Quō modō regitur cīvitās?",
+   "ex_it": "In che modo è governato lo Stato?"
+  }
+ ],
+ "grammar": {
+  "title": "Presente, imperfetto e futuro passivo",
+  "text": "Il passivo dell'infectum (presente, imperfetto, futuro) si forma sullo stesso tema dell'attivo, ma con le DESINENZE PASSIVE: -r, -ris (o -re), -tur, -mur, -minī, -ntur.\n\nPRESENTE: alla 1ª coniugazione amor, amāris, amātur, amāmur, amāminī, amantur; analogamente moneor (2ª), regor/regeris/regitur (3ª), capior/caperis (3ª in -iō), audior (4ª).\n\nIMPERFETTO: si inserisce -bā-: amābar, amābāris, amābātur… (così monēbar, regēbar, capiēbar, audiēbar).\n\nFUTURO: 1ª e 2ª in -bor, -beris, -bitur… (amābor, amāberis, amābitur); 3ª e 4ª in -ar, -ēris, -ētur… (regar, regēris, regētur; audiar, audiēris).\n\nIL COMPLEMENTO D'AGENTE (chi compie l'azione) si esprime con ā / ab + ablativo quando è una persona o un essere animato: «ā mīlitibus capitur» (è catturato dai soldati). Il MEZZO o STRUMENTO (una cosa) va invece in ablativo semplice, senza preposizione: «gladiō vulnerātur» (è ferito con la spada), «mūrīs dēfenditur» (è difeso dalle mura).",
+  "table": {
+   "head": [
+    "Persona",
+    "Presente",
+    "Imperfetto",
+    "Futuro"
+   ],
+   "rows": [
+    [
+     "1 sing.",
+     "amor",
+     "amābar",
+     "amābor"
+    ],
+    [
+     "2 sing.",
+     "amāris",
+     "amābāris",
+     "amāberis"
+    ],
+    [
+     "3 sing.",
+     "amātur",
+     "amābātur",
+     "amābitur"
+    ],
+    [
+     "1 plur.",
+     "amāmur",
+     "amābāmur",
+     "amābimur"
+    ],
+    [
+     "2 plur.",
+     "amāminī",
+     "amābāminī",
+     "amābiminī"
+    ],
+    [
+     "3 plur.",
+     "amantur",
+     "amābantur",
+     "amābuntur"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Puer ā magistrō laudātur.",
+    "it": "Il bambino è lodato dal maestro. (agente)"
+   },
+   {
+    "t": "Urbs mūrīs dēfenditur.",
+    "it": "La città è difesa dalle mura. (mezzo)"
+   },
+   {
+    "t": "Epistula ā servō scrībēbātur.",
+    "it": "La lettera veniva scritta dal servo."
+   },
+   {
+    "t": "Hostēs mox vincentur.",
+    "it": "I nemici saranno presto vinti."
+   },
+   {
+    "t": "Lēgibus omnēs regimur.",
+    "it": "Siamo tutti governati dalle leggi."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: urbs obsessa",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Cīvis",
+    "t": "Audīsne? Urbs ab hostibus oppugnātur.",
+    "it": "Senti? La città è assalita dai nemici."
+   },
+   {
+    "s": "B",
+    "name": "Mīles",
+    "t": "Nē timeās: mūrīs validīs dēfendimur.",
+    "it": "Non temere: siamo difesi da mura robuste."
+   },
+   {
+    "s": "A",
+    "name": "Cīvis",
+    "t": "Sed portae tēlīs petuntur!",
+    "it": "Ma le porte sono bersagliate dai dardi!"
+   },
+   {
+    "s": "B",
+    "name": "Mīles",
+    "t": "Custōdēs pōnuntur; hostēs mox repellentur.",
+    "it": "Vengono poste sentinelle; i nemici saranno presto respinti."
+   },
+   {
+    "s": "A",
+    "name": "Cīvis",
+    "t": "Ā quō cīvitās regitur hōc tempore?",
+    "it": "Da chi è governata la città in questo momento?"
+   },
+   {
+    "s": "B",
+    "name": "Mīles",
+    "t": "Ā cōnsule, quī iūre ab omnibus laudātur.",
+    "it": "Dal console, che a buon diritto è lodato da tutti."
+   },
+   {
+    "s": "A",
+    "name": "Cīvis",
+    "t": "Spērō igitur: nōn impūne laedēmur.",
+    "it": "Spero, allora: non saremo colpiti impunemente."
+   },
+   {
+    "s": "B",
+    "name": "Mīles",
+    "t": "Ita. Virtūte et armīs servābimur.",
+    "it": "Sì. Saremo salvati dal valore e dalle armi."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Nēmō impūne lacessit.",
+   "it": "Nessuno (mi) provoca impunemente."
+  },
+  {
+   "t": "Mundus regitur nūmine.",
+   "it": "Il mondo è retto da una volontà divina."
+  },
+  {
+   "t": "Litterīs absēns regitur populus.",
+   "it": "Da lontano il popolo si governa con lo scritto."
+  },
+  {
+   "t": "Omnia vincuntur patientiā.",
+   "it": "Tutto si vince con la pazienza."
+  },
+  {
+   "t": "Quī tacet, cōnsentīre vidētur.",
+   "it": "Chi tace sembra acconsentire."
+  },
+  {
+   "t": "Nōn scholae sed vītae discimus.",
+   "it": "Non per la scuola ma per la vita impariamo."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Quali sono le sei desinenze personali del passivo?",
+   "a": "-r, -ris (-re), -tur, -mur, -minī, -ntur."
+  },
+  {
+   "q": "Come si esprime il complemento d'agente (persona che compie l'azione)?",
+   "a": "Con «ā / ab» + ablativo (ā mīlitibus = dai soldati)."
+  },
+  {
+   "q": "E il mezzo o strumento (una cosa)?",
+   "a": "Con l'ablativo semplice, senza preposizione (gladiō = con la spada)."
+  },
+  {
+   "q": "Coniuga il presente passivo di «amō», 3ª persona singolare e plurale.",
+   "a": "amātur (è amato); amantur (sono amati)."
+  },
+  {
+   "q": "Come si forma l'imperfetto passivo? Fai un esempio alla 3ª singolare.",
+   "a": "Con l'inserto -bā- + desinenze passive: amābātur (era amato / veniva amato)."
+  },
+  {
+   "q": "Qual è la differenza di uscita del futuro passivo tra 1ª/2ª e 3ª/4ª coniugazione?",
+   "a": "1ª/2ª in -bor, -beris, -bitur (amābor); 3ª/4ª in -ar, -ēris, -ētur (regar, regēris)."
+  },
+  {
+   "q": "Traduci: «Fortēs ā fortūnā adiuvantur.»",
+   "a": "I forti sono aiutati dalla fortuna."
+  },
+  {
+   "q": "Trasforma all'attivo: «Urbs ab hostibus capitur.»",
+   "a": "Hostēs urbem capiunt (i nemici prendono la città)."
+  }
+ ],
+ "tip": "Impara a riconoscere a colpo d'occhio le desinenze -tur e -ntur: ti dicono «qui il soggetto subisce». Poi cerca l'agente (ā/ab + persona) o il mezzo (ablativo di cosa): rispondono a «da chi?» e «con che cosa?». È il passaggio che sblocca la lettura di quasi tutta la prosa storica."
+}

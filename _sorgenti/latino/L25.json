@@ -1,0 +1,593 @@
+{
+ "n": 25,
+ "title": "Il passivo (tempi del perfetto)",
+ "intro": "I tempi passivi del perfectum (perfetto, piuccheperfetto, futuro anteriore) sono COMPOSTI: participio perfetto + il verbo sum. «amātus est» = fu / è stato amato; «amātus erat» = era stato amato; «amātus erit» = sarà stato amato. Il participio concorda con il soggetto in genere e numero (amāta est, captī sunt). Riconoscere questi «participio + sum» è essenziale per datare correttamente gli eventi di un racconto.",
+ "words": [
+  {
+   "w": "condō, condere, condidī, conditus",
+   "it": "fondare; riporre, nascondere",
+   "pos": "v. (3ª)",
+   "note": "«ab Urbe conditā» = dalla fondazione di Roma",
+   "ex": "Rōma ā Rōmulō condita est.",
+   "ex_it": "Roma fu fondata da Romolo."
+  },
+  {
+   "w": "prōdō, prōdere, prōdidī, prōditus",
+   "it": "tradire; tramandare, consegnare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Urbs prōdita est.",
+   "ex_it": "La città fu tradita."
+  },
+  {
+   "w": "trādō, trādere, trādidī, trāditus",
+   "it": "consegnare; tramandare, narrare",
+   "pos": "v. (3ª)",
+   "note": "«trāditur» = si tramanda",
+   "ex": "Arma trādita sunt.",
+   "ex_it": "Le armi furono consegnate."
+  },
+  {
+   "w": "reddō, reddere, reddidī, redditus",
+   "it": "restituire, rendere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Pecūnia reddita est.",
+   "ex_it": "Il denaro fu restituito."
+  },
+  {
+   "w": "addō, addere, addidī, additus",
+   "it": "aggiungere, mettere accanto",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Novae cōpiae additae erant.",
+   "ex_it": "Erano state aggiunte nuove truppe."
+  },
+  {
+   "w": "perdō, perdere, perdidī, perditus",
+   "it": "perdere; rovinare, mandare in rovina",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Omnia perdita sunt.",
+   "ex_it": "Tutto è andato perduto."
+  },
+  {
+   "w": "ēdō, ēdere, ēdidī, ēditus",
+   "it": "far uscire, emettere; pubblicare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Liber ēditus est.",
+   "ex_it": "Il libro fu pubblicato."
+  },
+  {
+   "w": "abdō, abdere, abdidī, abditus",
+   "it": "nascondere, celare",
+   "pos": "v. (3ª)",
+   "note": "«sē abdere» = nascondersi",
+   "ex": "In silvīs abditī erant.",
+   "ex_it": "Erano nascosti nei boschi."
+  },
+  {
+   "w": "vertō, vertere, vertī, versus",
+   "it": "volgere, girare; mutare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Terga versa sunt.",
+   "ex_it": "Furono volte le spalle (fuggirono)."
+  },
+  {
+   "w": "āvertō, āvertere, āvertī, āversus",
+   "it": "allontanare, distogliere; deviare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Perīculum āversum est.",
+   "ex_it": "Il pericolo fu allontanato."
+  },
+  {
+   "w": "convertō, convertere, convertī, conversus",
+   "it": "rivolgere, voltare; mutare, convertire",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Animī ad spem conversī sunt.",
+   "ex_it": "Gli animi furono volti alla speranza."
+  },
+  {
+   "w": "ēvertō, ēvertere, ēvertī, ēversus",
+   "it": "rovesciare, abbattere, distruggere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Urbs funditus ēversa est.",
+   "ex_it": "La città fu rasa al suolo."
+  },
+  {
+   "w": "cōnstituō, cōnstituere, cōnstituī, cōnstitūtus",
+   "it": "stabilire, decidere; collocare",
+   "pos": "v. (3ª)",
+   "note": "+ inf.",
+   "ex": "Diēs cōnstitūtus erat.",
+   "ex_it": "Il giorno era stato fissato."
+  },
+  {
+   "w": "restituō, restituere, restituī, restitūtus",
+   "it": "ripristinare, restituire, ristabilire",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Rēs restitūta est.",
+   "ex_it": "La situazione fu ristabilita."
+  },
+  {
+   "w": "statuō, statuere, statuī, statūtus",
+   "it": "stabilire, decidere; drizzare",
+   "pos": "v. (3ª)",
+   "note": "+ inf.",
+   "ex": "Poena statūta est.",
+   "ex_it": "La pena fu stabilita."
+  },
+  {
+   "w": "metuō, metuere, metuī",
+   "it": "temere, aver paura di",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Nihil metuendum erat.",
+   "ex_it": "Non c'era nulla da temere."
+  },
+  {
+   "w": "induō, induere, induī, indūtus",
+   "it": "indossare, rivestire",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Arma indūta sunt.",
+   "ex_it": "Furono indossate le armi."
+  },
+  {
+   "w": "exuō, exuere, exuī, exūtus",
+   "it": "spogliare, togliersi; privare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Armīs exūtī sunt.",
+   "ex_it": "Furono privati delle armi."
+  },
+  {
+   "w": "minuō, minuere, minuī, minūtus",
+   "it": "diminuire, ridurre, indebolire",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Cōpiae minūtae erant.",
+   "ex_it": "Le truppe erano state ridotte."
+  },
+  {
+   "w": "tribuō, tribuere, tribuī, tribūtus",
+   "it": "attribuire, assegnare, concedere",
+   "pos": "v. (3ª)",
+   "note": "+ dat.",
+   "ex": "Honor eī tribūtus est.",
+   "ex_it": "Gli fu attribuito un onore."
+  },
+  {
+   "w": "ēripiō, ēripere, ēripuī, ēreptus",
+   "it": "strappare, sottrarre, salvare",
+   "pos": "v. (3ª -iō)",
+   "note": "+ dat.",
+   "ex": "Ē perīculō ēreptus est.",
+   "ex_it": "Fu strappato al pericolo."
+  },
+  {
+   "w": "dīripiō, dīripere, dīripuī, dīreptus",
+   "it": "saccheggiare, mettere a sacco",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Urbs dīrepta est.",
+   "ex_it": "La città fu saccheggiata."
+  },
+  {
+   "w": "corripiō, corripere, corripuī, correptus",
+   "it": "afferrare; assalire; rimproverare",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Flammā correptus est.",
+   "ex_it": "Fu avvolto dalle fiamme."
+  },
+  {
+   "w": "dēiciō, dēicere, dēiēcī, dēiectus",
+   "it": "abbattere, gettar giù; scacciare",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Dē mūrō dēiectus est.",
+   "ex_it": "Fu gettato giù dal muro."
+  },
+  {
+   "w": "ēiciō, ēicere, ēiēcī, ēiectus",
+   "it": "scacciare, espellere, gettar fuori",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Ē cīvitāte ēiectus est.",
+   "ex_it": "Fu cacciato dalla città."
+  },
+  {
+   "w": "cōnspiciō, cōnspicere, cōnspexī, cōnspectus",
+   "it": "scorgere, vedere, osservare",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Procul cōnspectī sunt.",
+   "ex_it": "Furono scorti da lontano."
+  },
+  {
+   "w": "proelium, -ī",
+   "it": "battaglia, combattimento",
+   "pos": "n.n.",
+   "note": "«proelium committere» = attaccar battaglia",
+   "ex": "Proelium commissum est.",
+   "ex_it": "Fu attaccata battaglia."
+  },
+  {
+   "w": "pugna, -ae",
+   "it": "combattimento, lotta, scontro",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Pugna ācris fuit.",
+   "ex_it": "Il combattimento fu aspro."
+  },
+  {
+   "w": "victōria, -ae",
+   "it": "vittoria",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Victōria parta est.",
+   "ex_it": "Fu conseguita la vittoria."
+  },
+  {
+   "w": "clādēs, clādis",
+   "it": "disfatta, sconfitta; rovina",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Gravis clādēs accepta est.",
+   "ex_it": "Si subì una grave disfatta."
+  },
+  {
+   "w": "caedēs, caedis",
+   "it": "strage, uccisione, carneficina",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Magna caedēs facta est.",
+   "ex_it": "Fu fatta una grande strage."
+  },
+  {
+   "w": "strāgēs, strāgis",
+   "it": "strage, rovina, distruzione",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Strāgēs ēdita est.",
+   "ex_it": "Fu compiuta una strage."
+  },
+  {
+   "w": "praeda, -ae",
+   "it": "preda, bottino",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Praeda inter mīlitēs dīvīsa est.",
+   "ex_it": "Il bottino fu diviso tra i soldati."
+  },
+  {
+   "w": "spolia, -ōrum",
+   "it": "spoglie, bottino (armi tolte)",
+   "pos": "n.n. pl.",
+   "note": "",
+   "ex": "Spolia dētracta sunt.",
+   "ex_it": "Furono tolte le spoglie."
+  },
+  {
+   "w": "obses, obsidis",
+   "it": "ostaggio",
+   "pos": "n.m./f.",
+   "note": "3ª decl.",
+   "ex": "Obsidēs datī sunt.",
+   "ex_it": "Furono consegnati ostaggi."
+  },
+  {
+   "w": "indūtiae, -ārum",
+   "it": "tregua, armistizio",
+   "pos": "n.f. pl.",
+   "note": "solo plurale",
+   "ex": "Indūtiae factae sunt.",
+   "ex_it": "Fu stipulata una tregua."
+  },
+  {
+   "w": "dēditiō, dēditiōnis",
+   "it": "resa, capitolazione",
+   "pos": "n.f.",
+   "note": "«in dēditiōnem venīre» = arrendersi",
+   "ex": "Dēditiō accepta est.",
+   "ex_it": "La resa fu accettata."
+  },
+  {
+   "w": "sēditiō, sēditiōnis",
+   "it": "sedizione, rivolta, ammutinamento",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Sēditiō oppressa est.",
+   "ex_it": "La rivolta fu soffocata."
+  },
+  {
+   "w": "coniūrātiō, coniūrātiōnis",
+   "it": "congiura, cospirazione",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Coniūrātiō dētēcta est.",
+   "ex_it": "La congiura fu scoperta."
+  },
+  {
+   "w": "facinus, facinoris",
+   "it": "misfatto, delitto; impresa",
+   "pos": "n.n.",
+   "note": "3ª decl.; in bene o male",
+   "ex": "Facinus admissum est.",
+   "ex_it": "Fu commesso un misfatto."
+  },
+  {
+   "w": "memoria, -ae",
+   "it": "memoria, ricordo; tradizione",
+   "pos": "n.f.",
+   "note": "«memoriā tenēre» = ricordare",
+   "ex": "Rēs memoriae trādita est.",
+   "ex_it": "Il fatto fu tramandato alla memoria."
+  },
+  {
+   "w": "postquam",
+   "it": "dopo che, dopodiché",
+   "pos": "cong.",
+   "note": "+ indicativo (perfetto)",
+   "ex": "Postquam urbs capta est, discessērunt.",
+   "ex_it": "Dopo che la città fu presa, se ne andarono."
+  },
+  {
+   "w": "ubi",
+   "it": "quando, non appena; dove",
+   "pos": "cong./avv.",
+   "note": "temporale + indicativo",
+   "ex": "Ubi haec audīta sunt, omnēs timuērunt.",
+   "ex_it": "Quando si udirono queste cose, tutti ebbero paura."
+  },
+  {
+   "w": "simul atque",
+   "it": "appena, non appena",
+   "pos": "cong.",
+   "note": "anche simulac",
+   "ex": "Simul atque vīsus est, fūgērunt.",
+   "ex_it": "Appena fu visto, fuggirono."
+  },
+  {
+   "w": "dum",
+   "it": "mentre; finché; purché",
+   "pos": "cong.",
+   "note": "«dum» + presente indic. = mentre",
+   "ex": "Dum haec geruntur, nūntius vēnit.",
+   "ex_it": "Mentre accadeva questo, giunse un messaggero."
+  },
+  {
+   "w": "dōnec",
+   "it": "finché, fino a quando",
+   "pos": "cong.",
+   "note": "",
+   "ex": "Mānsit dōnec omnia parāta sunt.",
+   "ex_it": "Restò finché tutto fu pronto."
+  },
+  {
+   "w": "antequam",
+   "it": "prima che, prima di",
+   "pos": "cong.",
+   "note": "talora scisso: ante … quam",
+   "ex": "Antequam proelium commissum est, ōrāvit.",
+   "ex_it": "Prima che si attaccasse battaglia, pregò."
+  },
+  {
+   "w": "priusquam",
+   "it": "prima che, prima di",
+   "pos": "cong.",
+   "note": "talora scisso: prius … quam",
+   "ex": "Priusquam capta est, dēfēnsa est diū.",
+   "ex_it": "Prima di essere presa, fu difesa a lungo."
+  },
+  {
+   "w": "tandem",
+   "it": "finalmente, alla fine; (interr.) dunque",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Tandem victōria parta est.",
+   "ex_it": "Finalmente fu conseguita la vittoria."
+  },
+  {
+   "w": "deinde",
+   "it": "poi, in seguito, quindi",
+   "pos": "avv.",
+   "note": "anche dein",
+   "ex": "Deinde pāx facta est.",
+   "ex_it": "Poi fu fatta la pace."
+  }
+ ],
+ "grammar": {
+  "title": "Perfetto, piuccheperfetto e futuro anteriore passivi",
+  "text": "I tre tempi passivi del perfectum sono COMPOSTI da due elementi: il participio perfetto del verbo + una voce di sum. Il participio concorda sempre con il SOGGETTO in genere, numero e caso (nominativo): amātus/amāta/amātum est; amātī/amātae sunt.\n\nPERFETTO PASSIVO = participio + presente di sum: amātus sum, es, est… Si traduce «fui amato» oppure «sono stato amato»: urbs capta est = la città fu presa / è stata presa.\n\nPIUCCHEPERFETTO PASSIVO = participio + imperfetto di sum (eram): amātus eram = ero stato amato; urbs capta erat = la città era stata presa.\n\nFUTURO ANTERIORE PASSIVO = participio + futuro di sum (erō): amātus erō = sarò stato amato; hostēs victī erunt = i nemici saranno stati vinti.\n\nATTENZIONE: queste forme sono di DUE parole; a volte «est/sunt» è lontano dal participio o è sottinteso. Non confondere «amātus est» (perfetto passivo, un evento) con un aggettivo + «est» (uno stato): il contesto e il valore verbale del participio ti guidano. In un racconto: perfetto = l'evento, piuccheperfetto = ciò che era già avvenuto prima, futuro anteriore = ciò che sarà concluso prima di un altro fatto futuro.",
+  "table": {
+   "head": [
+    "Persona",
+    "Perfetto",
+    "Piuccheperf.",
+    "Fut. anteriore"
+   ],
+   "rows": [
+    [
+     "1 sing. (m.)",
+     "amātus sum",
+     "amātus eram",
+     "amātus erō"
+    ],
+    [
+     "2 sing.",
+     "amātus es",
+     "amātus erās",
+     "amātus eris"
+    ],
+    [
+     "3 sing.",
+     "amātus est",
+     "amātus erat",
+     "amātus erit"
+    ],
+    [
+     "1 plur. (m.)",
+     "amātī sumus",
+     "amātī erāmus",
+     "amātī erimus"
+    ],
+    [
+     "2 plur.",
+     "amātī estis",
+     "amātī erātis",
+     "amātī eritis"
+    ],
+    [
+     "3 plur.",
+     "amātī sunt",
+     "amātī erant",
+     "amātī erunt"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Urbs capta est.",
+    "it": "La città fu presa / è stata presa."
+   },
+   {
+    "t": "Litterae iam scrīptae erant.",
+    "it": "La lettera era già stata scritta."
+   },
+   {
+    "t": "Hostēs brevī victī erunt.",
+    "it": "I nemici saranno presto stati vinti."
+   },
+   {
+    "t": "Rēgīna ā populō amāta est.",
+    "it": "La regina fu amata dal popolo. (accordo femm.)"
+   },
+   {
+    "t": "Postquam signum datum est, pugnātum est.",
+    "it": "Dopo che fu dato il segnale, si combatté."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: nūntius dē bellō",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Cōnsul",
+    "t": "Dīc: quid in castrīs āctum est?",
+    "it": "Di': cosa è successo nell'accampamento?"
+   },
+   {
+    "s": "B",
+    "name": "Nūntius",
+    "t": "Proelium commissum est et victōria parta.",
+    "it": "È stata attaccata battaglia ed è stata ottenuta la vittoria."
+   },
+   {
+    "s": "A",
+    "name": "Cōnsul",
+    "t": "Hostēs victī sunt? Quot captī?",
+    "it": "I nemici sono stati sconfitti? Quanti sono stati catturati?"
+   },
+   {
+    "s": "B",
+    "name": "Nūntius",
+    "t": "Multī caesī, plūrimī captī, obsidēs datī sunt.",
+    "it": "Molti uccisi, moltissimi catturati, sono stati consegnati ostaggi."
+   },
+   {
+    "s": "A",
+    "name": "Cōnsul",
+    "t": "Et urbs? Expugnāta an servāta est?",
+    "it": "E la città? È stata espugnata o risparmiata?"
+   },
+   {
+    "s": "B",
+    "name": "Nūntius",
+    "t": "Postquam portae apertae sunt, dēditiō accepta est.",
+    "it": "Dopo che le porte furono aperte, fu accettata la resa."
+   },
+   {
+    "s": "A",
+    "name": "Cōnsul",
+    "t": "Bene. Antequam nox vēnit, omnia cōnfecta erant.",
+    "it": "Bene. Prima che venisse notte, tutto era stato portato a termine."
+   },
+   {
+    "s": "B",
+    "name": "Nūntius",
+    "t": "Ita. Tandem pāx cīvibus reddita est.",
+    "it": "Sì. Finalmente la pace è stata restituita ai cittadini."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Ab Urbe conditā.",
+   "it": "Dalla fondazione di Roma."
+  },
+  {
+   "t": "Dictum est.",
+   "it": "È stato detto (lo si è detto)."
+  },
+  {
+   "t": "Āctum est dē mē.",
+   "it": "È fatta per me (sono rovinato)."
+  },
+  {
+   "t": "Iacta ālea est.",
+   "it": "Il dado è (stato) tratto."
+  },
+  {
+   "t": "Factum est.",
+   "it": "È stato fatto / è avvenuto."
+  },
+  {
+   "t": "Perīculum superātum est.",
+   "it": "Il pericolo è stato superato."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Da quali due elementi è formato il perfetto passivo?",
+   "a": "Dal participio perfetto del verbo + il presente di «sum» (amātus sum = fui/sono stato amato)."
+  },
+  {
+   "q": "Con che cosa concorda il participio in questi tempi?",
+   "a": "Con il soggetto, in genere e numero (al nominativo): amāta est, captī sunt."
+  },
+  {
+   "q": "Qual è l'ausiliare del piuccheperfetto e del futuro anteriore passivi?",
+   "a": "L'imperfetto di sum (eram) per il piuccheperfetto; il futuro di sum (erō) per il futuro anteriore."
+  },
+  {
+   "q": "Traduci le tre forme: «urbs capta est / erat / erit».",
+   "a": "la città fu presa / era stata presa / sarà stata presa."
+  },
+  {
+   "q": "Perché bisogna distinguere «amātus est» (verbo) da «fessus est» (aggettivo + est)?",
+   "a": "Perché «amātus est» è un perfetto passivo (un evento: fu amato), mentre «fessus est» esprime uno stato (è stanco); il contesto e il valore del participio lo chiariscono."
+  },
+  {
+   "q": "Volgi al passivo (perfetto): «Rōmānī urbem cēpērunt.»",
+   "a": "Urbs ā Rōmānīs capta est."
+  },
+  {
+   "q": "In «postquam portae apertae sunt», che tempo e che voce è «apertae sunt»?",
+   "a": "Perfetto passivo (3ª plur. femm.): «furono aperte»."
+  },
+  {
+   "q": "Che differenza di tempo c'è, in un racconto al passato, tra perfetto e piuccheperfetto passivo?",
+   "a": "Il perfetto esprime l'evento principale (fu fatto); il piuccheperfetto ciò che era già avvenuto prima (era stato fatto)."
+  }
+ ],
+ "tip": "Quando vedi un participio in -tus/-sus vicino a est, erat, erit (o sunt, erant, erunt), pensa «verbo composto», non «aggettivo». L'ausiliare ti dà il tempo: est → perfetto, erat → piuccheperfetto, erit → futuro anteriore. È la chiave per mettere in ordine i fatti di una narrazione."
+}

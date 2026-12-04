@@ -1,0 +1,591 @@
+{
+ "n": 23,
+ "title": "Il participio perfetto",
+ "intro": "Il participio perfetto (es. amātus «amato») è la quarta parte del verbo. Esprime un'azione PASSIVA e ANTERIORE a quella del verbo principale: «urbs capta» = la città (dopo essere stata) presa. Si declina come un aggettivo in -us, -a, -um. È uno dei mattoni più importanti del latino: serve per i tempi passivi (L24-25), per l'ablativo assoluto (L28) e si incontra a ogni riga.",
+ "words": [
+  {
+   "w": "doctus, -a, -um",
+   "it": "dotto, esperto, istruito",
+   "pos": "part./agg.",
+   "note": "da doceō",
+   "ex": "Vir doctus et prūdēns.",
+   "ex_it": "Un uomo dotto e assennato."
+  },
+  {
+   "w": "nōtus, -a, -um",
+   "it": "noto, conosciuto, famoso",
+   "pos": "part./agg.",
+   "note": "da nōscō",
+   "ex": "Rēs omnibus nōta est.",
+   "ex_it": "La cosa è nota a tutti."
+  },
+  {
+   "w": "ignōtus, -a, -um",
+   "it": "ignoto, sconosciuto; estraneo",
+   "pos": "part./agg.",
+   "note": "",
+   "ex": "In terrā ignōtā errābant.",
+   "ex_it": "Vagavano in una terra sconosciuta."
+  },
+  {
+   "w": "apertus, -a, -um",
+   "it": "aperto; scoperto, chiaro",
+   "pos": "part./agg.",
+   "note": "da aperiō",
+   "ex": "Portā apertā intrāvit.",
+   "ex_it": "Entrò dalla porta aperta."
+  },
+  {
+   "w": "ōrnātus, -a, -um",
+   "it": "ornato, adorno; fornito",
+   "pos": "part./agg.",
+   "note": "da ōrnō",
+   "ex": "Templum aurō ōrnātum.",
+   "ex_it": "Un tempio ornato d'oro."
+  },
+  {
+   "w": "armātus, -a, -um",
+   "it": "armato",
+   "pos": "part./agg.",
+   "note": "da armō",
+   "ex": "Virī armātī vēnērunt.",
+   "ex_it": "Vennero uomini armati."
+  },
+  {
+   "w": "commōtus, -a, -um",
+   "it": "turbato, scosso, mosso",
+   "pos": "part./agg.",
+   "note": "da commoveō",
+   "ex": "Īrā commōtus est.",
+   "ex_it": "Fu mosso dall'ira."
+  },
+  {
+   "w": "perterritus, -a, -um",
+   "it": "atterrito, terrorizzato",
+   "pos": "part./agg.",
+   "note": "da perterreō",
+   "ex": "Perterritī fūgērunt.",
+   "ex_it": "Atterriti, fuggirono."
+  },
+  {
+   "w": "dēfessus, -a, -um",
+   "it": "stanco, sfinito",
+   "pos": "part./agg.",
+   "note": "",
+   "ex": "Itinere dēfessī.",
+   "ex_it": "Sfiniti dal viaggio."
+  },
+  {
+   "w": "cognitus, -a, -um",
+   "it": "conosciuto, accertato",
+   "pos": "part./agg.",
+   "note": "da cognōscō",
+   "ex": "Rē cognitā, discessit.",
+   "ex_it": "Accertata la cosa, se ne andò."
+  },
+  {
+   "w": "captīvus, -ī",
+   "it": "prigioniero",
+   "pos": "n.m.",
+   "note": "da captus",
+   "ex": "Captīvōs līberāvit.",
+   "ex_it": "Liberò i prigionieri."
+  },
+  {
+   "w": "vulnerātus, -a, -um",
+   "it": "ferito",
+   "pos": "part./agg.",
+   "note": "da vulnerō",
+   "ex": "Graviter vulnerātus cecidit.",
+   "ex_it": "Cadde gravemente ferito."
+  },
+  {
+   "w": "pōnō, pōnere, posuī, positus",
+   "it": "porre, collocare; deporre",
+   "pos": "v. (3ª)",
+   "note": "«castra pōnere» = accamparsi",
+   "ex": "Castra posita sunt.",
+   "ex_it": "L'accampamento fu posto."
+  },
+  {
+   "w": "scrībō, scrībere, scrīpsī, scrīptus",
+   "it": "scrivere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Litterae scrīptae sunt.",
+   "ex_it": "La lettera fu scritta."
+  },
+  {
+   "w": "legō, legere, lēgī, lēctus",
+   "it": "leggere; raccogliere, scegliere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Liber lēctus mihi placuit.",
+   "ex_it": "Il libro letto mi piacque."
+  },
+  {
+   "w": "regō, regere, rēxī, rēctus",
+   "it": "reggere, guidare, governare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Populus bene rēctus.",
+   "ex_it": "Un popolo ben governato."
+  },
+  {
+   "w": "dūcō, dūcere, dūxī, ductus",
+   "it": "condurre, guidare; ritenere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Exercitus ductus est.",
+   "ex_it": "L'esercito fu condotto."
+  },
+  {
+   "w": "mittō, mittere, mīsī, missus",
+   "it": "mandare, inviare; lasciare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Nūntius missus est.",
+   "ex_it": "Fu mandato un messaggero."
+  },
+  {
+   "w": "faciō, facere, fēcī, factus",
+   "it": "fare, compiere",
+   "pos": "v. (3ª -iō)",
+   "note": "passivo suppletо da fīō (L36)",
+   "ex": "Factum īnfectum fierī nequit.",
+   "ex_it": "Ciò che è fatto non può essere disfatto."
+  },
+  {
+   "w": "capiō, capere, cēpī, captus",
+   "it": "prendere, catturare; occupare",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Urbe captā, hostēs gāvīsī sunt.",
+   "ex_it": "Presa la città, i nemici gioirono."
+  },
+  {
+   "w": "videō, vidēre, vīdī, vīsus",
+   "it": "vedere; (pass.) sembrare",
+   "pos": "v. (2ª)",
+   "note": "«vidērī» = sembrare",
+   "ex": "Vīsus est mihi sapiēns.",
+   "ex_it": "Mi sembrò saggio."
+  },
+  {
+   "w": "moveō, movēre, mōvī, mōtus",
+   "it": "muovere, smuovere; turbare",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Nūllā rē mōtus est.",
+   "ex_it": "Non fu turbato da nulla."
+  },
+  {
+   "w": "gerō, gerere, gessī, gestus",
+   "it": "portare; compiere, condurre",
+   "pos": "v. (3ª)",
+   "note": "«bellum gerere» = fare guerra; «rēs gestae»",
+   "ex": "Bellum gestum est.",
+   "ex_it": "La guerra fu condotta."
+  },
+  {
+   "w": "agō, agere, ēgī, āctus",
+   "it": "spingere, condurre; fare, trattare",
+   "pos": "v. (3ª)",
+   "note": "«grātiās agere» = ringraziare",
+   "ex": "Āctā causā, iūdex tacuit.",
+   "ex_it": "Discussa la causa, il giudice tacque."
+  },
+  {
+   "w": "vincō, vincere, vīcī, victus",
+   "it": "vincere, sconfiggere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Victī arma trādidērunt.",
+   "ex_it": "I vinti consegnarono le armi."
+  },
+  {
+   "w": "relinquō, relinquere, relīquī, relictus",
+   "it": "lasciare, abbandonare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Urbs relicta erat.",
+   "ex_it": "La città era stata abbandonata."
+  },
+  {
+   "w": "iaciō, iacere, iēcī, iactus",
+   "it": "gettare, lanciare; porre (fondamenta)",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Fundāmenta iacta sunt.",
+   "ex_it": "Furono gettate le fondamenta."
+  },
+  {
+   "w": "frangō, frangere, frēgī, frāctus",
+   "it": "spezzare, rompere; fiaccare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Frāctā nāve, natāvērunt.",
+   "ex_it": "Spezzata la nave, nuotarono."
+  },
+  {
+   "w": "tegō, tegere, tēxī, tēctus",
+   "it": "coprire, proteggere, nascondere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Scūtō tēctus.",
+   "ex_it": "Protetto dallo scudo."
+  },
+  {
+   "w": "struō, struere, strūxī, strūctus",
+   "it": "costruire, disporre",
+   "pos": "v. (3ª)",
+   "note": "«aciem struere» = schierare",
+   "ex": "Aciē strūctā.",
+   "ex_it": "Schierato l'esercito."
+  },
+  {
+   "w": "ūrō, ūrere, ussī, ustus",
+   "it": "bruciare, ardere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Agrī ustī sunt.",
+   "ex_it": "I campi furono bruciati."
+  },
+  {
+   "w": "solvō, solvere, solvī, solūtus",
+   "it": "sciogliere; pagare; salpare",
+   "pos": "v. (3ª)",
+   "note": "«nāvem solvere» = salpare",
+   "ex": "Vōtīs solūtīs.",
+   "ex_it": "Sciolti i voti."
+  },
+  {
+   "w": "dīvidō, dīvidere, dīvīsī, dīvīsus",
+   "it": "dividere, separare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Gallia dīvīsa est in partēs trēs.",
+   "ex_it": "La Gallia è divisa in tre parti."
+  },
+  {
+   "w": "fundō, fundere, fūdī, fūsus",
+   "it": "versare, spargere; sbaragliare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Hostēs fūsī sunt.",
+   "ex_it": "I nemici furono sbaragliati."
+  },
+  {
+   "w": "quaerō, quaerere, quaesīvī, quaesītus",
+   "it": "cercare, chiedere, indagare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Vēritās quaesīta est.",
+   "ex_it": "Si cercò la verità."
+  },
+  {
+   "w": "tollō, tollere, sustulī, sublātus",
+   "it": "sollevare, togliere; eliminare",
+   "pos": "v. (3ª)",
+   "note": "perfetto e part. irregolari",
+   "ex": "Sublātō metū, ausī sunt.",
+   "ex_it": "Tolto il timore, osarono."
+  },
+  {
+   "w": "colō, colere, coluī, cultus",
+   "it": "coltivare; abitare; onorare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Agrī bene cultī.",
+   "ex_it": "Campi ben coltivati."
+  },
+  {
+   "w": "alō, alere, aluī, altus",
+   "it": "nutrire, allevare, alimentare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Spēs eōs alēbat.",
+   "ex_it": "La speranza li nutriva."
+  },
+  {
+   "w": "dēleō, dēlēre, dēlēvī, dēlētus",
+   "it": "distruggere, cancellare",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Carthāgō dēlēta est.",
+   "ex_it": "Cartagine fu distrutta."
+  },
+  {
+   "w": "territus, -a, -um",
+   "it": "spaventato, atterrito",
+   "pos": "part./agg.",
+   "note": "da terreō",
+   "ex": "Territī silēbant.",
+   "ex_it": "Spaventati, tacevano."
+  },
+  {
+   "w": "dēlētus, -a, -um",
+   "it": "distrutto, annientato",
+   "pos": "part./agg.",
+   "note": "da dēleō",
+   "ex": "Urbe dēlētā.",
+   "ex_it": "Distrutta la città."
+  },
+  {
+   "w": "līberātus, -a, -um",
+   "it": "liberato, affrancato",
+   "pos": "part./agg.",
+   "note": "da līberō",
+   "ex": "Metū līberātus.",
+   "ex_it": "Liberato dalla paura."
+  },
+  {
+   "w": "servātus, -a, -um",
+   "it": "salvato; conservato",
+   "pos": "part./agg.",
+   "note": "da servō",
+   "ex": "Cīvitās servāta est.",
+   "ex_it": "La città fu salvata."
+  },
+  {
+   "w": "inventus, -a, -um",
+   "it": "trovato, scoperto",
+   "pos": "part./agg.",
+   "note": "da inveniō",
+   "ex": "Vēritās tandem inventa.",
+   "ex_it": "La verità finalmente scoperta."
+  },
+  {
+   "w": "positus, -a, -um",
+   "it": "posto, collocato; situato",
+   "pos": "part./agg.",
+   "note": "da pōnō; «in eō positum est» = dipende da ciò",
+   "ex": "Urbs in colle posita.",
+   "ex_it": "Una città situata su un colle."
+  },
+  {
+   "w": "victus, -a, -um",
+   "it": "vinto, sconfitto; il vinto",
+   "pos": "part./agg.",
+   "note": "da vincō",
+   "ex": "Vae victīs!",
+   "ex_it": "Guai ai vinti!"
+  },
+  {
+   "w": "factum, -ī",
+   "it": "fatto, azione, impresa",
+   "pos": "n.n.",
+   "note": "part. sostantivato di faciō",
+   "ex": "Dicta factaque eius.",
+   "ex_it": "Le sue parole e azioni."
+  },
+  {
+   "w": "vulnus, vulneris",
+   "it": "ferita; colpo, danno",
+   "pos": "n.n.",
+   "note": "3ª decl.",
+   "ex": "Vulnera accēpit.",
+   "ex_it": "Ricevette delle ferite."
+  },
+  {
+   "w": "scrīptum, -ī",
+   "it": "scritto, testo",
+   "pos": "n.n.",
+   "note": "part. sostantivato di scrībō",
+   "ex": "In scrīptīs eius.",
+   "ex_it": "Nei suoi scritti."
+  },
+  {
+   "w": "dictum, -ī",
+   "it": "detto, parola, massima",
+   "pos": "n.n.",
+   "note": "part. sostantivato di dīcō",
+   "ex": "Dictum sapientis.",
+   "ex_it": "Il detto di un saggio."
+  }
+ ],
+ "grammar": {
+  "title": "Il participio perfetto: forma, senso, usi",
+  "text": "FORMA. È la quarta voce del paradigma del verbo. Si ottiene dal tema del supino aggiungendo -us, -a, -um, e si declina come l'aggettivo bonus (1ª/2ª declinazione): amātus, monitus, rēctus, captus, audītus. Le uscite più comuni sono -tus e -sus (missus, vīsus, fūsus).\n\nSENSO. Il participio perfetto dei verbi transitivi ha valore PASSIVO e indica un'azione ANTERIORE a quella del verbo reggente: «epistula scrīpta» = la lettera (già) scritta; «urbs capta» = la città (dopo essere stata) presa. Attenzione: il latino NON ha un participio perfetto attivo (manca «avendo fatto»); per quell'idea userà altre vie (participio congiunto, ablativo assoluto). Unica eccezione: i verbi deponenti (L26), il cui participio perfetto ha senso ATTIVO (locūtus = avendo parlato).\n\nUSI. (1) Attributivo/sostantivato: victī (i vinti), facta (le cose fatte, le imprese). (2) Congiunto: concorda con un nome e vale come relativa, temporale o causale — «mīlitēs, hostibus victīs, gāvīsī sunt» = i soldati, sconfitti i nemici, gioirono. (3) Con sum forma i tempi passivi del perfetto (L25): amātus est = fu amato. In italiano rendilo con «che è stato…», «dopo essere stato…», o con un participio/gerundio composto.",
+  "table": {
+   "head": [
+    "Coniugazione",
+    "Part. perfetto",
+    "Significato"
+   ],
+   "rows": [
+    [
+     "1ª amō",
+     "amātus",
+     "amato"
+    ],
+    [
+     "2ª moneō",
+     "monitus",
+     "ammonito"
+    ],
+    [
+     "3ª regō",
+     "rēctus",
+     "retto, guidato"
+    ],
+    [
+     "3ª -iō capiō",
+     "captus",
+     "preso"
+    ],
+    [
+     "4ª audiō",
+     "audītus",
+     "udito"
+    ],
+    [
+     "mittō (-sus)",
+     "missus",
+     "mandato"
+    ],
+    [
+     "deponente loquor",
+     "locūtus",
+     "avendo parlato (attivo!)"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Urbs capta et dēlēta est.",
+    "it": "La città fu presa e distrutta."
+   },
+   {
+    "t": "Litterae scrīptae missae sunt.",
+    "it": "La lettera, (una volta) scritta, fu inviata."
+   },
+   {
+    "t": "Perterritī arma abiēcērunt.",
+    "it": "Atterriti, gettarono via le armi."
+   },
+   {
+    "t": "Cognitā rē, cōnsul tacuit.",
+    "it": "Saputa la cosa, il console tacque."
+   },
+   {
+    "t": "Vae victīs!",
+    "it": "Guai ai vinti!"
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: post pugnam",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Dux",
+    "t": "Urbe captā, quid dē captīvīs faciēmus?",
+    "it": "Presa la città, cosa faremo dei prigionieri?"
+   },
+   {
+    "s": "B",
+    "name": "Lēgātus",
+    "t": "Vulnerātī cūrentur, cēterī serventur.",
+    "it": "I feriti siano curati, gli altri siano risparmiati."
+   },
+   {
+    "s": "A",
+    "name": "Dux",
+    "t": "Et mūrī? Dēlētī an servātī?",
+    "it": "E le mura? Distrutte o conservate?"
+   },
+   {
+    "s": "B",
+    "name": "Lēgātus",
+    "t": "Mōtus nūper dēlētus est; mūrī maneant.",
+    "it": "La rivolta è stata da poco domata; le mura restino."
+   },
+   {
+    "s": "A",
+    "name": "Dux",
+    "t": "Litterae ad senātum iam scrīptae sunt?",
+    "it": "La lettera al senato è già stata scritta?"
+   },
+   {
+    "s": "B",
+    "name": "Lēgātus",
+    "t": "Scrīptae et missae. Omnia cognita habent.",
+    "it": "Scritta e inviata. Sanno già tutto."
+   },
+   {
+    "s": "A",
+    "name": "Dux",
+    "t": "Bene. Rē bene gestā, quiēscere possumus.",
+    "it": "Bene. Compiuta bene l'impresa, possiamo riposare."
+   },
+   {
+    "s": "B",
+    "name": "Lēgātus",
+    "t": "Ita: factum est quod faciendum erat.",
+    "it": "Sì: è stato fatto ciò che si doveva fare."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Ālea iacta est.",
+   "it": "Il dado è tratto."
+  },
+  {
+   "t": "Dictum, factum.",
+   "it": "Detto, fatto."
+  },
+  {
+   "t": "Vēnī, vīdī, vīcī.",
+   "it": "Venni, vidi, vinsi."
+  },
+  {
+   "t": "Captātiō benevolentiae.",
+   "it": "La conquista della benevolenza (dell'ascoltatore)."
+  },
+  {
+   "t": "Perīculum in morā.",
+   "it": "C'è pericolo nell'indugio."
+  },
+  {
+   "t": "Scrīpta manent, verba volant.",
+   "it": "Gli scritti restano, le parole volano."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Da quale parte del verbo si forma il participio perfetto, e come si declina?",
+   "a": "Dal tema del supino + -us, -a, -um; si declina come l'aggettivo «bonus» (1ª/2ª declinazione)."
+  },
+  {
+   "q": "Che valore di voce e di tempo ha (per i verbi transitivi)?",
+   "a": "Valore PASSIVO e azione ANTERIORE rispetto al verbo reggente (già fatto / dopo essere stato fatto)."
+  },
+  {
+   "q": "Perché «urbe captā» non si può tradurre «avendo preso la città»?",
+   "a": "Perché il participio perfetto è passivo: significa «presa la città / dopo che la città fu presa», non ha senso attivo (tranne i deponenti)."
+  },
+  {
+   "q": "Qual è l'unica categoria di verbi con participio perfetto di senso attivo?",
+   "a": "I verbi deponenti (locūtus = avendo parlato; profectus = essendo partito)."
+  },
+  {
+   "q": "Forma il participio perfetto di «mittō», «videō», «faciō».",
+   "a": "missus, vīsus, factus."
+  },
+  {
+   "q": "Traduci: «Hostēs victī pācem petīvērunt.»",
+   "a": "I nemici, (una volta) vinti, chiesero la pace."
+  },
+  {
+   "q": "Cosa significano, sostantivati, «victī», «facta», «dicta»?",
+   "a": "i vinti; le imprese/azioni compiute; le parole dette/i detti."
+  },
+  {
+   "q": "Che cosa manca al sistema del participio latino, e come si rimedia?",
+   "a": "Manca il participio perfetto attivo («avendo fatto»); si rimedia con il participio congiunto o l'ablativo assoluto (L28)."
+  }
+ ],
+ "tip": "Le uscite -tus / -sus (seguite da -a, -um) sono la spia del participio perfetto. Due riflessi: è PASSIVO (subisce l'azione) ed è già AVVENUTO. Trova il nome con cui concorda e traduci «che è stato…» o «una volta …»: così sciogli al volo frasi come «urbe captā» o «hostibus victīs»."
+}

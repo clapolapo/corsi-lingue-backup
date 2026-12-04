@@ -1,0 +1,593 @@
+{
+ "n": 26,
+ "title": "I verbi deponenti",
+ "intro": "I verbi deponenti hanno FORMA passiva ma SIGNIFICATO attivo: hortor = «esorto» (non «sono esortato»). Si incontrano continuamente (loquor «parlo», sequor «seguo», morior «muoio»). La loro arma segreta per il lettore è il participio perfetto, che ha senso ATTIVO: locūtus = «avendo parlato», profectus = «essendo partito». Alcuni (semideponenti) sono attivi al presente e deponenti al perfetto (audeō → ausus sum).",
+ "words": [
+  {
+   "w": "hortor, hortārī, hortātus sum",
+   "it": "esortare, incoraggiare",
+   "pos": "v. dep. (1ª)",
+   "note": "modello della 1ª",
+   "ex": "Mīlitēs hortātus est.",
+   "ex_it": "Esortò i soldati."
+  },
+  {
+   "w": "cōnor, cōnārī, cōnātus sum",
+   "it": "tentare, sforzarsi",
+   "pos": "v. dep. (1ª)",
+   "note": "+ inf.",
+   "ex": "Fugere cōnātus est.",
+   "ex_it": "Tentò di fuggire."
+  },
+  {
+   "w": "moror, morārī, morātus sum",
+   "it": "indugiare, trattenersi; trattenere",
+   "pos": "v. dep. (1ª)",
+   "note": "",
+   "ex": "Nōn diū morātus est.",
+   "ex_it": "Non indugiò a lungo."
+  },
+  {
+   "w": "mīror, mīrārī, mīrātus sum",
+   "it": "ammirare; meravigliarsi (di)",
+   "pos": "v. dep. (1ª)",
+   "note": "",
+   "ex": "Virtūtem eius mīrātī sumus.",
+   "ex_it": "Ammirammo il suo valore."
+  },
+  {
+   "w": "arbitror, arbitrārī, arbitrātus sum",
+   "it": "ritenere, giudicare, pensare",
+   "pos": "v. dep. (1ª)",
+   "note": "+ inf. (prop. infinitiva)",
+   "ex": "Id ūtile esse arbitror.",
+   "ex_it": "Ritengo che ciò sia utile."
+  },
+  {
+   "w": "cōnsōlor, cōnsōlārī, cōnsōlātus sum",
+   "it": "consolare, confortare",
+   "pos": "v. dep. (1ª)",
+   "note": "",
+   "ex": "Amīcum cōnsōlātus est.",
+   "ex_it": "Consolò l'amico."
+  },
+  {
+   "w": "precor, precārī, precātus sum",
+   "it": "pregare, supplicare, invocare",
+   "pos": "v. dep. (1ª)",
+   "note": "",
+   "ex": "Deōs precātī sunt.",
+   "ex_it": "Pregarono gli dèi."
+  },
+  {
+   "w": "vēnor, vēnārī, vēnātus sum",
+   "it": "cacciare, andare a caccia",
+   "pos": "v. dep. (1ª)",
+   "note": "",
+   "ex": "In silvā vēnābantur.",
+   "ex_it": "Cacciavano nel bosco."
+  },
+  {
+   "w": "populor, populārī, populātus sum",
+   "it": "devastare, saccheggiare",
+   "pos": "v. dep. (1ª)",
+   "note": "",
+   "ex": "Agrōs populātī sunt.",
+   "ex_it": "Devastarono i campi."
+  },
+  {
+   "w": "vagor, vagārī, vagātus sum",
+   "it": "vagare, errare, girovagare",
+   "pos": "v. dep. (1ª)",
+   "note": "",
+   "ex": "Per campōs vagābantur.",
+   "ex_it": "Vagavano per i campi."
+  },
+  {
+   "w": "for, fārī, fātus sum",
+   "it": "dire, parlare, predire",
+   "pos": "v. dep. dif.",
+   "note": "poetico; da qui fātum, fāma",
+   "ex": "Sīc fātus est.",
+   "ex_it": "Così parlò."
+  },
+  {
+   "w": "vereor, verērī, veritus sum",
+   "it": "temere; rispettare, venerare",
+   "pos": "v. dep. (2ª)",
+   "note": "modello della 2ª; + nē",
+   "ex": "Vereor nē sērō veniat.",
+   "ex_it": "Temo che arrivi tardi."
+  },
+  {
+   "w": "fateor, fatērī, fassus sum",
+   "it": "confessare, ammettere, riconoscere",
+   "pos": "v. dep. (2ª)",
+   "note": "",
+   "ex": "Culpam fassus est.",
+   "ex_it": "Confessò la colpa."
+  },
+  {
+   "w": "cōnfiteor, cōnfitērī, cōnfessus sum",
+   "it": "confessare, riconoscere apertamente",
+   "pos": "v. dep. (2ª)",
+   "note": "",
+   "ex": "Vērum cōnfessī sunt.",
+   "ex_it": "Confessarono la verità."
+  },
+  {
+   "w": "reor, rērī, ratus sum",
+   "it": "ritenere, credere, stimare",
+   "pos": "v. dep. (2ª)",
+   "note": "",
+   "ex": "Id rēctum esse rēbātur.",
+   "ex_it": "Riteneva che fosse giusto."
+  },
+  {
+   "w": "tueor, tuērī, tuitus sum",
+   "it": "guardare; proteggere, difendere",
+   "pos": "v. dep. (2ª)",
+   "note": "",
+   "ex": "Fīnēs suōs tuentur.",
+   "ex_it": "Difendono i propri confini."
+  },
+  {
+   "w": "misereor, miserērī, miseritus sum",
+   "it": "aver pietà, compatire",
+   "pos": "v. dep. (2ª)",
+   "note": "+ gen.",
+   "ex": "Miserēre nostrī!",
+   "ex_it": "Abbi pietà di noi!"
+  },
+  {
+   "w": "sequor, sequī, secūtus sum",
+   "it": "seguire, inseguire; conseguire",
+   "pos": "v. dep. (3ª)",
+   "note": "modello della 3ª",
+   "ex": "Ducem secūtī sunt.",
+   "ex_it": "Seguirono il comandante."
+  },
+  {
+   "w": "cōnsequor, cōnsequī, cōnsecūtus sum",
+   "it": "raggiungere, ottenere, conseguire",
+   "pos": "v. dep. (3ª)",
+   "note": "",
+   "ex": "Glōriam cōnsecūtus est.",
+   "ex_it": "Ottenne la gloria."
+  },
+  {
+   "w": "persequor, persequī, persecūtus sum",
+   "it": "inseguire, perseguire; vendicare",
+   "pos": "v. dep. (3ª)",
+   "note": "",
+   "ex": "Hostēs persecūtī sunt.",
+   "ex_it": "Inseguirono i nemici."
+  },
+  {
+   "w": "loquor, loquī, locūtus sum",
+   "it": "parlare, dire",
+   "pos": "v. dep. (3ª)",
+   "note": "",
+   "ex": "Dē pāce locūtī sunt.",
+   "ex_it": "Parlarono di pace."
+  },
+  {
+   "w": "colloquor, colloquī, collocūtus sum",
+   "it": "conversare, parlare insieme",
+   "pos": "v. dep. (3ª)",
+   "note": "",
+   "ex": "Cum duce collocūtus est.",
+   "ex_it": "Conversò con il comandante."
+  },
+  {
+   "w": "queror, querī, questus sum",
+   "it": "lamentarsi, protestare",
+   "pos": "v. dep. (3ª)",
+   "note": "",
+   "ex": "Dē iniūriā questī sunt.",
+   "ex_it": "Si lamentarono del torto."
+  },
+  {
+   "w": "ūtor, ūtī, ūsus sum",
+   "it": "usare, servirsi di; avere",
+   "pos": "v. dep. (3ª)",
+   "note": "+ ablativo!",
+   "ex": "Hāc occāsiōne ūsus est.",
+   "ex_it": "Si servì di questa occasione."
+  },
+  {
+   "w": "fruor, fruī, frūctus sum",
+   "it": "godere, godersi",
+   "pos": "v. dep. (3ª)",
+   "note": "+ ablativo",
+   "ex": "Ōtiō fruitur.",
+   "ex_it": "Si gode il riposo."
+  },
+  {
+   "w": "fungor, fungī, fūnctus sum",
+   "it": "adempiere, compiere, esercitare",
+   "pos": "v. dep. (3ª)",
+   "note": "+ ablativo",
+   "ex": "Officiō fūnctus est.",
+   "ex_it": "Adempì il proprio dovere."
+  },
+  {
+   "w": "potior, potīrī, potītus sum",
+   "it": "impadronirsi, conquistare",
+   "pos": "v. dep. (4ª)",
+   "note": "+ abl. (o gen.)",
+   "ex": "Urbe potītī sunt.",
+   "ex_it": "Si impadronirono della città."
+  },
+  {
+   "w": "nītor, nītī, nīsus (nīxus) sum",
+   "it": "appoggiarsi; sforzarsi, contare su",
+   "pos": "v. dep. (3ª)",
+   "note": "+ abl.",
+   "ex": "Virtūte nītitur.",
+   "ex_it": "Conta sul proprio valore."
+  },
+  {
+   "w": "lābor, lābī, lāpsus sum",
+   "it": "scivolare, cadere; sbagliare",
+   "pos": "v. dep. (3ª)",
+   "note": "",
+   "ex": "Tempus lābitur.",
+   "ex_it": "Il tempo scivola via."
+  },
+  {
+   "w": "proficīscor, proficīscī, profectus sum",
+   "it": "partire, mettersi in viaggio",
+   "pos": "v. dep. (3ª)",
+   "note": "",
+   "ex": "Rōmā profectus est.",
+   "ex_it": "Partì da Roma."
+  },
+  {
+   "w": "nāscor, nāscī, nātus sum",
+   "it": "nascere",
+   "pos": "v. dep. (3ª)",
+   "note": "part. nātus = nato",
+   "ex": "Rōmae nātus est.",
+   "ex_it": "Nacque a Roma."
+  },
+  {
+   "w": "morior, morī, mortuus sum",
+   "it": "morire",
+   "pos": "v. dep. (3ª -iō)",
+   "note": "part. fut. moritūrus",
+   "ex": "Prō patriā mortuus est.",
+   "ex_it": "Morì per la patria."
+  },
+  {
+   "w": "patior, patī, passus sum",
+   "it": "subire, sopportare; permettere",
+   "pos": "v. dep. (3ª -iō)",
+   "note": "modello 3ª in -iō",
+   "ex": "Multa passī sunt.",
+   "ex_it": "Soffrirono molte cose."
+  },
+  {
+   "w": "ēgredior, ēgredī, ēgressus sum",
+   "it": "uscire, sbarcare",
+   "pos": "v. dep. (3ª -iō)",
+   "note": "",
+   "ex": "Ex nāve ēgressus est.",
+   "ex_it": "Sbarcò dalla nave."
+  },
+  {
+   "w": "ingredior, ingredī, ingressus sum",
+   "it": "entrare, avanzare; intraprendere",
+   "pos": "v. dep. (3ª -iō)",
+   "note": "",
+   "ex": "Urbem ingressī sunt.",
+   "ex_it": "Entrarono in città."
+  },
+  {
+   "w": "prōgredior, prōgredī, prōgressus sum",
+   "it": "avanzare, procedere",
+   "pos": "v. dep. (3ª -iō)",
+   "note": "",
+   "ex": "Longius prōgressī sunt.",
+   "ex_it": "Avanzarono troppo oltre."
+  },
+  {
+   "w": "aggredior, aggredī, aggressus sum",
+   "it": "assalire, aggredire; intraprendere",
+   "pos": "v. dep. (3ª -iō)",
+   "note": "",
+   "ex": "Hostēs aggressī sunt.",
+   "ex_it": "Assalirono i nemici."
+  },
+  {
+   "w": "gradior, gradī, gressus sum",
+   "it": "camminare, procedere",
+   "pos": "v. dep. (3ª -iō)",
+   "note": "base dei composti -gredior",
+   "ex": "Lentē graditur.",
+   "ex_it": "Cammina lentamente."
+  },
+  {
+   "w": "orior, orīrī, ortus sum",
+   "it": "sorgere, nascere, avere origine",
+   "pos": "v. dep. (4ª)",
+   "note": "«sōle oriente» = al sorgere del sole",
+   "ex": "Bellum ortum est.",
+   "ex_it": "Scoppiò la guerra."
+  },
+  {
+   "w": "partior, partīrī, partītus sum",
+   "it": "dividere, spartire, distribuire",
+   "pos": "v. dep. (4ª)",
+   "note": "modello della 4ª",
+   "ex": "Praedam partītī sunt.",
+   "ex_it": "Si spartirono il bottino."
+  },
+  {
+   "w": "experior, experīrī, expertus sum",
+   "it": "provare, sperimentare, mettere alla prova",
+   "pos": "v. dep. (4ª)",
+   "note": "",
+   "ex": "Fortūnam expertī sunt.",
+   "ex_it": "Misero alla prova la sorte."
+  },
+  {
+   "w": "mentior, mentīrī, mentītus sum",
+   "it": "mentire, ingannare",
+   "pos": "v. dep. (4ª)",
+   "note": "",
+   "ex": "Nōn mentītur.",
+   "ex_it": "Non mente."
+  },
+  {
+   "w": "opperior, opperīrī, oppertus sum",
+   "it": "aspettare, attendere",
+   "pos": "v. dep. (4ª)",
+   "note": "",
+   "ex": "Noctem oppertī sunt.",
+   "ex_it": "Attesero la notte."
+  },
+  {
+   "w": "adipīscor, adipīscī, adeptus sum",
+   "it": "ottenere, conseguire, raggiungere",
+   "pos": "v. dep. (3ª)",
+   "note": "",
+   "ex": "Honōrem adeptus est.",
+   "ex_it": "Ottenne la carica."
+  },
+  {
+   "w": "oblīvīscor, oblīvīscī, oblītus sum",
+   "it": "dimenticare, scordarsi",
+   "pos": "v. dep. (3ª)",
+   "note": "+ gen. (o acc.)",
+   "ex": "Iniūriārum oblītus est.",
+   "ex_it": "Dimenticò i torti."
+  },
+  {
+   "w": "īrāscor, īrāscī, īrātus sum",
+   "it": "adirarsi, andare in collera",
+   "pos": "v. dep. (3ª)",
+   "note": "+ dat.; part. īrātus = adirato",
+   "ex": "Fīliō īrāscitur.",
+   "ex_it": "Si adira con il figlio."
+  },
+  {
+   "w": "audeō, audēre, ausus sum",
+   "it": "osare, avere il coraggio",
+   "pos": "v. semidep. (2ª)",
+   "note": "attivo al presente, dep. al perfetto",
+   "ex": "Hoc dīcere ausus est.",
+   "ex_it": "Osò dire questo."
+  },
+  {
+   "w": "gaudeō, gaudēre, gāvīsus sum",
+   "it": "gioire, rallegrarsi",
+   "pos": "v. semidep. (2ª)",
+   "note": "",
+   "ex": "Adventū eius gāvīsī sunt.",
+   "ex_it": "Si rallegrarono del suo arrivo."
+  },
+  {
+   "w": "soleō, solēre, solitus sum",
+   "it": "essere solito, solere",
+   "pos": "v. semidep. (2ª)",
+   "note": "+ inf.",
+   "ex": "Māne venīre solet.",
+   "ex_it": "È solito venire di mattina."
+  },
+  {
+   "w": "cōnfīdō, cōnfīdere, cōnfīsus sum",
+   "it": "confidare, aver fiducia",
+   "pos": "v. semidep. (3ª)",
+   "note": "+ dat./abl.",
+   "ex": "Virtūte suā cōnfīdit.",
+   "ex_it": "Confida nel proprio valore."
+  }
+ ],
+ "grammar": {
+  "title": "Verbi deponenti e semideponenti",
+  "text": "I DEPONENTI hanno forma passiva in tutti i tempi, ma significato attivo. Si citano con tre voci: presente, infinito e perfetto (participio + sum). Seguono i cinque modelli: 1ª hortor, hortārī, hortātus sum; 2ª vereor, verērī, veritus sum; 3ª sequor, sequī, secūtus sum; 3ª in -iō patior, patī, passus sum; 4ª partior, partīrī, partītus sum.\n\nLa coniugazione è quella passiva: presente sequor, sequeris, sequitur…; imperfetto sequēbar; futuro sequar; perfetto secūtus sum; ecc. L'imperativo ha forma particolare: sequere! (sing.), sequiminī! (plur.).\n\nFORME ATTIVE conservate (eccezioni importanti): i deponenti hanno participio presente (sequēns «che segue»), participio futuro (secūtūrus «che sta per seguire»), gerundio e supino di forma attiva. Soprattutto il PARTICIPIO PERFETTO è di significato ATTIVO: locūtus = «avendo parlato», profectus = «essendo partito», hortātus = «avendo esortato». È l'unico modo in cui il latino esprime un participio perfetto attivo.\n\nREGGENZE: cinque deponenti vogliono l'ABLATIVO: ūtor (uso), fruor (godo), fungor (adempio), potior (mi impadronisco), vēscor (mi nutro).\n\nI SEMIDEPONENTI sono attivi nell'infectum (presente, imperfetto, futuro) ma deponenti nel perfectum: audeō → ausus sum (osai); gaudeō → gāvīsus sum; soleō → solitus sum; cōnfīdō → cōnfīsus sum.",
+  "table": {
+   "head": [
+    "Coniug.",
+    "Presente",
+    "Infinito",
+    "Perfetto"
+   ],
+   "rows": [
+    [
+     "1ª",
+     "hortor",
+     "hortārī",
+     "hortātus sum"
+    ],
+    [
+     "2ª",
+     "vereor",
+     "verērī",
+     "veritus sum"
+    ],
+    [
+     "3ª",
+     "sequor",
+     "sequī",
+     "secūtus sum"
+    ],
+    [
+     "3ª -iō",
+     "patior",
+     "patī",
+     "passus sum"
+    ],
+    [
+     "4ª",
+     "partior",
+     "partīrī",
+     "partītus sum"
+    ],
+    [
+     "semidep.",
+     "audeō",
+     "audēre",
+     "ausus sum"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Caesar mīlitēs hortātus est.",
+    "it": "Cesare esortò i soldati. (perfetto, senso attivo)"
+   },
+   {
+    "t": "Profectī sunt prīmā lūce.",
+    "it": "Partirono all'alba."
+   },
+   {
+    "t": "Hāc rē ūsī sumus.",
+    "it": "Ci siamo serviti di questa cosa. (ūtor + abl.)"
+   },
+   {
+    "t": "Haec locūtus, abiit.",
+    "it": "Dette queste cose, se ne andò. (part. perf. attivo)"
+   },
+   {
+    "t": "Prō patriā morī nōn dubitāvit.",
+    "it": "Non esitò a morire per la patria."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: profectiō",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Amīcus",
+    "t": "Audīvī tē proficīscī cōnārī. Vērumne est?",
+    "it": "Ho sentito che tenti di partire. È vero?"
+   },
+   {
+    "s": "B",
+    "name": "Viātor",
+    "t": "Vērum fateor: crās proficīscar.",
+    "it": "Lo confesso: domani partirò."
+   },
+   {
+    "s": "A",
+    "name": "Amīcus",
+    "t": "Vereor nē longō itinere patiāris.",
+    "it": "Temo che tu soffra per il lungo viaggio."
+   },
+   {
+    "s": "B",
+    "name": "Viātor",
+    "t": "Nē mīrēris: multa iam passus sum.",
+    "it": "Non meravigliarti: ho già sopportato molte cose."
+   },
+   {
+    "s": "A",
+    "name": "Amīcus",
+    "t": "Quā spē nīteris?",
+    "it": "Su quale speranza ti appoggi?"
+   },
+   {
+    "s": "B",
+    "name": "Viātor",
+    "t": "Deōs precātus sum; eōrum auxiliō cōnfīdō.",
+    "it": "Ho pregato gli dèi; confido nel loro aiuto."
+   },
+   {
+    "s": "A",
+    "name": "Amīcus",
+    "t": "Proficīscere igitur, et mementō nostrī.",
+    "it": "Parti, dunque, e ricordati di noi."
+   },
+   {
+    "s": "B",
+    "name": "Viātor",
+    "t": "Nōn oblīvīscar. Valē, dum sequar fātum meum.",
+    "it": "Non dimenticherò. Addio, mentre seguo il mio destino."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Loquere ut tē videam.",
+   "it": "Parla, perché io ti veda (ti conosca)."
+  },
+  {
+   "t": "Nāscentēs morimur.",
+   "it": "Nascendo, moriamo."
+  },
+  {
+   "t": "Ūtere, nōn numerā.",
+   "it": "Usa(la), non contar(la)."
+  },
+  {
+   "t": "Sequere mē.",
+   "it": "Seguimi."
+  },
+  {
+   "t": "Fātī profectō moritūrī.",
+   "it": "Davvero destinati a morire."
+  },
+  {
+   "t": "Expertus crēde.",
+   "it": "Credi a chi ha esperienza."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Cosa significa che un verbo è «deponente»?",
+   "a": "Che ha forma passiva ma significato attivo (hortor = esorto, non «sono esortato»)."
+  },
+  {
+   "q": "Con quante voci si cita un deponente e quali sono?",
+   "a": "Con tre: presente, infinito e perfetto (hortor, hortārī, hortātus sum)."
+  },
+  {
+   "q": "Che valore ha il participio perfetto di un deponente? Fai un esempio.",
+   "a": "Valore ATTIVO: locūtus = avendo parlato; profectus = essendo partito; hortātus = avendo esortato."
+  },
+  {
+   "q": "Quali cinque deponenti reggono l'ablativo?",
+   "a": "ūtor, fruor, fungor, potior, vēscor."
+  },
+  {
+   "q": "Come sono fatti i semideponenti? Fai l'esempio di «audeō».",
+   "a": "Attivi all'infectum, deponenti al perfectum: audeō (oso) → ausus sum (osai)."
+  },
+  {
+   "q": "Coniuga il perfetto di «sequor» alla 3ª persona (sing. e plur.).",
+   "a": "secūtus est (seguì); secūtī sunt (seguirono)."
+  },
+  {
+   "q": "Traduci: «Mīlitēs ducem secūtī urbem ingressī sunt.»",
+   "a": "I soldati, seguito il comandante, entrarono in città."
+  },
+  {
+   "q": "Perché il participio perfetto dei deponenti è prezioso per chi legge?",
+   "a": "Perché è l'unico participio perfetto ATTIVO del latino: traduce «avendo fatto», idea altrimenti impossibile con un participio."
+  }
+ ],
+ "tip": "Trappola classica: un verbo con desinenza passiva (-tur, -ntur, perfetto in -us sum) che però va tradotto ATTIVO. Impara a memoria i più frequenti (loquor, sequor, patior, morior, proficīscor, ūtor) e ricorda che il loro participio perfetto (locūtus, secūtus, profectus) significa «avendo…»: è un regalo per sciogliere le frasi."
+}

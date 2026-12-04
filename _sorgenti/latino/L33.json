@@ -1,0 +1,581 @@
+{
+ "n": 33,
+ "title": "Il periodo ipotetico",
+ "intro": "Un periodo ipotetico lega una condizione (la protasi, con sī «se») a una conseguenza (l'apodosi). Il latino distingue tre tipi secondo quanto l'ipotesi è reale. 1) REALTÀ: sī + indicativo, indicativo (sī hoc dīcis, errās). 2) POSSIBILITÀ: sī + congiuntivo presente (sī hoc dīcās, errēs). 3) IRREALTÀ: congiuntivo imperfetto nel presente (sī dīcerēs, errārēs), piuccheperfetto nel passato (sī dīxissēs, errāvissēs). Riconoscere il tipo è riconoscere il «grado di realtà» di ciò che leggi.",
+ "words": [
+  {
+   "w": "sī",
+   "it": "se",
+   "pos": "cong.",
+   "note": "introduce la protasi",
+   "ex": "Sī vīs, potes.",
+   "ex_it": "Se vuoi, puoi."
+  },
+  {
+   "w": "nisi",
+   "it": "se non, a meno che; tranne",
+   "pos": "cong.",
+   "note": "= sī nōn",
+   "ex": "Nisi errō, vēnit.",
+   "ex_it": "Se non sbaglio, è venuto."
+  },
+  {
+   "w": "nī",
+   "it": "se non (forma arcaica/poetica di nisi)",
+   "pos": "cong.",
+   "note": "",
+   "ex": "Nī fallor, vērum est.",
+   "ex_it": "Se non m'inganno, è vero."
+  },
+  {
+   "w": "sīn",
+   "it": "se invece, ma se",
+   "pos": "cong.",
+   "note": "«sīn autem» = se invece",
+   "ex": "Sīn minus, abī.",
+   "ex_it": "Se no, vattene."
+  },
+  {
+   "w": "sīve (seu)",
+   "it": "o se; sia che",
+   "pos": "cong.",
+   "note": "«sīve … sīve» = sia che … sia che",
+   "ex": "Sīve vīcit sīve victus est.",
+   "ex_it": "Sia che abbia vinto sia che sia stato vinto."
+  },
+  {
+   "w": "siquidem",
+   "it": "se davvero, dal momento che, poiché",
+   "pos": "cong.",
+   "note": "",
+   "ex": "Siquidem vērum est, gaudeō.",
+   "ex_it": "Se davvero è vero, mi rallegro."
+  },
+  {
+   "w": "accidit, accidere, accidit",
+   "it": "accadere, capitare (spesso sfavorevole)",
+   "pos": "v. impers. (3ª)",
+   "note": "«accidit ut» + cong.",
+   "ex": "Accidit ut abesset.",
+   "ex_it": "Accadde che fosse assente."
+  },
+  {
+   "w": "ēveniō, ēvenīre, ēvēnī",
+   "it": "accadere, avvenire; riuscire",
+   "pos": "v. (4ª)",
+   "note": "«ēvenit ut»",
+   "ex": "Ita ēvēnit ut vincerent.",
+   "ex_it": "Così avvenne che vincessero."
+  },
+  {
+   "w": "contingit, contingere, contigit",
+   "it": "toccare in sorte, capitare (in bene)",
+   "pos": "v. impers. (3ª)",
+   "note": "+ dat. e inf./ut",
+   "ex": "Mihi contigit eum vidēre.",
+   "ex_it": "Mi capitò (la fortuna) di vederlo."
+  },
+  {
+   "w": "iuvō, iuvāre, iūvī",
+   "it": "giovare, aiutare; far piacere",
+   "pos": "v. (1ª)",
+   "note": "«iuvat» (impers.) = fa piacere",
+   "ex": "Fortēs fortūna iuvat.",
+   "ex_it": "La fortuna aiuta i coraggiosi."
+  },
+  {
+   "w": "praestat",
+   "it": "è meglio, conviene, è preferibile",
+   "pos": "v. impers.",
+   "note": "+ inf.",
+   "ex": "Praestat morī quam servīre.",
+   "ex_it": "È meglio morire che essere schiavi."
+  },
+  {
+   "w": "interest",
+   "it": "importa, interessa, c'è differenza",
+   "pos": "v. impers.",
+   "note": "+ gen. della pers.",
+   "ex": "Meā interest.",
+   "ex_it": "È nel mio interesse."
+  },
+  {
+   "w": "pertinet, pertinēre, pertinuit",
+   "it": "riguardare, concernere; mirare a",
+   "pos": "v. (2ª)",
+   "note": "«ad rem pertinet» = è rilevante",
+   "ex": "Hoc ad tē pertinet.",
+   "ex_it": "Questo ti riguarda."
+  },
+  {
+   "w": "attinet",
+   "it": "riguardare, concernere",
+   "pos": "v. impers.",
+   "note": "«quod attinet ad» = quanto a",
+   "ex": "Quod ad mē attinet.",
+   "ex_it": "Per quanto mi riguarda."
+  },
+  {
+   "w": "decet",
+   "it": "si addice, conviene, sta bene",
+   "pos": "v. impers.",
+   "note": "+ acc. e inf.",
+   "ex": "Ōrātōrem īrāscī nōn decet.",
+   "ex_it": "Non si addice a un oratore adirarsi."
+  },
+  {
+   "w": "dēdecet",
+   "it": "non si addice, è sconveniente",
+   "pos": "v. impers.",
+   "note": "",
+   "ex": "Hoc tē dēdecet.",
+   "ex_it": "Questo non ti si addice."
+  },
+  {
+   "w": "pudet",
+   "it": "provare vergogna",
+   "pos": "v. impers.",
+   "note": "+ acc. pers. e gen. causa",
+   "ex": "Mē pudet errōris.",
+   "ex_it": "Mi vergogno dell'errore."
+  },
+  {
+   "w": "piget",
+   "it": "rincrescere, provare fastidio",
+   "pos": "v. impers.",
+   "note": "+ acc. e gen.",
+   "ex": "Mē piget huius reī.",
+   "ex_it": "Mi rincresce di questa cosa."
+  },
+  {
+   "w": "paenitet",
+   "it": "pentirsi, rincrescere",
+   "pos": "v. impers.",
+   "note": "+ acc. pers. e gen. causa",
+   "ex": "Mē paenitet dictī.",
+   "ex_it": "Mi pento di ciò che ho detto."
+  },
+  {
+   "w": "taedet",
+   "it": "venire a noia, stancarsi",
+   "pos": "v. impers.",
+   "note": "+ acc. e gen.",
+   "ex": "Mē taedet vītae.",
+   "ex_it": "Mi stanco della vita."
+  },
+  {
+   "w": "miseret",
+   "it": "provare pietà, compassione",
+   "pos": "v. impers.",
+   "note": "+ acc. pers. e gen.",
+   "ex": "Mē miseret tuī.",
+   "ex_it": "Ho pietà di te."
+  },
+  {
+   "w": "vītō, vītāre",
+   "it": "evitare, schivare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Perīculum vītāvit.",
+   "ex_it": "Evitò il pericolo."
+  },
+  {
+   "w": "effugiō, effugere, effūgī",
+   "it": "sfuggire, scampare, evitare",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Mortem effugere nōn potuit.",
+   "ex_it": "Non poté sfuggire alla morte."
+  },
+  {
+   "w": "ēlābor, ēlābī, ēlāpsus sum",
+   "it": "sfuggire, scivolar via, sgusciare",
+   "pos": "v. dep. (3ª)",
+   "note": "",
+   "ex": "Ē manibus ēlāpsus est.",
+   "ex_it": "Sfuggì dalle mani."
+  },
+  {
+   "w": "careō, carēre, caruī",
+   "it": "essere privo di, mancare di; astenersi",
+   "pos": "v. (2ª)",
+   "note": "+ ablativo",
+   "ex": "Pecūniā caret.",
+   "ex_it": "È privo di denaro."
+  },
+  {
+   "w": "egeō, egēre, eguī",
+   "it": "aver bisogno di, mancare di",
+   "pos": "v. (2ª)",
+   "note": "+ abl. o gen.",
+   "ex": "Auxiliō eget.",
+   "ex_it": "Ha bisogno di aiuto."
+  },
+  {
+   "w": "abundō, abundāre",
+   "it": "abbondare, avere in abbondanza",
+   "pos": "v. (1ª)",
+   "note": "+ ablativo",
+   "ex": "Dīvitiīs abundat.",
+   "ex_it": "Abbonda di ricchezze."
+  },
+  {
+   "w": "fās (est)",
+   "it": "è lecito (per legge divina), è giusto",
+   "pos": "n.n. indecl.",
+   "note": "contrario di nefās",
+   "ex": "Fās est hostem spoliāre.",
+   "ex_it": "È lecito spogliare il nemico."
+  },
+  {
+   "w": "nefās (est)",
+   "it": "è empio, è vietato, è sacrilegio",
+   "pos": "n.n. indecl.",
+   "note": "",
+   "ex": "Nefās est id dīcere.",
+   "ex_it": "È empio dirlo."
+  },
+  {
+   "w": "opus (est)",
+   "it": "c'è bisogno, occorre",
+   "pos": "loc.",
+   "note": "+ abl. della cosa necessaria",
+   "ex": "Celeritāte opus est.",
+   "ex_it": "C'è bisogno di rapidità."
+  },
+  {
+   "w": "fors, fortis",
+   "it": "caso, sorte, fortuna",
+   "pos": "n.f.",
+   "note": "«forte» (abl.) = per caso",
+   "ex": "Fors omnia regit.",
+   "ex_it": "Il caso governa tutto."
+  },
+  {
+   "w": "fātum, -ī",
+   "it": "fato, destino; morte",
+   "pos": "n.n.",
+   "note": "da for (dire); «fāta» = i destini",
+   "ex": "Fātum nēmō vītat.",
+   "ex_it": "Nessuno sfugge al destino."
+  },
+  {
+   "w": "ōmen, ōminis",
+   "it": "presagio, auspicio, segno",
+   "pos": "n.n.",
+   "note": "3ª decl.",
+   "ex": "Bonō ōmine profectī sunt.",
+   "ex_it": "Partirono con un buon auspicio."
+  },
+  {
+   "w": "prōdigium, -ī",
+   "it": "prodigio, portento; mostro",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Prōdigia nūntiāta sunt.",
+   "ex_it": "Furono annunciati dei prodigi."
+  },
+  {
+   "w": "exitium, -ī",
+   "it": "rovina, distruzione, morte",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "In exitium ruit.",
+   "ex_it": "Corre verso la rovina."
+  },
+  {
+   "w": "perniciēs, perniciēī",
+   "it": "rovina, sterminio",
+   "pos": "n.f.",
+   "note": "5ª decl.",
+   "ex": "Perniciem reī pūblicae parat.",
+   "ex_it": "Prepara la rovina dello Stato."
+  },
+  {
+   "w": "calamitās, calamitātis",
+   "it": "sciagura, disastro, rovescio",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Magnam calamitātem accēpit.",
+   "ex_it": "Subì una grande sciagura."
+  },
+  {
+   "w": "discrīmen, discrīminis",
+   "it": "momento critico, pericolo; distinzione",
+   "pos": "n.n.",
+   "note": "3ª decl.",
+   "ex": "In summō discrīmine.",
+   "ex_it": "In un momento criticissimo."
+  },
+  {
+   "w": "incommodum, -ī",
+   "it": "inconveniente, danno, svantaggio",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Incommodum accēpit.",
+   "ex_it": "Subì un danno."
+  },
+  {
+   "w": "commodum, -ī",
+   "it": "vantaggio, comodità, interesse",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Commodō reī pūblicae.",
+   "ex_it": "A vantaggio dello Stato."
+  },
+  {
+   "w": "lucrum, -ī",
+   "it": "guadagno, profitto",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Lucrum ex rē fēcit.",
+   "ex_it": "Ricavò un guadagno dall'affare."
+  },
+  {
+   "w": "dētrīmentum, -ī",
+   "it": "danno, perdita, scapito",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Dētrīmentum accipere.",
+   "ex_it": "Subire un danno."
+  },
+  {
+   "w": "aliōquī",
+   "it": "altrimenti, del resto, per altro",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Properā; aliōquī sērō veniēs.",
+   "ex_it": "Affrettati; altrimenti arriverai tardi."
+  },
+  {
+   "w": "aliter",
+   "it": "diversamente, altrimenti",
+   "pos": "avv.",
+   "note": "«aliter ac» = diversamente da",
+   "ex": "Aliter sentiō.",
+   "ex_it": "Penso diversamente."
+  },
+  {
+   "w": "cēterum",
+   "it": "del resto, peraltro; ma",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Cēterum cēnseō…",
+   "ex_it": "Del resto ritengo…"
+  },
+  {
+   "w": "vērumtamen",
+   "it": "tuttavia, ciononostante",
+   "pos": "cong.",
+   "note": "",
+   "ex": "Vērumtamen pergam.",
+   "ex_it": "Tuttavia proseguirò."
+  },
+  {
+   "w": "atquī",
+   "it": "eppure, ma pure, orbene",
+   "pos": "cong.",
+   "note": "introduce un'obiezione",
+   "ex": "Atquī sīc habet.",
+   "ex_it": "Eppure è così."
+  },
+  {
+   "w": "nihilōminus",
+   "it": "nondimeno, ciononostante",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Nihilōminus vēnit.",
+   "ex_it": "Ciononostante venne."
+  },
+  {
+   "w": "quīn etiam",
+   "it": "anzi, per di più",
+   "pos": "loc.",
+   "note": "rafforza e aggiunge",
+   "ex": "Quīn etiam flēvit.",
+   "ex_it": "Anzi, pianse persino."
+  },
+  {
+   "w": "dumtaxat",
+   "it": "soltanto, almeno; per quanto",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Hāc dumtaxat rē.",
+   "ex_it": "Soltanto in questo."
+  }
+ ],
+ "grammar": {
+  "title": "I tre tipi di periodo ipotetico",
+  "text": "Il periodo ipotetico è formato da due parti: la PROTASI (la condizione, introdotta da sī «se», nisi/nī «se non», sīn «se invece») e l'APODOSI (la conseguenza, la frase reggente). Il latino distingue tre tipi:\n\n1) DELLA REALTÀ (o dell'oggettività): l'ipotesi è presentata come un fatto. Protasi e apodosi all'INDICATIVO. Sī hoc dīcis, errās = se dici questo, sbagli. Si traduce in italiano con l'indicativo.\n\n2) DELLA POSSIBILITÀ (o dell'eventualità): l'ipotesi è possibile ma non attuale. Protasi e apodosi al CONGIUNTIVO PRESENTE (o perfetto). Sī hoc dīcās, errēs = se dicessi questo, sbaglieresti (ma potresti dirlo). In italiano: congiuntivo imperfetto + condizionale presente.\n\n3) DELL'IRREALTÀ: l'ipotesi è contraria ai fatti. Nel presente si usa il CONGIUNTIVO IMPERFETTO in entrambe le parti: sī hoc dīcerēs, errārēs = se dicessi questo (ma non lo dici), sbaglieresti. Nel passato il CONGIUNTIVO PIUCCHEPERFETTO: sī hoc dīxissēs, errāvissēs = se avessi detto questo, avresti sbagliato. In italiano: congiuntivo imperfetto/trapassato + condizionale presente/passato.\n\nConnettivi utili: nisi (se non, a meno che), sīn (se invece), sīve … sīve (sia che … sia che). Spesso le parti possono essere «miste» (una reale, l'altra no): conta sempre il modo e il tempo del verbo di ciascuna.",
+  "table": {
+   "head": [
+    "Tipo",
+    "Protasi (sī…)",
+    "Apodosi",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "1. Realtà",
+     "indicativo",
+     "indicativo",
+     "sī hoc dīcis, errās"
+    ],
+    [
+     "2. Possibilità",
+     "cong. presente",
+     "cong. presente",
+     "sī dīcās, errēs"
+    ],
+    [
+     "3a. Irrealtà (pres.)",
+     "cong. imperfetto",
+     "cong. imperfetto",
+     "sī dīcerēs, errārēs"
+    ],
+    [
+     "3b. Irrealtà (pass.)",
+     "cong. piuccheperf.",
+     "cong. piuccheperf.",
+     "sī dīxissēs, errāvissēs"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Sī vīs pācem, parā bellum.",
+    "it": "Se vuoi la pace, prepara la guerra. (realtà)"
+   },
+   {
+    "t": "Sī hoc dīcat, omnēs rīdeant.",
+    "it": "Se dicesse questo, tutti riderebbero. (possibilità)"
+   },
+   {
+    "t": "Sī dīves essem, tē adiuvārem.",
+    "it": "Se fossi ricco, ti aiuterei. (irrealtà presente)"
+   },
+   {
+    "t": "Sī vēnissēs, mē vīdissēs.",
+    "it": "Se fossi venuto, mi avresti visto. (irrealtà passato)"
+   },
+   {
+    "t": "Nisi fallor, iam advēnit.",
+    "it": "Se non m'inganno, è già arrivato."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: sī vēnisset…",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Quīntus",
+    "t": "Sī dux adest, salvī sumus.",
+    "it": "Se il comandante è qui, siamo salvi. (realtà)"
+   },
+   {
+    "s": "B",
+    "name": "Pūblius",
+    "t": "At sī abesset, quid facerēmus?",
+    "it": "Ma se fosse assente, cosa faremmo? (irrealtà presente)"
+   },
+   {
+    "s": "A",
+    "name": "Quīntus",
+    "t": "Sī hostēs venīrent, fortiter resisterēmus.",
+    "it": "Se venissero i nemici, resisteremmo con coraggio."
+   },
+   {
+    "s": "B",
+    "name": "Pūblius",
+    "t": "Nisi fallor, iam appropinquant.",
+    "it": "Se non m'inganno, già si avvicinano."
+   },
+   {
+    "s": "A",
+    "name": "Quīntus",
+    "t": "Sī herī discessissēmus, nunc tūtī essēmus.",
+    "it": "Se fossimo partiti ieri, ora saremmo al sicuro."
+   },
+   {
+    "s": "B",
+    "name": "Pūblius",
+    "t": "Paenitet mē morae; sed quod factum est, factum est.",
+    "it": "Mi pento dell'indugio; ma ciò che è fatto è fatto."
+   },
+   {
+    "s": "A",
+    "name": "Quīntus",
+    "t": "Praestat pugnāre quam fugere.",
+    "it": "È meglio combattere che fuggire."
+   },
+   {
+    "s": "B",
+    "name": "Pūblius",
+    "t": "Ita: sī fortēs erimus, fortūna nōs iuvābit.",
+    "it": "Sì: se saremo coraggiosi, la fortuna ci aiuterà."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Sī vīs amārī, amā.",
+   "it": "Se vuoi essere amato, ama."
+  },
+  {
+   "t": "Sī tacuissēs, philosophus mānsissēs.",
+   "it": "Se avessi taciuto, saresti rimasto un filosofo."
+  },
+  {
+   "t": "Sī Deus prō nōbīs, quis contrā nōs?",
+   "it": "Se Dio è con noi, chi è contro di noi?"
+  },
+  {
+   "t": "Nisi caveās, cadēs.",
+   "it": "Se non stai attento, cadrai."
+  },
+  {
+   "t": "Praestat invidōs habēre quam miserēscī.",
+   "it": "È meglio essere invidiati che compatiti."
+  },
+  {
+   "t": "Quod sī…",
+   "it": "Che se poi…"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Come si chiamano le due parti del periodo ipotetico?",
+   "a": "La protasi (la condizione, con sī) e l'apodosi (la conseguenza, la reggente)."
+  },
+  {
+   "q": "Che modo usa il periodo ipotetico della realtà?",
+   "a": "L'indicativo in entrambe le parti (sī hoc dīcis, errās)."
+  },
+  {
+   "q": "Che modo/tempi usa il tipo della possibilità?",
+   "a": "Il congiuntivo presente (o perfetto) in entrambe le parti (sī dīcās, errēs)."
+  },
+  {
+   "q": "Come si esprime l'irrealtà nel presente e nel passato?",
+   "a": "Presente: congiuntivo imperfetto (sī dīcerēs, errārēs); passato: congiuntivo piuccheperfetto (sī dīxissēs, errāvissēs)."
+  },
+  {
+   "q": "Che cosa significano «nisi» e «sīn»?",
+   "a": "nisi = «se non, a meno che»; sīn = «se invece, ma se»."
+  },
+  {
+   "q": "Traduci: «Sī hoc scīrem, tibi dīcerem.»",
+   "a": "Se sapessi questo, te lo direi. (irrealtà presente)"
+  },
+  {
+   "q": "Traduci: «Sī pācem petīvissent, eam habuissent.»",
+   "a": "Se avessero chiesto la pace, l'avrebbero avuta. (irrealtà passato)"
+  },
+  {
+   "q": "Di che tipo è «Sī id facis, bene facis», e come lo traduci?",
+   "a": "Della realtà: «Se fai questo, fai bene» (indicativo)."
+  }
+ ],
+ "tip": "Per capire un periodo ipotetico, guarda il MODO dei verbi: indicativo → realtà (se…, allora, al presente/passato di fatto); congiuntivo presente → possibilità (se mai…); congiuntivo imperfetto/piuccheperfetto → irrealtà (se fosse… / se fosse stato…). È il «termometro» che ti dice quanto l'autore crede a quell'ipotesi."
+}

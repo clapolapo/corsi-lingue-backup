@@ -1,0 +1,586 @@
+{
+ "n": 34,
+ "title": "Gerundio e gerundivo",
+ "intro": "Due forme gemelle e facili da confondere. Il GERUNDIO è un sostantivo verbale neutro, di significato attivo, che declina il verbo nei casi obliqui: amandī (di amare), amandō (ad/con l'amare), ad amandum (per amare). Il GERUNDIVO è invece un aggettivo verbale passivo in -ndus, -nda, -ndum («da amare»), che concorda con un nome e serve soprattutto per esprimere l'OBBLIGO: «urbs dēfendenda est» = la città deve essere difesa.",
+ "words": [
+  {
+   "w": "discō, discere, didicī",
+   "it": "imparare, apprendere",
+   "pos": "v. (3ª)",
+   "note": "«cupidus discendī» = desideroso di imparare",
+   "ex": "Discendō proficimus.",
+   "ex_it": "Imparando progrediamo."
+  },
+  {
+   "w": "ēdiscō, ēdiscere, ēdidicī",
+   "it": "imparare a memoria",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Versūs ēdiscit.",
+   "ex_it": "Impara a memoria i versi."
+  },
+  {
+   "w": "perdiscō, perdiscere, perdidicī",
+   "it": "imparare a fondo",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Artem perdidicit.",
+   "ex_it": "Imparò a fondo l'arte."
+  },
+  {
+   "w": "repetō, repetere, repetīvī, repetītus",
+   "it": "ripetere, ripassare; ritornare a; reclamare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Eadem saepe repetit.",
+   "ex_it": "Ripete spesso le stesse cose."
+  },
+  {
+   "w": "exerceō, exercēre, exercuī, exercitus",
+   "it": "esercitare, allenare; praticare",
+   "pos": "v. (2ª)",
+   "note": "«sē exercēre» = allenarsi",
+   "ex": "Corpus exercendum est.",
+   "ex_it": "Il corpo va allenato."
+  },
+  {
+   "w": "imitor, imitārī, imitātus sum",
+   "it": "imitare, riprodurre",
+   "pos": "v. dep. (1ª)",
+   "note": "",
+   "ex": "Maiōrēs imitārī dēbēmus.",
+   "ex_it": "Dobbiamo imitare gli antenati."
+  },
+  {
+   "w": "aemulor, aemulārī, aemulātus sum",
+   "it": "emulare, gareggiare con; invidiare",
+   "pos": "v. dep. (1ª)",
+   "note": "+ acc./dat.",
+   "ex": "Virtūtem eius aemulātur.",
+   "ex_it": "Emula il suo valore."
+  },
+  {
+   "w": "corrigō, corrigere, corrēxī, corrēctus",
+   "it": "correggere, raddrizzare, riformare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Errōrēs corrigendī sunt.",
+   "ex_it": "Gli errori vanno corretti."
+  },
+  {
+   "w": "ēmendō, ēmendāre",
+   "it": "emendare, correggere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Librum ēmendāvit.",
+   "ex_it": "Corresse il libro."
+  },
+  {
+   "w": "reprehendō, reprehendere, reprehendī",
+   "it": "biasimare, criticare, riprendere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Eum reprehendendum cēnseō.",
+   "ex_it": "Ritengo che vada biasimato."
+  },
+  {
+   "w": "castīgō, castīgāre",
+   "it": "correggere, rimproverare, castigare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Puerōs castīgat.",
+   "ex_it": "Rimprovera i ragazzi."
+  },
+  {
+   "w": "cohortor, cohortārī, cohortātus sum",
+   "it": "esortare, incoraggiare (con forza)",
+   "pos": "v. dep. (1ª)",
+   "note": "",
+   "ex": "Mīlitēs cohortātus est.",
+   "ex_it": "Incoraggiò i soldati."
+  },
+  {
+   "w": "ērudiō, ērudīre",
+   "it": "istruire, educare, formare",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Līberōs ērudit.",
+   "ex_it": "Istruisce i figli."
+  },
+  {
+   "w": "īnfōrmō, īnfōrmāre",
+   "it": "formare, plasmare; istruire",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Animōs īnfōrmat.",
+   "ex_it": "Plasma gli animi."
+  },
+  {
+   "w": "fingō, fingere, fīnxī, fictus",
+   "it": "plasmare, modellare; immaginare; fingere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Ex argillā fingit.",
+   "ex_it": "Modella dall'argilla."
+  },
+  {
+   "w": "effingō, effingere, effīnxī",
+   "it": "ritrarre, riprodurre, raffigurare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Ōris speciem effinxit.",
+   "ex_it": "Riprodusse i lineamenti del volto."
+  },
+  {
+   "w": "pingō, pingere, pīnxī, pictus",
+   "it": "dipingere, raffigurare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Tabulam pingit.",
+   "ex_it": "Dipinge un quadro."
+  },
+  {
+   "w": "sculpō, sculpere, sculpsī, sculptus",
+   "it": "scolpire, incidere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Marmor sculpit.",
+   "ex_it": "Scolpisce il marmo."
+  },
+  {
+   "w": "compōnō, compōnere, composuī, compositus",
+   "it": "comporre, mettere insieme; sistemare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Carmen composuit.",
+   "ex_it": "Compose un carme."
+  },
+  {
+   "w": "recitō, recitāre",
+   "it": "recitare, leggere ad alta voce",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Versūs recitāvit.",
+   "ex_it": "Recitò i versi."
+  },
+  {
+   "w": "interpretor, interpretārī, interpretātus sum",
+   "it": "interpretare, spiegare, tradurre",
+   "pos": "v. dep. (1ª)",
+   "note": "",
+   "ex": "Somnium interpretātus est.",
+   "ex_it": "Interpretò il sogno."
+  },
+  {
+   "w": "explicō, explicāre",
+   "it": "spiegare, chiarire; svolgere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Rem clārē explicāvit.",
+   "ex_it": "Spiegò chiaramente la cosa."
+  },
+  {
+   "w": "ēnārrō, ēnārrāre",
+   "it": "esporre per esteso, raccontare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Omnia ēnārrāvit.",
+   "ex_it": "Raccontò ogni cosa."
+  },
+  {
+   "w": "dēscrībō, dēscrībere, dēscrīpsī, dēscrīptus",
+   "it": "descrivere; trascrivere; assegnare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Locum dēscrīpsit.",
+   "ex_it": "Descrisse il luogo."
+  },
+  {
+   "w": "disciplīna, -ae",
+   "it": "disciplina, insegnamento; dottrina",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Disciplīnae studet.",
+   "ex_it": "Si dedica allo studio."
+  },
+  {
+   "w": "doctrīna, -ae",
+   "it": "dottrina, cultura, erudizione",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Vir magnā doctrīnā.",
+   "ex_it": "Un uomo di grande cultura."
+  },
+  {
+   "w": "ēruditiō, ēruditiōnis",
+   "it": "erudizione, istruzione",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Ēruditiōne praestat.",
+   "ex_it": "Eccelle per erudizione."
+  },
+  {
+   "w": "artificium, -ī",
+   "it": "arte, tecnica, abilità; artificio",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Summō artificiō factum.",
+   "ex_it": "Fatto con somma abilità."
+  },
+  {
+   "w": "exercitātiō, exercitātiōnis",
+   "it": "esercizio, pratica, allenamento",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Exercitātiōne discitur.",
+   "ex_it": "Si impara con la pratica."
+  },
+  {
+   "w": "cōnsuētūdō, cōnsuētūdinis",
+   "it": "abitudine, consuetudine; rapporto",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Cōnsuētūdō altera nātūra.",
+   "ex_it": "L'abitudine è una seconda natura."
+  },
+  {
+   "w": "praeceptum, -ī",
+   "it": "precetto, insegnamento, regola",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Praecepta magistrī.",
+   "ex_it": "Gli insegnamenti del maestro."
+  },
+  {
+   "w": "documentum, -ī",
+   "it": "insegnamento, esempio; prova",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Documentō esse.",
+   "ex_it": "Essere di esempio (monito)."
+  },
+  {
+   "w": "institūtum, -ī",
+   "it": "istituzione, usanza; proposito, principio",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Mōrēs et īnstitūta.",
+   "ex_it": "Costumi e istituzioni."
+  },
+  {
+   "w": "indolēs, indolis",
+   "it": "indole, natura, disposizione naturale",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Bonā indole praeditus.",
+   "ex_it": "Dotato di buona indole."
+  },
+  {
+   "w": "mūnus, mūneris",
+   "it": "compito, incarico, dovere; dono; spettacolo",
+   "pos": "n.n.",
+   "note": "3ª decl.",
+   "ex": "Mūnus suum implēvit.",
+   "ex_it": "Adempì il proprio compito."
+  },
+  {
+   "w": "magisterium, -ī",
+   "it": "insegnamento, magistero, direzione",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Magisterium suscēpit.",
+   "ex_it": "Assunse l'insegnamento."
+  },
+  {
+   "w": "tīrōcinium, -ī",
+   "it": "apprendistato, prime armi, inesperienza",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Tīrōcinium pōnere.",
+   "ex_it": "Fare il proprio tirocinio."
+  },
+  {
+   "w": "rudīmentum, -ī",
+   "it": "primo elemento, rudimento",
+   "pos": "n.n.",
+   "note": "spesso al plurale",
+   "ex": "Rudīmenta discit.",
+   "ex_it": "Impara i primi rudimenti."
+  },
+  {
+   "w": "grātiā (+ gen.)",
+   "it": "allo scopo di, per (posposto)",
+   "pos": "prep.",
+   "note": "«discendī grātiā» = per imparare",
+   "ex": "Pācis grātiā vēnit.",
+   "ex_it": "Venne per la pace."
+  },
+  {
+   "w": "causā (+ gen.)",
+   "it": "allo scopo di, a causa di (posposto)",
+   "pos": "prep.",
+   "note": "«videndī causā» = per vedere",
+   "ex": "Honōris causā.",
+   "ex_it": "A titolo d'onore."
+  },
+  {
+   "w": "idōneus, -a, -um",
+   "it": "adatto, idoneo, opportuno",
+   "pos": "agg.",
+   "note": "+ dat. o ad",
+   "ex": "Locus castrīs idōneus.",
+   "ex_it": "Un luogo adatto all'accampamento."
+  },
+  {
+   "w": "aptus, -a, -um",
+   "it": "adatto, idoneo; connesso",
+   "pos": "agg.",
+   "note": "+ dat. o ad",
+   "ex": "Tempus aptum rēbus gerendīs.",
+   "ex_it": "Un tempo adatto all'agire."
+  },
+  {
+   "w": "parātus, -a, -um",
+   "it": "pronto, preparato, disposto",
+   "pos": "part./agg.",
+   "note": "+ ad o inf.",
+   "ex": "Ad omnia parātus.",
+   "ex_it": "Pronto a tutto."
+  },
+  {
+   "w": "prōmptus, -a, -um",
+   "it": "pronto, disposto, deciso",
+   "pos": "part./agg.",
+   "note": "«in prōmptū» = a portata di mano",
+   "ex": "Prōmptus ad pugnam.",
+   "ex_it": "Pronto alla battaglia."
+  },
+  {
+   "w": "necessārius, -a, -um",
+   "it": "necessario, inevitabile; (sost.) parente, amico",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Rēs necessāria est.",
+   "ex_it": "È una cosa necessaria."
+  },
+  {
+   "w": "assiduē",
+   "it": "assiduamente, di continuo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Assiduē labōrat.",
+   "ex_it": "Lavora di continuo."
+  },
+  {
+   "w": "nāviter",
+   "it": "alacremente, con impegno",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Nāviter ēgit.",
+   "ex_it": "Agì con impegno."
+  },
+  {
+   "w": "impigrē",
+   "it": "attivamente, senza indugio",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Impigrē pārēbant.",
+   "ex_it": "Obbedivano prontamente."
+  },
+  {
+   "w": "strēnuē",
+   "it": "con energia, vigorosamente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Strēnuē restitit.",
+   "ex_it": "Resistette con energia."
+  },
+  {
+   "w": "scītē",
+   "it": "con abilità, con garbo, abilmente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Scītē factum.",
+   "ex_it": "Fatto con abilità."
+  }
+ ],
+ "grammar": {
+  "title": "Gerundio (sostantivo) e gerundivo (aggettivo)",
+  "text": "IL GERUNDIO è un sostantivo verbale neutro singolare, di significato ATTIVO. Esiste solo nei casi obliqui (manca il nominativo, al cui posto sta l'infinito): genitivo amandī (di amare), dativo amandō, accusativo (solo con preposizione) ad amandum, ablativo amandō. Usi tipici: genitivo retto da un nome o aggettivo (ars scrībendī = l'arte di scrivere; cupidus discendī = desideroso di imparare); accusativo con ad per lo SCOPO (ad discendum = per imparare); ablativo strumentale (docendō discimus = insegnando impariamo). Lo scopo si esprime anche col genitivo del gerundio + causā/grātiā (vidēndī causā = per vedere).\n\nIL GERUNDIVO è un aggettivo verbale in -ndus, -nda, -ndum, di significato PASSIVO («che deve/può essere …», «da …»): amandus = da amare; legendus = da leggere. Concorda in genere, numero e caso con un nome. Due usi fondamentali:\n(1) Al posto del gerundio + oggetto (costruzione del gerundivo): invece di «ad urbem capiendum» si dice «ad urbem capiendam» (il gerundivo concorda con urbem). È la forma preferita quando c'è un oggetto diretto.\n(2) PASSIVO PERIFRASTICO (gerundivo + sum): esprime necessità o dovere. Urbs dēfendenda est = la città deve essere difesa; haec facienda sunt = queste cose devono essere fatte. Chi deve compiere l'azione va in DATIVO (dativo d'agente): mihi labōrandum est = io devo lavorare; omnibus moriendum est = tutti devono morire.",
+  "table": {
+   "head": [
+    "Forma",
+    "Esempio",
+    "Uso / traduzione"
+   ],
+   "rows": [
+    [
+     "Gerundio gen.",
+     "amandī",
+     "di amare (ars amandī)"
+    ],
+    [
+     "Gerundio acc.",
+     "ad amandum",
+     "per amare (scopo)"
+    ],
+    [
+     "Gerundio abl.",
+     "amandō",
+     "amando, con l'amare"
+    ],
+    [
+     "Gen. + causā",
+     "videndī causā",
+     "per vedere"
+    ],
+    [
+     "Gerundivo (agg.)",
+     "urbs capienda",
+     "la città da prendere"
+    ],
+    [
+     "Perifrastica pass.",
+     "urbs capienda est",
+     "la città deve essere presa"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Ars amandī, ars vīvendī.",
+    "it": "L'arte di amare, l'arte di vivere."
+   },
+   {
+    "t": "Docendō discimus.",
+    "it": "Insegnando impariamo."
+   },
+   {
+    "t": "Lēgātī ad pācem petendam missī sunt.",
+    "it": "Furono mandati ambasciatori a chiedere la pace. (gerundivo)"
+   },
+   {
+    "t": "Carthāgō dēlenda est.",
+    "it": "Cartagine deve essere distrutta. (perifrastica passiva)"
+   },
+   {
+    "t": "Mihi nunc labōrandum est.",
+    "it": "Ora io devo lavorare. (dativo d'agente)"
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: dē discendō",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Discipulus",
+    "t": "Magister, cūr tam multa discenda sunt?",
+    "it": "Maestro, perché bisogna imparare tante cose?"
+   },
+   {
+    "s": "B",
+    "name": "Magister",
+    "t": "Quia discendō animus alitur et crēscit.",
+    "it": "Perché imparando l'animo si nutre e cresce."
+   },
+   {
+    "s": "A",
+    "name": "Discipulus",
+    "t": "Sed ars scrībendī difficilis mihi vidētur.",
+    "it": "Ma l'arte di scrivere mi sembra difficile."
+   },
+   {
+    "s": "B",
+    "name": "Magister",
+    "t": "Exercitātiōne vincitur: tibi cotīdiē scrībendum est.",
+    "it": "Si vince con la pratica: devi scrivere ogni giorno."
+   },
+   {
+    "s": "A",
+    "name": "Discipulus",
+    "t": "Ergō legendī causā veniō, nōn lūdendī.",
+    "it": "Dunque vengo per leggere, non per giocare."
+   },
+   {
+    "s": "B",
+    "name": "Magister",
+    "t": "Rēctē. Maiōrēs nōbīs imitandī sunt.",
+    "it": "Giusto. Dobbiamo imitare gli antenati."
+   },
+   {
+    "s": "A",
+    "name": "Discipulus",
+    "t": "Quid prīmum mihi faciendum est?",
+    "it": "Che cosa devo fare per prima cosa?"
+   },
+   {
+    "s": "B",
+    "name": "Magister",
+    "t": "Ad bene dīcendum, prius bene cōgitandum est.",
+    "it": "Per parlare bene, prima bisogna pensare bene."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Carthāgō dēlenda est.",
+   "it": "Cartagine deve essere distrutta."
+  },
+  {
+   "t": "Docendō discitur.",
+   "it": "Si impara insegnando."
+  },
+  {
+   "t": "Modus vīvendī.",
+   "it": "Un modo di vivere (accordo di convivenza)."
+  },
+  {
+   "t": "Ad referendum.",
+   "it": "Da riferire (per una decisione da prendere)."
+  },
+  {
+   "t": "Mūtātīs mūtandīs.",
+   "it": "Cambiate le cose da cambiare."
+  },
+  {
+   "t": "Dē gustibus nōn est disputandum.",
+   "it": "Sui gusti non si deve discutere."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Che cos'è il gerundio e in quali casi esiste?",
+   "a": "Un sostantivo verbale neutro di senso attivo, solo nei casi obliqui: gen. -ndī, dat. -ndō, acc. (con ad) -ndum, abl. -ndō (manca il nominativo)."
+  },
+  {
+   "q": "Che cos'è il gerundivo e che significato ha?",
+   "a": "Un aggettivo verbale in -ndus, -nda, -ndum, di significato passivo («da …», «che deve essere …»), che concorda con un nome."
+  },
+  {
+   "q": "Come si esprime lo scopo con il gerundio?",
+   "a": "Con «ad + accusativo» del gerundio (ad discendum) o con il genitivo + «causā/grātiā» (discendī causā)."
+  },
+  {
+   "q": "Che cos'è il passivo perifrastico e che idea esprime?",
+   "a": "Gerundivo + sum; esprime necessità/dovere: «urbs dēfendenda est» = la città deve essere difesa."
+  },
+  {
+   "q": "In che caso va chi deve compiere l'azione nel passivo perifrastico?",
+   "a": "In dativo (dativo d'agente): «mihi faciendum est» = io devo fare."
+  },
+  {
+   "q": "Perché si dice «ad urbem capiendam» e non «ad urbem capiendum»?",
+   "a": "Perché, in presenza di un oggetto, si usa il gerundivo, che concorda con il nome (urbem, femminile): capiendam."
+  },
+  {
+   "q": "Traduci: «Tempus est legendī.» e «Haec facienda sunt.»",
+   "a": "È tempo di leggere; Queste cose devono essere fatte."
+  },
+  {
+   "q": "Traduci: «Omnibus moriendum est.»",
+   "a": "Tutti devono morire."
+  }
+ ],
+ "tip": "Il suffisso -nd- è la spia comune. Se è un neutro singolare senza un nome con cui concordare (amandī, ad discendum, docendō) → gerundio (sostantivo: «il fare»). Se concorda con un nome (urbs dēlenda, librī legendī) → gerundivo (aggettivo passivo: «da…»); e con «est/sunt» esprime il dovere («deve essere…»), con l'agente in dativo."
+}

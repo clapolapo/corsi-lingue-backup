@@ -1,0 +1,587 @@
+{
+ "n": 31,
+ "title": "Proposizioni finali e consecutive",
+ "intro": "Due proposizioni che si somigliano nella forma (ut + congiuntivo) ma dicono cose opposte. La FINALE esprime lo SCOPO («vengo PER vederti»): ut / nē + congiuntivo. La CONSECUTIVA esprime l'EFFETTO, la conseguenza («è così forte CHE vince sempre»): ut / ut nōn + congiuntivo, di solito annunciata nella reggente da tam, ita, sīc, tantus, tālis, adeō. La spia che le distingue è la negazione: nē per la finale, ut nōn per la consecutiva.",
+ "words": [
+  {
+   "w": "quō (+ cong.)",
+   "it": "affinché (con comparativo)",
+   "pos": "cong. finale",
+   "note": "«quō facilius» = affinché più facilmente",
+   "ex": "Tacuit quō facilius audīret.",
+   "ex_it": "Tacque per udire più facilmente."
+  },
+  {
+   "w": "nēve / neu",
+   "it": "e affinché non, e che non",
+   "pos": "cong.",
+   "note": "coordina una seconda finale negativa",
+   "ex": "Monuit ut venīrent nēve timērent.",
+   "ex_it": "Li avvertì di venire e di non temere."
+  },
+  {
+   "w": "dummodo",
+   "it": "purché, a patto che",
+   "pos": "cong.",
+   "note": "+ cong.; neg. dummodo nē",
+   "ex": "Veniam, dummodo tū maneās.",
+   "ex_it": "Verrò, purché tu resti."
+  },
+  {
+   "w": "modo (ut)",
+   "it": "purché (restrittivo)",
+   "pos": "cong.",
+   "note": "+ cong.",
+   "ex": "Fīat, modo ut iūstum sit.",
+   "ex_it": "Si faccia, purché sia giusto."
+  },
+  {
+   "w": "ēnītor, ēnītī, ēnīsus sum",
+   "it": "sforzarsi, adoperarsi",
+   "pos": "v. dep. (3ª)",
+   "note": "«ēnītī ut»",
+   "ex": "Ēnītitur ut vincat.",
+   "ex_it": "Si sforza di vincere."
+  },
+  {
+   "w": "mōlior, mōlīrī, mōlītus sum",
+   "it": "mettere in opera con sforzo; macchinare",
+   "pos": "v. dep. (4ª)",
+   "note": "",
+   "ex": "Novās rēs mōlītur.",
+   "ex_it": "Trama una rivoluzione."
+  },
+  {
+   "w": "comparō, comparāre",
+   "it": "procurare, allestire; paragonare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Classem comparāvit.",
+   "ex_it": "Allestì una flotta."
+  },
+  {
+   "w": "praeparō, praeparāre",
+   "it": "preparare in anticipo, predisporre",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Omnia praeparāta erant.",
+   "ex_it": "Tutto era stato predisposto."
+  },
+  {
+   "w": "īnstruō, īnstruere, īnstrūxī, īnstrūctus",
+   "it": "allestire, schierare; istruire, fornire",
+   "pos": "v. (3ª)",
+   "note": "«aciem īnstruere»",
+   "ex": "Aciem īnstrūxit ut pugnāret.",
+   "ex_it": "Schierò l'esercito per combattere."
+  },
+  {
+   "w": "adōrnō, adōrnāre",
+   "it": "allestire, equipaggiare; abbellire",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Nāvēs adōrnāvit.",
+   "ex_it": "Equipaggiò le navi."
+  },
+  {
+   "w": "impetrō, impetrāre",
+   "it": "ottenere (ciò che si chiede)",
+   "pos": "v. (1ª)",
+   "note": "«impetrāre ut»",
+   "ex": "Ā cōnsule impetrāvit ut venīret.",
+   "ex_it": "Ottenne dal console che venisse."
+  },
+  {
+   "w": "prōcūrō, prōcūrāre",
+   "it": "provvedere, aver cura di; amministrare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Rēs prōcūrat.",
+   "ex_it": "Si occupa degli affari."
+  },
+  {
+   "w": "expediō, expedīre",
+   "it": "sbrigare, preparare; liberare, spiegare",
+   "pos": "v. (4ª)",
+   "note": "«expedit» = conviene",
+   "ex": "Rem expedīvit.",
+   "ex_it": "Sbrigò la faccenda."
+  },
+  {
+   "w": "apparō, apparāre",
+   "it": "allestire, apprestare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Bellum apparat.",
+   "ex_it": "Prepara la guerra."
+  },
+  {
+   "w": "māchinor, māchinārī, māchinātus sum",
+   "it": "macchinare, tramare, escogitare",
+   "pos": "v. dep. (1ª)",
+   "note": "",
+   "ex": "Dolum māchinātus est.",
+   "ex_it": "Ordì un inganno."
+  },
+  {
+   "w": "perturbō, perturbāre",
+   "it": "sconvolgere, turbare, scompigliare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Ōrdinēs perturbātī sunt.",
+   "ex_it": "Le file furono scompigliate."
+  },
+  {
+   "w": "commoveō, commovēre, commōvī, commōtus",
+   "it": "smuovere, turbare, commuovere",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Nūllā rē commovētur.",
+   "ex_it": "Non si lascia turbare da nulla."
+  },
+  {
+   "w": "incitō, incitāre",
+   "it": "incitare, spingere, aizzare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Equum incitāvit.",
+   "ex_it": "Spronò il cavallo."
+  },
+  {
+   "w": "excitō, excitāre",
+   "it": "svegliare; suscitare; erigere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Tumultum excitāvit.",
+   "ex_it": "Suscitò un tumulto."
+  },
+  {
+   "w": "permoveō, permovēre, permōvī, permōtus",
+   "it": "smuovere profondamente, indurre",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Precibus permōtus est.",
+   "ex_it": "Fu mosso dalle preghiere."
+  },
+  {
+   "w": "impediō, impedīre",
+   "it": "impedire, ostacolare, intralciare",
+   "pos": "v. (4ª)",
+   "note": "«impedīre nē / quōminus»",
+   "ex": "Nix iter impedīvit.",
+   "ex_it": "La neve ostacolò il cammino."
+  },
+  {
+   "w": "retardō, retardāre",
+   "it": "ritardare, rallentare, trattenere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Hostēs retardāvit.",
+   "ex_it": "Rallentò i nemici."
+  },
+  {
+   "w": "obstō, obstāre, obstitī",
+   "it": "ostacolare, opporsi, essere d'intralcio",
+   "pos": "v. (1ª)",
+   "note": "+ dat.; «obstāre quōminus»",
+   "ex": "Nihil obstat quōminus eās.",
+   "ex_it": "Niente ti impedisce di andare."
+  },
+  {
+   "w": "resistō, resistere, restitī",
+   "it": "resistere, opporsi; fermarsi",
+   "pos": "v. (3ª)",
+   "note": "+ dat.",
+   "ex": "Hostibus restitērunt.",
+   "ex_it": "Resistettero ai nemici."
+  },
+  {
+   "w": "temptō, temptāre",
+   "it": "tentare, provare; mettere alla prova, insidiare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Omnia temptāvit.",
+   "ex_it": "Tentò ogni cosa."
+  },
+  {
+   "w": "nāvō, nāvāre",
+   "it": "svolgere con impegno; «operam nāvāre» = darsi da fare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Operam reī pūblicae nāvāvit.",
+   "ex_it": "Si prodigò per lo Stato."
+  },
+  {
+   "w": "ēventus, -ūs",
+   "it": "esito, risultato; evento",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Ēventus docuit.",
+   "ex_it": "L'esito (lo) dimostrò."
+  },
+  {
+   "w": "effectus, -ūs",
+   "it": "effetto, risultato, esecuzione",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Sine effectū.",
+   "ex_it": "Senza risultato."
+  },
+  {
+   "w": "prōpositum, -ī",
+   "it": "proposito, intenzione, scopo",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "In prōpositō mānsit.",
+   "ex_it": "Restò fermo nel proposito."
+  },
+  {
+   "w": "mēta, -ae",
+   "it": "meta, traguardo; termine, limite",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Ad mētam pervēnit.",
+   "ex_it": "Giunse al traguardo."
+  },
+  {
+   "w": "cōnātus, -ūs",
+   "it": "tentativo, sforzo",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Cōnātūs eius irritī fuērunt.",
+   "ex_it": "I suoi tentativi furono vani."
+  },
+  {
+   "w": "nīsus, -ūs",
+   "it": "sforzo, slancio, impegno",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Magnō nīsū.",
+   "ex_it": "Con grande sforzo."
+  },
+  {
+   "w": "opera, -ae",
+   "it": "opera, lavoro, impegno; manovalanza",
+   "pos": "n.f.",
+   "note": "«operam dare» = impegnarsi",
+   "ex": "Operam dat ut discat.",
+   "ex_it": "Si impegna per imparare."
+  },
+  {
+   "w": "negōtium, -ī",
+   "it": "affare, occupazione; difficoltà, impiccio",
+   "pos": "n.n.",
+   "note": "«negōtium dare» = incaricare",
+   "ex": "Magnum negōtium suscēpit.",
+   "ex_it": "Si assunse un grosso impegno."
+  },
+  {
+   "w": "difficultās, difficultātis",
+   "it": "difficoltà, ostacolo",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Magnae difficultātēs erant.",
+   "ex_it": "C'erano grandi difficoltà."
+  },
+  {
+   "w": "facultās, facultātis",
+   "it": "possibilità, facoltà; mezzi, risorse",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Facultās data est.",
+   "ex_it": "Fu data la possibilità."
+  },
+  {
+   "w": "potestās, potestātis",
+   "it": "potere, facoltà; magistratura",
+   "pos": "n.f.",
+   "note": "«potestātem facere» = dare licenza",
+   "ex": "In eius potestāte est.",
+   "ex_it": "È in suo potere."
+  },
+  {
+   "w": "cōpia, -ae",
+   "it": "abbondanza; possibilità; (pl.) truppe",
+   "pos": "n.f.",
+   "note": "cōpiam facere = dare occasione",
+   "ex": "Cōpiam pugnandī dedit.",
+   "ex_it": "Diede occasione di combattere."
+  },
+  {
+   "w": "ānsa, -ae",
+   "it": "ansa, manico; occasione, appiglio",
+   "pos": "n.f.",
+   "note": "«ānsam dare» = dare pretesto",
+   "ex": "Ānsam reprehēnsiōnis dedit.",
+   "ex_it": "Diede appiglio alla critica."
+  },
+  {
+   "w": "exemplum, -ī",
+   "it": "esempio, modello; precedente",
+   "pos": "n.n.",
+   "note": "«exemplī grātiā» = per esempio",
+   "ex": "Exemplō est omnibus.",
+   "ex_it": "È d'esempio a tutti."
+  },
+  {
+   "w": "usque",
+   "it": "fino a, ininterrottamente",
+   "pos": "avv./prep.",
+   "note": "«usque adeō» = a tal punto",
+   "ex": "Usque ad mortem.",
+   "ex_it": "Fino alla morte."
+  },
+  {
+   "w": "tantopere",
+   "it": "tanto, a tal punto, così fortemente",
+   "pos": "avv.",
+   "note": "correlativo di quantopere",
+   "ex": "Cūr tantopere gaudēs?",
+   "ex_it": "Perché gioisci tanto?"
+  },
+  {
+   "w": "tāliter",
+   "it": "in tal modo, così",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Tāliter respondit ut placēret.",
+   "ex_it": "Rispose in modo tale da piacere."
+  },
+  {
+   "w": "quoad",
+   "it": "fino a che; per quanto, finché",
+   "pos": "cong.",
+   "note": "",
+   "ex": "Mānsit quoad potuit.",
+   "ex_it": "Restò finché poté."
+  },
+  {
+   "w": "quātenus",
+   "it": "fino a che punto; in quanto",
+   "pos": "avv./cong.",
+   "note": "",
+   "ex": "Vidē quātenus prōgredī possīs.",
+   "ex_it": "Vedi fin dove puoi arrivare."
+  },
+  {
+   "w": "prope",
+   "it": "quasi; vicino",
+   "pos": "avv./prep.",
+   "note": "",
+   "ex": "Prope factum est.",
+   "ex_it": "Per poco non accadde."
+  },
+  {
+   "w": "fermē",
+   "it": "quasi, pressappoco; di solito",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Fermē omnēs.",
+   "ex_it": "Quasi tutti."
+  },
+  {
+   "w": "omnīnō",
+   "it": "del tutto, assolutamente; in tutto",
+   "pos": "avv.",
+   "note": "«nōn omnīnō» = non del tutto",
+   "ex": "Omnīnō nihil dīxit.",
+   "ex_it": "Non disse assolutamente nulla."
+  },
+  {
+   "w": "penitus",
+   "it": "a fondo, completamente; nell'intimo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Penitus perspexit.",
+   "ex_it": "Capì a fondo."
+  },
+  {
+   "w": "prōrsus",
+   "it": "del tutto, assolutamente; insomma",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Prōrsus dēspērāvit.",
+   "ex_it": "Disperò del tutto."
+  }
+ ],
+ "grammar": {
+  "title": "Finali (scopo) e consecutive (effetto)",
+  "text": "PROPOSIZIONE FINALE (esprime lo SCOPO). Si introduce con ut (affinché) o, se negativa, con nē (affinché non), + congiuntivo. Il tempo del congiuntivo segue la consecutio: presente dopo una reggente al presente/futuro, imperfetto dopo una reggente al passato. Esempi: «veniō ut tē videam» (vengo per vederti); «fūgit nē caperētur» (fuggì per non essere catturato). Varianti: quō + comparativo (quō facilius = affinché più facilmente); la finale «relativa», con il relativo al posto di ut (mīsit lēgātōs quī pācem peterent = mandò ambasciatori a chiedere la pace). In italiano: «affinché/perché + congiuntivo» oppure «per + infinito».\n\nPROPOSIZIONE CONSECUTIVA (esprime l'EFFETTO, la conseguenza). Si introduce con ut (così che) o, se negativa, con ut nōn (così che non), + congiuntivo. Nella reggente c'è quasi sempre un elemento che la «annuncia»: tam, ita, sīc, adeō (così, a tal punto), oppure tantus, tālis, tot (tanto grande, tale, tanti). Esempio: «tanta erat vīs ut nēmō resistere posset» = la forza era così grande che nessuno poteva resistere.\n\nLA DIFFERENZA-CHIAVE è la negazione: la finale nega con nē, la consecutiva con ut nōn (e con ut nēmō, ut nihil, ut numquam). Inoltre la consecutiva ha di solito un antecedente (tam, ita, tantus…), la finale no.\n\nI VERBI DI TIMORE (timeō, vereor, metuō) reggono una completiva particolare: timeō nē veniat = temo che venga; timeō nē nōn (o ut) veniat = temo che non venga. Qui nē e ut hanno valore «rovesciato» rispetto all'italiano.",
+  "table": {
+   "head": [
+    "Tipo",
+    "Introdotta da",
+    "Negazione",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "Finale (scopo)",
+     "ut / nē + cong.",
+     "nē",
+     "vēnī ut vidērem"
+    ],
+    [
+     "Consecutiva (effetto)",
+     "ut / ut nōn + cong.",
+     "ut nōn",
+     "tam fortis ut vincat"
+    ],
+    [
+     "Finale relativa",
+     "quī (= ut is)",
+     "(nē)",
+     "mīsit quī dīceret"
+    ],
+    [
+     "Finale col comparativo",
+     "quō + cong.",
+     "nē",
+     "quō facilius vincerent"
+    ],
+    [
+     "Verbi di timore",
+     "timeō nē / nē nōn (ut)",
+     "nē nōn / ut",
+     "timeō nē veniat"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Edō ut vīvam, nōn vīvō ut edam.",
+    "it": "Mangio per vivere, non vivo per mangiare. (finali)"
+   },
+   {
+    "t": "Fūgērunt nē caperentur.",
+    "it": "Fuggirono per non essere catturati. (finale neg.)"
+   },
+   {
+    "t": "Tanta tempestās fuit ut nāvēs manēre nōn possent.",
+    "it": "Ci fu una tempesta così grande che le navi non poterono restare. (consecutiva)"
+   },
+   {
+    "t": "Tam stultus est ut nihil intellegat.",
+    "it": "È così sciocco che non capisce nulla. (consecutiva)"
+   },
+   {
+    "t": "Timeō nē sērō veniās.",
+    "it": "Temo che tu venga tardi. (verbo di timore)"
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: ut vincāmus",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Dux",
+    "t": "Aciem īnstruō ut hostēs repellāmus.",
+    "it": "Schiero l'esercito per respingere i nemici."
+   },
+   {
+    "s": "B",
+    "name": "Lēgātus",
+    "t": "Equitēs mitte quī viam explōrent.",
+    "it": "Manda i cavalieri a esplorare la strada."
+   },
+   {
+    "s": "A",
+    "name": "Dux",
+    "t": "Rēctē. Monē mīlitēs nē ōrdinem relinquant.",
+    "it": "Giusto. Avverti i soldati di non lasciare le file."
+   },
+   {
+    "s": "B",
+    "name": "Lēgātus",
+    "t": "Timeō nē paucī sīmus.",
+    "it": "Temo che siamo (troppo) pochi."
+   },
+   {
+    "s": "A",
+    "name": "Dux",
+    "t": "At tam fortēs sumus ut numerus nōn obstet.",
+    "it": "Ma siamo così forti che il numero non è d'ostacolo."
+   },
+   {
+    "s": "B",
+    "name": "Lēgātus",
+    "t": "Adeō ācriter pugnābunt ut hostēs cēdant.",
+    "it": "Combatteranno così fieramente che i nemici cederanno."
+   },
+   {
+    "s": "A",
+    "name": "Dux",
+    "t": "Ita spērō, dummodo signum exspectent.",
+    "it": "Così spero, purché aspettino il segnale."
+   },
+   {
+    "s": "B",
+    "name": "Lēgātus",
+    "t": "Omnia parāta sunt ut victōriam cōnsequāmur.",
+    "it": "Tutto è pronto perché otteniamo la vittoria."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Ut amēris, amābilis estō.",
+   "it": "Per essere amato, sii amabile."
+  },
+  {
+   "t": "Sōl lūcet omnibus.",
+   "it": "Il sole splende per tutti."
+  },
+  {
+   "t": "Nōn ut edam vīvō, sed ut vīvam edō.",
+   "it": "Non vivo per mangiare, ma mangio per vivere."
+  },
+  {
+   "t": "Adeō in teneris cōnsuēscere multum est.",
+   "it": "A tal punto conta abituarsi da piccoli."
+  },
+  {
+   "t": "Manus manum lavat, ut ambae niteant.",
+   "it": "Una mano lava l'altra, perché entrambe splendano."
+  },
+  {
+   "t": "Timeō Danaōs.",
+   "it": "Temo i Greci."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Con che cosa si introduce la proposizione finale, affermativa e negativa?",
+   "a": "Con «ut» (affinché) e, se negativa, con «nē» (affinché non), + congiuntivo."
+  },
+  {
+   "q": "Con che cosa si introduce la consecutiva, affermativa e negativa?",
+   "a": "Con «ut» (così che) e, se negativa, con «ut nōn» (così che non), + congiuntivo."
+  },
+  {
+   "q": "Qual è la spia principale che distingue finale e consecutiva?",
+   "a": "La negazione: nē per la finale, ut nōn (ut nēmō, ut nihil) per la consecutiva; la consecutiva ha di solito un antecedente (tam, ita, tantus…)."
+  },
+  {
+   "q": "Quali parole «annunciano» spesso la consecutiva nella reggente?",
+   "a": "tam, ita, sīc, adeō; tantus, tālis, tot."
+  },
+  {
+   "q": "Traduci: «Tam celeriter cucurrit ut nēmō eum cōnsequerētur.»",
+   "a": "Corse così velocemente che nessuno lo raggiungeva."
+  },
+  {
+   "q": "Che tempo del congiuntivo si usa nella finale dopo una reggente al passato?",
+   "a": "L'imperfetto (consecutio): «vēnit ut vidēret» = venne per vedere."
+  },
+  {
+   "q": "Traduci: «Timeō nē hostēs vincant» e «Timeō ut veniat».",
+   "a": "Temo che i nemici vincano; Temo che (egli) non venga."
+  },
+  {
+   "q": "Rendi con una finale relativa: «Mandò soldati a difendere la città.»",
+   "a": "Mīsit mīlitēs quī urbem dēfenderent."
+  }
+ ],
+ "tip": "Davanti a «ut + congiuntivo» chiediti: c'è una negazione nē o un antecedente (tam, ita, tantus)? Se la negazione è nē → finale (scopo: «perché/affinché»). Se c'è tam/ita/tantus e la negazione è ut nōn → consecutiva (effetto: «così… che»). Con i verbi di timore, ricorda il ribaltamento: nē = «che (sì)», ut/nē nōn = «che non»."
+}

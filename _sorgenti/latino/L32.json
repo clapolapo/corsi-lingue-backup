@@ -1,0 +1,581 @@
+{
+ "n": 32,
+ "title": "L'interrogativa indiretta",
+ "intro": "Una domanda può essere «incassata» dentro un'altra frase: non «Chi è venuto?» ma «ti chiedo CHI sia venuto». È l'interrogativa indiretta: dipende da un verbo di domandare, sapere, dubitare, ed è introdotta da una parola interrogativa (quis, ubi, cūr, num, utrum…an) col verbo al CONGIUNTIVO. Il tempo del congiuntivo segue la consecutio temporum, la regola che lega il tempo della subordinata a quello della reggente.",
+ "words": [
+  {
+   "w": "rogō, rogāre",
+   "it": "chiedere, domandare; pregare",
+   "pos": "v. (1ª)",
+   "note": "doppio acc.",
+   "ex": "Rogō quid agās.",
+   "ex_it": "Ti chiedo cosa fai."
+  },
+  {
+   "w": "percontor, percontārī, percontātus sum",
+   "it": "informarsi, chiedere, interrogare",
+   "pos": "v. dep. (1ª)",
+   "note": "",
+   "ex": "Percontātus est unde venīrent.",
+   "ex_it": "Chiese da dove venissero."
+  },
+  {
+   "w": "sciscitor, sciscitārī, sciscitātus sum",
+   "it": "informarsi, cercar di sapere",
+   "pos": "v. dep. (1ª)",
+   "note": "",
+   "ex": "Sciscitātur quid factum sit.",
+   "ex_it": "Cerca di sapere cosa sia successo."
+  },
+  {
+   "w": "ignōrō, ignōrāre",
+   "it": "ignorare, non sapere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Ignōrō ubi sit.",
+   "ex_it": "Non so dove sia."
+  },
+  {
+   "w": "haesitō, haesitāre",
+   "it": "esitare, essere incerto; impappinarsi",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Haesitāns respondit.",
+   "ex_it": "Rispose esitando."
+  },
+  {
+   "w": "ambigō, ambigere",
+   "it": "essere in dubbio, discutere",
+   "pos": "v. (3ª)",
+   "note": "«haud ambigitur» = non c'è dubbio",
+   "ex": "Ambigitur quis vīcerit.",
+   "ex_it": "Si discute su chi abbia vinto."
+  },
+  {
+   "w": "disputō, disputāre",
+   "it": "discutere, ragionare, argomentare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Dē officiīs disputat.",
+   "ex_it": "Discute sui doveri."
+  },
+  {
+   "w": "disserō, disserere, disseruī",
+   "it": "trattare, esporre, ragionare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Dē nātūrā disseruit.",
+   "ex_it": "Trattò della natura."
+  },
+  {
+   "w": "expōnō, expōnere, exposuī, expositus",
+   "it": "esporre, spiegare; sbarcare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Exposuit quid sentīret.",
+   "ex_it": "Spiegò cosa pensasse."
+  },
+  {
+   "w": "cōnsīderō, cōnsīderāre",
+   "it": "considerare, esaminare, riflettere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Cōnsīderā quid agendum sit.",
+   "ex_it": "Considera cosa si debba fare."
+  },
+  {
+   "w": "reputō, reputāre",
+   "it": "riflettere, considerare, ripensare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Reputā quam brevis sit vīta.",
+   "ex_it": "Rifletti quanto sia breve la vita."
+  },
+  {
+   "w": "perspiciō, perspicere, perspexī",
+   "it": "scorgere chiaramente, comprendere a fondo",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Perspexit quid vellent.",
+   "ex_it": "Capì bene cosa volessero."
+  },
+  {
+   "w": "animadvertō, animadvertere, animadvertī",
+   "it": "notare, accorgersi; (in + acc.) punire",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Animadvertit quid fieret.",
+   "ex_it": "Si accorse di cosa stesse accadendo."
+  },
+  {
+   "w": "recordor, recordārī, recordātus sum",
+   "it": "ricordare, rammentare",
+   "pos": "v. dep. (1ª)",
+   "note": "+ gen./acc.",
+   "ex": "Recordāre quid prōmīserīs.",
+   "ex_it": "Ricorda cosa hai promesso."
+  },
+  {
+   "w": "reminīscor, reminīscī",
+   "it": "ricordarsi, rammentarsi",
+   "pos": "v. dep. (3ª)",
+   "note": "+ gen.",
+   "ex": "Reminīscitur veterum amīcōrum.",
+   "ex_it": "Si ricorda dei vecchi amici."
+  },
+  {
+   "w": "meminī, meminisse",
+   "it": "ricordare, avere a mente",
+   "pos": "v. dif. (perf. con senso di pres.)",
+   "note": "+ gen./acc.; imperat. mementō",
+   "ex": "Meminī mē vīdisse.",
+   "ex_it": "Ricordo di aver visto."
+  },
+  {
+   "w": "explōrō, explōrāre",
+   "it": "esplorare, accertare, spiare",
+   "pos": "v. (1ª)",
+   "note": "part. explōrātus = certo",
+   "ex": "Explōrāvit num hostēs adessent.",
+   "ex_it": "Accertò se i nemici fossero vicini."
+  },
+  {
+   "w": "scrūtor, scrūtārī, scrūtātus sum",
+   "it": "scrutare, frugare, indagare",
+   "pos": "v. dep. (1ª)",
+   "note": "",
+   "ex": "Omnia scrūtātus est.",
+   "ex_it": "Frugò dappertutto."
+  },
+  {
+   "w": "exquīrō, exquīrere, exquīsīvī",
+   "it": "ricercare, indagare, informarsi",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Exquīrit quid sentiant.",
+   "ex_it": "Indaga cosa pensino."
+  },
+  {
+   "w": "cōnsultō, cōnsultāre",
+   "it": "consultarsi, deliberare; consultare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Inter sē cōnsultābant.",
+   "ex_it": "Si consultavano tra loro."
+  },
+  {
+   "w": "quisnam, quidnam",
+   "it": "chi mai?, che cosa mai?",
+   "pos": "pron. interr.",
+   "note": "quis rafforzato",
+   "ex": "Quidnam accidit?",
+   "ex_it": "Che cosa mai è successo?"
+  },
+  {
+   "w": "quālis, quāle",
+   "it": "di che genere?, quale?",
+   "pos": "agg. interr./rel.",
+   "note": "correlativo di tālis",
+   "ex": "Rogat quālis sit.",
+   "ex_it": "Chiede com'è (di che tipo sia)."
+  },
+  {
+   "w": "quotus, -a, -um",
+   "it": "quale per numero/ordine",
+   "pos": "agg. interr.",
+   "note": "«quota hōra est?» = che ora è?",
+   "ex": "Quotus quisque hoc scit?",
+   "ex_it": "Quanti pochi lo sanno?"
+  },
+  {
+   "w": "quantulus, -a, -um",
+   "it": "quanto piccolo, quanto poco",
+   "pos": "agg. interr.",
+   "note": "dim. di quantus",
+   "ex": "Vidē quantulum supersit.",
+   "ex_it": "Guarda quanto poco rimane."
+  },
+  {
+   "w": "ubinam",
+   "it": "dove mai?",
+   "pos": "avv. interr.",
+   "note": "«ubinam gentium» = dove mai al mondo",
+   "ex": "Ubinam sumus?",
+   "ex_it": "Dove mai siamo?"
+  },
+  {
+   "w": "quōrsum",
+   "it": "verso dove?; a quale scopo?",
+   "pos": "avv. interr.",
+   "note": "",
+   "ex": "Quōrsum haec spectant?",
+   "ex_it": "A che cosa mirano queste cose?"
+  },
+  {
+   "w": "quamdiū",
+   "it": "per quanto tempo?; finché",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Rogō quamdiū mānsūrus sīs.",
+   "ex_it": "Ti chiedo per quanto tempo resterai."
+  },
+  {
+   "w": "quousque",
+   "it": "fino a quando?, fin dove?",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Quousque tandem abūtēre patientiā?",
+   "ex_it": "Fino a quando abuserai della (nostra) pazienza?"
+  },
+  {
+   "w": "utrum",
+   "it": "se (primo membro di domanda doppia)",
+   "pos": "cong. interr.",
+   "note": "«utrum … an» = se … o",
+   "ex": "Nesciō utrum vērum sit.",
+   "ex_it": "Non so se sia vero."
+  },
+  {
+   "w": "necne",
+   "it": "o no (nelle interrogative doppie)",
+   "pos": "cong.",
+   "note": "secondo membro: «… necne»",
+   "ex": "Quaerō vērumne sit necne.",
+   "ex_it": "Chiedo se sia vero o no."
+  },
+  {
+   "w": "quaestiō, quaestiōnis",
+   "it": "questione, indagine, inchiesta",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Magna quaestiō est.",
+   "ex_it": "È una grande questione."
+  },
+  {
+   "w": "dubium, -ī",
+   "it": "dubbio, incertezza",
+   "pos": "n.n.",
+   "note": "«sine dubiō» = senza dubbio; «in dubium vocāre»",
+   "ex": "Sine dubiō vēra sunt.",
+   "ex_it": "Senza dubbio sono vere."
+  },
+  {
+   "w": "scientia, -ae",
+   "it": "conoscenza, sapere, scienza",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Scientia potentia est.",
+   "ex_it": "La conoscenza è potere."
+  },
+  {
+   "w": "ignōrantia, -ae",
+   "it": "ignoranza, il non sapere",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Ignōrantia lēgis nōn excūsat.",
+   "ex_it": "L'ignoranza della legge non scusa."
+  },
+  {
+   "w": "cōgnitiō, cōgnitiōnis",
+   "it": "conoscenza; indagine, processo",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Cōgnitiō vērī.",
+   "ex_it": "La conoscenza del vero."
+  },
+  {
+   "w": "argūmentum, -ī",
+   "it": "argomento, prova; trama",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Argūmentum attulit.",
+   "ex_it": "Portò una prova."
+  },
+  {
+   "w": "coniectūra, -ae",
+   "it": "congettura, supposizione",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Coniectūrā assequor.",
+   "ex_it": "Arrivo (a capirlo) per congettura."
+  },
+  {
+   "w": "suspīciō, suspīciōnis",
+   "it": "sospetto, diffidenza",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "In suspīciōnem vēnit.",
+   "ex_it": "Cadde in sospetto."
+  },
+  {
+   "w": "exīstimātiō, exīstimātiōnis",
+   "it": "opinione; reputazione, buon nome",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Exīstimātiōnem suam tuētur.",
+   "ex_it": "Difende la propria reputazione."
+  },
+  {
+   "w": "ingenium, -ī",
+   "it": "ingegno, talento; indole, carattere",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Ingeniō pollet.",
+   "ex_it": "È dotato d'ingegno."
+  },
+  {
+   "w": "mēns, mentis",
+   "it": "mente, intelletto; animo, intenzione",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Mēns sāna.",
+   "ex_it": "Una mente sana."
+  },
+  {
+   "w": "causa, -ae",
+   "it": "causa, motivo; processo; partito",
+   "pos": "n.f.",
+   "note": "«causā» + gen. = allo scopo di",
+   "ex": "Quā dē causā?",
+   "ex_it": "Per quale motivo?"
+  },
+  {
+   "w": "forsitan",
+   "it": "forse",
+   "pos": "avv.",
+   "note": "spesso + congiuntivo",
+   "ex": "Forsitan vērum dīcat.",
+   "ex_it": "Forse dice il vero."
+  },
+  {
+   "w": "haudquāquam",
+   "it": "niente affatto, in nessun modo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Haudquāquam facile est.",
+   "ex_it": "Non è affatto facile."
+  },
+  {
+   "w": "nusquam",
+   "it": "in nessun luogo, da nessuna parte",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Nusquam invenītur.",
+   "ex_it": "Non si trova da nessuna parte."
+  },
+  {
+   "w": "utique",
+   "it": "in ogni caso, certamente, comunque",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Hoc utique faciendum est.",
+   "ex_it": "Questo va fatto in ogni caso."
+  },
+  {
+   "w": "plānē",
+   "it": "chiaramente; del tutto, proprio",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Plānē intellegō.",
+   "ex_it": "Capisco perfettamente."
+  },
+  {
+   "w": "apertē",
+   "it": "apertamente, chiaramente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Apertē locūtus est.",
+   "ex_it": "Parlò apertamente."
+  },
+  {
+   "w": "obscūrē",
+   "it": "oscuramente, in modo poco chiaro",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Obscūrē respondit.",
+   "ex_it": "Rispose in modo oscuro."
+  },
+  {
+   "w": "manifestō",
+   "it": "manifestamente, chiaramente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Manifestō dēprehēnsus est.",
+   "ex_it": "Fu colto palesemente (in flagrante)."
+  }
+ ],
+ "grammar": {
+  "title": "L'interrogativa indiretta e la consecutio temporum",
+  "text": "L'INTERROGATIVA INDIRETTA è una domanda che dipende da un verbo o un'espressione di domandare (rogō, quaerō, percontor), sapere/non sapere (sciō, nesciō, ignōrō), dubitare, essere incerto (dubitō, incertum est), mostrare (ostendō). Due tratti la distinguono dalla domanda diretta: (1) è introdotta da una parola interrogativa — pronome/aggettivo (quis, quid, quālis, quantus), avverbio (ubi, unde, cūr, quandō, quōmodo) o particella (num, -ne, utrum…an, necne); (2) il suo verbo va al CONGIUNTIVO.\n\nNelle interrogative indirette num significa semplicemente «se» (perde il valore di attesa negativa che ha nelle dirette). La domanda doppia usa utrum … an (se … o), -ne … an, oppure … an; «o no» finale è necne.\n\nLA CONSECUTIO TEMPORUM regola il tempo del congiuntivo in base al tempo della reggente e al rapporto temporale (contemporaneità, anteriorità, posteriorità):\n• se la reggente è a un tempo PRINCIPALE (presente, futuro): contemporaneità = congiuntivo presente; anteriorità = congiuntivo perfetto; posteriorità = perifrastica -ūrus sim.\n• se la reggente è a un tempo STORICO (passato): contemporaneità = congiuntivo imperfetto; anteriorità = congiuntivo piuccheperfetto; posteriorità = -ūrus essem.\n\nEsempi con rogō: rogō quid agās (ti chiedo cosa fai) / quid ēgerīs (cosa hai fatto) / quid āctūrus sīs (cosa farai). Al passato: rogāvī quid agerēs / ēgissēs / āctūrus essēs.",
+  "table": {
+   "head": [
+    "Reggente",
+    "Contemporaneità",
+    "Anteriorità",
+    "Posteriorità"
+   ],
+   "rows": [
+    [
+     "Principale (pres./fut.)",
+     "cong. presente",
+     "cong. perfetto",
+     "-ūrus sim"
+    ],
+    [
+     "es. rogō quid…",
+     "agās",
+     "ēgerīs",
+     "āctūrus sīs"
+    ],
+    [
+     "Storico (passato)",
+     "cong. imperfetto",
+     "cong. piuccheperf.",
+     "-ūrus essem"
+    ],
+    [
+     "es. rogāvī quid…",
+     "agerēs",
+     "ēgissēs",
+     "āctūrus essēs"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Rogō quid faciās.",
+    "it": "Ti chiedo cosa fai."
+   },
+   {
+    "t": "Nesciō quid fēcerīs.",
+    "it": "Non so cosa tu abbia fatto."
+   },
+   {
+    "t": "Rogāvit cūr tacērēmus.",
+    "it": "Chiese perché tacessimo."
+   },
+   {
+    "t": "Nesciō utrum vērum an falsum sit.",
+    "it": "Non so se sia vero o falso."
+   },
+   {
+    "t": "Dīc mihi ubi fuerīs et quid vīderīs.",
+    "it": "Dimmi dove sei stato e cosa hai visto."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: quaestiōnēs",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Iūdex",
+    "t": "Dīc: rogō ubi illā nocte fuerīs.",
+    "it": "Parla: ti chiedo dove tu sia stato quella notte."
+   },
+   {
+    "s": "B",
+    "name": "Reus",
+    "t": "Nesciō cūr mē interrogēs: domī eram.",
+    "it": "Non so perché mi interroghi: ero a casa."
+   },
+   {
+    "s": "A",
+    "name": "Iūdex",
+    "t": "Quaerō num quis tēcum fuerit.",
+    "it": "Chiedo se qualcuno fosse con te."
+   },
+   {
+    "s": "B",
+    "name": "Reus",
+    "t": "Incertum est an quisquam id vīderit.",
+    "it": "È incerto se qualcuno l'abbia visto."
+   },
+   {
+    "s": "A",
+    "name": "Iūdex",
+    "t": "Nōn intellegō quid dīcere vellēs.",
+    "it": "Non capisco cosa volessi dire."
+   },
+   {
+    "s": "B",
+    "name": "Reus",
+    "t": "Explōrā utrum vēra dīcam necne.",
+    "it": "Accerta se dica il vero o no."
+   },
+   {
+    "s": "A",
+    "name": "Iūdex",
+    "t": "Vidēbimus quis vērum dīxerit.",
+    "it": "Vedremo chi avrà detto il vero."
+   },
+   {
+    "s": "B",
+    "name": "Reus",
+    "t": "Scīs profectō mē innocentem esse.",
+    "it": "Sai bene che io sono innocente."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Nesciō quid.",
+   "it": "Un non so che (qualcosa d'indefinito)."
+  },
+  {
+   "t": "Quousque tandem?",
+   "it": "Fino a quando, insomma?"
+  },
+  {
+   "t": "Vidē quid agās.",
+   "it": "Bada a quello che fai."
+  },
+  {
+   "t": "Nescīs quid vesper sērus vehat.",
+   "it": "Non sai cosa porti la sera inoltrata."
+  },
+  {
+   "t": "Dīc cūr hīc sīs.",
+   "it": "Di' perché sei qui."
+  },
+  {
+   "t": "Quis, quid, ubi, quibus auxiliīs, cūr, quōmodo, quandō.",
+   "it": "Chi, che cosa, dove, con quali mezzi, perché, come, quando (le circostanze)."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Da quali verbi dipende un'interrogativa indiretta?",
+   "a": "Da verbi di domandare (rogō, quaerō), sapere/non sapere (sciō, nesciō, ignōrō), dubitare, mostrare, essere incerti."
+  },
+  {
+   "q": "Quali sono i due tratti che la distinguono dalla domanda diretta?",
+   "a": "È introdotta da una parola interrogativa e ha il verbo al CONGIUNTIVO (col tempo dato dalla consecutio)."
+  },
+  {
+   "q": "Cosa significa «num» in un'interrogativa indiretta?",
+   "a": "Semplicemente «se» (perde il valore di attesa negativa che ha nella domanda diretta)."
+  },
+  {
+   "q": "In dipendenza da un tempo principale, come si rende contemporaneità, anteriorità e posteriorità?",
+   "a": "Contemporaneità = cong. presente; anteriorità = cong. perfetto; posteriorità = -ūrus sim."
+  },
+  {
+   "q": "E in dipendenza da un tempo storico (passato)?",
+   "a": "Contemporaneità = cong. imperfetto; anteriorità = cong. piuccheperfetto; posteriorità = -ūrus essem."
+  },
+  {
+   "q": "Traduci: «Nesciō quis vēnerit.»",
+   "a": "Non so chi sia venuto."
+  },
+  {
+   "q": "Traduci: «Rogāvī num vērum dīxisset.»",
+   "a": "Chiesi se avesse detto il vero."
+  },
+  {
+   "q": "Come si esprime una domanda indiretta doppia del tipo «se… o (no)»?",
+   "a": "Con «utrum … an» (o -ne … an), e «… necne» per «o no»."
+  }
+ ],
+ "tip": "Riconosci l'interrogativa indiretta da: verbo di «chiedere/sapere/dubitare» + parola interrogativa + congiuntivo. Non tradurre quel congiuntivo con un congiuntivo italiano: usa l'indicativo retto da «che cosa / se / perché…». E tieni sott'occhio la tavola della consecutio: ti dice se l'azione è prima, durante o dopo quella della reggente."
+}

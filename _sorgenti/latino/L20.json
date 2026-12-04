@@ -1,0 +1,605 @@
+{
+ "n": 20,
+ "title": "Gli avverbi",
+ "intro": "L'avverbio dice COME, QUANTO, QUANDO, DOVE. Molti si ricavano in modo regolare dall'aggettivo: dalla 1ª/2ª classe con -ē (altus → altē), dalla 3ª con -iter (fortis → fortiter). Anche gli avverbi hanno i gradi: comparativo in -ius (come il neutro dell'aggettivo comparativo) e superlativo in -issimē/-errimē/-illimē. Riconoscere le uscite avverbiali ti fa capire a colpo d'occhio il «tono» di un'azione.",
+ "words": [
+  {
+   "w": "altē",
+   "it": "in alto; profondamente",
+   "pos": "avv.",
+   "note": "da altus",
+   "ex": "Altē volat aquila.",
+   "ex_it": "L'aquila vola in alto."
+  },
+  {
+   "w": "lātē",
+   "it": "ampiamente, largamente",
+   "pos": "avv.",
+   "note": "«longē lātēque» = in lungo e in largo",
+   "ex": "Imperium lātē patet.",
+   "ex_it": "L'impero si estende ampiamente."
+  },
+  {
+   "w": "longē",
+   "it": "lontano; di gran lunga",
+   "pos": "avv.",
+   "note": "+ superl. lo rafforza",
+   "ex": "Longē optimus.",
+   "ex_it": "Di gran lunga il migliore."
+  },
+  {
+   "w": "rēctē",
+   "it": "rettamente, correttamente; bene",
+   "pos": "avv.",
+   "note": "da rēctus",
+   "ex": "Rēctē facis.",
+   "ex_it": "Fai bene."
+  },
+  {
+   "w": "vērē",
+   "it": "veramente, con verità",
+   "pos": "avv.",
+   "note": "da vērus",
+   "ex": "Vērē dīcō.",
+   "ex_it": "Dico il vero."
+  },
+  {
+   "w": "certē",
+   "it": "certamente, di sicuro; almeno",
+   "pos": "avv.",
+   "note": "da certus",
+   "ex": "Certē vēniet.",
+   "ex_it": "Verrà di sicuro."
+  },
+  {
+   "w": "līberē",
+   "it": "liberamente, francamente",
+   "pos": "avv.",
+   "note": "da līber",
+   "ex": "Līberē loquitur.",
+   "ex_it": "Parla liberamente."
+  },
+  {
+   "w": "miserē",
+   "it": "miseramente, in modo pietoso",
+   "pos": "avv.",
+   "note": "da miser",
+   "ex": "Miserē periit.",
+   "ex_it": "Morì miseramente."
+  },
+  {
+   "w": "fortiter",
+   "it": "coraggiosamente, con forza",
+   "pos": "avv.",
+   "note": "da fortis",
+   "ex": "Fortiter pugnāvērunt.",
+   "ex_it": "Combatterono con coraggio."
+  },
+  {
+   "w": "celeriter",
+   "it": "velocemente, rapidamente",
+   "pos": "avv.",
+   "note": "da celer; comp. celerius",
+   "ex": "Celeriter cucurrit.",
+   "ex_it": "Corse velocemente."
+  },
+  {
+   "w": "breviter",
+   "it": "brevemente, in breve",
+   "pos": "avv.",
+   "note": "da brevis",
+   "ex": "Breviter respondit.",
+   "ex_it": "Rispose in breve."
+  },
+  {
+   "w": "graviter",
+   "it": "pesantemente, gravemente; con autorità",
+   "pos": "avv.",
+   "note": "da gravis",
+   "ex": "Graviter vulnerātus est.",
+   "ex_it": "Fu gravemente ferito."
+  },
+  {
+   "w": "leviter",
+   "it": "leggermente, lievemente",
+   "pos": "avv.",
+   "note": "da levis",
+   "ex": "Leviter tāctus.",
+   "ex_it": "Toccato appena."
+  },
+  {
+   "w": "ācriter",
+   "it": "aspramente, con accanimento",
+   "pos": "avv.",
+   "note": "da ācer; sup. ācerrimē",
+   "ex": "Ācriter restitērunt.",
+   "ex_it": "Resistettero con accanimento."
+  },
+  {
+   "w": "audācter",
+   "it": "audacemente",
+   "pos": "avv.",
+   "note": "da audāx",
+   "ex": "Audācter aggressus est.",
+   "ex_it": "Attaccò audacemente."
+  },
+  {
+   "w": "fēlīciter",
+   "it": "felicemente, con successo",
+   "pos": "avv.",
+   "note": "da fēlīx",
+   "ex": "Fēlīciter rem gessit.",
+   "ex_it": "Condusse l'impresa con successo."
+  },
+  {
+   "w": "prūdenter",
+   "it": "con accortezza, saggiamente",
+   "pos": "avv.",
+   "note": "da prūdēns (-ns → -nter)",
+   "ex": "Prūdenter ēgit.",
+   "ex_it": "Agì con accortezza."
+  },
+  {
+   "w": "dīligenter",
+   "it": "diligentemente, con cura",
+   "pos": "avv.",
+   "note": "da dīligēns",
+   "ex": "Dīligenter labōrat.",
+   "ex_it": "Lavora con cura."
+  },
+  {
+   "w": "vehementer",
+   "it": "con forza, veementemente; molto",
+   "pos": "avv.",
+   "note": "da vehemēns",
+   "ex": "Vehementer commōtus est.",
+   "ex_it": "Fu molto turbato."
+  },
+  {
+   "w": "lībenter",
+   "it": "volentieri, con piacere",
+   "pos": "avv.",
+   "note": "da libēns",
+   "ex": "Lībenter audiō.",
+   "ex_it": "Ascolto volentieri."
+  },
+  {
+   "w": "crūdēliter",
+   "it": "crudelmente",
+   "pos": "avv.",
+   "note": "da crūdēlis",
+   "ex": "Crūdēliter necātus est.",
+   "ex_it": "Fu ucciso crudelmente."
+  },
+  {
+   "w": "hūmāniter",
+   "it": "con umanità, cortesemente",
+   "pos": "avv.",
+   "note": "da hūmānus",
+   "ex": "Hūmāniter nōs excēpit.",
+   "ex_it": "Ci accolse con cortesia."
+  },
+  {
+   "w": "facile",
+   "it": "facilmente; di gran lunga",
+   "pos": "avv.",
+   "note": "neutro di facilis; comp. facilius, sup. facillimē",
+   "ex": "Facile vincit.",
+   "ex_it": "Vince facilmente."
+  },
+  {
+   "w": "bene / melius / optimē",
+   "it": "bene / meglio / ottimamente",
+   "pos": "avv. (gradi)",
+   "note": "irregolare",
+   "ex": "Quam optimē potuit.",
+   "ex_it": "Il meglio che poté."
+  },
+  {
+   "w": "male / peius / pessimē",
+   "it": "male / peggio / pessimamente",
+   "pos": "avv. (gradi)",
+   "note": "irregolare",
+   "ex": "Pessimē sē habet.",
+   "ex_it": "Sta malissimo."
+  },
+  {
+   "w": "multum / plūs / plūrimum",
+   "it": "molto / più / moltissimo",
+   "pos": "avv. (gradi)",
+   "note": "irregolare",
+   "ex": "Plūs potest quam putās.",
+   "ex_it": "Può più di quanto pensi."
+  },
+  {
+   "w": "parum / minus / minimē",
+   "it": "poco / meno / pochissimo (per niente)",
+   "pos": "avv. (gradi)",
+   "note": "«minimē» = per niente, no",
+   "ex": "Minimē vērō!",
+   "ex_it": "Niente affatto!"
+  },
+  {
+   "w": "magnopere / magis / maximē",
+   "it": "grandemente / più / soprattutto",
+   "pos": "avv. (gradi)",
+   "note": "irregolare",
+   "ex": "Magnopere gaudeō.",
+   "ex_it": "Mi rallegro molto."
+  },
+  {
+   "w": "valdē",
+   "it": "molto, assai, fortemente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Valdē fessus sum.",
+   "ex_it": "Sono molto stanco."
+  },
+  {
+   "w": "admodum",
+   "it": "del tutto, assai, oltremodo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Admodum pauci.",
+   "ex_it": "Assai pochi."
+  },
+  {
+   "w": "adeō",
+   "it": "a tal punto, così; perfino",
+   "pos": "avv.",
+   "note": "spesso con «ut» consecutivo",
+   "ex": "Adeō timēbat ut fugeret.",
+   "ex_it": "Temeva al punto da fuggire."
+  },
+  {
+   "w": "tantum",
+   "it": "soltanto; tanto, a tal punto",
+   "pos": "avv.",
+   "note": "«nōn tantum … sed etiam» = non solo … ma anche",
+   "ex": "Tantum ūnum restat.",
+   "ex_it": "Resta soltanto una cosa."
+  },
+  {
+   "w": "modo",
+   "it": "soltanto; poco fa; «modo … modo» = ora … ora",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Modo rīdet, modo flet.",
+   "ex_it": "Ora ride, ora piange."
+  },
+  {
+   "w": "nimium",
+   "it": "troppo, eccessivamente",
+   "pos": "avv.",
+   "note": "anche nimis",
+   "ex": "Nimium crēdit.",
+   "ex_it": "Si fida troppo."
+  },
+  {
+   "w": "adhūc",
+   "it": "ancora, finora, fino a questo punto",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Adhūc tacet.",
+   "ex_it": "Finora tace."
+  },
+  {
+   "w": "mox",
+   "it": "presto, tra poco; poi",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Mox vēniet.",
+   "ex_it": "Verrà presto."
+  },
+  {
+   "w": "statim",
+   "it": "subito, immediatamente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Statim abiit.",
+   "ex_it": "Se ne andò subito."
+  },
+  {
+   "w": "prōtinus",
+   "it": "immediatamente; di seguito",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Prōtinus respondit.",
+   "ex_it": "Rispose immediatamente."
+  },
+  {
+   "w": "subitō",
+   "it": "all'improvviso, d'un tratto",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Subitō hostēs appāruērunt.",
+   "ex_it": "D'improvviso apparvero i nemici."
+  },
+  {
+   "w": "dēnique",
+   "it": "infine, insomma; in breve",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Dēnique vīcimus.",
+   "ex_it": "Infine vincemmo."
+  },
+  {
+   "w": "posteā",
+   "it": "dopo, in seguito",
+   "pos": "avv.",
+   "note": "«posteā quam» = dopo che",
+   "ex": "Posteā rediit.",
+   "ex_it": "In seguito tornò."
+  },
+  {
+   "w": "anteā",
+   "it": "prima, in precedenza",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Anteā numquam vīdī.",
+   "ex_it": "Prima non l'avevo mai visto."
+  },
+  {
+   "w": "interdum",
+   "it": "talvolta, di tanto in tanto",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Interdum errat.",
+   "ex_it": "Talvolta sbaglia."
+  },
+  {
+   "w": "nōnnumquam",
+   "it": "talvolta, non di rado",
+   "pos": "avv.",
+   "note": "lett. «non mai»",
+   "ex": "Nōnnumquam vēnit.",
+   "ex_it": "Viene talvolta."
+  },
+  {
+   "w": "paulātim",
+   "it": "a poco a poco, gradualmente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Paulātim crēvit.",
+   "ex_it": "Crebbe a poco a poco."
+  },
+  {
+   "w": "sponte",
+   "it": "spontaneamente, di propria volontà",
+   "pos": "avv. (abl.)",
+   "note": "«suā sponte» = di sua iniziativa",
+   "ex": "Suā sponte vēnit.",
+   "ex_it": "Venne di sua iniziativa."
+  },
+  {
+   "w": "frūstrā",
+   "it": "invano, inutilmente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Frūstrā resistis.",
+   "ex_it": "Resisti invano."
+  },
+  {
+   "w": "potissimum",
+   "it": "di preferenza, soprattutto",
+   "pos": "avv.",
+   "note": "superl. di potius",
+   "ex": "Hoc potissimum ēlēgit.",
+   "ex_it": "Scelse soprattutto questo."
+  },
+  {
+   "w": "sēdulō",
+   "it": "con zelo, premurosamente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Sēdulō operam dedit.",
+   "ex_it": "Si impegnò con zelo."
+  },
+  {
+   "w": "quotīdiē",
+   "it": "ogni giorno, quotidianamente",
+   "pos": "avv.",
+   "note": "anche cotīdiē",
+   "ex": "Quotīdiē legit.",
+   "ex_it": "Legge ogni giorno."
+  }
+ ],
+ "grammar": {
+  "title": "Formazione e gradi dell'avverbio",
+  "text": "FORMAZIONE dagli aggettivi. Dalla 1ª/2ª classe l'avverbio di modo esce in -ē, aggiunto al tema (altus → altē; līber → līberē; miser → miserē). Dalla 3ª classe esce in -iter (fortis → fortiter; celer → celeriter); gli aggettivi in -ns lo fanno in -nter (prūdēns → prūdenter; sapiēns → sapienter). Alcuni avverbi sono il neutro accusativo dell'aggettivo usato avverbialmente: multum, paulum, facile, tantum.\n\nGRADI dell'avverbio. Il comparativo dell'avverbio coincide con il neutro singolare del comparativo dell'aggettivo, cioè esce in -ius (altius, fortius, celerius). Il superlativo dell'avverbio esce in -issimē (o -errimē, -illimē, secondo l'aggettivo): altissimē, fortissimē, ācerrimē, facillimē.\n\nIRREGOLARI (frequentissimi): bene → melius → optimē; male → peius → pessimē; multum → plūs → plūrimum; parum → minus → minimē; magnopere → magis → maximē. Nota che minimē e maximē servono anche come «per niente / no» e «sì, certo / soprattutto» nelle risposte.\n\nMolti avverbi di tempo e luogo non derivano da aggettivi e vanno imparati singolarmente (mox, statim, subitō, saepe, semper, ibi, hīc).",
+  "table": {
+   "head": [
+    "Aggettivo",
+    "Avverbio",
+    "Comparativo",
+    "Superlativo"
+   ],
+   "rows": [
+    [
+     "altus (1ª/2ª)",
+     "altē",
+     "altius",
+     "altissimē"
+    ],
+    [
+     "fortis (3ª)",
+     "fortiter",
+     "fortius",
+     "fortissimē"
+    ],
+    [
+     "ācer",
+     "ācriter",
+     "ācrius",
+     "ācerrimē"
+    ],
+    [
+     "facilis",
+     "facile",
+     "facilius",
+     "facillimē"
+    ],
+    [
+     "prūdēns",
+     "prūdenter",
+     "prūdentius",
+     "prūdentissimē"
+    ],
+    [
+     "bonus",
+     "bene",
+     "melius",
+     "optimē"
+    ],
+    [
+     "malus",
+     "male",
+     "peius",
+     "pessimē"
+    ],
+    [
+     "multus",
+     "multum",
+     "plūs",
+     "plūrimum"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Fortiter et fēlīciter pugnāvērunt.",
+    "it": "Combatterono con coraggio e successo."
+   },
+   {
+    "t": "Celerius quam exspectābāmus vēnit.",
+    "it": "Venne più velocemente di quanto aspettassimo."
+   },
+   {
+    "t": "Quam optimē potuit rem ēgit.",
+    "it": "Trattò la faccenda il meglio che poté."
+   },
+   {
+    "t": "Longē lātēque fāma volat.",
+    "it": "La fama vola in lungo e in largo."
+   },
+   {
+    "t": "Minimē! id facere nōlō.",
+    "it": "Niente affatto! Non voglio farlo."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: quōmodo pugnātum est?",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Senex",
+    "t": "Dīc mihi breviter: quōmodo pugnātum est?",
+    "it": "Dimmi in breve: come si è combattuto?"
+   },
+   {
+    "s": "B",
+    "name": "Mīles",
+    "t": "Fortissimē, sed nōn fēlīciter.",
+    "it": "Molto coraggiosamente, ma senza successo."
+   },
+   {
+    "s": "A",
+    "name": "Senex",
+    "t": "Hostēs celerius advēnērunt quam putābāmus?",
+    "it": "I nemici arrivarono più velocemente di quanto pensavamo?"
+   },
+   {
+    "s": "B",
+    "name": "Mīles",
+    "t": "Ita. Subitō, prīmā lūce, impetum fēcērunt.",
+    "it": "Sì. All'improvviso, all'alba, attaccarono."
+   },
+   {
+    "s": "A",
+    "name": "Senex",
+    "t": "Et dux noster? Prūdenterne sē gessit?",
+    "it": "E il nostro comandante? Si comportò con accortezza?"
+   },
+   {
+    "s": "B",
+    "name": "Mīles",
+    "t": "Prūdentissimē: paulātim cōpiās redūxit.",
+    "it": "Molto saggiamente: a poco a poco ritirò le truppe."
+   },
+   {
+    "s": "A",
+    "name": "Senex",
+    "t": "Ergō nōn omnia male cessērunt.",
+    "it": "Dunque non tutto è andato male."
+   },
+   {
+    "s": "B",
+    "name": "Mīles",
+    "t": "Rēctē dīcis. Mox iterum temptābimus.",
+    "it": "Dici bene. Presto tenteremo di nuovo."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Festīnā lentē.",
+   "it": "Affrettati lentamente (con calma)."
+  },
+  {
+   "t": "Citō.",
+   "it": "Presto, in fretta."
+  },
+  {
+   "t": "Bene vīxit quī bene latuit.",
+   "it": "Visse bene chi si tenne ben nascosto."
+  },
+  {
+   "t": "Nōn semper erit aestās.",
+   "it": "Non sarà sempre estate."
+  },
+  {
+   "t": "Gūtta cavat lapidem nōn vī sed saepe cadendō.",
+   "it": "La goccia scava la pietra non con la forza ma cadendo spesso."
+  },
+  {
+   "t": "Sīc semper tyrannīs.",
+   "it": "Così sempre ai tiranni."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Come si forma l'avverbio di modo dagli aggettivi della 1ª/2ª classe? E dalla 3ª?",
+   "a": "Dalla 1ª/2ª con -ē (altus → altē); dalla 3ª con -iter (fortis → fortiter), e -nter per quelli in -ns (prūdēns → prūdenter)."
+  },
+  {
+   "q": "A quale forma dell'aggettivo corrisponde il comparativo dell'avverbio?",
+   "a": "Al neutro singolare del comparativo dell'aggettivo, in -ius (altius, fortius, celerius)."
+  },
+  {
+   "q": "In che cosa esce il superlativo dell'avverbio?",
+   "a": "In -issimē (o -errimē / -illimē): altissimē, ācerrimē, facillimē."
+  },
+  {
+   "q": "Completa: bene → … → … ; male → … → …",
+   "a": "bene → melius → optimē; male → peius → pessimē."
+  },
+  {
+   "q": "Che cosa significano «minimē» e «maximē» nelle risposte?",
+   "a": "«minimē» = no, niente affatto; «maximē» = sì, certamente / soprattutto."
+  },
+  {
+   "q": "Trasforma in avverbio: «celer», «gravis», «vērus».",
+   "a": "celeriter, graviter, vērē."
+  },
+  {
+   "q": "Traduci: «Hoc facilius est quam putās.»",
+   "a": "Questo è più facile di quanto pensi."
+  },
+  {
+   "q": "Perché molti avverbi di tempo e luogo (mox, ibi, statim) vanno imparati a memoria?",
+   "a": "Perché non derivano da aggettivi con una regola fissa: sono forme autonome."
+  }
+ ],
+ "tip": "Leggendo, le uscite -ē, -iter, -nter ti segnalano «ecco come avviene l'azione»; l'uscita -ius di un avverbio è un comparativo (più …), -issimē/-errimē un superlativo. E impara da subito la scaletta bene/melius/optimē e male/peius/pessimē: sono tra le parole più frequenti dei testi."
+}

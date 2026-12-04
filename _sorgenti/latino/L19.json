@@ -1,0 +1,596 @@
+{
+ "n": 19,
+ "title": "Comparativo e superlativo",
+ "intro": "Per confrontare, il latino alza di grado l'aggettivo. Comparativo di maggioranza: tema + -ior (m./f.), -ius (n.) — altior, altius «più alto». Superlativo: tema + -issimus — altissimus «altissimo / il più alto». Alcuni aggettivi fanno il superlativo in -errimus (pulcherrimus) o -illimus (facillimus), e cinque coppie sono del tutto irregolari (bonus → melior → optimus). Impararli è decisivo: nei testi i comparativi e i superlativi sono ovunque.",
+ "words": [
+  {
+   "w": "melior, melius",
+   "it": "migliore (comp. di bonus)",
+   "pos": "agg. comp.",
+   "note": "gen. meliōris",
+   "ex": "Nihil melius pāce.",
+   "ex_it": "Niente è meglio della pace."
+  },
+  {
+   "w": "optimus, -a, -um",
+   "it": "ottimo, il migliore",
+   "pos": "agg. sup.",
+   "note": "sup. di bonus",
+   "ex": "Optimus quisque hoc sentit.",
+   "ex_it": "Tutti i migliori la pensano così."
+  },
+  {
+   "w": "peior, peius",
+   "it": "peggiore (comp. di malus)",
+   "pos": "agg. comp.",
+   "note": "gen. peiōris",
+   "ex": "Nihil bellō peius.",
+   "ex_it": "Niente è peggio della guerra."
+  },
+  {
+   "w": "pessimus, -a, -um",
+   "it": "pessimo, il peggiore",
+   "pos": "agg. sup.",
+   "note": "sup. di malus",
+   "ex": "Pessimum cōnsilium cēpit.",
+   "ex_it": "Prese la decisione peggiore."
+  },
+  {
+   "w": "maior, maius",
+   "it": "maggiore, più grande (comp. di magnus)",
+   "pos": "agg. comp.",
+   "note": "gen. maiōris; «maiōrēs» = gli antenati",
+   "ex": "Maior frāter abiit.",
+   "ex_it": "Il fratello maggiore se n'è andato."
+  },
+  {
+   "w": "maximus, -a, -um",
+   "it": "massimo, il più grande",
+   "pos": "agg. sup.",
+   "note": "sup. di magnus",
+   "ex": "Maximā cum cūrā.",
+   "ex_it": "Con la massima cura."
+  },
+  {
+   "w": "minor, minus",
+   "it": "minore, più piccolo (comp. di parvus)",
+   "pos": "agg. comp.",
+   "note": "gen. minōris",
+   "ex": "Minor pars cōnsēnsit.",
+   "ex_it": "La parte minore acconsentì."
+  },
+  {
+   "w": "minimus, -a, -um",
+   "it": "minimo, il più piccolo",
+   "pos": "agg. sup.",
+   "note": "sup. di parvus",
+   "ex": "Nē minimum quidem.",
+   "ex_it": "Nemmeno un pochino."
+  },
+  {
+   "w": "plūs, plūris",
+   "it": "più, di più (comp. di multus)",
+   "pos": "comp.",
+   "note": "al sing. è n. sostantivato + gen.; pl. plūrēs, plūra",
+   "ex": "Plūs aquae petit.",
+   "ex_it": "Chiede più acqua."
+  },
+  {
+   "w": "plūrimus, -a, -um",
+   "it": "moltissimo, il più",
+   "pos": "agg. sup.",
+   "note": "sup. di multus",
+   "ex": "Plūrimī hoc crēdunt.",
+   "ex_it": "Moltissimi lo credono."
+  },
+  {
+   "w": "celer, celeris, celere",
+   "it": "veloce, rapido",
+   "pos": "agg.",
+   "note": "comp. celerior, sup. celerrimus",
+   "ex": "Celerī cursū vēnit.",
+   "ex_it": "Venne di corsa rapida."
+  },
+  {
+   "w": "gravis, grave",
+   "it": "pesante; grave, importante; autorevole",
+   "pos": "agg.",
+   "note": "comp. gravior",
+   "ex": "Gravissima verba dīxit.",
+   "ex_it": "Disse parole gravissime."
+  },
+  {
+   "w": "levis, leve",
+   "it": "leggero; incostante, frivolo",
+   "pos": "agg.",
+   "note": "comp. levior",
+   "ex": "Leve damnum fuit.",
+   "ex_it": "Fu un danno lieve."
+  },
+  {
+   "w": "similis, simile",
+   "it": "simile",
+   "pos": "agg.",
+   "note": "+ dat./gen.; sup. simillimus",
+   "ex": "Patrī simillimus est.",
+   "ex_it": "È simillimo al padre."
+  },
+  {
+   "w": "dissimilis, dissimile",
+   "it": "dissimile, diverso",
+   "pos": "agg.",
+   "note": "sup. dissimillimus",
+   "ex": "Frāter frātrī dissimilis.",
+   "ex_it": "Un fratello diverso dall'altro."
+  },
+  {
+   "w": "facilis, facile",
+   "it": "facile; disponibile",
+   "pos": "agg.",
+   "note": "sup. facillimus",
+   "ex": "Hoc facillimum est.",
+   "ex_it": "Questo è facilissimo."
+  },
+  {
+   "w": "difficilis, difficile",
+   "it": "difficile",
+   "pos": "agg.",
+   "note": "sup. difficillimus",
+   "ex": "Iter difficillimum erat.",
+   "ex_it": "Il viaggio era difficilissimo."
+  },
+  {
+   "w": "nōbilis, nōbile",
+   "it": "nobile; famoso, illustre",
+   "pos": "agg.",
+   "note": "comp. nōbilior",
+   "ex": "Vir nōbilissimus.",
+   "ex_it": "Un uomo illustrissimo."
+  },
+  {
+   "w": "crūdēlis, crūdēle",
+   "it": "crudele, spietato",
+   "pos": "agg.",
+   "note": "sup. crūdēlissimus",
+   "ex": "Crūdēlior tigride.",
+   "ex_it": "Più crudele di una tigre."
+  },
+  {
+   "w": "ūtilis, ūtile",
+   "it": "utile, vantaggioso",
+   "pos": "agg.",
+   "note": "+ dat.; sup. ūtilissimus",
+   "ex": "Cōnsilium ūtilissimum.",
+   "ex_it": "Un consiglio utilissimo."
+  },
+  {
+   "w": "inūtilis, inūtile",
+   "it": "inutile, dannoso",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Rēs inūtilis vīsa est.",
+   "ex_it": "La cosa sembrò inutile."
+  },
+  {
+   "w": "pauper, pauperis",
+   "it": "povero",
+   "pos": "agg.",
+   "note": "comp. pauperior",
+   "ex": "Pauper sed honestus.",
+   "ex_it": "Povero ma onesto."
+  },
+  {
+   "w": "dīves, dīvitis",
+   "it": "ricco",
+   "pos": "agg.",
+   "note": "comp. dītior, sup. dītissimus",
+   "ex": "Dītissimus omnium erat.",
+   "ex_it": "Era il più ricco di tutti."
+  },
+  {
+   "w": "vetus, veteris",
+   "it": "vecchio, antico",
+   "pos": "agg.",
+   "note": "comp. vetustior, sup. veterrimus",
+   "ex": "Vetus amīcitia.",
+   "ex_it": "Un'antica amicizia."
+  },
+  {
+   "w": "recēns, recentis",
+   "it": "recente, fresco, nuovo",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Recentī memoriā.",
+   "ex_it": "In tempi recenti."
+  },
+  {
+   "w": "prūdēns, prūdentis",
+   "it": "accorto, assennato, esperto",
+   "pos": "agg.",
+   "note": "sup. prūdentissimus",
+   "ex": "Vir prūdentissimus.",
+   "ex_it": "Un uomo molto assennato."
+  },
+  {
+   "w": "audāx, audācis",
+   "it": "audace, temerario",
+   "pos": "agg.",
+   "note": "sup. audācissimus",
+   "ex": "Audāx cōnsilium.",
+   "ex_it": "Un piano audace."
+  },
+  {
+   "w": "ferōx, ferōcis",
+   "it": "fiero, feroce, indomito",
+   "pos": "agg.",
+   "note": "sup. ferōcissimus",
+   "ex": "Ferōx animus.",
+   "ex_it": "Un animo indomito."
+  },
+  {
+   "w": "atrōx, atrōcis",
+   "it": "atroce, terribile",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Atrōx bellum.",
+   "ex_it": "Una guerra atroce."
+  },
+  {
+   "w": "simplex, simplicis",
+   "it": "semplice, schietto",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Vēritās simplex est.",
+   "ex_it": "La verità è semplice."
+  },
+  {
+   "w": "aequālis, aequāle",
+   "it": "uguale; coetaneo",
+   "pos": "agg.",
+   "note": "+ dat.",
+   "ex": "Aequālis mihi est.",
+   "ex_it": "È mio coetaneo."
+  },
+  {
+   "w": "pār, paris",
+   "it": "pari, uguale",
+   "pos": "agg.",
+   "note": "+ dat.; «pār est» = è giusto",
+   "ex": "Pār parī respondit.",
+   "ex_it": "Rispose colpo su colpo (pari a pari)."
+  },
+  {
+   "w": "dignus, -a, -um",
+   "it": "degno, meritevole",
+   "pos": "agg.",
+   "note": "+ abl.; «dignus laude»",
+   "ex": "Dignus est praemiō.",
+   "ex_it": "È degno del premio."
+  },
+  {
+   "w": "praeclārus, -a, -um",
+   "it": "illustre, splendido, insigne",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Facinus praeclārum.",
+   "ex_it": "Un'impresa splendida."
+  },
+  {
+   "w": "ēgregius, -a, -um",
+   "it": "egregio, eccellente, fuori dal comune",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Vir ēgregiā virtūte.",
+   "ex_it": "Un uomo di eccezionale valore."
+  },
+  {
+   "w": "contrārius, -a, -um",
+   "it": "contrario, opposto",
+   "pos": "agg.",
+   "note": "+ dat.",
+   "ex": "Ventus contrārius erat.",
+   "ex_it": "Il vento era contrario."
+  },
+  {
+   "w": "summus, -a, -um",
+   "it": "sommo, il più alto; la cima di",
+   "pos": "agg. sup.",
+   "note": "«summus mōns» = la cima del monte",
+   "ex": "Summā vī pugnāvērunt.",
+   "ex_it": "Combatterono con tutte le forze."
+  },
+  {
+   "w": "īnfimus, -a, -um",
+   "it": "infimo, il più basso; il fondo di",
+   "pos": "agg. sup.",
+   "note": "anche īmus",
+   "ex": "Ab īnfimō colle.",
+   "ex_it": "Dal fondo del colle."
+  },
+  {
+   "w": "extrēmus, -a, -um",
+   "it": "estremo, ultimo; la parte estrema di",
+   "pos": "agg. sup.",
+   "note": "«extrēmā aestāte» = a fine estate",
+   "ex": "In extrēmō librō.",
+   "ex_it": "Alla fine del libro."
+  },
+  {
+   "w": "mediocris, mediocre",
+   "it": "mediocre, modesto, comune",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Ingenium nōn mediocre.",
+   "ex_it": "Un ingegno non comune."
+  },
+  {
+   "w": "quam",
+   "it": "che, di (dopo comparativo); quanto (+ sup.)",
+   "pos": "avv./cong.",
+   "note": "«quam» + sup. = il più … possibile",
+   "ex": "Doctior quam frāter.",
+   "ex_it": "Più dotto del fratello."
+  },
+  {
+   "w": "magis",
+   "it": "più, maggiormente",
+   "pos": "avv.",
+   "note": "per il comparativo perifrastico",
+   "ex": "Magis idōneus.",
+   "ex_it": "Più adatto."
+  },
+  {
+   "w": "maximē",
+   "it": "moltissimo, al massimo grado; soprattutto",
+   "pos": "avv.",
+   "note": "per il superlativo perifrastico",
+   "ex": "Maximē necessārium.",
+   "ex_it": "Quanto mai necessario."
+  },
+  {
+   "w": "multō",
+   "it": "di molto (con comparativi)",
+   "pos": "avv. (abl.)",
+   "note": "ablativo di misura",
+   "ex": "Multō maior.",
+   "ex_it": "Molto più grande."
+  },
+  {
+   "w": "quantō ... tantō",
+   "it": "quanto (più) ... tanto (più)",
+   "pos": "corr.",
+   "note": "ablativi di misura + comparativi",
+   "ex": "Quantō altior, tantō frīgidior.",
+   "ex_it": "Quanto più alto, tanto più freddo."
+  },
+  {
+   "w": "tam",
+   "it": "così, tanto (+ agg./avv.)",
+   "pos": "avv.",
+   "note": "correlativo di quam",
+   "ex": "Tam fortis quam frāter.",
+   "ex_it": "Tanto forte quanto il fratello."
+  },
+  {
+   "w": "praestō, praestāre, praestitī",
+   "it": "essere superiore; fornire, garantire",
+   "pos": "v. (1ª)",
+   "note": "«praestāre + dat.» = superare qc.",
+   "ex": "Omnibus praestat.",
+   "ex_it": "È superiore a tutti."
+  },
+  {
+   "w": "superō, superāre",
+   "it": "superare, sorpassare; vincere; avanzare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Hostēs numerō superant.",
+   "ex_it": "Superano i nemici per numero."
+  },
+  {
+   "w": "antecēdō, antecēdere, antecessī",
+   "it": "precedere, superare",
+   "pos": "v. (3ª)",
+   "note": "+ dat./acc.",
+   "ex": "Omnibus prūdentiā antecēdit.",
+   "ex_it": "Supera tutti in accortezza."
+  },
+  {
+   "w": "excellō, excellere, excelluī",
+   "it": "eccellere, primeggiare",
+   "pos": "v. (3ª)",
+   "note": "+ abl. di limitazione",
+   "ex": "Ingeniō excellit.",
+   "ex_it": "Eccelle per ingegno."
+  }
+ ],
+ "grammar": {
+  "title": "I tre gradi dell'aggettivo",
+  "text": "POSITIVO: la forma base (altus «alto»).\n\nCOMPARATIVO di maggioranza: al tema dell'aggettivo si aggiunge -ior per maschile/femminile e -ius per il neutro (altus → altior/altius; fortis → fortior/fortius). Si declina come un aggettivo della 3ª a terminazione unica, ma con l'ablativo singolare in -e e il neutro plurale in -a (altiōra). Il secondo termine di paragone si esprime in due modi: con quam + lo stesso caso del primo termine (Mārcus altior est quam Titus), oppure con l'ablativo semplice detto «ablativo di paragone» (Mārcus altior est Titō).\n\nSUPERLATIVO: al tema si aggiunge -issimus, -a, -um (altissimus). Ha due valori: relativo, «il più … di tutti» (spesso con genitivo partitivo: altissimus omnium); e assoluto, «molto, assai …» (altissimus = altissimo). Varianti: gli aggettivi in -er fanno il superlativo in -errimus (pulcher → pulcherrimus; celer → celerrimus); sei aggettivi in -lis (facilis, difficilis, similis, dissimilis, gracilis, humilis) lo fanno in -limus (facillimus).\n\nIRREGOLARI (da memorizzare): bonus → melior → optimus; malus → peior → pessimus; magnus → maior → maximus; parvus → minor → minimus; multus → plūs → plūrimus.\n\nQuando l'aggettivo non può prendere i suffissi (es. in -eus, -ius, -uus: idōneus), si usa il comparativo/superlativo perifrastico con magis e maximē (magis idōneus, maximē idōneus).",
+  "table": {
+   "head": [
+    "Caso",
+    "altior (m./f.)",
+    "altius (n.)"
+   ],
+   "rows": [
+    [
+     "Nom. sing.",
+     "altior",
+     "altius"
+    ],
+    [
+     "Gen. sing.",
+     "altiōris",
+     "altiōris"
+    ],
+    [
+     "Dat. sing.",
+     "altiōrī",
+     "altiōrī"
+    ],
+    [
+     "Acc. sing.",
+     "altiōrem",
+     "altius"
+    ],
+    [
+     "Abl. sing.",
+     "altiōre",
+     "altiōre"
+    ],
+    [
+     "Nom./Acc. plur.",
+     "altiōrēs",
+     "altiōra"
+    ],
+    [
+     "Gen. plur.",
+     "altiōrum",
+     "altiōrum"
+    ],
+    [
+     "Dat./Abl. plur.",
+     "altiōribus",
+     "altiōribus"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Mārcus altior est quam Titus.",
+    "it": "Marco è più alto di Tito. (con quam)"
+   },
+   {
+    "t": "Mārcus altior est Titō.",
+    "it": "Marco è più alto di Tito. (ablativo di paragone)"
+   },
+   {
+    "t": "Nihil est virtūte pulchrius.",
+    "it": "Niente è più bello della virtù."
+   },
+   {
+    "t": "Omnium oppidōrum maximum erat.",
+    "it": "Era la più grande di tutte le città. (superl. + genitivo)"
+   },
+   {
+    "t": "Vir fortissimus et sapientissimus.",
+    "it": "Un uomo fortissimo e saggissimo. (superl. assoluto)"
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: quis melior?",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lūcius",
+    "t": "Uter dux melior est, Fabius an Mārcellus?",
+    "it": "Quale dei due comandanti è migliore, Fabio o Marcello?"
+   },
+   {
+    "s": "B",
+    "name": "Gāius",
+    "t": "Fabius prūdentior, Mārcellus audācior.",
+    "it": "Fabio è più accorto, Marcello più audace."
+   },
+   {
+    "s": "A",
+    "name": "Lūcius",
+    "t": "At in bellō prūdentia ūtilior est audāciā.",
+    "it": "Ma in guerra l'accortezza è più utile dell'audacia."
+   },
+   {
+    "s": "B",
+    "name": "Gāius",
+    "t": "Vērum; tamen nihil sine audāciā maius fit.",
+    "it": "Vero; tuttavia niente di grande si compie senza audacia."
+   },
+   {
+    "s": "A",
+    "name": "Lūcius",
+    "t": "Quantō perīculum maius, tantō glōria clārior.",
+    "it": "Quanto più grande il pericolo, tanto più splendida la gloria."
+   },
+   {
+    "s": "B",
+    "name": "Gāius",
+    "t": "Optimus igitur est quī utramque virtūtem habet.",
+    "it": "Il migliore, dunque, è chi possiede entrambe le virtù."
+   },
+   {
+    "s": "A",
+    "name": "Lūcius",
+    "t": "Tālēs vērō rārissimī sunt.",
+    "it": "Ma uomini simili sono rarissimi."
+   },
+   {
+    "s": "B",
+    "name": "Gāius",
+    "t": "Ita: maiōrēs nostrī plūrēs habuērunt quam nōs.",
+    "it": "Sì: i nostri antenati ne ebbero di più di noi."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Citius, altius, fortius.",
+   "it": "Più veloce, più alto, più forte."
+  },
+  {
+   "t": "Maxima dēbētur puerō reverentia.",
+   "it": "Al fanciullo si deve il massimo rispetto."
+  },
+  {
+   "t": "Melius est praevenīre quam praevenīrī.",
+   "it": "È meglio prevenire che essere prevenuti."
+  },
+  {
+   "t": "Ō tempora, ō mōrēs!",
+   "it": "O tempi, o costumi!"
+  },
+  {
+   "t": "Prīmus inter parēs.",
+   "it": "Primo fra pari."
+  },
+  {
+   "t": "Summum iūs, summa iniūria.",
+   "it": "Il massimo del diritto è la massima ingiustizia."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Come si forma il comparativo di maggioranza (maschile/femminile e neutro)?",
+   "a": "Al tema si aggiunge -ior (m./f.) e -ius (n.): altus → altior / altius."
+  },
+  {
+   "q": "Quali sono i due modi di esprimere il secondo termine di paragone?",
+   "a": "Con «quam» + stesso caso del primo termine, oppure con l'ablativo semplice (ablativo di paragone)."
+  },
+  {
+   "q": "Come si forma normalmente il superlativo, e quali sono le due varianti?",
+   "a": "Tema + -issimus; variante -errimus per gli aggettivi in -er, -limus per i sei in -lis (facillimus)."
+  },
+  {
+   "q": "Completa le irregolari: bonus → … → … ; magnus → … → …",
+   "a": "bonus → melior → optimus; magnus → maior → maximus."
+  },
+  {
+   "q": "Che differenza c'è tra superlativo relativo e assoluto?",
+   "a": "Relativo = «il più … (di tutti)», spesso con genitivo partitivo; assoluto = «molto/assai …», senza confronto."
+  },
+  {
+   "q": "Traduci: «Hic mōns altior est quam ille» e rendilo con l'ablativo.",
+   "a": "Questo monte è più alto di quello; con l'ablativo: «Hic mōns altior est illō»."
+  },
+  {
+   "q": "Perché «idōneus» fa «magis idōneus» e non «idōneior»?",
+   "a": "Perché gli aggettivi in -eus/-ius/-uus formano comparativo e superlativo in modo perifrastico, con magis e maximē."
+  },
+  {
+   "q": "Che valore ha l'ablativo «multō» davanti a un comparativo?",
+   "a": "È un ablativo di misura: indica «di quanto», cioè «di molto» (multō maior = molto più grande)."
+  }
+ ],
+ "tip": "Due spie di lettura: -ior/-ius ti dice «comparativo» (più …), -issimus/-errimus/-illimus ti dice «superlativo» (il più … / assai …). Impara a memoria le cinque coppie irregolari: melior/optimus, peior/pessimus, maior/maximus, minor/minimus, plūs/plūrimus. Compaiono in quasi ogni pagina."
+}

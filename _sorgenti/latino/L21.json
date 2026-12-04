@@ -1,0 +1,591 @@
+{
+ "n": 21,
+ "title": "Imperativo e vocativo",
+ "intro": "Per dare ordini il latino usa l'imperativo: al singolare è il tema del presente nudo (amā!, audī!), al plurale aggiunge -te (amāte!, audīte!). Quattro verbi hanno l'imperativo breve irregolare: dīc, dūc, fac, fer. Chi si comanda o si chiama va al vocativo, che di solito è uguale al nominativo, tranne nella 2ª declinazione (amīcus → amīce!, fīlius → fīlī!).",
+ "words": [
+  {
+   "w": "pāreō, pārēre, pāruī",
+   "it": "obbedire, ubbidire",
+   "pos": "v. (2ª)",
+   "note": "+ dat.",
+   "ex": "Lēgibus pārēre dēbēmus.",
+   "ex_it": "Dobbiamo obbedire alle leggi."
+  },
+  {
+   "w": "oboediō, oboedīre",
+   "it": "obbedire, dare ascolto",
+   "pos": "v. (4ª)",
+   "note": "+ dat.",
+   "ex": "Ducī oboediunt.",
+   "ex_it": "Obbediscono al comandante."
+  },
+  {
+   "w": "imperō, imperāre",
+   "it": "comandare, ordinare; dominare",
+   "pos": "v. (1ª)",
+   "note": "+ dat.",
+   "ex": "Mīlitibus imperat.",
+   "ex_it": "Comanda ai soldati."
+  },
+  {
+   "w": "iubeō, iubēre, iussī",
+   "it": "ordinare, comandare",
+   "pos": "v. (2ª)",
+   "note": "+ acc. e inf.",
+   "ex": "Mīlitēs manēre iussit.",
+   "ex_it": "Ordinò ai soldati di restare."
+  },
+  {
+   "w": "vetō, vetāre, vetuī",
+   "it": "vietare, proibire",
+   "pos": "v. (1ª)",
+   "note": "+ inf.",
+   "ex": "Exīre vetuit.",
+   "ex_it": "Proibì di uscire."
+  },
+  {
+   "w": "sinō, sinere, sīvī",
+   "it": "lasciare, permettere",
+   "pos": "v. (3ª)",
+   "note": "+ inf.",
+   "ex": "Mē abīre sine.",
+   "ex_it": "Lasciami andare."
+  },
+  {
+   "w": "cēdō, cēdere, cessī",
+   "it": "andare; cedere, ritirarsi",
+   "pos": "v. (3ª)",
+   "note": "+ dat. = cedere a",
+   "ex": "Nēminī cēdit.",
+   "ex_it": "Non cede a nessuno."
+  },
+  {
+   "w": "discēdō, discēdere, discessī",
+   "it": "allontanarsi, andarsene",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Ex urbe discessit.",
+   "ex_it": "Se ne andò dalla città."
+  },
+  {
+   "w": "concēdō, concēdere, concessī",
+   "it": "concedere; ritirarsi",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Hoc tibi concēdō.",
+   "ex_it": "Ti concedo questo."
+  },
+  {
+   "w": "pellō, pellere, pepulī",
+   "it": "spingere, scacciare, battere",
+   "pos": "v. (3ª)",
+   "note": "part. pulsus",
+   "ex": "Hostēs pepulērunt.",
+   "ex_it": "Respinsero i nemici."
+  },
+  {
+   "w": "expellō, expellere, expulī",
+   "it": "scacciare, espellere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Rēgem expulērunt.",
+   "ex_it": "Cacciarono il re."
+  },
+  {
+   "w": "repellō, repellere, reppulī",
+   "it": "respingere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Impetum reppulit.",
+   "ex_it": "Respinse l'assalto."
+  },
+  {
+   "w": "impellō, impellere, impulī",
+   "it": "spingere, incitare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Eum ad bellum impulit.",
+   "ex_it": "Lo spinse alla guerra."
+  },
+  {
+   "w": "trahō, trahere, trāxī",
+   "it": "trarre, trascinare; tirare",
+   "pos": "v. (3ª)",
+   "note": "part. tractus",
+   "ex": "Nāvem in lītus trāxit.",
+   "ex_it": "Trascinò la nave a riva."
+  },
+  {
+   "w": "cōgō, cōgere, coēgī",
+   "it": "radunare; costringere",
+   "pos": "v. (3ª)",
+   "note": "+ inf.; part. coāctus",
+   "ex": "Eōs fugere coēgit.",
+   "ex_it": "Li costrinse a fuggire."
+  },
+  {
+   "w": "iungō, iungere, iūnxī",
+   "it": "unire, congiungere, aggiogare",
+   "pos": "v. (3ª)",
+   "note": "part. iūnctus",
+   "ex": "Dextrās iūnxērunt.",
+   "ex_it": "Si strinsero la mano."
+  },
+  {
+   "w": "coniungō, coniungere, coniūnxī",
+   "it": "congiungere, unire",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Cōpiās coniūnxit.",
+   "ex_it": "Unì le truppe."
+  },
+  {
+   "w": "claudō, claudere, clausī",
+   "it": "chiudere, serrare",
+   "pos": "v. (3ª)",
+   "note": "part. clausus",
+   "ex": "Portās claudite!",
+   "ex_it": "Chiudete le porte!"
+  },
+  {
+   "w": "premō, premere, pressī",
+   "it": "premere, incalzare; opprimere",
+   "pos": "v. (3ª)",
+   "note": "part. pressus",
+   "ex": "Hostēs premunt.",
+   "ex_it": "Incalzano i nemici."
+  },
+  {
+   "w": "opprimō, opprimere, oppressī",
+   "it": "opprimere, sopraffare; cogliere di sorpresa",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Urbem oppressit.",
+   "ex_it": "Sopraffece la città."
+  },
+  {
+   "w": "caedō, caedere, cecīdī",
+   "it": "tagliare, abbattere; uccidere",
+   "pos": "v. (3ª)",
+   "note": "part. caesus",
+   "ex": "Arborēs caedunt.",
+   "ex_it": "Abbattono gli alberi."
+  },
+  {
+   "w": "occīdō, occīdere, occīdī",
+   "it": "uccidere, abbattere",
+   "pos": "v. (3ª)",
+   "note": "ō lunga: da ob+caedō",
+   "ex": "Hostem occīdit.",
+   "ex_it": "Uccise il nemico."
+  },
+  {
+   "w": "occidō, occidere, occidī",
+   "it": "cadere; tramontare; perire",
+   "pos": "v. (3ª)",
+   "note": "ŏ breve: da ob+cadō",
+   "ex": "Sōl occidit.",
+   "ex_it": "Il sole tramonta."
+  },
+  {
+   "w": "parcō, parcere, pepercī",
+   "it": "risparmiare, aver riguardo",
+   "pos": "v. (3ª)",
+   "note": "+ dat.",
+   "ex": "Victīs parcite!",
+   "ex_it": "Risparmiate i vinti!"
+  },
+  {
+   "w": "caveō, cavēre, cāvī",
+   "it": "guardarsi (da), stare attento",
+   "pos": "v. (2ª)",
+   "note": "+ acc. o nē; «cavē!» = attento!",
+   "ex": "Cavē canem!",
+   "ex_it": "Attento al cane!"
+  },
+  {
+   "w": "prohibeō, prohibēre, prohibuī",
+   "it": "impedire, tenere lontano",
+   "pos": "v. (2ª)",
+   "note": "+ inf. o abl.",
+   "ex": "Hostēs flūmine prohibuit.",
+   "ex_it": "Tenne i nemici lontani dal fiume."
+  },
+  {
+   "w": "properō, properāre",
+   "it": "affrettarsi, far presto",
+   "pos": "v. (1ª)",
+   "note": "+ inf.",
+   "ex": "Domum properāvit.",
+   "ex_it": "Si affrettò verso casa."
+  },
+  {
+   "w": "festīnō, festīnāre",
+   "it": "affrettarsi",
+   "pos": "v. (1ª)",
+   "note": "«festīnā lentē» = affrettati con calma",
+   "ex": "Nōlī festīnāre.",
+   "ex_it": "Non affrettarti."
+  },
+  {
+   "w": "dēsistō, dēsistere, dēstitī",
+   "it": "desistere, smettere",
+   "pos": "v. (3ª)",
+   "note": "+ abl. o inf.",
+   "ex": "Inceptō dēstitit.",
+   "ex_it": "Desistette dall'impresa."
+  },
+  {
+   "w": "cūrō, cūrāre",
+   "it": "curarsi di, provvedere a; curare",
+   "pos": "v. (1ª)",
+   "note": "+ acc.",
+   "ex": "Valētūdinem cūrā!",
+   "ex_it": "Abbi cura della salute!"
+  },
+  {
+   "w": "ō",
+   "it": "o! (interiezione con il vocativo)",
+   "pos": "interiez.",
+   "note": "spesso facoltativa",
+   "ex": "Ō tempora!",
+   "ex_it": "O tempi!"
+  },
+  {
+   "w": "ecce",
+   "it": "ecco!",
+   "pos": "interiez.",
+   "note": "+ nom. o acc.",
+   "ex": "Ecce homō!",
+   "ex_it": "Ecco l'uomo!"
+  },
+  {
+   "w": "ēn",
+   "it": "ecco!, guarda!",
+   "pos": "interiez.",
+   "note": "",
+   "ex": "Ēn dextra fidēsque!",
+   "ex_it": "Ecco la lealtà promessa!"
+  },
+  {
+   "w": "heu (ēheu)",
+   "it": "ahimè!, ohimè!",
+   "pos": "interiez.",
+   "note": "dolore",
+   "ex": "Heu mē miserum!",
+   "ex_it": "Ahimè, me infelice!"
+  },
+  {
+   "w": "age / agite",
+   "it": "su!, orsù!, avanti!",
+   "pos": "interiez.",
+   "note": "imperativo di agō usato come esortazione",
+   "ex": "Age, dīc mihi!",
+   "ex_it": "Su, dimmi!"
+  },
+  {
+   "w": "quaesō",
+   "it": "per favore, ti prego",
+   "pos": "v. dif.",
+   "note": "inciso di cortesia",
+   "ex": "Dīc, quaesō, vērum.",
+   "ex_it": "Di', ti prego, la verità."
+  },
+  {
+   "w": "salvē / salvēte",
+   "it": "salve!, stammi bene!",
+   "pos": "formula",
+   "note": "saluto d'incontro",
+   "ex": "Salvē, amīce!",
+   "ex_it": "Salve, amico!"
+  },
+  {
+   "w": "valē / valēte",
+   "it": "addio!, stammi bene!",
+   "pos": "formula",
+   "note": "saluto di commiato; chiude le lettere",
+   "ex": "Cūrā ut valeās. Valē!",
+   "ex_it": "Bada a star bene. Addio!"
+  },
+  {
+   "w": "avē / avēte",
+   "it": "salve!, ave!",
+   "pos": "formula",
+   "note": "saluto",
+   "ex": "Avē, Caesar!",
+   "ex_it": "Salve, Cesare!"
+  },
+  {
+   "w": "domine (dominus)",
+   "it": "signore!, padrone! (vocativo)",
+   "pos": "n.m. voc.",
+   "note": "voc. di dominus in -e",
+   "ex": "Quō vādis, domine?",
+   "ex_it": "Dove vai, Signore?"
+  },
+  {
+   "w": "erus, erī",
+   "it": "il padrone (di casa)",
+   "pos": "n.m.",
+   "note": "nei testi comici",
+   "ex": "Erus meus abest.",
+   "ex_it": "Il mio padrone è assente."
+  },
+  {
+   "w": "socius, sociī",
+   "it": "alleato, compagno, socio",
+   "pos": "n.m.",
+   "note": "voc. socī",
+   "ex": "Sociī fidēlēs erant.",
+   "ex_it": "Gli alleati erano fedeli."
+  },
+  {
+   "w": "comes, comitis",
+   "it": "compagno, accompagnatore",
+   "pos": "n.m./f.",
+   "note": "3ª decl.",
+   "ex": "Fidus comes itineris.",
+   "ex_it": "Un fido compagno di viaggio."
+  },
+  {
+   "w": "hospes, hospitis",
+   "it": "ospite; forestiero",
+   "pos": "n.m.",
+   "note": "vale sia chi ospita sia chi è ospitato",
+   "ex": "Hospitem bene excēpit.",
+   "ex_it": "Accolse bene l'ospite."
+  },
+  {
+   "w": "magister, magistrī",
+   "it": "maestro, capo, guida",
+   "pos": "n.m.",
+   "note": "voc. magister",
+   "ex": "Magister discipulōs docet.",
+   "ex_it": "Il maestro istruisce gli allievi."
+  },
+  {
+   "w": "discipulus, discipulī",
+   "it": "allievo, discepolo",
+   "pos": "n.m.",
+   "note": "voc. discipule",
+   "ex": "Discipulus magistrō pāret.",
+   "ex_it": "L'allievo obbedisce al maestro."
+  },
+  {
+   "w": "fīlī (fīlius)",
+   "it": "figlio! (vocativo)",
+   "pos": "n.m. voc.",
+   "note": "voc. dei nomi in -ius: in -ī",
+   "ex": "Fīlī mī, audī mē.",
+   "ex_it": "Figlio mio, ascoltami."
+  },
+  {
+   "w": "mī (meus)",
+   "it": "mio! (vocativo di meus)",
+   "pos": "agg. voc.",
+   "note": "voc. m. sing. di meus",
+   "ex": "Ō mī fīlī!",
+   "ex_it": "O figlio mio!"
+  },
+  {
+   "w": "deus (voc. deus)",
+   "it": "dio (vocativo uguale al nom.)",
+   "pos": "n.m.",
+   "note": "non fa *dee; voc. = deus",
+   "ex": "Ō deus, adiuvā nōs!",
+   "ex_it": "O dio, aiutaci!"
+  },
+  {
+   "w": "puer (voc. puer)",
+   "it": "ragazzo (vocativo uguale al nom.)",
+   "pos": "n.m.",
+   "note": "i nomi in -r non cambiano al voc.",
+   "ex": "Venī hūc, puer!",
+   "ex_it": "Vieni qua, ragazzo!"
+  }
+ ],
+ "grammar": {
+  "title": "L'imperativo e il caso vocativo",
+  "text": "IMPERATIVO PRESENTE ATTIVO. Il singolare (2ª persona) è il tema del presente: amā, monē, rege, audī (i verbi in -iō della 3ª: cape). Il plurale aggiunge -te: amāte, monēte, regite, audīte (capite). Di «sum» l'imperativo è es (sing.) / este (plur.). Quattro verbi hanno il singolare breve irregolare: dīc (dīcō), dūc (dūcō), fac (faciō), fer (ferō); i plurali sono dīcite, dūcite, facite, ferte.\n\nI COMANDI NEGATIVI non usano «nōn + imperativo». Si dice invece: nōlī / nōlīte + infinito (nōlī timēre! = non temere!), oppure nē + congiuntivo perfetto (nē timuerīs!). Esiste anche un imperativo futuro in -tō, -tōte, solenne o giuridico (memento! = ricorda!; salvētō).\n\nIL VOCATIVO è il caso di chi si chiama o a cui ci si rivolge. Di regola coincide con il nominativo in tutte le declinazioni. Fa eccezione la 2ª declinazione: i nomi/aggettivi in -us fanno il vocativo in -e (amīcus → amīce; dominus → domine), e quelli in -ius lo fanno in -ī (fīlius → fīlī; Vergilius → Vergilī). L'aggettivo meus ha il vocativo maschile mī (mī fīlī). Restano uguali al nominativo deus (voc. deus) e i nomi in -r (puer → puer). Spesso il vocativo è introdotto dall'interiezione ō.",
+  "table": {
+   "head": [
+    "Verbo",
+    "Imperat. 2 sing.",
+    "Imperat. 2 plur."
+   ],
+   "rows": [
+    [
+     "1ª amō",
+     "amā",
+     "amāte"
+    ],
+    [
+     "2ª moneō",
+     "monē",
+     "monēte"
+    ],
+    [
+     "3ª regō",
+     "rege",
+     "regite"
+    ],
+    [
+     "3ª -iō capiō",
+     "cape",
+     "capite"
+    ],
+    [
+     "4ª audiō",
+     "audī",
+     "audīte"
+    ],
+    [
+     "sum",
+     "es",
+     "este"
+    ],
+    [
+     "irregolari",
+     "dīc · dūc · fac · fer",
+     "dīcite · dūcite · facite · ferte"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Audī, vidē, tacē.",
+    "it": "Ascolta, osserva, taci."
+   },
+   {
+    "t": "Nōlīte timēre!",
+    "it": "Non temete!"
+   },
+   {
+    "t": "Dīc mihi vērum, quaesō.",
+    "it": "Dimmi la verità, ti prego."
+   },
+   {
+    "t": "Ō amīce, venī hūc!",
+    "it": "O amico, vieni qua!"
+   },
+   {
+    "t": "Fīlī mī, patrī tuō pārē.",
+    "it": "Figlio mio, obbedisci a tuo padre."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: iussa magistrī",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Magister",
+    "t": "Salvēte, discipulī! Sedēte et audīte.",
+    "it": "Salve, allievi! Sedetevi e ascoltate."
+   },
+   {
+    "s": "B",
+    "name": "Discipulus",
+    "t": "Salvē, magister. Parātī sumus.",
+    "it": "Salve, maestro. Siamo pronti."
+   },
+   {
+    "s": "A",
+    "name": "Magister",
+    "t": "Aperīte librōs; nōlīte loquī inter vōs.",
+    "it": "Aprite i libri; non parlate fra voi."
+   },
+   {
+    "s": "B",
+    "name": "Discipulus",
+    "t": "Dīc, quaesō: quid hodiē legēmus?",
+    "it": "Di', ti prego: cosa leggeremo oggi?"
+   },
+   {
+    "s": "A",
+    "name": "Magister",
+    "t": "Fābulam dē rēge quī patriae pepercit.",
+    "it": "Una storia sul re che risparmiò la patria."
+   },
+   {
+    "s": "B",
+    "name": "Discipulus",
+    "t": "Ō rem pulchram! Incipe, magister.",
+    "it": "Oh, che bella cosa! Comincia, maestro."
+   },
+   {
+    "s": "A",
+    "name": "Magister",
+    "t": "Tacēte igitur. Fīlī, tū prīmus lege.",
+    "it": "Fate silenzio, dunque. Figliolo, leggi tu per primo."
+   },
+   {
+    "s": "B",
+    "name": "Discipulus",
+    "t": "Lībenter pāreō. Valeant cēterī!",
+    "it": "Obbedisco volentieri. Stiano zitti gli altri!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Cavē canem.",
+   "it": "Attento al cane."
+  },
+  {
+   "t": "Mementō morī.",
+   "it": "Ricordati che devi morire."
+  },
+  {
+   "t": "Carpe diem; nōlī crēdere posterō.",
+   "it": "Cogli l'attimo; non fidarti del domani."
+  },
+  {
+   "t": "Avē, Caesar, moritūrī tē salūtant.",
+   "it": "Salve, Cesare, quelli che stanno per morire ti salutano."
+  },
+  {
+   "t": "Dā mihi hodiē pānem nostrum.",
+   "it": "Dacci oggi il nostro pane."
+  },
+  {
+   "t": "Ō fortūnātōs nimium!",
+   "it": "O (voi) troppo fortunati!"
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Come si forma l'imperativo presente singolare e plurale (2ª persona)?",
+   "a": "Singolare = tema del presente (amā, audī); plurale = tema + -te (amāte, audīte)."
+  },
+  {
+   "q": "Quali sono i quattro imperativi singolari irregolari brevi?",
+   "a": "dīc (dīcō), dūc (dūcō), fac (faciō), fer (ferō)."
+  },
+  {
+   "q": "Come si esprime un comando negativo (\"non fare!\")?",
+   "a": "Con «nōlī/nōlīte + infinito» (nōlī timēre) o con «nē + congiuntivo perfetto» (nē timuerīs); mai «nōn + imperativo»."
+  },
+  {
+   "q": "A cosa serve il caso vocativo e con quale caso coincide di solito?",
+   "a": "Serve a chiamare o rivolgersi a qualcuno; di regola coincide con il nominativo."
+  },
+  {
+   "q": "Qual è il vocativo di «amīcus», «fīlius» e «meus» (m.)?",
+   "a": "amīce, fīlī, mī."
+  },
+  {
+   "q": "Traduci: «Servāte patriam, cīvēs!»",
+   "a": "Cittadini, salvate la patria!"
+  },
+  {
+   "q": "Perché «deus» e «puer» non cambiano al vocativo?",
+   "a": "«deus» è un'eccezione (voc. = deus); i nomi in -r come «puer» hanno già il vocativo uguale al nominativo."
+  },
+  {
+   "q": "Traduci in latino: «Figlio mio, ascolta e taci.»",
+   "a": "Fīlī mī, audī et tacē."
+  }
+ ],
+ "tip": "Le uscite dell'imperativo (tema nudo al singolare, -te al plurale) e le forme brevi dīc/dūc/fac/fer sono segnali di un ordine diretto. E ogni volta che vedi un nome in -e o -ī isolato, a inizio o dentro frase, sospetta un vocativo: qualcuno sta parlando a qualcuno."
+}

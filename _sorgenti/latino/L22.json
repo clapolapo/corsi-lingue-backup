@@ -1,0 +1,587 @@
+{
+ "n": 22,
+ "title": "Il participio presente",
+ "intro": "Il participio presente è un aggettivo verbale che esprime un'azione ATTIVA e CONTEMPORANEA a quella del verbo principale: amāns = «amante / che ama / mentre ama». Si forma dal tema del presente + -ns (genitivo -ntis) e si declina come un aggettivo della 3ª a una terminazione. In italiano lo rendi col gerundio (-ando/-endo), con «che + verbo», o con «mentre…».",
+ "words": [
+  {
+   "w": "sapiēns, sapientis",
+   "it": "saggio, assennato; il saggio",
+   "pos": "part./agg.",
+   "note": "da sapiō; spesso sostantivato",
+   "ex": "Sapiēns nihil timet.",
+   "ex_it": "Il saggio non teme nulla."
+  },
+  {
+   "w": "potēns, potentis",
+   "it": "potente, capace",
+   "pos": "part./agg.",
+   "note": "da possum (arcaico potēns)",
+   "ex": "Vir potēns in cīvitāte.",
+   "ex_it": "Un uomo potente nello Stato."
+  },
+  {
+   "w": "praesēns, praesentis",
+   "it": "presente, attuale; di persona",
+   "pos": "part./agg.",
+   "note": "da praesum",
+   "ex": "Perīculum praesēns est.",
+   "ex_it": "Il pericolo è presente."
+  },
+  {
+   "w": "absēns, absentis",
+   "it": "assente, lontano",
+   "pos": "part./agg.",
+   "note": "da absum",
+   "ex": "Absentem accūsant.",
+   "ex_it": "Accusano chi è assente."
+  },
+  {
+   "w": "patiēns, patientis",
+   "it": "paziente, che sopporta",
+   "pos": "part./agg.",
+   "note": "+ gen.; da patior",
+   "ex": "Patiēns labōris erat.",
+   "ex_it": "Era capace di sopportare la fatica."
+  },
+  {
+   "w": "cōnstāns, cōnstantis",
+   "it": "costante, fermo, coerente",
+   "pos": "part./agg.",
+   "note": "da cōnstō",
+   "ex": "Animō cōnstāns mānsit.",
+   "ex_it": "Rimase fermo nell'animo."
+  },
+  {
+   "w": "dīligēns, dīligentis",
+   "it": "diligente, attento, scrupoloso",
+   "pos": "part./agg.",
+   "note": "da dīligō",
+   "ex": "Agricola dīligēns.",
+   "ex_it": "Un contadino diligente."
+  },
+  {
+   "w": "clēmēns, clēmentis",
+   "it": "mite, clemente, indulgente",
+   "pos": "part./agg.",
+   "note": "",
+   "ex": "Victor clēmēns fuit.",
+   "ex_it": "Il vincitore fu clemente."
+  },
+  {
+   "w": "innocēns, innocentis",
+   "it": "innocente, integro",
+   "pos": "part./agg.",
+   "note": "",
+   "ex": "Innocentem damnāvērunt.",
+   "ex_it": "Condannarono un innocente."
+  },
+  {
+   "w": "nocēns, nocentis",
+   "it": "colpevole, nocivo",
+   "pos": "part./agg.",
+   "note": "da noceō",
+   "ex": "Nocentēs pūniuntur.",
+   "ex_it": "I colpevoli sono puniti."
+  },
+  {
+   "w": "amāns, amantis",
+   "it": "amante, affezionato; chi ama",
+   "pos": "part./agg.",
+   "note": "da amō; + gen.",
+   "ex": "Amantēs in hortō errant.",
+   "ex_it": "Gli innamorati vagano nel giardino."
+  },
+  {
+   "w": "ēloquēns, ēloquentis",
+   "it": "eloquente, facondo",
+   "pos": "part./agg.",
+   "note": "",
+   "ex": "Ōrātor ēloquēns.",
+   "ex_it": "Un oratore eloquente."
+  },
+  {
+   "w": "ārdēns, ārdentis",
+   "it": "ardente, infuocato; appassionato",
+   "pos": "part./agg.",
+   "note": "da ārdeō",
+   "ex": "Ārdentibus oculīs.",
+   "ex_it": "Con occhi ardenti."
+  },
+  {
+   "w": "fleō, flēre, flēvī",
+   "it": "piangere; piangere per",
+   "pos": "v. (2ª)",
+   "note": "part. flēns",
+   "ex": "Māter flēns fīlium tenēbat.",
+   "ex_it": "La madre teneva il figlio piangendo."
+  },
+  {
+   "w": "rīdeō, rīdēre, rīsī",
+   "it": "ridere; deridere",
+   "pos": "v. (2ª)",
+   "note": "part. rīdēns",
+   "ex": "Rīdēns respondit.",
+   "ex_it": "Rispose ridendo."
+  },
+  {
+   "w": "doleō, dolēre, doluī",
+   "it": "soffrire, dolersi; provare dolore",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Dolēns discessit.",
+   "ex_it": "Se ne andò addolorato."
+  },
+  {
+   "w": "taceō, tacēre, tacuī",
+   "it": "tacere, star zitto",
+   "pos": "v. (2ª)",
+   "note": "part. tacēns",
+   "ex": "Tacēns audiēbat.",
+   "ex_it": "Ascoltava in silenzio."
+  },
+  {
+   "w": "clāmō, clāmāre",
+   "it": "gridare, chiamare ad alta voce",
+   "pos": "v. (1ª)",
+   "note": "part. clāmāns",
+   "ex": "Clāmāns per viās cucurrit.",
+   "ex_it": "Corse per le strade gridando."
+  },
+  {
+   "w": "exclāmō, exclāmāre",
+   "it": "esclamare, gridare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "\"Victōria!\" exclāmāvit.",
+   "ex_it": "«Vittoria!» esclamò."
+  },
+  {
+   "w": "cantō, cantāre",
+   "it": "cantare",
+   "pos": "v. (1ª)",
+   "note": "part. cantāns",
+   "ex": "Puella cantāns venit.",
+   "ex_it": "La ragazza viene cantando."
+  },
+  {
+   "w": "saltō, saltāre",
+   "it": "danzare, ballare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Saltantēs gaudēbant.",
+   "ex_it": "Danzando si rallegravano."
+  },
+  {
+   "w": "errō, errāre",
+   "it": "errare, vagare; sbagliare",
+   "pos": "v. (1ª)",
+   "note": "«errāre hūmānum est»",
+   "ex": "Errantēs in silvā.",
+   "ex_it": "Vagando nel bosco."
+  },
+  {
+   "w": "volō, volāre",
+   "it": "volare",
+   "pos": "v. (1ª)",
+   "note": "NON confondere con volō, velle (volere)",
+   "ex": "Avēs volantēs.",
+   "ex_it": "Uccelli che volano."
+  },
+  {
+   "w": "natō, natāre",
+   "it": "nuotare, galleggiare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "In flūmine natantēs.",
+   "ex_it": "Quelli che nuotano nel fiume."
+  },
+  {
+   "w": "currō, currere, cucurrī",
+   "it": "correre",
+   "pos": "v. (3ª)",
+   "note": "part. currēns",
+   "ex": "Vīdī puerum currentem.",
+   "ex_it": "Vidi il bambino che correva."
+  },
+  {
+   "w": "ambulō, ambulāre",
+   "it": "camminare, passeggiare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Ambulāns cōgitābat.",
+   "ex_it": "Passeggiando rifletteva."
+  },
+  {
+   "w": "tremō, tremere, tremuī",
+   "it": "tremare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Tremēns stetit.",
+   "ex_it": "Stette lì tremando."
+  },
+  {
+   "w": "pendeō, pendēre, pependī",
+   "it": "pendere, essere sospeso; dipendere",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Ab eō omnia pendent.",
+   "ex_it": "Tutto dipende da lui."
+  },
+  {
+   "w": "iaceō, iacēre, iacuī",
+   "it": "giacere, stare disteso",
+   "pos": "v. (2ª)",
+   "note": "intr.; diverso da iaciō (gettare)",
+   "ex": "Humī iacēns dormiēbat.",
+   "ex_it": "Dormiva disteso a terra."
+  },
+  {
+   "w": "vigilō, vigilāre",
+   "it": "vegliare, stare sveglio, sorvegliare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Vigilantēs custōdiunt.",
+   "ex_it": "Vegliando fanno la guardia."
+  },
+  {
+   "w": "dormiō, dormīre",
+   "it": "dormire",
+   "pos": "v. (4ª)",
+   "note": "part. dormiēns",
+   "ex": "Dormientem nē excitā.",
+   "ex_it": "Non svegliare chi dorme."
+  },
+  {
+   "w": "gaudeō, gaudēre, gāvīsus sum",
+   "it": "gioire, rallegrarsi",
+   "pos": "v. semidep. (2ª)",
+   "note": "part. gaudēns",
+   "ex": "Gaudentēs cantābant.",
+   "ex_it": "Cantavano pieni di gioia."
+  },
+  {
+   "w": "lūgeō, lūgēre, lūxī",
+   "it": "piangere, essere in lutto",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Mortem eius lūget.",
+   "ex_it": "Piange la sua morte."
+  },
+  {
+   "w": "sileō, silēre, siluī",
+   "it": "tacere, stare in silenzio",
+   "pos": "v. (2ª)",
+   "note": "part. silēns",
+   "ex": "Nocte silente.",
+   "ex_it": "Nella notte silenziosa."
+  },
+  {
+   "w": "gemō, gemere, gemuī",
+   "it": "gemere, lamentarsi",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Graviter gemēns.",
+   "ex_it": "Gemendo profondamente."
+  },
+  {
+   "w": "suspīrō, suspīrāre",
+   "it": "sospirare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Īmō pectore suspīrat.",
+   "ex_it": "Sospira dal profondo del petto."
+  },
+  {
+   "w": "murmurō, murmurāre",
+   "it": "mormorare, brontolare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Turba murmurāns.",
+   "ex_it": "Una folla che mormora."
+  },
+  {
+   "w": "lacrima, -ae",
+   "it": "lacrima",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Lacrimīs ōra rigat.",
+   "ex_it": "Bagna il viso di lacrime."
+  },
+  {
+   "w": "gaudium, -ī",
+   "it": "gioia, contentezza",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Magnō cum gaudiō.",
+   "ex_it": "Con grande gioia."
+  },
+  {
+   "w": "dolor, dolōris",
+   "it": "dolore, sofferenza; risentimento",
+   "pos": "n.m.",
+   "note": "3ª decl.",
+   "ex": "Dolōrem dissimulat.",
+   "ex_it": "Nasconde il dolore."
+  },
+  {
+   "w": "gemitus, -ūs",
+   "it": "gemito, lamento",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Gemitūs audiēbantur.",
+   "ex_it": "Si udivano dei gemiti."
+  },
+  {
+   "w": "clāmor, clāmōris",
+   "it": "grido, clamore, frastuono",
+   "pos": "n.m.",
+   "note": "3ª decl.",
+   "ex": "Clāmor ad caelum tollitur.",
+   "ex_it": "Il clamore si leva al cielo."
+  },
+  {
+   "w": "murmur, murmuris",
+   "it": "mormorio, brontolio; rombo",
+   "pos": "n.n.",
+   "note": "3ª decl.",
+   "ex": "Murmur maris.",
+   "ex_it": "Il mormorio del mare."
+  },
+  {
+   "w": "silentium, -ī",
+   "it": "silenzio",
+   "pos": "n.n.",
+   "note": "«silentiō» = in silenzio",
+   "ex": "Silentium fēcērunt.",
+   "ex_it": "Fecero silenzio."
+  },
+  {
+   "w": "flētus, -ūs",
+   "it": "pianto",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Flētū impedītur.",
+   "ex_it": "È impedito dal pianto."
+  },
+  {
+   "w": "vigilia, -ae",
+   "it": "veglia; turno di guardia",
+   "pos": "n.f.",
+   "note": "la notte era divisa in 4 vigiliae",
+   "ex": "Prīmā vigiliā.",
+   "ex_it": "Al primo turno di guardia."
+  },
+  {
+   "w": "somnus, -ī",
+   "it": "sonno; sogno",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Somnō oppressus.",
+   "ex_it": "Vinto dal sonno."
+  },
+  {
+   "w": "quiēs, quiētis",
+   "it": "riposo, quiete, pace",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Quiētem petit.",
+   "ex_it": "Cerca il riposo."
+  },
+  {
+   "w": "lūctus, -ūs",
+   "it": "lutto, cordoglio",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Tōta urbs in lūctū erat.",
+   "ex_it": "Tutta la città era in lutto."
+  },
+  {
+   "w": "vultus flēns",
+   "it": "volto in lacrime (part. attributivo)",
+   "pos": "loc.",
+   "note": "esempio d'uso attributivo",
+   "ex": "Vultū flente loquitur.",
+   "ex_it": "Parla con il volto in lacrime."
+  }
+ ],
+ "grammar": {
+  "title": "Formazione, declinazione e usi del participio presente",
+  "text": "FORMAZIONE. Al tema del presente si aggiunge -ns al nominativo, -ntis al genitivo: 1ª amā-ns / amant-is; 2ª monē-ns / monent-is; 3ª reg-ēns / regent-is; 3ª in -iō capi-ēns / capient-is; 4ª audi-ēns / audient-is. Vale per tutti i generi (un'unica forma al nominativo).\n\nDECLINAZIONE. Segue la 3ª declinazione degli aggettivi a una terminazione. Due note importanti: l'ablativo singolare è in -e quando il participio è vero participio (azione: ab amante = da chi ama), ma in -ī quando è usato come aggettivo (amantī animō = con animo affettuoso); il neutro plurale è in -ia, il genitivo plurale in -ium.\n\nVALORE. Il participio presente è sempre ATTIVO e indica un'azione CONTEMPORANEA a quella del verbo reggente: «puer currēns» = il bambino che corre / mentre corre.\n\nUSI. (1) Attributivo, come un aggettivo: aqua fluēns (acqua corrente). (2) Sostantivato: sapiēns (il saggio), amantēs (gli innamorati), audientēs (gli ascoltatori). (3) Congiunto (circostanziale): concorda con un nome della frase e vale come una proposizione relativa, temporale o causale: «Caesar, haec dīcēns, surrēxit» = Cesare, (mentre) dicendo questo, si alzò. In italiano: gerundio, «che + verbo», «mentre…».",
+  "table": {
+   "head": [
+    "Caso",
+    "sing. (m./f./n.)",
+    "plur. m./f.",
+    "plur. n."
+   ],
+   "rows": [
+    [
+     "Nom.",
+     "amāns",
+     "amantēs",
+     "amantia"
+    ],
+    [
+     "Gen.",
+     "amantis",
+     "amantium",
+     "amantium"
+    ],
+    [
+     "Dat.",
+     "amantī",
+     "amantibus",
+     "amantibus"
+    ],
+    [
+     "Acc.",
+     "amantem / amāns (n.)",
+     "amantēs / -īs",
+     "amantia"
+    ],
+    [
+     "Abl.",
+     "amante (-ī agg.)",
+     "amantibus",
+     "amantibus"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Vīdī mīlitēs pugnantēs.",
+    "it": "Vidi i soldati che combattevano."
+   },
+   {
+    "t": "Timentēs ex urbe fūgērunt.",
+    "it": "Impauriti, fuggirono dalla città."
+   },
+   {
+    "t": "Haec dīcēns, cōnsēdit.",
+    "it": "Dicendo questo, si sedette."
+   },
+   {
+    "t": "Aqua fluēns nōn corrumpitur.",
+    "it": "L'acqua corrente non si guasta."
+   },
+   {
+    "t": "Fortūna audentēs iuvat.",
+    "it": "La fortuna aiuta gli audaci (chi osa)."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: vōcēs in nocte",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Cūstōs",
+    "t": "Quis illīc? Audiō aliquem clāmantem.",
+    "it": "Chi è là? Sento qualcuno che grida."
+   },
+   {
+    "s": "B",
+    "name": "Viātor",
+    "t": "Ego sum, viātor errāns, viam quaerēns.",
+    "it": "Sono io, un viandante che vaga, cercando la strada."
+   },
+   {
+    "s": "A",
+    "name": "Cūstōs",
+    "t": "Hōc tempore? Omnēs dormientēs sunt.",
+    "it": "A quest'ora? Sono tutti a dormire."
+   },
+   {
+    "s": "B",
+    "name": "Viātor",
+    "t": "Flēns peregrīnor: domum redīre cupiō.",
+    "it": "Vago in lacrime: desidero tornare a casa."
+   },
+   {
+    "s": "A",
+    "name": "Cūstōs",
+    "t": "Audiō vōcem trementem. Intrā, hospes.",
+    "it": "Sento una voce tremante. Entra, ospite."
+   },
+   {
+    "s": "B",
+    "name": "Viātor",
+    "t": "Grātiās! Silentium et quiēs mihi grāta sunt.",
+    "it": "Grazie! Il silenzio e il riposo mi sono graditi."
+   },
+   {
+    "s": "A",
+    "name": "Cūstōs",
+    "t": "Sapiēns est quī nocte quiēscit.",
+    "it": "È saggio chi di notte riposa."
+   },
+   {
+    "s": "B",
+    "name": "Viātor",
+    "t": "Vērum dīcis. Gaudēns tēcum maneō.",
+    "it": "Dici il vero. Resto con te, lieto."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Audentēs fortūna iuvat.",
+   "it": "La fortuna aiuta gli audaci."
+  },
+  {
+   "t": "Timeō Danaōs et dōna ferentēs.",
+   "it": "Temo i Greci anche quando portano doni."
+  },
+  {
+   "t": "Volentī nōn fit iniūria.",
+   "it": "A chi è consenziente non si fa torto."
+  },
+  {
+   "t": "Mēns sāna in corpore sānō.",
+   "it": "Una mente sana in un corpo sano."
+  },
+  {
+   "t": "Festīnantēs saepe errant.",
+   "it": "Chi ha fretta spesso sbaglia."
+  },
+  {
+   "t": "Nōn omnia possumus omnēs.",
+   "it": "Non tutti possiamo (fare) tutto."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Come si forma il participio presente al nominativo e al genitivo?",
+   "a": "Tema del presente + -ns (nom.) e -ntis (gen.): amāns/amantis, regēns/regentis, audiēns/audientis."
+  },
+  {
+   "q": "Che tipo di azione esprime (voce e tempo rispetto al verbo reggente)?",
+   "a": "Un'azione ATTIVA e CONTEMPORANEA a quella del verbo principale."
+  },
+  {
+   "q": "Quando l'ablativo singolare è in -e e quando in -ī?",
+   "a": "In -e quando è vero participio (valore verbale: ab amante); in -ī quando è usato come aggettivo (amantī animō)."
+  },
+  {
+   "q": "In quanti modi si può rendere in italiano «mīlitēs pugnantēs vīdī»?",
+   "a": "«Vidi i soldati che combattevano» / «…mentre combattevano» / «…combattenti»."
+  },
+  {
+   "q": "Che cosa significano, sostantivati, «sapiēns», «amantēs», «audientēs»?",
+   "a": "il saggio; gli innamorati / coloro che amano; gli ascoltatori."
+  },
+  {
+   "q": "Forma il participio presente (nom.) di «dūcō», «capiō», «veniō».",
+   "a": "dūcēns, capiēns, veniēns."
+  },
+  {
+   "q": "Traduci: «Rēx, haec audiēns, īrātus est.»",
+   "a": "Il re, udendo queste cose, si adirò."
+  },
+  {
+   "q": "Perché il participio presente non ha una forma passiva?",
+   "a": "Perché esprime sempre azione attiva e contemporanea; per il passato/passivo si usano altri participi (il perfetto, L23)."
+  }
+ ],
+ "tip": "Il suffisso -ns / -nt- è la tua spia: segnala «qualcuno che sta facendo qualcosa, adesso». Trova con quale nome concorda (stesso caso, genere, numero) e traduci con «che + verbo» o col gerundio. Ricorda l'ablativo -e (participio) contro -ī (aggettivo): ti dice se è ancora «verbo» o ormai «aggettivo»."
+}

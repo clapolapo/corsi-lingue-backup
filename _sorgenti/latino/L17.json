@@ -1,0 +1,611 @@
+{
+ "n": 17,
+ "title": "Il pronome relativo «qui, quae, quod»",
+ "intro": "Il relativo collega due frasi e introduce una proposizione relativa: «l'uomo CHE vedi», «la città DI CUI parli». È uno strumento chiave della lettura latina. Regola d'oro: il relativo prende GENERE e NUMERO dall'antecedente (la parola a cui si riferisce), ma CASO dal ruolo che ha dentro la propria frase. Con esso impari anche gli interrogativi (quis? quid?) e i pronomi/aggettivi indefiniti.",
+ "words": [
+  {
+   "w": "quī, quae, quod",
+   "it": "che, il quale, la quale (relativo)",
+   "pos": "pron. rel.",
+   "note": "gen. cuius, dat. cui",
+   "ex": "Vir quī vēnit abiit.",
+   "ex_it": "L'uomo che è venuto se n'è andato."
+  },
+  {
+   "w": "quis? quid?",
+   "it": "chi? che cosa? (interrogativo)",
+   "pos": "pron. interr.",
+   "note": "sostantivale",
+   "ex": "Quis es? Quid vīs?",
+   "ex_it": "Chi sei? Che cosa vuoi?"
+  },
+  {
+   "w": "quī? quae? quod?",
+   "it": "quale? che? (interrogativo)",
+   "pos": "agg. interr.",
+   "note": "aggettivale, con un nome",
+   "ex": "Quī vir hoc dīxit?",
+   "ex_it": "Quale uomo ha detto questo?"
+  },
+  {
+   "w": "quisque, quaeque, quidque",
+   "it": "ciascuno, ognuno",
+   "pos": "pron. indef.",
+   "note": "«optimus quisque» = tutti i migliori",
+   "ex": "Suum cuique.",
+   "ex_it": "A ciascuno il suo."
+  },
+  {
+   "w": "quīdam, quaedam, quoddam",
+   "it": "un tale, un certo",
+   "pos": "pron./agg.",
+   "note": "cosa o persona non precisata",
+   "ex": "Vir quīdam vēnit.",
+   "ex_it": "Venne un tale."
+  },
+  {
+   "w": "aliquis, aliquid",
+   "it": "qualcuno, qualcosa",
+   "pos": "pron. indef.",
+   "note": "dopo sī/nisi/nē/num diventa «quis»",
+   "ex": "Aliquid dīcere vult.",
+   "ex_it": "Vuole dire qualcosa."
+  },
+  {
+   "w": "quisquam, quidquam",
+   "it": "qualcuno, qualcosa (in frasi neg.)",
+   "pos": "pron. indef.",
+   "note": "«nec quisquam» = e nessuno",
+   "ex": "Nec quisquam respondit.",
+   "ex_it": "E nessuno rispose."
+  },
+  {
+   "w": "quisquis, quidquid",
+   "it": "chiunque, qualunque cosa",
+   "pos": "pron. indef.",
+   "note": "relativo indefinito",
+   "ex": "Quidquid id est, timeō.",
+   "ex_it": "Qualunque cosa sia, la temo."
+  },
+  {
+   "w": "nēmō, nēminis",
+   "it": "nessuno (persona)",
+   "pos": "pron.",
+   "note": "gen./abl. suppliti da nūllīus/nūllō",
+   "ex": "Nēmō hoc negat.",
+   "ex_it": "Nessuno lo nega."
+  },
+  {
+   "w": "nihil (nīl)",
+   "it": "niente, nulla",
+   "pos": "pron. n. indecl.",
+   "note": "",
+   "ex": "Nihil timeō.",
+   "ex_it": "Non temo nulla."
+  },
+  {
+   "w": "uter, utra, utrum",
+   "it": "quale dei due?",
+   "pos": "agg. interr.",
+   "note": "gen. utrīus, dat. utrī",
+   "ex": "Uter vīcit?",
+   "ex_it": "Quale dei due ha vinto?"
+  },
+  {
+   "w": "uterque, utraque, utrumque",
+   "it": "l'uno e l'altro, entrambi",
+   "pos": "pron./agg.",
+   "note": "+ verbo al singolare",
+   "ex": "Uterque vēnit.",
+   "ex_it": "Vennero entrambi."
+  },
+  {
+   "w": "neuter, neutra, neutrum",
+   "it": "né l'uno né l'altro",
+   "pos": "pron./agg.",
+   "note": "gen. neutrīus",
+   "ex": "Neuter respondit.",
+   "ex_it": "Né l'uno né l'altro rispose."
+  },
+  {
+   "w": "alter, altera, alterum",
+   "it": "l'altro (di due); il secondo",
+   "pos": "agg. pronom.",
+   "note": "gen. alterīus, dat. alterī",
+   "ex": "Alter manet, alter abit.",
+   "ex_it": "Uno resta, l'altro va via."
+  },
+  {
+   "w": "alius, alia, aliud",
+   "it": "un altro (di molti); diverso",
+   "pos": "agg. pronom.",
+   "note": "gen. alīus, dat. aliī; «aliī … aliī» = alcuni … altri",
+   "ex": "Aliī rīdent, aliī flent.",
+   "ex_it": "Alcuni ridono, altri piangono."
+  },
+  {
+   "w": "ūllus, -a, -um",
+   "it": "alcuno, qualche",
+   "pos": "agg. pronom.",
+   "note": "gen. ūllīus; spec. in frasi neg./interr.",
+   "ex": "Sine ūllā spē.",
+   "ex_it": "Senza alcuna speranza."
+  },
+  {
+   "w": "nūllus, -a, -um",
+   "it": "nessuno",
+   "pos": "agg. pronom.",
+   "note": "gen. nūllīus, dat. nūllī",
+   "ex": "Nūllum perīculum est.",
+   "ex_it": "Non c'è alcun pericolo."
+  },
+  {
+   "w": "tōtus, -a, -um",
+   "it": "tutto intero",
+   "pos": "agg. pronom.",
+   "note": "gen. tōtīus, dat. tōtī",
+   "ex": "Tōta urbs ārdet.",
+   "ex_it": "L'intera città brucia."
+  },
+  {
+   "w": "sōlus, -a, -um",
+   "it": "solo, unico",
+   "pos": "agg. pronom.",
+   "note": "gen. sōlīus, dat. sōlī",
+   "ex": "Sōlus vēnit.",
+   "ex_it": "Venne da solo."
+  },
+  {
+   "w": "ūnus, -a, -um",
+   "it": "uno solo, un unico",
+   "pos": "agg. pronom.",
+   "note": "gen. ūnīus, dat. ūnī",
+   "ex": "Ūnus ex eīs tacuit.",
+   "ex_it": "Uno solo di loro tacque."
+  },
+  {
+   "w": "requīrō, requīrere, requīsīvī",
+   "it": "cercare, richiedere; domandare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Causam requīrit.",
+   "ex_it": "Chiede (indaga) la causa."
+  },
+  {
+   "w": "reperiō, reperīre, repperī",
+   "it": "trovare, scoprire",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Nihil novī repperī.",
+   "ex_it": "Non ho trovato nulla di nuovo."
+  },
+  {
+   "w": "aperiō, aperīre, aperuī",
+   "it": "aprire; svelare",
+   "pos": "v. (4ª)",
+   "note": "contr. operiō (coprire)",
+   "ex": "Portās aperuērunt.",
+   "ex_it": "Aprirono le porte."
+  },
+  {
+   "w": "hauriō, haurīre, hausī",
+   "it": "attingere, bere; assorbire",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Aquam ex fonte hausit.",
+   "ex_it": "Attinse acqua dalla fonte."
+  },
+  {
+   "w": "sepeliō, sepelīre, sepelīvī",
+   "it": "seppellire",
+   "pos": "v. (4ª)",
+   "note": "part. sepultus",
+   "ex": "Mortuōs sepelīvērunt.",
+   "ex_it": "Seppellirono i morti."
+  },
+  {
+   "w": "pariō, parere, peperī",
+   "it": "partorire; produrre, procurare",
+   "pos": "v. (3ª -iō)",
+   "note": "part. partus",
+   "ex": "Labor glōriam parit.",
+   "ex_it": "La fatica procura gloria."
+  },
+  {
+   "w": "ārdeō, ārdēre, ārsī",
+   "it": "ardere, bruciare; essere acceso",
+   "pos": "v. (2ª)",
+   "note": "intr.",
+   "ex": "Tōta domus ārdēbat.",
+   "ex_it": "Tutta la casa bruciava."
+  },
+  {
+   "w": "pateō, patēre, patuī",
+   "it": "essere aperto; estendersi; essere evidente",
+   "pos": "v. (2ª)",
+   "note": "«patet» = è chiaro",
+   "ex": "Via patet.",
+   "ex_it": "La via è aperta."
+  },
+  {
+   "w": "lateō, latēre, latuī",
+   "it": "essere nascosto, stare celato",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Hostēs in silvā latēbant.",
+   "ex_it": "I nemici stavano nascosti nel bosco."
+  },
+  {
+   "w": "noceō, nocēre, nocuī",
+   "it": "nuocere, danneggiare",
+   "pos": "v. (2ª)",
+   "note": "+ dat.",
+   "ex": "Nēminī nocet.",
+   "ex_it": "Non nuoce a nessuno."
+  },
+  {
+   "w": "lūceō, lūcēre, lūxī",
+   "it": "risplendere, brillare; far giorno",
+   "pos": "v. (2ª)",
+   "note": "«lūcet» = è giorno",
+   "ex": "Sōl lūcet omnibus.",
+   "ex_it": "Il sole splende per tutti."
+  },
+  {
+   "w": "ignis, ignis",
+   "it": "fuoco",
+   "pos": "n.m.",
+   "note": "3ª i-stem; abl. igne/ignī",
+   "ex": "Ignis omnia cōnsūmpsit.",
+   "ex_it": "Il fuoco consumò ogni cosa."
+  },
+  {
+   "w": "nāvis, nāvis",
+   "it": "nave",
+   "pos": "n.f.",
+   "note": "3ª i-stem; «nāvis longa» = nave da guerra",
+   "ex": "Nāvēs ad portum vēnērunt.",
+   "ex_it": "Le navi giunsero al porto."
+  },
+  {
+   "w": "classis, classis",
+   "it": "flotta; classe",
+   "pos": "n.f.",
+   "note": "3ª i-stem",
+   "ex": "Classis in marī est.",
+   "ex_it": "La flotta è in mare."
+  },
+  {
+   "w": "collis, collis",
+   "it": "colle, collina",
+   "pos": "n.m.",
+   "note": "3ª i-stem",
+   "ex": "In colle castra posuit.",
+   "ex_it": "Pose l'accampamento sul colle."
+  },
+  {
+   "w": "fōns, fontis",
+   "it": "fonte, sorgente; origine",
+   "pos": "n.m.",
+   "note": "3ª decl.",
+   "ex": "Ex hōc fonte flūmen oritur.",
+   "ex_it": "Da questa sorgente nasce il fiume."
+  },
+  {
+   "w": "pōns, pontis",
+   "it": "ponte",
+   "pos": "n.m.",
+   "note": "3ª decl.",
+   "ex": "Pontem in flūmine fēcit.",
+   "ex_it": "Costruì un ponte sul fiume."
+  },
+  {
+   "w": "gēns, gentis",
+   "it": "stirpe, popolo, famiglia",
+   "pos": "n.f.",
+   "note": "3ª decl.; «iūs gentium» = diritto dei popoli",
+   "ex": "Omnēs gentēs eum laudant.",
+   "ex_it": "Tutti i popoli lo lodano."
+  },
+  {
+   "w": "dēns, dentis",
+   "it": "dente",
+   "pos": "n.m.",
+   "note": "3ª decl.",
+   "ex": "Dentēs leōnis acūtī sunt.",
+   "ex_it": "I denti del leone sono aguzzi."
+  },
+  {
+   "w": "sors, sortis",
+   "it": "sorte, destino; oracolo",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Sors eius dūra fuit.",
+   "ex_it": "La sua sorte fu dura."
+  },
+  {
+   "w": "turris, turris",
+   "it": "torre",
+   "pos": "n.f.",
+   "note": "3ª i-stem; acc. turrim",
+   "ex": "Turrēs altae erant.",
+   "ex_it": "Le torri erano alte."
+  },
+  {
+   "w": "unde",
+   "it": "da dove; dal quale",
+   "pos": "avv.",
+   "note": "relativo/interrogativo",
+   "ex": "Unde venīs?",
+   "ex_it": "Da dove vieni?"
+  },
+  {
+   "w": "quō",
+   "it": "dove (moto a luogo); a quale scopo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Quō īs?",
+   "ex_it": "Dove vai?"
+  },
+  {
+   "w": "quā",
+   "it": "per dove; in che modo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Quā iter facis?",
+   "ex_it": "Per dove viaggi?"
+  },
+  {
+   "w": "quandō",
+   "it": "quando; poiché",
+   "pos": "avv./cong.",
+   "note": "interrog. e rel.",
+   "ex": "Quandō veniēs?",
+   "ex_it": "Quando verrai?"
+  },
+  {
+   "w": "cūr",
+   "it": "perché? (interrogativo)",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Cūr tacēs?",
+   "ex_it": "Perché taci?"
+  },
+  {
+   "w": "quam",
+   "it": "quanto; (dopo compar.) che, di",
+   "pos": "avv.",
+   "note": "«quam» + superl. = il più … possibile",
+   "ex": "Quam pulchra est!",
+   "ex_it": "Quanto è bella!"
+  },
+  {
+   "w": "undique",
+   "it": "da ogni parte, dovunque",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Hostēs undique veniunt.",
+   "ex_it": "I nemici vengono da ogni parte."
+  },
+  {
+   "w": "ubīque",
+   "it": "dappertutto, ovunque",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Deus ubīque est.",
+   "ex_it": "Dio è dappertutto."
+  },
+  {
+   "w": "utrum ... an",
+   "it": "se ... o (doppia domanda)",
+   "pos": "cong.",
+   "note": "interrogativa doppia",
+   "ex": "Utrum manēs an abīs?",
+   "ex_it": "Resti o vai via?"
+  }
+ ],
+ "grammar": {
+  "title": "Il relativo «quī, quae, quod» e gli interrogativi/indefiniti",
+  "text": "Il pronome relativo collega una proposizione secondaria (la relativa) a un nome della principale, detto antecedente. La regola fondamentale: il relativo concorda con l'antecedente in GENERE e NUMERO, ma prende il CASO dal ruolo che svolge nella propria frase. Esempio: «vir quem videō» (l'uomo che vedo): quem è maschile singolare come «vir», ma è accusativo perché è l'oggetto di «videō».\n\nIl relativo ha le forme tipiche dei pronomi: genitivo cuius (uguale per i tre generi) e dativo cui. Imparali bene: sono spie sicure di una relativa.\n\nLo stesso tema serve per gli interrogativi: quis? quid? (chi? che cosa?, sostantivali) e quī? quae? quod? (quale?, aggettivali). E per molti indefiniti: aliquis (qualcuno), quīdam (un tale), quisque (ciascuno), nēmō (nessuno), nihil (nulla). Infine i nove aggettivi pronominali ūnus, sōlus, tōtus, ūllus, nūllus, alius, alter, uter, neuter: seguono la 1ª/2ª declinazione, ma al singolare hanno genitivo in -īus e dativo in -ī (tōtīus, tōtī).\n\nIn apertura di frase, il relativo vale spesso come «relativo di collegamento»: «Quae cum ita sint» = «stando così le cose»; «Quō factō» = «fatto ciò». Qui «quī» equivale a «et is / is autem».",
+  "table": {
+   "head": [
+    "Caso",
+    "quī (m.)",
+    "quae (f.)",
+    "quod (n.)"
+   ],
+   "rows": [
+    [
+     "Nom. sing.",
+     "quī",
+     "quae",
+     "quod"
+    ],
+    [
+     "Gen. sing.",
+     "cuius",
+     "cuius",
+     "cuius"
+    ],
+    [
+     "Dat. sing.",
+     "cui",
+     "cui",
+     "cui"
+    ],
+    [
+     "Acc. sing.",
+     "quem",
+     "quam",
+     "quod"
+    ],
+    [
+     "Abl. sing.",
+     "quō",
+     "quā",
+     "quō"
+    ],
+    [
+     "Nom. plur.",
+     "quī",
+     "quae",
+     "quae"
+    ],
+    [
+     "Gen. plur.",
+     "quōrum",
+     "quārum",
+     "quōrum"
+    ],
+    [
+     "Dat./Abl. plur.",
+     "quibus",
+     "quibus",
+     "quibus"
+    ],
+    [
+     "Acc. plur.",
+     "quōs",
+     "quās",
+     "quae"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Vir quī vēnit frāter meus est.",
+    "it": "L'uomo che è venuto è mio fratello. (quī = soggetto)"
+   },
+   {
+    "t": "Liber quem legis meus est.",
+    "it": "Il libro che leggi è mio. (quem = oggetto)"
+   },
+   {
+    "t": "Fēmina cuius fīlium vīdī aegra est.",
+    "it": "La donna il cui figlio ho visto è malata. (cuius = possesso)"
+   },
+   {
+    "t": "Puella cui dōnum dedī rīdet.",
+    "it": "La ragazza a cui ho dato il dono ride. (cui = termine)"
+   },
+   {
+    "t": "Quae cum ita sint, discēdāmus.",
+    "it": "Stando così le cose, andiamocene. (relativo di collegamento)"
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: quī sunt istī?",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Hospes",
+    "t": "Quī sunt virī quōs in viā videō?",
+    "it": "Chi sono gli uomini che vedo per strada?"
+   },
+   {
+    "s": "B",
+    "name": "Incola",
+    "t": "Sunt mīlitēs quī ex bellō redeunt.",
+    "it": "Sono soldati che tornano dalla guerra."
+   },
+   {
+    "s": "A",
+    "name": "Hospes",
+    "t": "Et ille cui omnēs cēdunt?",
+    "it": "E quello a cui tutti cedono il passo?"
+   },
+   {
+    "s": "B",
+    "name": "Incola",
+    "t": "Est dux cuius virtūtem omnēs laudant.",
+    "it": "È il comandante il cui valore tutti lodano."
+   },
+   {
+    "s": "A",
+    "name": "Hospes",
+    "t": "Quid petunt? Num aliquid timent?",
+    "it": "Che cosa cercano? Temono forse qualcosa?"
+   },
+   {
+    "s": "B",
+    "name": "Incola",
+    "t": "Nihil timent; pācem petunt, quam diū optāvērunt.",
+    "it": "Non temono nulla; cercano la pace, che a lungo hanno desiderato."
+   },
+   {
+    "s": "A",
+    "name": "Hospes",
+    "t": "Uterque populus fessus est, crēdō.",
+    "it": "Entrambi i popoli sono stanchi, credo."
+   },
+   {
+    "s": "B",
+    "name": "Incola",
+    "t": "Ita. Quae cum ita sint, nēmō bellum amat.",
+    "it": "Sì. Stando così le cose, nessuno ama la guerra."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Quī prō quō.",
+   "it": "Una cosa per un'altra (scambio, equivoco)."
+  },
+  {
+   "t": "Quid prō quō.",
+   "it": "Una cosa in cambio di un'altra."
+  },
+  {
+   "t": "Quod erat dēmōnstrandum.",
+   "it": "Come si doveva dimostrare (Q.E.D.)."
+  },
+  {
+   "t": "Nēmō prophēta in patriā.",
+   "it": "Nessuno è profeta in patria."
+  },
+  {
+   "t": "Quālis rēx, tālis grex.",
+   "it": "Qual è il re, tale è il gregge."
+  },
+  {
+   "t": "Ūnus prō omnibus, omnēs prō ūnō.",
+   "it": "Uno per tutti, tutti per uno."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Da dove prende il relativo il genere e il numero? E il caso?",
+   "a": "Genere e numero dall'antecedente (la parola cui si riferisce); il caso dal ruolo che ha dentro la propria proposizione."
+  },
+  {
+   "q": "Nella frase «urbs quam videō» perché «quam» è accusativo?",
+   "a": "Perché è l'oggetto del verbo «videō» (vedo la città); è femminile singolare per accordo con «urbs»."
+  },
+  {
+   "q": "Qual è il genitivo e il dativo singolare del relativo (per tutti i generi)?",
+   "a": "Genitivo cuius, dativo cui."
+  },
+  {
+   "q": "Che differenza c'è tra «quis?» e «quī?» come interrogativi?",
+   "a": "«quis/quid» è sostantivale (chi?/che cosa?), usato da solo; «quī/quae/quod» è aggettivale, accompagna un nome (quale uomo?)."
+  },
+  {
+   "q": "Traduci: «Omnia quae habeō tua sunt.»",
+   "a": "Tutto ciò che ho è tuo."
+  },
+  {
+   "q": "Cosa significa l'espressione «quae cum ita sint»?",
+   "a": "«Stando così le cose»: è un relativo di collegamento (quae = et haec)."
+  },
+  {
+   "q": "Che cosa hanno di speciale i nove aggettivi pronominali (ūnus, sōlus, tōtus…) al singolare?",
+   "a": "Genitivo in -īus (tōtīus) e dativo in -ī (tōtī), pur seguendo per il resto la 1ª/2ª declinazione."
+  },
+  {
+   "q": "Traduci in latino: «La donna a cui ho scritto è mia sorella.»",
+   "a": "Fēmina cui scrīpsī soror mea est."
+  }
+ ],
+ "tip": "Quando leggi e incontri quī/quae/quod, fermati un istante: trova l'antecedente (concorda in genere e numero) e poi stabilisci il caso dalla funzione nella relativa. cuius e cui sono i tuoi fari. E tieni a mente i nove aggettivi pronominali: il loro -īus/-ī ti avverte che non sono normali aggettivi di 1ª/2ª."
+}

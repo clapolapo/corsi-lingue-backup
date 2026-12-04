@@ -1,0 +1,599 @@
+{
+ "n": 16,
+ "title": "I dimostrativi: hic, ille, iste",
+ "intro": "I dimostrativi «indicano» la distanza rispetto a chi parla: hic = questo (vicino a me), iste = codesto (vicino a te), ille = quello (lontano, o famoso). Sono frequentissimi e hanno forme particolari (genitivo in -īus, dativo in -ī). Riconoscerli a vista accelera moltissimo la lettura.",
+ "words": [
+  {
+   "w": "hic, haec, hoc",
+   "it": "questo, questa (vicino a me)",
+   "pos": "pron./agg.",
+   "note": "gen. huius, dat. huic",
+   "ex": "Hic liber meus est.",
+   "ex_it": "Questo libro è mio."
+  },
+  {
+   "w": "ille, illa, illud",
+   "it": "quello (lontano); il famoso",
+   "pos": "pron./agg.",
+   "note": "gen. illīus, dat. illī",
+   "ex": "Illa fēmina rēgīna est.",
+   "ex_it": "Quella donna è una regina."
+  },
+  {
+   "w": "iste, ista, istud",
+   "it": "codesto (vicino a te); spesso spregiativo",
+   "pos": "pron./agg.",
+   "note": "gen. istīus, dat. istī",
+   "ex": "Iste liber tuus est.",
+   "ex_it": "Codesto libro è tuo."
+  },
+  {
+   "w": "ipse, ipsa, ipsum",
+   "it": "stesso, in persona, proprio",
+   "pos": "pron./agg.",
+   "note": "gen. ipsīus; rafforzativo",
+   "ex": "Rēx ipse vēnit.",
+   "ex_it": "Venne il re in persona."
+  },
+  {
+   "w": "tālis ... quālis",
+   "it": "tale ... quale",
+   "pos": "loc.",
+   "note": "correlativi",
+   "ex": "Tālis erat quālis pater.",
+   "ex_it": "Era tale quale il padre."
+  },
+  {
+   "w": "committō, committere, commīsī",
+   "it": "affidare; commettere; iniziare",
+   "pos": "v. (3ª)",
+   "note": "«proelium committere» = attaccare battaglia",
+   "ex": "Proelium commīsērunt.",
+   "ex_it": "Attaccarono battaglia."
+  },
+  {
+   "w": "prōmittō, prōmittere, prōmīsī",
+   "it": "promettere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Auxilium prōmīsit.",
+   "ex_it": "Promise aiuto."
+  },
+  {
+   "w": "āmittō, āmittere, āmīsī",
+   "it": "perdere, lasciar andare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Occāsiōnem āmīsit.",
+   "ex_it": "Perse l'occasione."
+  },
+  {
+   "w": "permittō, permittere, permīsī",
+   "it": "permettere, affidare",
+   "pos": "v. (3ª)",
+   "note": "+ dat.",
+   "ex": "Hoc eī permittō.",
+   "ex_it": "Gli permetto questo."
+  },
+  {
+   "w": "dīmittō, dīmittere, dīmīsī",
+   "it": "congedare, lasciar andare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Exercitum dīmīsit.",
+   "ex_it": "Congedò l'esercito."
+  },
+  {
+   "w": "recipiō, recipere, recēpī",
+   "it": "riprendere, accogliere; (sē) ritirarsi",
+   "pos": "v. (3ª -iō)",
+   "note": "«sē recipere» = ritirarsi",
+   "ex": "Sē in castra recēpērunt.",
+   "ex_it": "Si ritirarono nell'accampamento."
+  },
+  {
+   "w": "suscipiō, suscipere, suscēpī",
+   "it": "intraprendere, assumersi",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Bellum suscēpit.",
+   "ex_it": "Intraprese la guerra."
+  },
+  {
+   "w": "excipiō, excipere, excēpī",
+   "it": "accogliere; fare eccezione; cogliere",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Hospitēs excēpērunt.",
+   "ex_it": "Accolsero gli ospiti."
+  },
+  {
+   "w": "dēcipiō, dēcipere, dēcēpī",
+   "it": "ingannare, illudere",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Spēs eōs dēcēpit.",
+   "ex_it": "La speranza li ingannò."
+  },
+  {
+   "w": "redūcō, redūcere, redūxī",
+   "it": "ricondurre, far tornare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Exercitum redūxit.",
+   "ex_it": "Ricondusse l'esercito."
+  },
+  {
+   "w": "prōdūcō, prōdūcere, prōdūxī",
+   "it": "condurre fuori; produrre; prolungare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Cōpiās prōdūxit.",
+   "ex_it": "Fece avanzare le truppe."
+  },
+  {
+   "w": "trādūcō, trādūcere, trādūxī",
+   "it": "condurre al di là, trasferire",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Exercitum flūmen trādūxit.",
+   "ex_it": "Fece passare l'esercito oltre il fiume."
+  },
+  {
+   "w": "efficiō, efficere, effēcī",
+   "it": "compiere, realizzare; fare in modo",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Hoc efficere nōn potuit.",
+   "ex_it": "Non riuscì a realizzare questo."
+  },
+  {
+   "w": "cōnficiō, cōnficere, cōnfēcī",
+   "it": "finire, portare a termine; consumare",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Iter cōnfēcērunt.",
+   "ex_it": "Portarono a termine il viaggio."
+  },
+  {
+   "w": "perficiō, perficere, perfēcī",
+   "it": "compiere interamente, perfezionare",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Opus perfēcit.",
+   "ex_it": "Portò a compimento l'opera."
+  },
+  {
+   "w": "cōnsūmō, cōnsūmere, cōnsūmpsī",
+   "it": "consumare, distruggere; impiegare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Tempus cōnsūmpsit.",
+   "ex_it": "Consumò il tempo."
+  },
+  {
+   "w": "prōpōnō, prōpōnere, prōposuī",
+   "it": "proporre, esporre; prefiggersi",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Praemium prōposuit.",
+   "ex_it": "Propose un premio."
+  },
+  {
+   "w": "contineō, continēre, continuī",
+   "it": "contenere, trattenere, racchiudere",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Sē continēre nōn potuit.",
+   "ex_it": "Non riuscì a trattenersi."
+  },
+  {
+   "w": "retineō, retinēre, retinuī",
+   "it": "trattenere, conservare",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Mōrēs māiōrum retinent.",
+   "ex_it": "Conservano i costumi degli avi."
+  },
+  {
+   "w": "sustineō, sustinēre, sustinuī",
+   "it": "sostenere, reggere, sopportare",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Impetum sustinuērunt.",
+   "ex_it": "Ressero l'assalto."
+  },
+  {
+   "w": "pervenio, pervenīre, pervēnī",
+   "it": "arrivare, giungere",
+   "pos": "v. (4ª)",
+   "note": "«ad» + acc.",
+   "ex": "Ad urbem pervēnērunt.",
+   "ex_it": "Giunsero alla città."
+  },
+  {
+   "w": "impetus, -ūs",
+   "it": "assalto, slancio, impeto",
+   "pos": "n.m.",
+   "note": "4ª decl.; «impetum facere» = attaccare",
+   "ex": "Impetum in hostēs fēcērunt.",
+   "ex_it": "Fecero un assalto contro i nemici."
+  },
+  {
+   "w": "ratiō atque cōnsilium",
+   "it": "metodo e accortezza",
+   "pos": "loc.",
+   "note": "endiadi frequente",
+   "ex": "Ratiōne et cōnsiliō vīcit.",
+   "ex_it": "Vinse con metodo e accortezza."
+  },
+  {
+   "w": "verbum prō verbō",
+   "it": "parola per parola",
+   "pos": "loc.",
+   "note": "",
+   "ex": "Verbum prō verbō reddidit.",
+   "ex_it": "Rese parola per parola."
+  },
+  {
+   "w": "tempus, temporis (ripasso)",
+   "it": "tempo, momento opportuno",
+   "pos": "n.n.",
+   "note": "«hōc tempore» = in questo momento",
+   "ex": "Hōc tempore pāx est.",
+   "ex_it": "In questo momento c'è pace."
+  },
+  {
+   "w": "rēs, reī",
+   "it": "cosa, fatto, situazione; sostanza",
+   "pos": "n.f.",
+   "note": "5ª decl. (anticipo); utilissima",
+   "ex": "Haec rēs mē movet.",
+   "ex_it": "Questa cosa mi turba."
+  },
+  {
+   "w": "locus, locī",
+   "it": "luogo; (pl. n.) loca",
+   "pos": "n.m.",
+   "note": "«hoc locō» = in questo luogo",
+   "ex": "Hic locus tūtus est.",
+   "ex_it": "Questo luogo è sicuro."
+  },
+  {
+   "w": "modus, modī",
+   "it": "modo, maniera; misura, limite",
+   "pos": "n.m.",
+   "note": "«hōc modō» = in questo modo",
+   "ex": "Hōc modō vīcit.",
+   "ex_it": "Vinse in questo modo."
+  },
+  {
+   "w": "diēs, diēī",
+   "it": "giorno; termine",
+   "pos": "n.m.",
+   "note": "5ª decl. (anticipo); «illō diē» = in quel giorno",
+   "ex": "Illō diē omnia mūtāta sunt.",
+   "ex_it": "In quel giorno tutto cambiò."
+  },
+  {
+   "w": "igitur",
+   "it": "dunque, perciò",
+   "pos": "cong.",
+   "note": "conclusiva; raramente in prima posizione",
+   "ex": "Hoc igitur faciēmus.",
+   "ex_it": "Faremo dunque questo."
+  },
+  {
+   "w": "nam",
+   "it": "infatti, poiché",
+   "pos": "cong.",
+   "note": "introduce la spiegazione; in prima posizione",
+   "ex": "Nam hic locus tūtus est.",
+   "ex_it": "Infatti questo luogo è sicuro."
+  },
+  {
+   "w": "itaque",
+   "it": "e così, perciò",
+   "pos": "cong.",
+   "note": "in prima posizione",
+   "ex": "Itaque discessērunt.",
+   "ex_it": "E così se ne andarono."
+  },
+  {
+   "w": "ideō",
+   "it": "perciò, per questo",
+   "pos": "avv.",
+   "note": "spesso «ideō ... quia»",
+   "ex": "Ideō vēnī.",
+   "ex_it": "Per questo sono venuto."
+  },
+  {
+   "w": "proptereā",
+   "it": "perciò, per questo motivo",
+   "pos": "avv.",
+   "note": "«proptereā quod» = perché",
+   "ex": "Proptereā tacuit.",
+   "ex_it": "Per questo tacque."
+  },
+  {
+   "w": "praetereā",
+   "it": "inoltre, oltre a ciò",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Praetereā hoc addidit.",
+   "ex_it": "Inoltre aggiunse questo."
+  },
+  {
+   "w": "dēnuō",
+   "it": "di nuovo, nuovamente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Dēnuō incēpit.",
+   "ex_it": "Ricominciò da capo."
+  },
+  {
+   "w": "ūnā",
+   "it": "insieme, nello stesso luogo",
+   "pos": "avv.",
+   "note": "«ūnā cum» = insieme con",
+   "ex": "Ūnā cum eō vēnit.",
+   "ex_it": "Venne insieme con lui."
+  },
+  {
+   "w": "frūstrā",
+   "it": "invano, inutilmente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Frūstrā labōrāvit.",
+   "ex_it": "Faticò invano."
+  },
+  {
+   "w": "ultrō",
+   "it": "spontaneamente, di propria iniziativa",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Ultrō auxilium obtulit.",
+   "ex_it": "Offrì aiuto spontaneamente."
+  },
+  {
+   "w": "obviam",
+   "it": "incontro, di fronte",
+   "pos": "avv.",
+   "note": "+ dat.; «obviam īre» = andare incontro",
+   "ex": "Eī obviam iērunt.",
+   "ex_it": "Gli andarono incontro."
+  },
+  {
+   "w": "rūrsus",
+   "it": "di nuovo; d'altra parte",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Rūrsus temptāvit.",
+   "ex_it": "Tentò di nuovo."
+  },
+  {
+   "w": "quārē",
+   "it": "perciò; perché? (interr.)",
+   "pos": "avv.",
+   "note": "lett. «per quale cosa»",
+   "ex": "Quārē hoc facis?",
+   "ex_it": "Perché fai questo?"
+  },
+  {
+   "w": "quemadmodum",
+   "it": "come, in che modo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Vidēs quemadmodum vīvat.",
+   "ex_it": "Vedi come vive."
+  },
+  {
+   "w": "nimis",
+   "it": "troppo, eccessivamente",
+   "pos": "avv.",
+   "note": "«nimis multī» = troppi",
+   "ex": "Nimis loquitur.",
+   "ex_it": "Parla troppo."
+  },
+  {
+   "w": "satis superque",
+   "it": "abbastanza e più",
+   "pos": "loc.",
+   "note": "",
+   "ex": "Satis superque dictum est.",
+   "ex_it": "Si è detto abbastanza e più."
+  }
+ ],
+ "grammar": {
+  "title": "I dimostrativi hic, ille, iste (e ipse)",
+  "text": "I dimostrativi collegano ciò di cui si parla a chi parla e a chi ascolta. Hic, haec, hoc indica ciò che è vicino a chi parla (questo, qui); iste, ista, istud ciò che è vicino a chi ascolta (codesto, il tuo), e nei testi spesso ha sfumatura spregiativa; ille, illa, illud ciò che è lontano (quello, là) oppure famoso, celebre («Alexander ille» = il celebre Alessandro).\n\nComedimostrativi/pronomi, hanno le forme tipiche del gruppo pronominale: genitivo singolare in -īus uguale per i tre generi (huius, illīus, istīus) e dativo singolare in -ī (huic, illī, istī). Nel resto seguono per lo più la 1ª e 2ª declinazione.\n\nUn quarto, rafforzativo, è ipse, ipsa, ipsum: significa «stesso, in persona, proprio» e sottolinea la parola (rēx ipse = il re in persona; eō ipsō diē = proprio quel giorno). Non confonderlo con il riflessivo sē. Nei testi, i dimostrativi fanno spesso da pronomi di ripresa: «haec» = «queste cose», «ille» = «quello, lui».",
+  "table": {
+   "head": [
+    "Caso",
+    "hic m.",
+    "haec f.",
+    "hoc n."
+   ],
+   "rows": [
+    [
+     "Nom. sing.",
+     "hic",
+     "haec",
+     "hoc"
+    ],
+    [
+     "Gen. sing.",
+     "huius",
+     "huius",
+     "huius"
+    ],
+    [
+     "Dat. sing.",
+     "huic",
+     "huic",
+     "huic"
+    ],
+    [
+     "Acc. sing.",
+     "hunc",
+     "hanc",
+     "hoc"
+    ],
+    [
+     "Abl. sing.",
+     "hōc",
+     "hāc",
+     "hōc"
+    ],
+    [
+     "Nom. plur.",
+     "hī",
+     "hae",
+     "haec"
+    ],
+    [
+     "Acc. plur.",
+     "hōs",
+     "hās",
+     "haec"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Hic vir, nōn ille, mihi placet.",
+    "it": "Questo uomo, non quello, mi piace."
+   },
+   {
+    "t": "Haec omnia vēra sunt.",
+    "it": "Tutte queste cose sono vere."
+   },
+   {
+    "t": "Illō tempore Rōma parva erat.",
+    "it": "In quel tempo Roma era piccola."
+   },
+   {
+    "t": "Rēx ipse epistulam scrīpsit.",
+    "it": "Il re stesso scrisse la lettera."
+   },
+   {
+    "t": "Istud cōnsilium tuum nōn probō.",
+    "it": "Codesto tuo piano non lo approvo."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: hic an ille?",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Duo librī hīc sunt. Quem cupis?",
+    "it": "Ci sono due libri qui. Quale desideri?"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Hunc, nōn illum. Hic dē bellō est.",
+    "it": "Questo, non quello. Questo parla di guerra."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "At ille pulchrior est.",
+    "it": "Ma quello è più bello."
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Vērum, sed huius verba graviōra sunt.",
+    "it": "Vero, ma le parole di questo sono più profonde."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Et istum, quem tū tenēs?",
+    "it": "E codesto, che tieni tu?"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Istum nōn amō; auctor ipse mihi displicet.",
+    "it": "Codesto non mi piace; l'autore stesso mi è sgradito."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Igitur hunc legēmus. Ūnā, hodiē.",
+    "it": "Dunque leggeremo questo. Insieme, oggi."
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Ita. Haec est bona occāsiō.",
+    "it": "Sì. Questa è una buona occasione."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Hīc et nunc.",
+   "it": "Qui e ora."
+  },
+  {
+   "t": "Hoc est.",
+   "it": "Cioè (questo è)."
+  },
+  {
+   "t": "Ad hoc.",
+   "it": "Per questo (scopo)."
+  },
+  {
+   "t": "Ille mī pār esse deō vidētur.",
+   "it": "Quello mi sembra uguale a un dio."
+  },
+  {
+   "t": "Sīc trānsit glōria mundī.",
+   "it": "Così passa la gloria del mondo."
+  },
+  {
+   "t": "Hāc lēge.",
+   "it": "A questa condizione (con questo patto)."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Che differenza di «distanza» c'è tra hic, iste e ille?",
+   "a": "hic = vicino a chi parla (questo); iste = vicino a chi ascolta (codesto, il tuo); ille = lontano o famoso (quello)."
+  },
+  {
+   "q": "Qual è il genitivo e il dativo singolare (per tutti i generi) di «hic»?",
+   "a": "Genitivo huius, dativo huic."
+  },
+  {
+   "q": "Traduci: «Haec dīxit et discessit.»",
+   "a": "Disse queste cose e se ne andò."
+  },
+  {
+   "q": "Che valore aggiunge «ipse» in «cōnsul ipse vēnit»?",
+   "a": "Rafforza: «venne il console in persona / proprio il console»."
+  },
+  {
+   "q": "Declina «ille» al singolare maschile.",
+   "a": "ille, illīus, illī, illum, illō."
+  },
+  {
+   "q": "Perché «iste» può avere tono negativo?",
+   "a": "Perché, indicando «ciò che è dalla tua parte», nei testi (specie oratori) prende spesso sfumatura di disprezzo: «codesto tuo…»."
+  },
+  {
+   "q": "Traduci in latino: «questa donna» (nom.) e «di quel re».",
+   "a": "haec fēmina; illīus rēgis."
+  },
+  {
+   "q": "In un racconto, come vengono usati spesso hic/ille come pronomi?",
+   "a": "Per riprendere persone o cose già nominate: «hic» = quest'ultimo, «ille» = quello (il primo), «haec» = queste cose."
+  }
+ ],
+ "tip": "Memorizza le tre forme «strane» di hic (huius, huic, hunc/hanc) e di ille (illīus, illī): sono spie sicure di un dimostrativo. E ricorda la scala della distanza hic → iste → ille, utilissima per capire a chi o a cosa rimanda il testo."
+}

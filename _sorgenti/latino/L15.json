@@ -1,0 +1,605 @@
+{
+ "n": 15,
+ "title": "I pronomi personali e «is, ea, id»",
+ "intro": "Il latino di solito omette il soggetto (lo dice già il verbo), così i pronomi servono per enfasi o nei casi obliqui. Non esiste un vero pronome di 3ª persona: al suo posto si usa il determinativo «is, ea, id» (egli/ella/esso; quello). Fondamentale per leggere: distinguere «suus» (riflessivo, del soggetto) da «eius» (di lui/lei, altra persona).",
+ "words": [
+  {
+   "w": "ego (meī)",
+   "it": "io",
+   "pos": "pron.",
+   "note": "gen. meī, dat. mihi, acc./abl. mē",
+   "ex": "Ego maneō, tū abī.",
+   "ex_it": "Io resto, tu vattene."
+  },
+  {
+   "w": "tū (tuī)",
+   "it": "tu",
+   "pos": "pron.",
+   "note": "gen. tuī, dat. tibi, acc./abl. tē",
+   "ex": "Tē videō.",
+   "ex_it": "Ti vedo."
+  },
+  {
+   "w": "nōs (nostrum)",
+   "it": "noi",
+   "pos": "pron.",
+   "note": "gen. nostrī/nostrum, dat./abl. nōbīs",
+   "ex": "Nōs Rōmānī sumus.",
+   "ex_it": "Noi siamo Romani."
+  },
+  {
+   "w": "vōs (vestrum)",
+   "it": "voi",
+   "pos": "pron.",
+   "note": "gen. vestrī/vestrum, dat./abl. vōbīs",
+   "ex": "Vōs exspectāmus.",
+   "ex_it": "Aspettiamo voi."
+  },
+  {
+   "w": "suī, sibi, sē",
+   "it": "di sé, a sé, sé (riflessivo)",
+   "pos": "pron.",
+   "note": "si riferisce al soggetto della frase",
+   "ex": "Sē laudat.",
+   "ex_it": "Loda sé stesso."
+  },
+  {
+   "w": "is, ea, id",
+   "it": "egli, ella, esso; quello, quel",
+   "pos": "pron./agg.",
+   "note": "determinativo; gen. eius, dat. eī",
+   "ex": "Is vir sapiēns est.",
+   "ex_it": "Quell'uomo è saggio."
+  },
+  {
+   "w": "īdem, eadem, idem",
+   "it": "lo stesso, il medesimo",
+   "pos": "pron./agg.",
+   "note": "da is + -dem",
+   "ex": "Eadem verba dīcit.",
+   "ex_it": "Dice le stesse parole."
+  },
+  {
+   "w": "vester, -tra, -trum",
+   "it": "vostro",
+   "pos": "agg. poss.",
+   "note": "",
+   "ex": "Patria vestra pulchra est.",
+   "ex_it": "La vostra patria è bella."
+  },
+  {
+   "w": "negō, negāre",
+   "it": "negare, dire di no",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Id facere negat.",
+   "ex_it": "Nega di farlo."
+  },
+  {
+   "w": "interrogō, interrogāre",
+   "it": "interrogare, chiedere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Eum dē rē interrogāvī.",
+   "ex_it": "Lo interrogai sulla faccenda."
+  },
+  {
+   "w": "salūtō, salūtāre",
+   "it": "salutare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Amīcōs salūtat.",
+   "ex_it": "Saluta gli amici."
+  },
+  {
+   "w": "nōminō, nōmināre",
+   "it": "nominare, chiamare per nome",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Eum rēgem nōmināvērunt.",
+   "ex_it": "Lo nominarono re."
+  },
+  {
+   "w": "numerō, numerāre",
+   "it": "contare, enumerare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Pecūniam numerat.",
+   "ex_it": "Conta il denaro."
+  },
+  {
+   "w": "mūtō, mūtāre",
+   "it": "cambiare, mutare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Nihil mūtāre volunt.",
+   "ex_it": "Non vogliono cambiare nulla."
+  },
+  {
+   "w": "dēsinō, dēsinere",
+   "it": "cessare, smettere",
+   "pos": "v. (3ª)",
+   "note": "+ infinito",
+   "ex": "Loquī dēsiit.",
+   "ex_it": "Smise di parlare."
+  },
+  {
+   "w": "pergō, pergere",
+   "it": "proseguire, continuare",
+   "pos": "v. (3ª)",
+   "note": "+ infinito",
+   "ex": "Pergit dīcere.",
+   "ex_it": "Continua a parlare."
+  },
+  {
+   "w": "probō, probāre",
+   "it": "approvare; dimostrare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Cōnsilium eius probō.",
+   "ex_it": "Approvo il suo piano."
+  },
+  {
+   "w": "damnō, damnāre",
+   "it": "condannare",
+   "pos": "v. (1ª)",
+   "note": "+ gen. della colpa",
+   "ex": "Eum capitis damnāvērunt.",
+   "ex_it": "Lo condannarono a morte."
+  },
+  {
+   "w": "accūsō, accūsāre",
+   "it": "accusare, incolpare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Eum scelēris accūsant.",
+   "ex_it": "Lo accusano del delitto."
+  },
+  {
+   "w": "cōnstō, cōnstāre",
+   "it": "constare; costare; essere certo",
+   "pos": "v. (1ª)",
+   "note": "«cōnstat» = è noto",
+   "ex": "Cōnstat eum vēnisse.",
+   "ex_it": "È certo che egli è venuto."
+  },
+  {
+   "w": "animal, animālis",
+   "it": "animale, essere vivente",
+   "pos": "n.n.",
+   "note": "3ª decl., i-stem; nom./acc. pl. animālia",
+   "ex": "Homō animal ratiōnāle est.",
+   "ex_it": "L'uomo è un animale razionale."
+  },
+  {
+   "w": "ōs, ōris",
+   "it": "bocca; viso, volto",
+   "pos": "n.n.",
+   "note": "non confondere con os, ossis (osso)",
+   "ex": "Ex ōre eius verba fluunt.",
+   "ex_it": "Dalla sua bocca scorrono le parole."
+  },
+  {
+   "w": "auris, auris",
+   "it": "orecchio",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Aurēs eius clausae sunt.",
+   "ex_it": "Le sue orecchie sono chiuse."
+  },
+  {
+   "w": "cor, cordis",
+   "it": "cuore; animo, mente",
+   "pos": "n.n.",
+   "note": "3ª decl.; «cordī est» = sta a cuore",
+   "ex": "Eius verba cordī meō sunt.",
+   "ex_it": "Le sue parole mi stanno a cuore."
+  },
+  {
+   "w": "sanguis, sanguinis",
+   "it": "sangue; stirpe",
+   "pos": "n.m.",
+   "note": "3ª decl.",
+   "ex": "Sanguinem prō patriā fūdit.",
+   "ex_it": "Versò il sangue per la patria."
+  },
+  {
+   "w": "ratiō, ratiōnis",
+   "it": "ragione; calcolo; modo, criterio",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Ratiō hominem regit.",
+   "ex_it": "La ragione guida l'uomo."
+  },
+  {
+   "w": "ōrātiō, ōrātiōnis",
+   "it": "discorso, orazione",
+   "pos": "n.f.",
+   "note": "3ª decl.; «ōrātiōnem habēre» = tenere un discorso",
+   "ex": "Ōrātiōnem eius audīvimus.",
+   "ex_it": "Ascoltammo il suo discorso."
+  },
+  {
+   "w": "condiciō, condiciōnis",
+   "it": "condizione, patto; situazione",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Eā condiciōne pācem fēcērunt.",
+   "ex_it": "A questa condizione fecero la pace."
+  },
+  {
+   "w": "opīniō, opīniōnis",
+   "it": "opinione, convinzione, fama",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Ea est opīniō mea.",
+   "ex_it": "Questa è la mia opinione."
+  },
+  {
+   "w": "occāsiō, occāsiōnis",
+   "it": "occasione, momento opportuno",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Occāsiōnem eī dedit.",
+   "ex_it": "Gli diede l'occasione."
+  },
+  {
+   "w": "legiō, legiōnis",
+   "it": "legione",
+   "pos": "n.f.",
+   "note": "3ª decl.; ~5000 soldati",
+   "ex": "Caesar legiōnēs in Galliam dūxit.",
+   "ex_it": "Cesare condusse le legioni in Gallia."
+  },
+  {
+   "w": "nātiō, nātiōnis",
+   "it": "popolo, nazione, stirpe",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Multae nātiōnēs ibi habitant.",
+   "ex_it": "Molti popoli abitano lì."
+  },
+  {
+   "w": "sententia, -ae",
+   "it": "opinione, parere; frase, sentenza",
+   "pos": "n.f.",
+   "note": "«meā sententiā» = secondo me",
+   "ex": "Meā sententiā, errat.",
+   "ex_it": "Secondo me, sbaglia."
+  },
+  {
+   "w": "voluntās, voluntātis",
+   "it": "volontà, intenzione",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Voluntās eius clāra est.",
+   "ex_it": "La sua volontà è chiara."
+  },
+  {
+   "w": "cupiditās, cupiditātis",
+   "it": "desiderio, brama, avidità",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Cupiditās pecūniae eum perdidit.",
+   "ex_it": "L'avidità di denaro lo rovinò."
+  },
+  {
+   "w": "tālis, tāle",
+   "it": "tale, di tal genere",
+   "pos": "agg.",
+   "note": "correlativo di quālis",
+   "ex": "Tālia verba nōn amō.",
+   "ex_it": "Non amo tali parole."
+  },
+  {
+   "w": "tantus, -a, -um",
+   "it": "tanto grande, così grande",
+   "pos": "agg.",
+   "note": "correlativo di quantus",
+   "ex": "Tanta erat virtūs eius.",
+   "ex_it": "Tanto grande era il suo valore."
+  },
+  {
+   "w": "quantus, -a, -um",
+   "it": "quanto grande",
+   "pos": "agg.",
+   "note": "interrogativo/relativo",
+   "ex": "Vidēs quanta sit urbs.",
+   "ex_it": "Vedi quanto è grande la città."
+  },
+  {
+   "w": "tot",
+   "it": "tanti, così tanti",
+   "pos": "agg. indecl.",
+   "note": "correlativo di quot",
+   "ex": "Tot hominēs, tot sententiae.",
+   "ex_it": "Tanti uomini, tante opinioni."
+  },
+  {
+   "w": "quot",
+   "it": "quanti",
+   "pos": "agg. indecl.",
+   "note": "",
+   "ex": "Quot hominēs ibi sunt?",
+   "ex_it": "Quanti uomini ci sono lì?"
+  },
+  {
+   "w": "simul",
+   "it": "insieme, contemporaneamente",
+   "pos": "avv.",
+   "note": "«simul atque» = appena",
+   "ex": "Simul vēnērunt.",
+   "ex_it": "Vennero insieme."
+  },
+  {
+   "w": "vērō",
+   "it": "davvero, in verità; ma, invece",
+   "pos": "avv.",
+   "note": "mai in prima posizione",
+   "ex": "Ego vērō nōn veniam.",
+   "ex_it": "Io però non verrò."
+  },
+  {
+   "w": "quidem",
+   "it": "certo, almeno, invero",
+   "pos": "avv.",
+   "note": "«nē ... quidem» = neppure",
+   "ex": "Nē verbum quidem dīxit.",
+   "ex_it": "Non disse neppure una parola."
+  },
+  {
+   "w": "forte",
+   "it": "per caso, casualmente",
+   "pos": "avv.",
+   "note": "da fors; «sī forte» = se per caso",
+   "ex": "Forte ibi erat.",
+   "ex_it": "Per caso era lì."
+  },
+  {
+   "w": "fortasse",
+   "it": "forse",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Fortasse vērum dīcit.",
+   "ex_it": "Forse dice il vero."
+  },
+  {
+   "w": "vix",
+   "it": "a stento, appena",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Vix stāre poterat.",
+   "ex_it": "Riusciva a malapena a stare in piedi."
+  },
+  {
+   "w": "paene",
+   "it": "quasi, per poco",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Paene cecidit.",
+   "ex_it": "Per poco non cadde."
+  },
+  {
+   "w": "ferē",
+   "it": "quasi, pressappoco; di solito",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Omnēs ferē vēnērunt.",
+   "ex_it": "Vennero quasi tutti."
+  },
+  {
+   "w": "potius",
+   "it": "piuttosto, di preferenza",
+   "pos": "avv.",
+   "note": "«potius quam» = piuttosto che",
+   "ex": "Morī potius quam servīre.",
+   "ex_it": "Morire piuttosto che essere schiavi."
+  },
+  {
+   "w": "praesertim",
+   "it": "soprattutto, specialmente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Praesertim nōbīs ūtile est.",
+   "ex_it": "È utile soprattutto a noi."
+  }
+ ],
+ "grammar": {
+  "title": "Pronomi personali e il determinativo «is, ea, id»",
+  "text": "I pronomi personali di 1ª e 2ª persona sono: ego (io), tū (tu), nōs (noi), vōs (voi). Al nominativo compaiono solo per enfasi o contrasto, perché il soggetto è già nel verbo. Le forme oblique più usate: meī/tuī (gen.), mihi/tibi (dat.), mē/tē (acc./abl.); nōbīs/vōbīs (dat./abl.). Il riflessivo (solo 3ª persona, di ogni numero) è suī, sibi, sē, sē: si riferisce sempre al soggetto della propria frase (sē laudat = loda sé stesso).\n\nIl latino non ha un vero pronome di 3ª persona: usa il determinativo is, ea, id, che vale «egli/ella/esso» e anche «quello, quel». Si declina con alcune forme tipiche dei pronomi: genitivo singolare in -īus (eius, uguale per i tre generi) e dativo singolare in -ī (eī).\n\nRegola d'oro per la lettura: suus (aggettivo) ed eius (genitivo di is) si traducono entrambi «suo», ma sono diversi. Suus è RIFLESSIVO: rimanda al soggetto (Mārcus fīlium suum amat = Marco ama il proprio figlio). Eius è NON riflessivo: indica un'altra persona (Mārcus fīlium eius amat = Marco ama il figlio di lui, cioè di un altro).",
+  "table": {
+   "head": [
+    "Caso",
+    "is (m.)",
+    "ea (f.)",
+    "id (n.)"
+   ],
+   "rows": [
+    [
+     "Nom. sing.",
+     "is",
+     "ea",
+     "id"
+    ],
+    [
+     "Gen. sing.",
+     "eius",
+     "eius",
+     "eius"
+    ],
+    [
+     "Dat. sing.",
+     "eī",
+     "eī",
+     "eī"
+    ],
+    [
+     "Acc. sing.",
+     "eum",
+     "eam",
+     "id"
+    ],
+    [
+     "Abl. sing.",
+     "eō",
+     "eā",
+     "eō"
+    ],
+    [
+     "Nom. plur.",
+     "eī / iī",
+     "eae",
+     "ea"
+    ],
+    [
+     "Gen. plur.",
+     "eōrum",
+     "eārum",
+     "eōrum"
+    ],
+    [
+     "Dat./Abl. plur.",
+     "eīs / iīs",
+     "eīs",
+     "eīs"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Is est frāter meus.",
+    "it": "Egli è mio fratello."
+   },
+   {
+    "t": "Eum vīdī et eī librum dedī.",
+    "it": "Lo vidi e gli diedi un libro."
+   },
+   {
+    "t": "Pater fīlium suum laudat.",
+    "it": "Il padre loda il proprio figlio."
+   },
+   {
+    "t": "Pater fīlium eius laudat.",
+    "it": "Il padre loda il figlio di lui (di un altro)."
+   },
+   {
+    "t": "Nōs vōs numquam relinquēmus.",
+    "it": "Noi non vi abbandoneremo mai."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: dē eō virō",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Nōstīne illum virum? Quis is est?",
+    "it": "Conosci quell'uomo? Chi è?"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Is est frāter Claudiae. Eum bene nōvī.",
+    "it": "È il fratello di Claudia. Lo conosco bene."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Quae est eius ars?",
+    "it": "Qual è il suo mestiere?"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Medicus est. Multī eum laudant.",
+    "it": "È medico. Molti lo lodano."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Et uxor eius? Eam nōn videō.",
+    "it": "E sua moglie? Non la vedo."
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Ea domī manet; līberōs suōs cūrat.",
+    "it": "Lei resta a casa; si prende cura dei propri figli."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Eadem est quae herī nōbīscum cēnāvit?",
+    "it": "È la stessa che ieri cenò con noi?"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Ipsa. Meā sententiā, fēmina sapiēns est.",
+    "it": "Proprio lei. Secondo me, è una donna saggia."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Id est.",
+   "it": "Cioè (vale a dire)."
+  },
+  {
+   "t": "Eō ipsō.",
+   "it": "Per ciò stesso."
+  },
+  {
+   "t": "Nē nōs indūcās in tentātiōnem.",
+   "it": "Non ci indurre in tentazione."
+  },
+  {
+   "t": "Mēcum, tēcum, sēcum.",
+   "it": "Con me, con te, con sé (il cum si attacca dopo)."
+  },
+  {
+   "t": "Nōsce tē ipsum.",
+   "it": "Conosci te stesso."
+  },
+  {
+   "t": "Suum cuique.",
+   "it": "A ciascuno il suo."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Perché il latino spesso non mette «ego» o «tū» davanti al verbo?",
+   "a": "Perché la desinenza del verbo dice già la persona; i pronomi al nominativo si usano solo per enfasi o contrasto."
+  },
+  {
+   "q": "Traduci e distingui: «fīlium suum amat» / «fīlium eius amat».",
+   "a": "«ama il proprio figlio» (suus = riflessivo, del soggetto) / «ama il figlio di lui» (eius = di un'altra persona)."
+  },
+  {
+   "q": "Declina «is» al singolare maschile (nom., gen., dat., acc., abl.).",
+   "a": "is, eius, eī, eum, eō."
+  },
+  {
+   "q": "A chi si riferisce sempre il riflessivo «sē»?",
+   "a": "Al soggetto della propria frase (sē videt = vede sé stesso)."
+  },
+  {
+   "q": "Traduci: «Eī pecūniam dedimus, sed eam nōn reddidit.»",
+   "a": "Gli demmo del denaro, ma non lo restituì."
+  },
+  {
+   "q": "Qual è il genitivo e il dativo singolare di «is, ea, id» (per tutti i generi)?",
+   "a": "Genitivo eius, dativo eī: uguali per maschile, femminile e neutro."
+  },
+  {
+   "q": "Traduci in latino: «Noi li vediamo e loro vedono noi.»",
+   "a": "Nōs eōs vidēmus et eī (iī) nōs vident."
+  },
+  {
+   "q": "Cosa significa «īdem, eadem, idem» e da cosa è formato?",
+   "a": "«lo stesso, il medesimo»; è «is, ea, id» + la particella -dem."
+  }
+ ],
+ "tip": "Due riflessi da allenare: 1) un verbo senza pronome ha già il soggetto nella desinenza; 2) davanti a «suo» chiediti se rimanda al soggetto (suus) o a un altro (eius). Sbagliare qui cambia chi fa cosa."
+}

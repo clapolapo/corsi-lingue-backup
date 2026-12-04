@@ -1,0 +1,601 @@
+{
+ "n": 18,
+ "title": "Quarta e quinta declinazione",
+ "intro": "Restano due declinazioni, più piccole ma frequentissime. La quarta (in -us, gen. -ūs: come manus, exercitus; neutri in -ū come cornū) e la quinta (in -ēs, gen. -eī: come rēs, diēs, spēs, fidēs). Molte parole-chiave della prosa (rēs, diēs, spēs, fidēs, manus, senātus) stanno qui: riconoscerne le uscite ti sblocca moltissimi testi.",
+ "words": [
+  {
+   "w": "manus, manūs",
+   "it": "mano; schiera, manipolo",
+   "pos": "n.f.",
+   "note": "4ª decl. (femminile!)",
+   "ex": "Manū dextrā scrībit.",
+   "ex_it": "Scrive con la mano destra."
+  },
+  {
+   "w": "domus, domūs",
+   "it": "casa, dimora",
+   "pos": "n.f.",
+   "note": "4ª (con forme di 2ª); «domī» = a casa, «domum» = verso casa",
+   "ex": "Domum rediit.",
+   "ex_it": "Tornò a casa."
+  },
+  {
+   "w": "exercitus, exercitūs",
+   "it": "esercito",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Exercitus flūmen trānsiit.",
+   "ex_it": "L'esercito attraversò il fiume."
+  },
+  {
+   "w": "senātus, senātūs",
+   "it": "senato",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Senātus cōnsulem laudāvit.",
+   "ex_it": "Il senato lodò il console."
+  },
+  {
+   "w": "magistrātus, magistrātūs",
+   "it": "magistratura; magistrato",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Magistrātum gessit.",
+   "ex_it": "Esercitò una magistratura."
+  },
+  {
+   "w": "metus, metūs",
+   "it": "paura, timore",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Metū commōtus fūgit.",
+   "ex_it": "Spinto dalla paura, fuggì."
+  },
+  {
+   "w": "cāsus, cāsūs",
+   "it": "caduta; caso, sventura; (gramm.) caso",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Cāsū id accidit.",
+   "ex_it": "Accadde per caso."
+  },
+  {
+   "w": "cursus, cursūs",
+   "it": "corsa, corso, rotta",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Cursum tenuit.",
+   "ex_it": "Mantenne la rotta."
+  },
+  {
+   "w": "currus, currūs",
+   "it": "carro, cocchio",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "In currū stābat.",
+   "ex_it": "Stava sul carro."
+  },
+  {
+   "w": "portus, portūs",
+   "it": "porto",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Nāvēs in portū sunt.",
+   "ex_it": "Le navi sono nel porto."
+  },
+  {
+   "w": "vultus, vultūs",
+   "it": "volto, viso; espressione",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Vultū trīstī tacēbat.",
+   "ex_it": "Taceva con volto triste."
+  },
+  {
+   "w": "gradus, gradūs",
+   "it": "passo; grado, gradino",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Gradum accelerāvit.",
+   "ex_it": "Affrettò il passo."
+  },
+  {
+   "w": "passus, passūs",
+   "it": "passo (misura); «mīlle passūs» = miglio",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Decem mīlia passuum.",
+   "ex_it": "Dieci miglia."
+  },
+  {
+   "w": "sēnsus, sēnsūs",
+   "it": "senso, sensazione; sentimento",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Sēnsūs nōs saepe fallunt.",
+   "ex_it": "I sensi spesso ci ingannano."
+  },
+  {
+   "w": "spīritus, spīritūs",
+   "it": "soffio, respiro; spirito",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Spīritum dūxit.",
+   "ex_it": "Trasse il respiro."
+  },
+  {
+   "w": "adventus, adventūs",
+   "it": "arrivo, venuta",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Adventus eius omnēs laetificāvit.",
+   "ex_it": "Il suo arrivo rallegrò tutti."
+  },
+  {
+   "w": "reditus, reditūs",
+   "it": "ritorno",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Reditum exspectant.",
+   "ex_it": "Aspettano il ritorno."
+  },
+  {
+   "w": "exitus, exitūs",
+   "it": "uscita; esito, fine; morte",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Exitus bellī incertus est.",
+   "ex_it": "L'esito della guerra è incerto."
+  },
+  {
+   "w": "mōtus, mōtūs",
+   "it": "movimento, moto; sommovimento",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Mōtus terrae urbem dēlēvit.",
+   "ex_it": "Un terremoto distrusse la città."
+  },
+  {
+   "w": "rīsus, rīsūs",
+   "it": "riso, sorriso",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Rīsum tenēre nōn potuit.",
+   "ex_it": "Non riuscì a trattenere il riso."
+  },
+  {
+   "w": "ūsus, ūsūs",
+   "it": "uso, pratica; utilità; esperienza",
+   "pos": "n.m.",
+   "note": "4ª decl.; «ūsū venit» = capita",
+   "ex": "Ūsus magister est optimus.",
+   "ex_it": "La pratica è il miglior maestro."
+  },
+  {
+   "w": "frūctus, frūctūs",
+   "it": "frutto; profitto, guadagno",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Frūctum labōris cēpit.",
+   "ex_it": "Raccolse il frutto della fatica."
+  },
+  {
+   "w": "versus, versūs",
+   "it": "verso (di poesia); solco",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Versūs pulchrōs scrīpsit.",
+   "ex_it": "Scrisse bei versi."
+  },
+  {
+   "w": "cōnspectus, cōnspectūs",
+   "it": "vista, sguardo; cospetto",
+   "pos": "n.m.",
+   "note": "4ª decl.; «in cōnspectū» = alla vista",
+   "ex": "In cōnspectū omnium.",
+   "ex_it": "Al cospetto di tutti."
+  },
+  {
+   "w": "tumultus, tumultūs",
+   "it": "tumulto, agitazione; sollevazione",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Magnus tumultus ortus est.",
+   "ex_it": "Sorse un grande tumulto."
+  },
+  {
+   "w": "cornū, cornūs",
+   "it": "corno; ala (dell'esercito)",
+   "pos": "n.n.",
+   "note": "4ª decl. NEUTRA (-ū)",
+   "ex": "In dextrō cornū pugnābat.",
+   "ex_it": "Combatteva sull'ala destra."
+  },
+  {
+   "w": "genū, genūs",
+   "it": "ginocchio",
+   "pos": "n.n.",
+   "note": "4ª decl. neutra",
+   "ex": "Ad genua eius prōcidit.",
+   "ex_it": "Cadde ai suoi ginocchi."
+  },
+  {
+   "w": "lacus, lacūs",
+   "it": "lago; vasca, bacino",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Ad lacum habitat.",
+   "ex_it": "Abita presso il lago."
+  },
+  {
+   "w": "arcus, arcūs",
+   "it": "arco (arma, architettura)",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Arcum intendit.",
+   "ex_it": "Tese l'arco."
+  },
+  {
+   "w": "strepitus, strepitūs",
+   "it": "strepito, rumore, fragore",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Strepitū armōrum excitātus est.",
+   "ex_it": "Fu svegliato dal fragore delle armi."
+  },
+  {
+   "w": "occāsus, occāsūs",
+   "it": "tramonto; caduta, rovina",
+   "pos": "n.m.",
+   "note": "4ª decl.; «sōlis occāsus» = occidente",
+   "ex": "Ad sōlis occāsum pugnātum est.",
+   "ex_it": "Si combatté fino al tramonto."
+  },
+  {
+   "w": "ortus, ortūs",
+   "it": "sorgere, nascita; oriente",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Ab ortū sōlis.",
+   "ex_it": "Dal sorgere del sole."
+  },
+  {
+   "w": "flūctus, flūctūs",
+   "it": "onda, flutto",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Flūctūs nāvem iactant.",
+   "ex_it": "I flutti sballottano la nave."
+  },
+  {
+   "w": "sinus, sinūs",
+   "it": "seno, piega; golfo, insenatura",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "In sinū maris.",
+   "ex_it": "Nel golfo del mare."
+  },
+  {
+   "w": "cantus, cantūs",
+   "it": "canto, melodia",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Cantū avium excitātus.",
+   "ex_it": "Svegliato dal canto degli uccelli."
+  },
+  {
+   "w": "aspectus, aspectūs",
+   "it": "sguardo, vista; aspetto",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Prīmō aspectū placuit.",
+   "ex_it": "Piacque a prima vista."
+  },
+  {
+   "w": "rēs, reī",
+   "it": "cosa, fatto, affare; sostanza",
+   "pos": "n.f.",
+   "note": "5ª decl. (modello); «rēs gestae» = imprese",
+   "ex": "Rēs male gesta est.",
+   "ex_it": "La cosa fu condotta male."
+  },
+  {
+   "w": "diēs, diēī",
+   "it": "giorno; data; termine",
+   "pos": "n.m.",
+   "note": "5ª decl. (al sing. talora f.)",
+   "ex": "Diē cōnstitūtā vēnērunt.",
+   "ex_it": "Vennero nel giorno stabilito."
+  },
+  {
+   "w": "spēs, speī",
+   "it": "speranza, attesa",
+   "pos": "n.f.",
+   "note": "5ª decl.; plur. raro",
+   "ex": "Spēs omnēs in tē sunt.",
+   "ex_it": "Tutte le speranze sono in te."
+  },
+  {
+   "w": "fidēs, fideī",
+   "it": "fede, fiducia, lealtà; parola data",
+   "pos": "n.f.",
+   "note": "5ª decl.; «fidem dare» = dar la parola",
+   "ex": "Fidem servāvit.",
+   "ex_it": "Mantenne la parola."
+  },
+  {
+   "w": "aciēs, aciēī",
+   "it": "schieramento; punta; acutezza dello sguardo",
+   "pos": "n.f.",
+   "note": "5ª decl.",
+   "ex": "Aciem īnstrūxit.",
+   "ex_it": "Schierò l'esercito a battaglia."
+  },
+  {
+   "w": "speciēs, speciēī",
+   "it": "aspetto, apparenza; specie, genere",
+   "pos": "n.f.",
+   "note": "5ª decl.",
+   "ex": "Speciē pulcher, rē turpis.",
+   "ex_it": "Bello in apparenza, turpe in realtà."
+  },
+  {
+   "w": "faciēs, faciēī",
+   "it": "viso, volto; aspetto, forma",
+   "pos": "n.f.",
+   "note": "5ª decl.",
+   "ex": "Faciēs eius pallida erat.",
+   "ex_it": "Il suo volto era pallido."
+  },
+  {
+   "w": "seriēs, seriēī",
+   "it": "serie, successione, fila",
+   "pos": "n.f.",
+   "note": "5ª decl.",
+   "ex": "Longa seriēs rēgum.",
+   "ex_it": "Una lunga serie di re."
+  },
+  {
+   "w": "merīdiēs, merīdiēī",
+   "it": "mezzogiorno; sud, meridione",
+   "pos": "n.m.",
+   "note": "5ª decl.",
+   "ex": "Merīdiē quiēscunt.",
+   "ex_it": "A mezzogiorno riposano."
+  },
+  {
+   "w": "glaciēs, glaciēī",
+   "it": "ghiaccio",
+   "pos": "n.f.",
+   "note": "5ª decl.",
+   "ex": "Flūmen glaciē tegitur.",
+   "ex_it": "Il fiume è coperto di ghiaccio."
+  },
+  {
+   "w": "prōgeniēs, prōgeniēī",
+   "it": "progenie, discendenza, stirpe",
+   "pos": "n.f.",
+   "note": "5ª decl.",
+   "ex": "Nova prōgeniēs orta est.",
+   "ex_it": "Nacque una nuova stirpe."
+  },
+  {
+   "w": "rēs pūblica, reī pūblicae",
+   "it": "lo Stato, la cosa pubblica",
+   "pos": "loc. (5ª+1ª)",
+   "note": "si declinano entrambe le parole",
+   "ex": "Prō rē pūblicā mortuus est.",
+   "ex_it": "Morì per lo Stato."
+  },
+  {
+   "w": "rēs familiāris",
+   "it": "il patrimonio, i beni di famiglia",
+   "pos": "loc.",
+   "note": "",
+   "ex": "Rem familiārem auxit.",
+   "ex_it": "Accrebbe il patrimonio."
+  },
+  {
+   "w": "prīmā lūce",
+   "it": "all'alba, alle prime luci",
+   "pos": "loc. (abl. tempo)",
+   "note": "da lūx, lūcis",
+   "ex": "Prīmā lūce profectī sunt.",
+   "ex_it": "Partirono all'alba."
+  }
+ ],
+ "grammar": {
+  "title": "La quarta e la quinta declinazione",
+  "text": "QUARTA DECLINAZIONE — tema in -u-. Nomi per lo più maschili in -us, genitivo singolare in -ūs (portus, portūs). Pochi femminili notevoli: manus (mano) e domus (casa). I neutri escono in -ū (cornū, genū) e hanno il genitivo in -ūs. Attenzione a non confondere il nominativo di 4ª (portus = porto) con quello di 2ª (dominus): la spia è il genitivo (portūs con -ū lungo, non portī).\n\nDomus è un po' speciale: oscilla tra 4ª e 2ª e ha forme di luogo proprie: domī (a casa, stato), domum (verso casa, moto), domō (da casa).\n\nQUINTA DECLINAZIONE — tema in -e-. Nomi quasi tutti femminili in -ēs, genitivo e dativo singolare in -eī (dopo vocale) o -ēī: rēs, reī; diēs, diēī. Fa eccezione diēs, di solito maschile. Solo rēs e diēs hanno il plurale completo; gli altri lo usano poco. Parole fondamentali di questa declinazione: rēs (cosa), diēs (giorno), spēs (speranza), fidēs (fede), aciēs, speciēs, faciēs.\n\nLe uscite del singolare di 5ª: Nom. -ēs, Gen. -eī/-ēī, Dat. -eī/-ēī, Acc. -em, Abl. -ē. Al plurale: Nom./Acc. -ēs, Gen. -ērum, Dat./Abl. -ēbus.",
+  "table": {
+   "head": [
+    "Caso",
+    "portus (m., 4ª)",
+    "cornū (n., 4ª)"
+   ],
+   "rows": [
+    [
+     "Nom. sing.",
+     "portus",
+     "cornū"
+    ],
+    [
+     "Gen. sing.",
+     "portūs",
+     "cornūs"
+    ],
+    [
+     "Dat. sing.",
+     "portuī",
+     "cornū"
+    ],
+    [
+     "Acc. sing.",
+     "portum",
+     "cornū"
+    ],
+    [
+     "Abl. sing.",
+     "portū",
+     "cornū"
+    ],
+    [
+     "Nom. plur.",
+     "portūs",
+     "cornua"
+    ],
+    [
+     "Gen. plur.",
+     "portuum",
+     "cornuum"
+    ],
+    [
+     "Dat./Abl. plur.",
+     "portibus",
+     "cornibus"
+    ],
+    [
+     "Acc. plur.",
+     "portūs",
+     "cornua"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Manūs manum lavat.",
+    "it": "Una mano lava l'altra."
+   },
+   {
+    "t": "Diē ac nocte labōrat.",
+    "it": "Lavora giorno e notte."
+   },
+   {
+    "t": "Spēs est ūnica salūs.",
+    "it": "La speranza è l'unica salvezza."
+   },
+   {
+    "t": "Exercitus ad portum pervēnit.",
+    "it": "L'esercito giunse al porto."
+   },
+   {
+    "t": "Rēbus in adversīs fortis fuit.",
+    "it": "Nelle avversità fu forte."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: diēs et rēs",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Patruus",
+    "t": "Quō diē exercitus redībit?",
+    "it": "In quale giorno tornerà l'esercito?"
+   },
+   {
+    "s": "B",
+    "name": "Nepōs",
+    "t": "Nēmō scit. Spēs tamen magna est.",
+    "it": "Nessuno lo sa. Tuttavia la speranza è grande."
+   },
+   {
+    "s": "A",
+    "name": "Patruus",
+    "t": "Senātus quid dē rē cēnset?",
+    "it": "Che cosa pensa il senato della faccenda?"
+   },
+   {
+    "s": "B",
+    "name": "Nepōs",
+    "t": "Prō rē pūblicā omnia facienda esse dīcit.",
+    "it": "Dice che per lo Stato si deve fare ogni cosa."
+   },
+   {
+    "s": "A",
+    "name": "Patruus",
+    "t": "Metum populī vidēs? Vultūs omnium trīstēs sunt.",
+    "it": "Vedi la paura del popolo? I volti di tutti sono tristi."
+   },
+   {
+    "s": "B",
+    "name": "Nepōs",
+    "t": "Sed fidēs in ducem manet. Manū fortī nōs reget.",
+    "it": "Ma la fiducia nel comandante resta. Ci guiderà con mano forte."
+   },
+   {
+    "s": "A",
+    "name": "Patruus",
+    "t": "Prīmā lūce ad portum ībimus.",
+    "it": "All'alba andremo al porto."
+   },
+   {
+    "s": "B",
+    "name": "Nepōs",
+    "t": "Ita: adventum classis nostrīs oculīs vidēbimus.",
+    "it": "Sì: vedremo con i nostri occhi l'arrivo della flotta."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Manus manum lavat.",
+   "it": "Una mano lava l'altra (favore reciproco)."
+  },
+  {
+   "t": "Carpe diem.",
+   "it": "Cogli l'attimo (il giorno)."
+  },
+  {
+   "t": "Diēs īrae.",
+   "it": "Il giorno dell'ira."
+  },
+  {
+   "t": "Bonā fidē.",
+   "it": "In buona fede."
+  },
+  {
+   "t": "Rēbus sīc stantibus.",
+   "it": "Stando così le cose."
+  },
+  {
+   "t": "Dum spīrō, spērō.",
+   "it": "Finché respiro, spero."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Qual è il genitivo singolare della quarta declinazione, e come distingue «portus» (4ª) da «dominus» (2ª)?",
+   "a": "Genitivo in -ūs (portūs); «dominus» ha invece genitivo in -ī (dominī). Il genitivo è la spia."
+  },
+  {
+   "q": "Quali sono i due femminili più importanti della quarta declinazione?",
+   "a": "manus (mano) e domus (casa)."
+  },
+  {
+   "q": "Come escono i neutri della quarta (es. cornū) al nominativo e al genitivo singolare?",
+   "a": "Nominativo in -ū (cornū), genitivo in -ūs (cornūs); molte forme del singolare restano -ū."
+  },
+  {
+   "q": "Qual è il genere prevalente della quinta declinazione, e qual è la principale eccezione?",
+   "a": "Prevalentemente femminile; l'eccezione è «diēs», di solito maschile."
+  },
+  {
+   "q": "Declina «rēs» al singolare (nom., gen., dat., acc., abl.).",
+   "a": "rēs, reī, reī, rem, rē."
+  },
+  {
+   "q": "Quali due nomi di 5ª hanno il plurale completo?",
+   "a": "rēs e diēs."
+  },
+  {
+   "q": "Traduci le forme di luogo di «domus»: a casa / verso casa / da casa.",
+   "a": "domī / domum / domō."
+  },
+  {
+   "q": "Traduci: «Spem in virtūte, nōn in fortūnā, pōnimus.»",
+   "a": "Riponiamo la speranza nel valore, non nella fortuna."
+  }
+ ],
+ "tip": "Due spie rapide: in 4ª il genitivo in -ūs (e i neutri in -ū di cornū/genū); in 5ª l'uscita -ēs con genitivo -eī. Memorizza come paradigmi vivi rēs, diēs, spēs, fidēs, manus, exercitus: coprono una quota enorme della prosa storica e filosofica."
+}

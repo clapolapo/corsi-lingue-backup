@@ -78,7 +78,7 @@ A.addEventListener("ended", () => mark(null));
 function mark(el){ if (playingEl) playingEl.classList.remove("play"); playingEl = el; if (el) el.classList.add("play"); }
 const blobs = {};
 function prep(n){
-  if (!blobs[n]) blobs[n] = fetch(url(n)).then(r => { if (!r.ok) throw 0; return r.blob(); }).then(b => (blobs[n] = URL.createObjectURL(b))).catch(() => (blobs[n] = new URL(url(n), location.href).href));
+  if (!blobs[n]) blobs[n] = null;
   return Promise.resolve(blobs[n]);
 }
 function playAt(o){

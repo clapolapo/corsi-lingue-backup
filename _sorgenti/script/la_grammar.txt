@@ -1,0 +1,40 @@
+1	Prima declinazione (femminili in -a); presente di «sum»; i casi e le loro funzioni.
+2	Seconda declinazione (maschili -us/-er, neutri -um); accordo dell'aggettivo; regola dei neutri (nom.=acc., plur. -a).
+3	Presente indicativo attivo, 1ª (-āre) e 2ª (-ēre) coniugazione.
+4	Nominativo e accusativo: individuare soggetto e complemento oggetto; ordine libero delle parole.
+5	Genitivo: specificazione, possesso, genitivo partitivo.
+6	Dativo: complemento di termine, dativo di possesso con «sum».
+7	Ablativo: mezzo, modo, compagnia, luogo; le preposizioni più frequenti.
+8	Terza declinazione: temi in consonante e in -i; come riconoscere il caso.
+9	Presente indicativo attivo, 3ª (-ere) e 4ª (-īre) coniugazione; verbi in -iō.
+10	Imperfetto indicativo: descrizione e sfondo nel racconto.
+11	Futuro semplice delle quattro coniugazioni.
+12	Perfetto indicativo: formazione dei temi del perfetto.
+13	Piuccheperfetto e futuro anteriore; la consecutio dei tempi (introduzione).
+14	Aggettivi della seconda classe (terza declinazione): a tre, due, una uscita.
+15	Pronomi personali; il determinativo «is, ea, id».
+16	Dimostrativi «hic, ille, iste» e il loro valore nella frase.
+17	Pronome relativo «qui, quae, quod»: concordanza e lettura delle relative.
+18	Quarta declinazione (-us) e quinta (-ēs); nomi notevoli.
+19	Comparativo e superlativo di aggettivi e avverbi; il secondo termine di paragone.
+20	Formazione e gradi degli avverbi.
+21	Imperativo presente e futuro; il vocativo (il caso del richiamo).
+22	Participio presente: valore verbale e aggettivale.
+23	Participio perfetto: participio passivo; i verbi che ne hanno.
+24	Diatesi passiva: tempi del sistema del presente.
+25	Diatesi passiva: tempi del sistema del perfetto (participio + «sum»).
+26	Verbi deponenti: forma passiva, significato attivo.
+27	Infinito presente/perfetto/futuro; l'accusativo con l'infinito (discorso indiretto).
+28	Ablativo assoluto: come scioglierlo nella traduzione.
+29	Congiuntivo presente; usi indipendenti (esortativo, ottativo).
+30	Congiuntivo imperfetto; le proposizioni con «cum» + congiuntivo.
+31	Proposizioni finali (ut/nē) e consecutive (ut).
+32	Interrogativa indiretta: congiuntivo e particelle interrogative.
+33	Periodo ipotetico: realtà, possibilità, irrealtà.
+34	Gerundio e gerundivo; la perifrastica passiva.
+35	Numeri cardinali e ordinali; espressioni di tempo e di data.
+36	Verbi irregolari fondamentali: eō, ferō, volō/nōlō/mālō, fīō.
+37	Connettivi del testo: particelle, congiunzioni, nessi relativi.
+38	Ripasso mirato alla lettura: pronomi, participi, costrutti.
+39	Lettura di testi autentici I: Vulgata, iscrizioni, sententiae.
+40	Lettura di testi autentici II: Cesare e Fedro (brani adattati).

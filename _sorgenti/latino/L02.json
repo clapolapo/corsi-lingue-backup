@@ -1,0 +1,586 @@
+{
+ "n": 2,
+ "title": "La seconda declinazione e l'accordo dell'aggettivo",
+ "intro": "I nomi maschili in -us (e -er) e neutri in -um: la seconda declinazione. Qui impari anche come l'aggettivo si «accorda» col nome, e la regola d'oro dei neutri — fondamentale per non sbagliare la lettura.",
+ "words": [
+  {
+   "w": "amīcus, -ī",
+   "it": "amico",
+   "pos": "n.m.",
+   "note": "2ª declinazione, maschile",
+   "ex": "Amīcus bonus rārus est.",
+   "ex_it": "Un buon amico è raro."
+  },
+  {
+   "w": "servus, -ī",
+   "it": "servo, schiavo",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Servus in agrō labōrat.",
+   "ex_it": "Lo schiavo lavora nel campo."
+  },
+  {
+   "w": "dominus, -ī",
+   "it": "padrone, signore",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Dominus servum vocat.",
+   "ex_it": "Il padrone chiama lo schiavo."
+  },
+  {
+   "w": "fīlius, -ī",
+   "it": "figlio",
+   "pos": "n.m.",
+   "note": "genitivo spesso fīlī",
+   "ex": "Fīlius dominī est.",
+   "ex_it": "È il figlio del padrone."
+  },
+  {
+   "w": "deus, -ī",
+   "it": "dio",
+   "pos": "n.m.",
+   "note": "plurale: deī / diī / dī",
+   "ex": "Dōna deōrum magna sunt.",
+   "ex_it": "I doni degli dèi sono grandi."
+  },
+  {
+   "w": "populus, -ī",
+   "it": "popolo",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Populus Rōmānus līber est.",
+   "ex_it": "Il popolo romano è libero."
+  },
+  {
+   "w": "locus, -ī",
+   "it": "luogo",
+   "pos": "n.m.",
+   "note": "plurale neutro: loca (luoghi)",
+   "ex": "Locus amoenus est.",
+   "ex_it": "È un luogo ameno."
+  },
+  {
+   "w": "modus, -ī",
+   "it": "modo, misura",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Est modus in rēbus.",
+   "ex_it": "C'è una misura nelle cose."
+  },
+  {
+   "w": "animus, -ī",
+   "it": "animo, mente, coraggio",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Animus validus est.",
+   "ex_it": "L'animo è forte."
+  },
+  {
+   "w": "numerus, -ī",
+   "it": "numero",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Numerus stēllārum magnus est.",
+   "ex_it": "Il numero delle stelle è grande."
+  },
+  {
+   "w": "mundus, -ī",
+   "it": "mondo",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Mundus novus est.",
+   "ex_it": "Il mondo è nuovo."
+  },
+  {
+   "w": "equus, -ī",
+   "it": "cavallo",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Equus in campō est.",
+   "ex_it": "Il cavallo è nel campo."
+  },
+  {
+   "w": "liber, librī",
+   "it": "libro",
+   "pos": "n.m.",
+   "note": "in -er: perde la e (librī)",
+   "ex": "Liber bonus amīcus est.",
+   "ex_it": "Un buon libro è un amico."
+  },
+  {
+   "w": "ager, agrī",
+   "it": "campo (coltivato)",
+   "pos": "n.m.",
+   "note": "in -er: perde la e (agrī)",
+   "ex": "Ager dominī magnus est.",
+   "ex_it": "Il campo del padrone è grande."
+  },
+  {
+   "w": "puer, puerī",
+   "it": "fanciullo, bambino",
+   "pos": "n.m.",
+   "note": "in -er: tiene la e (puerī)",
+   "ex": "Puer in viā est.",
+   "ex_it": "Il bambino è sulla strada."
+  },
+  {
+   "w": "vir, virī",
+   "it": "uomo (maschio)",
+   "pos": "n.m.",
+   "note": "genitivo virī",
+   "ex": "Vir bonus et doctus est.",
+   "ex_it": "È un uomo buono e istruito."
+  },
+  {
+   "w": "magister, magistrī",
+   "it": "maestro, insegnante",
+   "pos": "n.m.",
+   "note": "in -er: perde la e (magistrī)",
+   "ex": "Magister puerōs docet.",
+   "ex_it": "Il maestro insegna ai ragazzi."
+  },
+  {
+   "w": "bellum, -ī",
+   "it": "guerra",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Bellum malum est.",
+   "ex_it": "La guerra è un male."
+  },
+  {
+   "w": "dōnum, -ī",
+   "it": "dono, regalo",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Dōnum deī est.",
+   "ex_it": "È un dono di Dio."
+  },
+  {
+   "w": "oppidum, -ī",
+   "it": "città (fortificata)",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Oppidum antīquum est.",
+   "ex_it": "La città è antica."
+  },
+  {
+   "w": "verbum, -ī",
+   "it": "parola",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Verbum tuum clārum est.",
+   "ex_it": "La tua parola è chiara."
+  },
+  {
+   "w": "templum, -ī",
+   "it": "tempio",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Templum deī magnum est.",
+   "ex_it": "Il tempio del dio è grande."
+  },
+  {
+   "w": "caelum, -ī",
+   "it": "cielo",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Caelum clārum est.",
+   "ex_it": "Il cielo è limpido."
+  },
+  {
+   "w": "aurum, -ī",
+   "it": "oro",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Aurum multum habet.",
+   "ex_it": "Ha molto oro."
+  },
+  {
+   "w": "vīnum, -ī",
+   "it": "vino",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Vīnum bonum est.",
+   "ex_it": "Il vino è buono."
+  },
+  {
+   "w": "perīculum, -ī",
+   "it": "pericolo",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Perīculum magnum est.",
+   "ex_it": "Il pericolo è grande."
+  },
+  {
+   "w": "officium, -ī",
+   "it": "dovere, compito, servizio",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Officium virī bonī.",
+   "ex_it": "Il dovere di un uomo onesto."
+  },
+  {
+   "w": "exemplum, -ī",
+   "it": "esempio, modello",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Exemplum clārum est.",
+   "ex_it": "È un esempio chiaro."
+  },
+  {
+   "w": "rēgnum, -ī",
+   "it": "regno",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Rēgnum magnum est.",
+   "ex_it": "Il regno è grande."
+  },
+  {
+   "w": "verbum Deī",
+   "it": "la parola di Dio",
+   "pos": "loc.",
+   "note": "genitivo: Deī = di Dio",
+   "ex": "Verbum Deī manet.",
+   "ex_it": "La parola di Dio rimane."
+  },
+  {
+   "w": "malus, -a, -um",
+   "it": "cattivo, malvagio",
+   "pos": "agg.",
+   "note": "contrario di bonus",
+   "ex": "Dominus malus nōn amātur.",
+   "ex_it": "Un padrone cattivo non è amato."
+  },
+  {
+   "w": "altus, -a, -um",
+   "it": "alto; profondo",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Caelum altum est.",
+   "ex_it": "Il cielo è alto."
+  },
+  {
+   "w": "sānus, -a, -um",
+   "it": "sano",
+   "pos": "agg.",
+   "note": "«mēns sāna in corpore sānō»",
+   "ex": "Vir sānus est.",
+   "ex_it": "L'uomo è sano."
+  },
+  {
+   "w": "plēnus, -a, -um",
+   "it": "pieno",
+   "pos": "agg.",
+   "note": "regge spesso il genitivo o l'ablativo",
+   "ex": "Templum plēnum est.",
+   "ex_it": "Il tempio è pieno."
+  },
+  {
+   "w": "doctus, -a, -um",
+   "it": "dotto, istruito",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Magister doctus est.",
+   "ex_it": "Il maestro è istruito."
+  },
+  {
+   "w": "validus, -a, -um",
+   "it": "forte, robusto",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Equus validus est.",
+   "ex_it": "Il cavallo è robusto."
+  },
+  {
+   "w": "dūrus, -a, -um",
+   "it": "duro, difficile",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Via dūra est.",
+   "ex_it": "La strada è dura."
+  },
+  {
+   "w": "līber, -era, -erum",
+   "it": "libero",
+   "pos": "agg.",
+   "note": "non confondere con «liber, librī» = libro",
+   "ex": "Populus līber est.",
+   "ex_it": "Il popolo è libero."
+  },
+  {
+   "w": "noster, -tra, -trum",
+   "it": "nostro",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Patria nostra est.",
+   "ex_it": "È la nostra patria."
+  },
+  {
+   "w": "meus, -a, -um",
+   "it": "mio",
+   "pos": "agg.",
+   "note": "vocativo m.: mī (mī fīlī)",
+   "ex": "Amīcus meus est.",
+   "ex_it": "È il mio amico."
+  },
+  {
+   "w": "tuus, -a, -um",
+   "it": "tuo",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Liber tuus est.",
+   "ex_it": "È il tuo libro."
+  },
+  {
+   "w": "suus, -a, -um",
+   "it": "suo (proprio)",
+   "pos": "agg.",
+   "note": "si riferisce al soggetto della frase",
+   "ex": "Dominus servum suum vocat.",
+   "ex_it": "Il padrone chiama il proprio servo."
+  },
+  {
+   "w": "quia",
+   "it": "perché, poiché",
+   "pos": "cong.",
+   "note": "introduce la causa",
+   "ex": "Laetus sum quia amīcus venit.",
+   "ex_it": "Sono contento perché viene l'amico."
+  },
+  {
+   "w": "itaque",
+   "it": "perciò, dunque",
+   "pos": "cong.",
+   "note": "",
+   "ex": "Perīculum est, itaque nōn veniō.",
+   "ex_it": "C'è pericolo, perciò non vengo."
+  },
+  {
+   "w": "tamen",
+   "it": "tuttavia, però",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Via dūra est; venī tamen.",
+   "ex_it": "La strada è dura; vieni tuttavia."
+  },
+  {
+   "w": "etiam",
+   "it": "anche, perfino; ancora",
+   "pos": "avv.",
+   "note": "più forte di «quoque»",
+   "ex": "Etiam puer hoc scit.",
+   "ex_it": "Perfino un bambino lo sa."
+  },
+  {
+   "w": "iam",
+   "it": "già, ormai; adesso",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Iam nox est.",
+   "ex_it": "È già notte."
+  },
+  {
+   "w": "autem",
+   "it": "invece, d'altra parte",
+   "pos": "cong.",
+   "note": "mai in prima posizione",
+   "ex": "Ego maneō; tū autem venī.",
+   "ex_it": "Io resto; tu invece vieni."
+  },
+  {
+   "w": "ergō",
+   "it": "dunque, perciò",
+   "pos": "cong./avv.",
+   "note": "«cōgitō ergō sum»",
+   "ex": "Cōgitō, ergō sum.",
+   "ex_it": "Penso, dunque sono."
+  },
+  {
+   "w": "contrā",
+   "it": "contro; di fronte",
+   "pos": "prep./avv.",
+   "note": "+ accusativo",
+   "ex": "Contrā perīculum stat.",
+   "ex_it": "Sta contro il pericolo."
+  }
+ ],
+ "grammar": {
+  "title": "La seconda declinazione e l'accordo dell'aggettivo",
+  "text": "La seconda declinazione raccoglie nomi maschili in -us (amīcus) o -er (puer, ager) e nomi neutri in -um (bellum). Il genitivo singolare è sempre in -ī: è la «carta d'identità» della declinazione.\n\nL'aggettivo in latino si accorda col nome a cui si riferisce in genere, numero e caso — ma non per forza ha la stessa desinenza. «Puella bona» (f.), «amīcus bonus» (m.), «dōnum bonum» (n.): stesso aggettivo, tre finali diverse, perché i nomi sono di genere diverso.\n\nLa regola d'oro dei neutri, decisiva per leggere: nei neutri il nominativo e l'accusativo sono sempre uguali, e al plurale finiscono in -a. Perciò «bella» non è un femminile singolare, ma il neutro plurale di «bellum»: «le guerre». Sbagliare questo significa sbagliare tutta la frase.",
+  "table": {
+   "head": [
+    "Caso",
+    "amīcus (m.)",
+    "bellum (n.)"
+   ],
+   "rows": [
+    [
+     "Nominativo",
+     "amīcus",
+     "bellum"
+    ],
+    [
+     "Genitivo",
+     "amīcī",
+     "bellī"
+    ],
+    [
+     "Dativo",
+     "amīcō",
+     "bellō"
+    ],
+    [
+     "Accusativo",
+     "amīcum",
+     "bellum"
+    ],
+    [
+     "Ablativo",
+     "amīcō",
+     "bellō"
+    ],
+    [
+     "Nom./Acc. plur.",
+     "amīcī / amīcōs",
+     "bella"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Amīcus bonus rārus est.",
+    "it": "Un buon amico è raro."
+   },
+   {
+    "t": "Dōna deōrum magna sunt.",
+    "it": "I doni degli dèi sono grandi."
+   },
+   {
+    "t": "Bella mala sunt.",
+    "it": "Le guerre sono un male."
+   },
+   {
+    "t": "Puer in agrō est, vir in oppidō.",
+    "it": "Il bambino è nel campo, l'uomo in città."
+   },
+   {
+    "t": "Magister verba clāra fīliō dominī dīcit.",
+    "it": "Il maestro dice parole chiare al figlio del padrone."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: Mārcus et magister",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Salvē, magister! Quid est officium meum?",
+    "it": "Salve, maestro! Qual è il mio compito?"
+   },
+   {
+    "s": "B",
+    "name": "Magister",
+    "t": "Liber tuus plēnus verbōrum novōrum est.",
+    "it": "Il tuo libro è pieno di parole nuove."
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Verba longa dūra sunt, magister.",
+    "it": "Le parole lunghe sono difficili, maestro."
+   },
+   {
+    "s": "B",
+    "name": "Magister",
+    "t": "Ita, sed exempla clāra sunt. Vidē!",
+    "it": "Sì, ma gli esempi sono chiari. Guarda!"
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "«Bella mala sunt»: cūr «bella», nōn «bellum»?",
+    "it": "«Bella mala sunt»: perché «bella», non «bellum»?"
+   },
+   {
+    "s": "B",
+    "name": "Magister",
+    "t": "Quia neutrum est: plūrāliter in -a exit.",
+    "it": "Perché è neutro: al plurale finisce in -a."
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Iam intellegō! Grātiās, magister.",
+    "it": "Ora capisco! Grazie, maestro."
+   },
+   {
+    "s": "B",
+    "name": "Magister",
+    "t": "Bene. Animus tuus validus est.",
+    "it": "Bene. Il tuo animo è forte."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "In vīnō vēritās.",
+   "it": "Nel vino c'è la verità."
+  },
+  {
+   "t": "Verba volant, scrīpta manent.",
+   "it": "Le parole volano, gli scritti restano."
+  },
+  {
+   "t": "Mēns sāna in corpore sānō.",
+   "it": "Una mente sana in un corpo sano."
+  },
+  {
+   "t": "Locus amoenus.",
+   "it": "Un luogo ameno (idilliaco)."
+  },
+  {
+   "t": "Dōnum Deī.",
+   "it": "Dono di Dio."
+  },
+  {
+   "t": "Cōgitō, ergō sum.",
+   "it": "Penso, dunque sono."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci in italiano: «Amīcus meus liber est.» (attento: due sensi!)",
+   "a": "«Il mio amico è libero» oppure «Il mio amico è un libro»: «liber» può essere agg. (libero) o nome (libro). Qui il senso è «libero»."
+  },
+  {
+   "q": "Traduci in italiano: «Dōna deōrum magna sunt.»",
+   "a": "I doni degli dèi sono grandi."
+  },
+  {
+   "q": "«Bella» in «Bella longa sunt» è femminile singolare o neutro plurale? Traduci.",
+   "a": "Neutro plurale di «bellum»: «Le guerre sono lunghe»."
+  },
+  {
+   "q": "Declina «dōnum» (neutro) al singolare: nom., gen., dat., acc., abl.",
+   "a": "dōnum, dōnī, dōnō, dōnum, dōnō."
+  },
+  {
+   "q": "Accorda «magnus, -a, -um» con: puella, amīcus, bellum (nominativo).",
+   "a": "puella magna, amīcus magnus, bellum magnum."
+  },
+  {
+   "q": "Traduci in latino: «Il libro del maestro è buono.»",
+   "a": "Liber magistrī bonus est."
+  },
+  {
+   "q": "Che caso è «deōrum» in «Dōna deōrum»? Che complemento rende?",
+   "a": "Genitivo plurale: complemento di specificazione («degli dèi»)."
+  },
+  {
+   "q": "Perché «puer» mantiene la e e «ager» no? Fai il genitivo di entrambi.",
+   "a": "È irregolarità della citazione: puer → puerī (tiene la e), ager → agrī (la perde). Si impara col vocabolario."
+  }
+ ],
+ "tip": "Quando incontri una parola che finisce in -a, chiediti sempre: è un femminile singolare (nominativo/ablativo della 1ª) o un neutro plurale (nominativo/accusativo della 2ª)? Il verbo ti aiuta: se è plurale (sunt), «bella» è «le guerre»."
+}

@@ -1,0 +1,367 @@
+{
+ "n": 0,
+ "title": "Pronuncia e lettura",
+ "intro": "Come si legge il latino e perché le desinenze (le terminazioni delle parole) contano più dell'ordine.",
+ "rules": [
+  {
+   "h": "Le vocali",
+   "p": "Cinque vocali come in italiano, ma ognuna può essere breve o lunga. La lunghezza si segna con un trattino sopra (macron): a/ā, e/ē, i/ī, o/ō, u/ū. In questo corso i macron ci sono: aiutano a leggere e a non confondere le parole.",
+   "ex": [
+    {
+     "t": "aqua",
+     "it": "acqua"
+    },
+    {
+     "t": "bene",
+     "it": "bene"
+    },
+    {
+     "t": "vīnum",
+     "it": "vino"
+    },
+    {
+     "t": "lūna",
+     "it": "luna"
+    }
+   ]
+  },
+  {
+   "h": "Breve o lunga cambia la parola",
+   "p": "La quantità distingue parole diverse. Leggere la vocale giusta = capire la parola giusta.",
+   "ex": [
+    {
+     "t": "liber",
+     "it": "libro"
+    },
+    {
+     "t": "līber",
+     "it": "libero"
+    },
+    {
+     "t": "mălum",
+     "it": "il male"
+    },
+    {
+     "t": "mālum",
+     "it": "la mela"
+    }
+   ]
+  },
+  {
+   "h": "C e G sempre dure",
+   "p": "Nella pronuncia classica c e g sono sempre dure, anche davanti a e, i: Cicerō si legge «Kikero», gelū «ghelù». (Nella pronuncia ecclesiastica, quella della Chiesa, ce/ci suonano come in italiano.)",
+   "ex": [
+    {
+     "t": "centum",
+     "it": "cento"
+    },
+    {
+     "t": "Cicerō",
+     "it": "Cicerone"
+    },
+    {
+     "t": "magnus",
+     "it": "grande"
+    },
+    {
+     "t": "gēns",
+     "it": "popolo, gente"
+    }
+   ]
+  },
+  {
+   "h": "V e I semiconsonanti",
+   "p": "La v classica si legge come una «u» inglese (w): vīnum = «uinum». La i davanti a vocale vale «i» breve (come in «ieri»): iam = «iam». (In ecclesiastico v = v italiana, i = «gi».)",
+   "ex": [
+    {
+     "t": "vīnum",
+     "it": "vino"
+    },
+    {
+     "t": "iam",
+     "it": "già"
+    },
+    {
+     "t": "Iūlius",
+     "it": "Giulio"
+    },
+    {
+     "t": "servus",
+     "it": "servo"
+    }
+   ]
+  },
+  {
+   "h": "Dittonghi ae, oe, au",
+   "p": "ae e oe si leggono come «ai» e «oi» in classico (in ecclesiastico come «e»); au come in «auto».",
+   "ex": [
+    {
+     "t": "caelum",
+     "it": "cielo"
+    },
+    {
+     "t": "Caesar",
+     "it": "Cesare"
+    },
+    {
+     "t": "poena",
+     "it": "pena"
+    },
+    {
+     "t": "aurum",
+     "it": "oro"
+    }
+   ]
+  },
+  {
+   "h": "CH, PH, TH",
+   "p": "Sono suoni presi dal greco: ch = «k», ph = «f», th = «t».",
+   "ex": [
+    {
+     "t": "pulcher",
+     "it": "bello"
+    },
+    {
+     "t": "philosophia",
+     "it": "filosofia"
+    },
+    {
+     "t": "theātrum",
+     "it": "teatro"
+    }
+   ]
+  },
+  {
+   "h": "L'accento",
+   "p": "Mai sull'ultima. Nelle parole di tre o più sillabe cade sulla penultima se questa è lunga, altrimenti sulla terzultima. Il macron sulla penultima ti dice dove battere la voce.",
+   "ex": [
+    {
+     "t": "amīcus",
+     "it": "amico (a-MI-cus)"
+    },
+    {
+     "t": "domĭnus",
+     "it": "signore (DO-mi-nus)"
+    },
+    {
+     "t": "nātūra",
+     "it": "natura (na-TU-ra)"
+    },
+    {
+     "t": "vidēre",
+     "it": "vedere (vi-DE-re)"
+    }
+   ]
+  },
+  {
+   "h": "Le desinenze portano il senso",
+   "p": "È la regola più importante per leggere. La stessa parola cambia finale secondo la sua funzione nella frase (il «caso»). L'ordine delle parole è libero: a dirti chi fa e chi subisce è la desinenza, non la posizione.",
+   "ex": [
+    {
+     "t": "lupus",
+     "it": "il lupo (soggetto)"
+    },
+    {
+     "t": "lupum",
+     "it": "il lupo (oggetto)"
+    },
+    {
+     "t": "lupī",
+     "it": "del lupo"
+    },
+    {
+     "t": "lupō",
+     "it": "al lupo / col lupo"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "label": "Le vocali",
+   "desc": "",
+   "t": "aqua",
+   "it": "acqua"
+  },
+  {
+   "label": "Le vocali",
+   "desc": "",
+   "t": "bene",
+   "it": "bene"
+  },
+  {
+   "label": "Le vocali",
+   "desc": "",
+   "t": "vīnum",
+   "it": "vino"
+  },
+  {
+   "label": "Le vocali",
+   "desc": "",
+   "t": "lūna",
+   "it": "luna"
+  },
+  {
+   "label": "Breve o lunga cambia la parola",
+   "desc": "",
+   "t": "liber",
+   "it": "libro"
+  },
+  {
+   "label": "Breve o lunga cambia la parola",
+   "desc": "",
+   "t": "līber",
+   "it": "libero"
+  },
+  {
+   "label": "Breve o lunga cambia la parola",
+   "desc": "",
+   "t": "mălum",
+   "it": "il male"
+  },
+  {
+   "label": "Breve o lunga cambia la parola",
+   "desc": "",
+   "t": "mālum",
+   "it": "la mela"
+  },
+  {
+   "label": "C e G sempre dure",
+   "desc": "",
+   "t": "centum",
+   "it": "cento"
+  },
+  {
+   "label": "C e G sempre dure",
+   "desc": "",
+   "t": "Cicerō",
+   "it": "Cicerone"
+  },
+  {
+   "label": "C e G sempre dure",
+   "desc": "",
+   "t": "magnus",
+   "it": "grande"
+  },
+  {
+   "label": "C e G sempre dure",
+   "desc": "",
+   "t": "gēns",
+   "it": "popolo, gente"
+  },
+  {
+   "label": "V e I semiconsonanti",
+   "desc": "",
+   "t": "vīnum",
+   "it": "vino"
+  },
+  {
+   "label": "V e I semiconsonanti",
+   "desc": "",
+   "t": "iam",
+   "it": "già"
+  },
+  {
+   "label": "V e I semiconsonanti",
+   "desc": "",
+   "t": "Iūlius",
+   "it": "Giulio"
+  },
+  {
+   "label": "V e I semiconsonanti",
+   "desc": "",
+   "t": "servus",
+   "it": "servo"
+  },
+  {
+   "label": "Dittonghi ae, oe, au",
+   "desc": "",
+   "t": "caelum",
+   "it": "cielo"
+  },
+  {
+   "label": "Dittonghi ae, oe, au",
+   "desc": "",
+   "t": "Caesar",
+   "it": "Cesare"
+  },
+  {
+   "label": "Dittonghi ae, oe, au",
+   "desc": "",
+   "t": "poena",
+   "it": "pena"
+  },
+  {
+   "label": "Dittonghi ae, oe, au",
+   "desc": "",
+   "t": "aurum",
+   "it": "oro"
+  },
+  {
+   "label": "CH, PH, TH",
+   "desc": "",
+   "t": "pulcher",
+   "it": "bello"
+  },
+  {
+   "label": "CH, PH, TH",
+   "desc": "",
+   "t": "philosophia",
+   "it": "filosofia"
+  },
+  {
+   "label": "CH, PH, TH",
+   "desc": "",
+   "t": "theātrum",
+   "it": "teatro"
+  },
+  {
+   "label": "L'accento",
+   "desc": "",
+   "t": "amīcus",
+   "it": "amico (a-MI-cus)"
+  },
+  {
+   "label": "L'accento",
+   "desc": "",
+   "t": "domĭnus",
+   "it": "signore (DO-mi-nus)"
+  },
+  {
+   "label": "L'accento",
+   "desc": "",
+   "t": "nātūra",
+   "it": "natura (na-TU-ra)"
+  },
+  {
+   "label": "L'accento",
+   "desc": "",
+   "t": "vidēre",
+   "it": "vedere (vi-DE-re)"
+  },
+  {
+   "label": "Le desinenze portano il senso",
+   "desc": "",
+   "t": "lupus",
+   "it": "il lupo (soggetto)"
+  },
+  {
+   "label": "Le desinenze portano il senso",
+   "desc": "",
+   "t": "lupum",
+   "it": "il lupo (oggetto)"
+  },
+  {
+   "label": "Le desinenze portano il senso",
+   "desc": "",
+   "t": "lupī",
+   "it": "del lupo"
+  },
+  {
+   "label": "Le desinenze portano il senso",
+   "desc": "",
+   "t": "lupō",
+   "it": "al lupo / col lupo"
+  }
+ ]
+}

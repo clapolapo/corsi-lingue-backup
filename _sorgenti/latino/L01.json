@@ -1,0 +1,581 @@
+{
+ "n": 1,
+ "title": "La prima declinazione e il verbo «sum»",
+ "intro": "Le fondamenta della lettura: i nomi femminili in -a (prima declinazione) e il verbo «sum» (essere). Imparando le desinenze dei casi capisci chi fa l'azione (nominativo) e chi la subisce (accusativo).",
+ "words": [
+  {
+   "w": "rosa, -ae",
+   "it": "rosa",
+   "pos": "n.f.",
+   "note": "1ª declinazione, femminile",
+   "ex": "Rosa pulchra est.",
+   "ex_it": "La rosa è bella."
+  },
+  {
+   "w": "puella, -ae",
+   "it": "ragazza, fanciulla",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Puella in silvā est.",
+   "ex_it": "La ragazza è nel bosco."
+  },
+  {
+   "w": "fēmina, -ae",
+   "it": "donna",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Fēmina rēgīna est.",
+   "ex_it": "La donna è una regina."
+  },
+  {
+   "w": "terra, -ae",
+   "it": "terra",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Terra magna est.",
+   "ex_it": "La terra è grande."
+  },
+  {
+   "w": "aqua, -ae",
+   "it": "acqua",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Aqua in viā nōn est.",
+   "ex_it": "Non c'è acqua sulla strada."
+  },
+  {
+   "w": "vīta, -ae",
+   "it": "vita",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Vīta brevis est.",
+   "ex_it": "La vita è breve."
+  },
+  {
+   "w": "via, -ae",
+   "it": "strada, via",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Via longa est.",
+   "ex_it": "La strada è lunga."
+  },
+  {
+   "w": "silva, -ae",
+   "it": "selva, bosco",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Silva magna et antīqua est.",
+   "ex_it": "Il bosco è grande e antico."
+  },
+  {
+   "w": "īnsula, -ae",
+   "it": "isola",
+   "pos": "n.f.",
+   "note": "anche: palazzo di appartamenti",
+   "ex": "Īnsula pulchra est.",
+   "ex_it": "L'isola è bella."
+  },
+  {
+   "w": "patria, -ae",
+   "it": "patria",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Patria nostra antīqua est.",
+   "ex_it": "La nostra patria è antica."
+  },
+  {
+   "w": "nātūra, -ae",
+   "it": "natura",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Nātūra bona est.",
+   "ex_it": "La natura è buona."
+  },
+  {
+   "w": "fōrma, -ae",
+   "it": "forma, aspetto, bellezza",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Fōrma rosae pulchra est.",
+   "ex_it": "La forma della rosa è bella."
+  },
+  {
+   "w": "causa, -ae",
+   "it": "causa, motivo",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Causa clāra est.",
+   "ex_it": "Il motivo è chiaro."
+  },
+  {
+   "w": "fāma, -ae",
+   "it": "fama, voce, reputazione",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Fāma rēgīnae magna est.",
+   "ex_it": "La fama della regina è grande."
+  },
+  {
+   "w": "fīlia, -ae",
+   "it": "figlia",
+   "pos": "n.f.",
+   "note": "dativo/abl. plurale: fīliābus",
+   "ex": "Fīlia dominae laeta est.",
+   "ex_it": "La figlia della padrona è contenta."
+  },
+  {
+   "w": "domina, -ae",
+   "it": "padrona, signora",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Domina bona est.",
+   "ex_it": "La padrona è buona."
+  },
+  {
+   "w": "rēgīna, -ae",
+   "it": "regina",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Rēgīna in īnsulā est.",
+   "ex_it": "La regina è sull'isola."
+  },
+  {
+   "w": "stella, -ae",
+   "it": "stella",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Stellae clārae sunt.",
+   "ex_it": "Le stelle sono luminose."
+  },
+  {
+   "w": "lūna, -ae",
+   "it": "luna",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Lūna clāra est.",
+   "ex_it": "La luna è luminosa."
+  },
+  {
+   "w": "epistula, -ae",
+   "it": "lettera (missiva)",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Epistula longa est.",
+   "ex_it": "La lettera è lunga."
+  },
+  {
+   "w": "pecūnia, -ae",
+   "it": "denaro",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Pecūnia nōn semper bona est.",
+   "ex_it": "Il denaro non è sempre un bene."
+  },
+  {
+   "w": "amīcitia, -ae",
+   "it": "amicizia",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Amīcitia magna est.",
+   "ex_it": "L'amicizia è grande."
+  },
+  {
+   "w": "sapientia, -ae",
+   "it": "saggezza, sapienza",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Sapientia glōria est.",
+   "ex_it": "La saggezza è gloria."
+  },
+  {
+   "w": "memoria, -ae",
+   "it": "memoria, ricordo",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Memoria bona est.",
+   "ex_it": "La memoria è buona."
+  },
+  {
+   "w": "glōria, -ae",
+   "it": "gloria",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Glōria Rōmae magna est.",
+   "ex_it": "La gloria di Roma è grande."
+  },
+  {
+   "w": "sum, esse, fuī",
+   "it": "essere; esserci",
+   "pos": "v. irr.",
+   "note": "presente: sum, es, est, sumus, estis, sunt",
+   "ex": "In silvā sum.",
+   "ex_it": "Sono nel bosco."
+  },
+  {
+   "w": "bonus, -a, -um",
+   "it": "buono",
+   "pos": "agg.",
+   "note": "accorda in genere, numero e caso",
+   "ex": "Domina bona est.",
+   "ex_it": "La padrona è buona."
+  },
+  {
+   "w": "magnus, -a, -um",
+   "it": "grande",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Īnsula magna est.",
+   "ex_it": "L'isola è grande."
+  },
+  {
+   "w": "parvus, -a, -um",
+   "it": "piccolo",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Stella parva est.",
+   "ex_it": "La stella è piccola."
+  },
+  {
+   "w": "multus, -a, -um",
+   "it": "molto",
+   "pos": "agg.",
+   "note": "spesso al plurale: multae = molte",
+   "ex": "Rosae multae sunt.",
+   "ex_it": "Le rose sono molte."
+  },
+  {
+   "w": "pulcher, -chra, -chrum",
+   "it": "bello",
+   "pos": "agg.",
+   "note": "perde la e: pulchra, pulchrum",
+   "ex": "Fōrma pulchra est.",
+   "ex_it": "La forma è bella."
+  },
+  {
+   "w": "longus, -a, -um",
+   "it": "lungo",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Via longa est.",
+   "ex_it": "La strada è lunga."
+  },
+  {
+   "w": "novus, -a, -um",
+   "it": "nuovo",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Vīta nova est.",
+   "ex_it": "La vita è nuova."
+  },
+  {
+   "w": "antīquus, -a, -um",
+   "it": "antico",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Patria antīqua est.",
+   "ex_it": "La patria è antica."
+  },
+  {
+   "w": "clārus, -a, -um",
+   "it": "chiaro, luminoso; famoso",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Causa clāra est.",
+   "ex_it": "Il motivo è chiaro."
+  },
+  {
+   "w": "laetus, -a, -um",
+   "it": "lieto, contento",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Fīlia laeta est.",
+   "ex_it": "La figlia è contenta."
+  },
+  {
+   "w": "et",
+   "it": "e",
+   "pos": "cong.",
+   "note": "et ... et ... = sia ... sia ...",
+   "ex": "Terra et aqua magnae sunt.",
+   "ex_it": "La terra e l'acqua sono grandi."
+  },
+  {
+   "w": "sed",
+   "it": "ma",
+   "pos": "cong.",
+   "note": "",
+   "ex": "Via longa est, sed pulchra.",
+   "ex_it": "La strada è lunga, ma bella."
+  },
+  {
+   "w": "nōn",
+   "it": "non",
+   "pos": "avv.",
+   "note": "si mette davanti alla parola che nega",
+   "ex": "Aqua nōn est.",
+   "ex_it": "Non c'è acqua."
+  },
+  {
+   "w": "in",
+   "it": "in, a; su",
+   "pos": "prep.",
+   "note": "stato in luogo + ablativo; moto a luogo + accusativo",
+   "ex": "In silvā sum.",
+   "ex_it": "Sono nel bosco."
+  },
+  {
+   "w": "cum",
+   "it": "con",
+   "pos": "prep.",
+   "note": "+ ablativo",
+   "ex": "Cum rēgīnā est.",
+   "ex_it": "È con la regina."
+  },
+  {
+   "w": "ad",
+   "it": "verso, a, presso",
+   "pos": "prep.",
+   "note": "+ accusativo (moto a luogo)",
+   "ex": "Ad īnsulam.",
+   "ex_it": "Verso l'isola."
+  },
+  {
+   "w": "dē",
+   "it": "di, riguardo a; giù da",
+   "pos": "prep.",
+   "note": "+ ablativo",
+   "ex": "Fābula dē rēgīnā.",
+   "ex_it": "Una storia sulla regina."
+  },
+  {
+   "w": "sine",
+   "it": "senza",
+   "pos": "prep.",
+   "note": "+ ablativo",
+   "ex": "Sine pecūniā.",
+   "ex_it": "Senza denaro."
+  },
+  {
+   "w": "quoque",
+   "it": "anche, pure",
+   "pos": "avv.",
+   "note": "si mette dopo la parola a cui si riferisce",
+   "ex": "Fīlia quoque laeta est.",
+   "ex_it": "Anche la figlia è contenta."
+  },
+  {
+   "w": "semper",
+   "it": "sempre",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Nātūra semper bona est.",
+   "ex_it": "La natura è sempre buona."
+  },
+  {
+   "w": "saepe",
+   "it": "spesso",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Saepe in silvā sumus.",
+   "ex_it": "Siamo spesso nel bosco."
+  },
+  {
+   "w": "nunc",
+   "it": "ora, adesso",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Nunc in viā sumus.",
+   "ex_it": "Ora siamo sulla strada."
+  },
+  {
+   "w": "ubi",
+   "it": "dove; quando",
+   "pos": "avv./cong.",
+   "note": "domanda: dove?; nel racconto: quando",
+   "ex": "Ubi es?",
+   "ex_it": "Dove sei?"
+  },
+  {
+   "w": "enim",
+   "it": "infatti",
+   "pos": "cong.",
+   "note": "mai in prima posizione nella frase",
+   "ex": "Silva enim magna est.",
+   "ex_it": "Il bosco infatti è grande."
+  }
+ ],
+ "grammar": {
+  "title": "La prima declinazione e il verbo «sum»",
+  "text": "I nomi latini cambiano la terminazione secondo la loro funzione nella frase: è il «caso». La prima declinazione raccoglie i nomi femminili (e alcuni maschili di mestiere) che al nominativo finiscono in -a. Imparando le sue cinque desinenze leggi subito chi è soggetto e chi è complemento.\n\nI casi: nominativo (il soggetto), genitivo (il «di»: specificazione), dativo (il «a/per»: termine), accusativo (il complemento oggetto), ablativo (il «con/da/in»: mezzo, luogo, modo).\n\nIl verbo «sum» (essere) è irregolare ma frequentissimo: sum (io sono), es (tu sei), est (egli è), sumus (noi siamo), estis (voi siete), sunt (essi sono). Spesso significa anche «esserci».\n\nUltima cosa, la più importante: l'ordine delle parole in latino è libero. «Rosa puellam dēlectat» e «Puellam rosa dēlectat» dicono la stessa cosa (la rosa piace alla ragazza): il soggetto è «rosa» perché è al nominativo, non perché viene prima.",
+  "table": {
+   "head": [
+    "Caso",
+    "Singolare",
+    "Plurale"
+   ],
+   "rows": [
+    [
+     "Nominativo",
+     "rosa",
+     "rosae"
+    ],
+    [
+     "Genitivo",
+     "rosae",
+     "rosārum"
+    ],
+    [
+     "Dativo",
+     "rosae",
+     "rosīs"
+    ],
+    [
+     "Accusativo",
+     "rosam",
+     "rosās"
+    ],
+    [
+     "Ablativo",
+     "rosā",
+     "rosīs"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Rosa pulchra est.",
+    "it": "La rosa è bella."
+   },
+   {
+    "t": "Puellae in viā sunt.",
+    "it": "Le ragazze sono sulla strada."
+   },
+   {
+    "t": "Terra et aqua magnae sunt.",
+    "it": "La terra e l'acqua sono grandi."
+   },
+   {
+    "t": "Sapientia glōria est.",
+    "it": "La saggezza è gloria."
+   },
+   {
+    "t": "Fāma rēgīnae in patriā magna est.",
+    "it": "La fama della regina in patria è grande."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: Iūlia et Mārcus",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Salvē, Mārce! Ubi es?",
+    "it": "Ciao, Marco! Dove sei?"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Salvē, Iūlia! In silvā sum.",
+    "it": "Ciao, Giulia! Sono nel bosco."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Suntne rosae in silvā?",
+    "it": "Ci sono rose nel bosco?"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Ita, rosae multae et pulchrae sunt.",
+    "it": "Sì, ci sono molte rose, e belle."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Et aqua? Estne aqua ibi?",
+    "it": "E l'acqua? C'è acqua lì?"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Aqua nōn est, sed via nōn longa est.",
+    "it": "Non c'è acqua, ma la strada non è lunga."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Bene! Nunc veniō.",
+    "it": "Bene! Ora vengo."
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Tē exspectō. Amīcitia magna est!",
+    "it": "Ti aspetto. L'amicizia è grande!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Terra incognita.",
+   "it": "Terra sconosciuta."
+  },
+  {
+   "t": "Aqua vītae.",
+   "it": "Acqua di vita (acquavite)."
+  },
+  {
+   "t": "Vīta brevis, ars longa.",
+   "it": "La vita è breve, l'arte è lunga."
+  },
+  {
+   "t": "Stella maris.",
+   "it": "Stella del mare."
+  },
+  {
+   "t": "Fāma volat.",
+   "it": "La voce vola (la notizia corre)."
+  },
+  {
+   "t": "Repetītiō māter studiōrum.",
+   "it": "La ripetizione è la madre dello studio."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci in italiano: «Puella in silvā est.»",
+   "a": "La ragazza è nel bosco."
+  },
+  {
+   "q": "Traduci in italiano: «Rosae pulchrae sunt, sed via longa est.»",
+   "a": "Le rose sono belle, ma la strada è lunga."
+  },
+  {
+   "q": "Completa con la desinenza dell'accusativo singolare: «Rēgīna ros___ videt.»",
+   "a": "rosam — «La regina vede la rosa»."
+  },
+  {
+   "q": "Declina «via» al singolare (nom., gen., dat., acc., abl.).",
+   "a": "via, viae, viae, viam, viā."
+  },
+  {
+   "q": "Coniuga «sum» al presente (io, tu, egli, noi, voi, essi).",
+   "a": "sum, es, est, sumus, estis, sunt."
+  },
+  {
+   "q": "Traduci in latino: «La vita è bella.»",
+   "a": "Vīta pulchra est."
+  },
+  {
+   "q": "Che caso e che funzione ha «puellam» in «Rēgīna puellam vocat»?",
+   "a": "Accusativo: è il complemento oggetto (la cosa vista/chiamata)."
+  },
+  {
+   "q": "Vero o falso: in latino è l'ordine delle parole a indicare il soggetto. Spiega.",
+   "a": "Falso: lo indica la desinenza (il caso). Il soggetto è al nominativo, ovunque si trovi nella frase."
+  }
+ ],
+ "tip": "Quando leggi, non partire dall'ordine italiano: cerca prima il verbo, poi il nominativo (il soggetto) e l'accusativo (l'oggetto). Le desinenze -a (nom.) e -am (acc.) della prima declinazione sono la tua prima bussola."
+}

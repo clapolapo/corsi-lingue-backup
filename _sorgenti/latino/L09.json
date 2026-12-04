@@ -1,0 +1,593 @@
+{
+ "n": 9,
+ "title": "Il presente (3ª e 4ª coniugazione)",
+ "intro": "Le ultime due coniugazioni, le più frequenti nei testi. La 3ª (-ere, con e breve) ha vocale d'unione mutevole; la 4ª (-īre) tiene la -ī-. In mezzo, un gruppo speciale: i verbi in -iō della 3ª (capiō), che somigliano alla 4ª. Riconoscere la persona dal verbo resta la tua bussola.",
+ "words": [
+  {
+   "w": "dūcō, dūcere",
+   "it": "condurre, guidare; ritenere",
+   "pos": "v. (3ª)",
+   "note": "modello della 3ª",
+   "ex": "Dux mīlitēs dūcit.",
+   "ex_it": "Il comandante guida i soldati."
+  },
+  {
+   "w": "dīcō, dīcere",
+   "it": "dire, affermare",
+   "pos": "v. (3ª)",
+   "note": "imperat. dīc",
+   "ex": "Vērum dīcit.",
+   "ex_it": "Dice la verità."
+  },
+  {
+   "w": "scrībō, scrībere",
+   "it": "scrivere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Epistulam scrībit.",
+   "ex_it": "Scrive una lettera."
+  },
+  {
+   "w": "legō, legere",
+   "it": "leggere; raccogliere, scegliere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Librum legō.",
+   "ex_it": "Leggo un libro."
+  },
+  {
+   "w": "mittō, mittere",
+   "it": "mandare, inviare; lasciare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Nūntium mittit.",
+   "ex_it": "Manda un messaggero."
+  },
+  {
+   "w": "pōnō, pōnere",
+   "it": "porre, collocare, deporre",
+   "pos": "v. (3ª)",
+   "note": "castra pōnere = accamparsi",
+   "ex": "Castra pōnunt.",
+   "ex_it": "Si accampano."
+  },
+  {
+   "w": "agō, agere",
+   "it": "fare, spingere, condurre",
+   "pos": "v. (3ª)",
+   "note": "«grātiās agere» = ringraziare",
+   "ex": "Quid agis?",
+   "ex_it": "Cosa fai? (come stai?)"
+  },
+  {
+   "w": "gerō, gerere",
+   "it": "portare, compiere; gestire",
+   "pos": "v. (3ª)",
+   "note": "«bellum gerere» = fare guerra",
+   "ex": "Bellum gerunt.",
+   "ex_it": "Fanno guerra."
+  },
+  {
+   "w": "regō, regere",
+   "it": "reggere, governare, dirigere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Rēx populum regit.",
+   "ex_it": "Il re governa il popolo."
+  },
+  {
+   "w": "cēdō, cēdere",
+   "it": "andarsene, ritirarsi; cedere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Hostēs cēdunt.",
+   "ex_it": "I nemici si ritirano."
+  },
+  {
+   "w": "currō, currere",
+   "it": "correre",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Puer celeriter currit.",
+   "ex_it": "Il ragazzo corre velocemente."
+  },
+  {
+   "w": "vincō, vincere",
+   "it": "vincere, superare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Amor omnia vincit.",
+   "ex_it": "L'amore vince tutto."
+  },
+  {
+   "w": "vīvō, vīvere",
+   "it": "vivere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Bene vīvit.",
+   "ex_it": "Vive bene."
+  },
+  {
+   "w": "quaerō, quaerere",
+   "it": "cercare; chiedere, indagare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Vēritātem quaerimus.",
+   "ex_it": "Cerchiamo la verità."
+  },
+  {
+   "w": "cognōscō, cognōscere",
+   "it": "conoscere, venire a sapere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Rēs novās cognōscit.",
+   "ex_it": "Viene a sapere cose nuove."
+  },
+  {
+   "w": "discō, discere",
+   "it": "imparare, apprendere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Puerī litterās discunt.",
+   "ex_it": "I ragazzi imparano le lettere."
+  },
+  {
+   "w": "intellegō, intellegere",
+   "it": "capire, comprendere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Nōn intellegō.",
+   "ex_it": "Non capisco."
+  },
+  {
+   "w": "trahō, trahere",
+   "it": "trascinare, tirare, attrarre",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Equī plaustrum trahunt.",
+   "ex_it": "I cavalli tirano il carro."
+  },
+  {
+   "w": "claudō, claudere",
+   "it": "chiudere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Portam claudit.",
+   "ex_it": "Chiude la porta."
+  },
+  {
+   "w": "ostendō, ostendere",
+   "it": "mostrare, far vedere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Viam ostendit.",
+   "ex_it": "Mostra la strada."
+  },
+  {
+   "w": "iungō, iungere",
+   "it": "unire, congiungere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Dextrās iungunt.",
+   "ex_it": "Si danno la mano (uniscono le destre)."
+  },
+  {
+   "w": "bibō, bibere",
+   "it": "bere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Aquam bibit.",
+   "ex_it": "Beve acqua."
+  },
+  {
+   "w": "cadō, cadere",
+   "it": "cadere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Folia cadunt.",
+   "ex_it": "Le foglie cadono."
+  },
+  {
+   "w": "crēscō, crēscere",
+   "it": "crescere, aumentare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Urbs crēscit.",
+   "ex_it": "La città cresce."
+  },
+  {
+   "w": "pellō, pellere",
+   "it": "spingere, respingere, scacciare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Hostēs pellunt.",
+   "ex_it": "Respingono i nemici."
+  },
+  {
+   "w": "premō, premere",
+   "it": "premere, incalzare, opprimere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Hostēs nostrōs premunt.",
+   "ex_it": "I nemici incalzano i nostri."
+  },
+  {
+   "w": "sūmō, sūmere",
+   "it": "prendere, assumere",
+   "pos": "v. (3ª)",
+   "note": "«supplicium sūmere» = punire",
+   "ex": "Arma sūmunt.",
+   "ex_it": "Prendono le armi."
+  },
+  {
+   "w": "relinquō, relinquere",
+   "it": "lasciare, abbandonare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Patriam relinquunt.",
+   "ex_it": "Abbandonano la patria."
+  },
+  {
+   "w": "audiō, audīre",
+   "it": "udire, ascoltare, dare retta",
+   "pos": "v. (4ª)",
+   "note": "modello della 4ª",
+   "ex": "Vōcem audiō.",
+   "ex_it": "Odo una voce."
+  },
+  {
+   "w": "veniō, venīre",
+   "it": "venire, arrivare",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Amīcus venit.",
+   "ex_it": "L'amico arriva."
+  },
+  {
+   "w": "sentiō, sentīre",
+   "it": "sentire, percepire, pensare",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Perīculum sentit.",
+   "ex_it": "Avverte il pericolo."
+  },
+  {
+   "w": "dormiō, dormīre",
+   "it": "dormire",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Puer in lectō dormit.",
+   "ex_it": "Il bambino dorme nel letto."
+  },
+  {
+   "w": "inveniō, invenīre",
+   "it": "trovare, scoprire",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Thēsaurum invenit.",
+   "ex_it": "Trova un tesoro."
+  },
+  {
+   "w": "aperiō, aperīre",
+   "it": "aprire, scoprire",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Fenestram aperit.",
+   "ex_it": "Apre la finestra."
+  },
+  {
+   "w": "fīniō, fīnīre",
+   "it": "finire, limitare",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Opus fīnīmus.",
+   "ex_it": "Finiamo il lavoro."
+  },
+  {
+   "w": "pūniō, pūnīre",
+   "it": "punire, castigare",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Iūdex scelera pūnit.",
+   "ex_it": "Il giudice punisce i delitti."
+  },
+  {
+   "w": "sciō, scīre",
+   "it": "sapere",
+   "pos": "v. (4ª)",
+   "note": "imperat. scītō",
+   "ex": "Nihil scīmus.",
+   "ex_it": "Non sappiamo nulla."
+  },
+  {
+   "w": "custōdiō, custōdīre",
+   "it": "custodire, sorvegliare",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Canis domum custōdit.",
+   "ex_it": "Il cane sorveglia la casa."
+  },
+  {
+   "w": "mūniō, mūnīre",
+   "it": "fortificare, munire; costruire",
+   "pos": "v. (4ª)",
+   "note": "«viam mūnīre» = costruire una strada",
+   "ex": "Castra mūniunt.",
+   "ex_it": "Fortificano l'accampamento."
+  },
+  {
+   "w": "nūtriō, nūtrīre",
+   "it": "nutrire, allevare",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Terra hominēs nūtrit.",
+   "ex_it": "La terra nutre gli uomini."
+  },
+  {
+   "w": "capiō, capere",
+   "it": "prendere, catturare; contenere",
+   "pos": "v. (3ª -iō)",
+   "note": "modello dei verbi in -iō",
+   "ex": "Urbem capiunt.",
+   "ex_it": "Conquistano la città."
+  },
+  {
+   "w": "faciō, facere",
+   "it": "fare, compiere",
+   "pos": "v. (3ª -iō)",
+   "note": "imperat. fac; passivo fīō",
+   "ex": "Quid facis?",
+   "ex_it": "Cosa fai?"
+  },
+  {
+   "w": "fugiō, fugere",
+   "it": "fuggire, evitare",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Hostēs fugiunt.",
+   "ex_it": "I nemici fuggono."
+  },
+  {
+   "w": "iaciō, iacere",
+   "it": "gettare, lanciare, scagliare",
+   "pos": "v. (3ª -iō)",
+   "note": "non confondere con iaceō (giacere)",
+   "ex": "Tēla iaciunt.",
+   "ex_it": "Scagliano i dardi."
+  },
+  {
+   "w": "cupiō, cupere",
+   "it": "desiderare ardentemente",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Pācem cupiunt.",
+   "ex_it": "Desiderano la pace."
+  },
+  {
+   "w": "rapiō, rapere",
+   "it": "rapire, strappare, portar via",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Lupus agnum rapit.",
+   "ex_it": "Il lupo porta via l'agnello."
+  },
+  {
+   "w": "accipiō, accipere",
+   "it": "ricevere, accogliere, apprendere",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Epistulam accipiō.",
+   "ex_it": "Ricevo una lettera."
+  },
+  {
+   "w": "incipiō, incipere",
+   "it": "cominciare, intraprendere",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Opus incipiunt.",
+   "ex_it": "Iniziano il lavoro."
+  },
+  {
+   "w": "interficiō, interficere",
+   "it": "uccidere",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Hostem interficit.",
+   "ex_it": "Uccide il nemico."
+  },
+  {
+   "w": "cōnspiciō, cōnspicere",
+   "it": "scorgere, osservare",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Hostēs procul cōnspiciunt.",
+   "ex_it": "Scorgono i nemici in lontananza."
+  }
+ ],
+ "grammar": {
+  "title": "Il presente indicativo attivo: 3ª e 4ª coniugazione",
+  "text": "La 3ª coniugazione ha l'infinito in -ere con la e breve (dūcere, règere). Non ha una vocale tematica stabile: tra il tema e le desinenze compare una vocale d'unione che cambia (dūc-i-s, dūc-i-t, dūc-i-mus, dūc-i-tis) e alla 3ª plurale diventa -u- (dūc-u-nt). Alla 1ª persona è solo -ō (dūcō).\n\nLa 4ª coniugazione ha l'infinito in -īre e mantiene la -ī- lunga quasi ovunque: audiō, audīs, audit, audīmus, audītis; solo alla 3ª plurale compare -iunt (audiunt).\n\nAttenzione al gruppo dei verbi in -iō della 3ª (capiō, faciō, fugiō, cupiō, iaciō, rapiō e i composti come accipiō, incipiō): hanno l'infinito breve in -ere (capere) ma nella coniugazione mostrano la -i- come la 4ª: capiō, capis, capit, capimus, capitis, capiunt. Per leggere, la differenza pratica con la 4ª è nelle vocali lunghe (audīmus vs capimus).",
+  "table": {
+   "head": [
+    "Persona",
+    "dūcere (3ª)",
+    "capere (3ª -iō)",
+    "audīre (4ª)"
+   ],
+   "rows": [
+    [
+     "io",
+     "dūcō",
+     "capiō",
+     "audiō"
+    ],
+    [
+     "tu",
+     "dūcis",
+     "capis",
+     "audīs"
+    ],
+    [
+     "egli / ella",
+     "dūcit",
+     "capit",
+     "audit"
+    ],
+    [
+     "noi",
+     "dūcimus",
+     "capimus",
+     "audīmus"
+    ],
+    [
+     "voi",
+     "dūcitis",
+     "capitis",
+     "audītis"
+    ],
+    [
+     "essi / esse",
+     "dūcunt",
+     "capiunt",
+     "audiunt"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Dux mīlitēs in urbem dūcit.",
+    "it": "Il comandante conduce i soldati in città."
+   },
+   {
+    "t": "Quid dīcis? Nōn intellegimus.",
+    "it": "Cosa dici? Non capiamo."
+   },
+   {
+    "t": "Hostēs ex castrīs fugiunt.",
+    "it": "I nemici fuggono dall'accampamento."
+   },
+   {
+    "t": "Puerī in lūdō multa discunt.",
+    "it": "I ragazzi imparano molte cose a scuola."
+   },
+   {
+    "t": "Mīlitēs arma sūmunt et urbem capiunt.",
+    "it": "I soldati prendono le armi e conquistano la città."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: in bibliothēcā",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Quid legis, Mārce?",
+    "it": "Cosa leggi, Marco?"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Librum dē bellīs legō. Multa cognōscō.",
+    "it": "Leggo un libro sulle guerre. Imparo molte cose."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Intellegisne omnia verba?",
+    "it": "Capisci tutte le parole?"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Nōn omnia. Sed magistrum rogō et discō.",
+    "it": "Non tutte. Ma chiedo al maestro e imparo."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Ego epistulam ad frātrem scrībō.",
+    "it": "Io scrivo una lettera a mio fratello."
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Quid eī dīcis?",
+    "it": "Cosa gli dici?"
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Eum exspectāmus et domum venīre cupimus.",
+    "it": "Che lo aspettiamo e desideriamo (che) torni a casa."
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Bene! Ubi fīnīs, ad hortum venī.",
+    "it": "Bene! Quando finisci, vieni al giardino."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Dīvide et imperā.",
+   "it": "Dividi e comanda."
+  },
+  {
+   "t": "Vīvere est cōgitāre.",
+   "it": "Vivere è pensare."
+  },
+  {
+   "t": "Quī scrībit, bis legit.",
+   "it": "Chi scrive, legge due volte."
+  },
+  {
+   "t": "Dum vīvimus, vīvāmus.",
+   "it": "Finché viviamo, viviamo (davvero)."
+  },
+  {
+   "t": "Bellum gerere.",
+   "it": "Fare (condurre) una guerra."
+  },
+  {
+   "t": "Audī, vidē, tacē.",
+   "it": "Ascolta, osserva, taci."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "A quale coniugazione appartengono dūcere, audīre, capere, venīre?",
+   "a": "dūcere = 3ª; audīre e venīre = 4ª; capere = 3ª in -iō."
+  },
+  {
+   "q": "Coniuga «mittere» al presente (io, tu, egli, noi, voi, essi).",
+   "a": "mittō, mittis, mittit, mittimus, mittitis, mittunt."
+  },
+  {
+   "q": "Perché la 3ª plurale è «dūcunt» e non «dūcint»?",
+   "a": "Perché nella 3ª la vocale d'unione davanti a -nt diventa -u-: dūc-u-nt."
+  },
+  {
+   "q": "Distingui: «capimus» e «audīmus». Che coniugazione?",
+   "a": "capimus = 3ª in -iō (i breve); audīmus = 4ª (ī lunga). La quantità della i le distingue."
+  },
+  {
+   "q": "Traduci: «Hostēs arma capiunt et in urbem veniunt.»",
+   "a": "I nemici prendono le armi e vengono in città."
+  },
+  {
+   "q": "Qual è la differenza tra «iaciō» e «iaceō»?",
+   "a": "«iaciō, iacere» (3ª -iō) = gettare, lanciare; «iaceō, iacēre» (2ª) = giacere, star disteso."
+  },
+  {
+   "q": "Traduci in latino: «Scrivono lettere e leggono libri.»",
+   "a": "Epistulās scrībunt et librōs legunt."
+  },
+  {
+   "q": "In «Quid agis?», che senso ha oltre a «cosa fai»?",
+   "a": "È anche la formula per «come stai?»."
+  }
+ ],
+ "tip": "Per la 3ª, non cercare una vocale tematica fissa: guarda la desinenza. -unt (3ª plur.) e -itis/-imus ti dicono subito che è 3ª. Per non confondere 3ª in -iō e 4ª, bada ai macron: audīmus (4ª) ha la ī lunga, capimus (3ª -iō) no."
+}

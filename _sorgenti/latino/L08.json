@@ -1,0 +1,596 @@
+{
+ "n": 8,
+ "title": "La terza declinazione (nomi)",
+ "intro": "La declinazione più ricca e frequente del latino: ci cadono nomi di ogni genere, con nominativo imprevedibile. La chiave è il genitivo singolare in -is: toglilo e trovi il tema, su cui si costruiscono tutti gli altri casi. Qui 50 parole fondamentali che incontrerai in ogni testo.",
+ "words": [
+  {
+   "w": "rēx, rēgis",
+   "it": "re",
+   "pos": "n.m.",
+   "note": "tema rēg-",
+   "ex": "Rēx lēgēs scrībit.",
+   "ex_it": "Il re scrive le leggi."
+  },
+  {
+   "w": "lēx, lēgis",
+   "it": "legge",
+   "pos": "n.f.",
+   "note": "tema lēg-",
+   "ex": "Lēx omnibus imperat.",
+   "ex_it": "La legge comanda a tutti."
+  },
+  {
+   "w": "dux, ducis",
+   "it": "comandante, guida",
+   "pos": "n.m.",
+   "note": "tema duc-",
+   "ex": "Dux mīlitēs in proelium dūcit.",
+   "ex_it": "Il comandante conduce i soldati in battaglia."
+  },
+  {
+   "w": "iūdex, iūdicis",
+   "it": "giudice",
+   "pos": "n.m.",
+   "note": "tema iūdic-",
+   "ex": "Iūdex iūstus est.",
+   "ex_it": "Il giudice è giusto."
+  },
+  {
+   "w": "homō, hominis",
+   "it": "uomo, essere umano",
+   "pos": "n.m.",
+   "note": "tema homin-",
+   "ex": "Homō mortālis est.",
+   "ex_it": "L'uomo è mortale."
+  },
+  {
+   "w": "pater, patris",
+   "it": "padre",
+   "pos": "n.m.",
+   "note": "tema patr-",
+   "ex": "Pater fīliōs amat.",
+   "ex_it": "Il padre ama i figli."
+  },
+  {
+   "w": "māter, mātris",
+   "it": "madre",
+   "pos": "n.f.",
+   "note": "tema mātr-",
+   "ex": "Māter līberōs cūrat.",
+   "ex_it": "La madre si prende cura dei figli."
+  },
+  {
+   "w": "frāter, frātris",
+   "it": "fratello",
+   "pos": "n.m.",
+   "note": "tema frātr-",
+   "ex": "Frāter meus abest.",
+   "ex_it": "Mio fratello è assente."
+  },
+  {
+   "w": "soror, sorōris",
+   "it": "sorella",
+   "pos": "n.f.",
+   "note": "tema sorōr-",
+   "ex": "Soror epistulam scrībit.",
+   "ex_it": "La sorella scrive una lettera."
+  },
+  {
+   "w": "uxor, uxōris",
+   "it": "moglie",
+   "pos": "n.f.",
+   "note": "tema uxōr-",
+   "ex": "Uxor rēgis rēgīna est.",
+   "ex_it": "La moglie del re è la regina."
+  },
+  {
+   "w": "mīles, mīlitis",
+   "it": "soldato",
+   "pos": "n.m.",
+   "note": "tema mīlit-",
+   "ex": "Mīles prō patriā pugnat.",
+   "ex_it": "Il soldato combatte per la patria."
+  },
+  {
+   "w": "imperātor, imperātōris",
+   "it": "generale, comandante supremo",
+   "pos": "n.m.",
+   "note": "tema imperātōr-",
+   "ex": "Imperātor exercitum dūcit.",
+   "ex_it": "Il generale comanda l'esercito."
+  },
+  {
+   "w": "dolor, dolōris",
+   "it": "dolore, sofferenza",
+   "pos": "n.m.",
+   "note": "tema dolōr-",
+   "ex": "Dolor magnus est.",
+   "ex_it": "Il dolore è grande."
+  },
+  {
+   "w": "amor, amōris",
+   "it": "amore",
+   "pos": "n.m.",
+   "note": "tema amōr-",
+   "ex": "Amor omnia vincit.",
+   "ex_it": "L'amore vince tutto."
+  },
+  {
+   "w": "timor, timōris",
+   "it": "paura, timore",
+   "pos": "n.m.",
+   "note": "tema timōr-",
+   "ex": "Timor mortis hominēs vexat.",
+   "ex_it": "La paura della morte tormenta gli uomini."
+  },
+  {
+   "w": "labor, labōris",
+   "it": "fatica, lavoro",
+   "pos": "n.m.",
+   "note": "tema labōr-",
+   "ex": "Labor omnia vincit.",
+   "ex_it": "Il lavoro vince ogni cosa."
+  },
+  {
+   "w": "mōs, mōris",
+   "it": "costume, usanza; (pl.) carattere",
+   "pos": "n.m.",
+   "note": "mōrēs = i costumi",
+   "ex": "Mōs māiōrum sacer est.",
+   "ex_it": "Il costume degli antenati è sacro."
+  },
+  {
+   "w": "virtūs, virtūtis",
+   "it": "virtù, valore, coraggio",
+   "pos": "n.f.",
+   "note": "tema virtūt-",
+   "ex": "Virtūs mīlitum magna est.",
+   "ex_it": "Il valore dei soldati è grande."
+  },
+  {
+   "w": "salūs, salūtis",
+   "it": "salvezza, salute",
+   "pos": "n.f.",
+   "note": "tema salūt-",
+   "ex": "Salūs populī lēx est.",
+   "ex_it": "La salvezza del popolo è legge."
+  },
+  {
+   "w": "lībertās, lībertātis",
+   "it": "libertà",
+   "pos": "n.f.",
+   "note": "tema lībertāt-",
+   "ex": "Lībertās cāra est.",
+   "ex_it": "La libertà è cara."
+  },
+  {
+   "w": "cīvitās, cīvitātis",
+   "it": "città, cittadinanza, stato",
+   "pos": "n.f.",
+   "note": "tema cīvitāt-",
+   "ex": "Cīvitās lēgibus regitur.",
+   "ex_it": "Lo stato è retto dalle leggi."
+  },
+  {
+   "w": "vēritās, vēritātis",
+   "it": "verità",
+   "pos": "n.f.",
+   "note": "tema vēritāt-",
+   "ex": "Vēritās numquam perit.",
+   "ex_it": "La verità non muore mai."
+  },
+  {
+   "w": "aetās, aetātis",
+   "it": "età, epoca",
+   "pos": "n.f.",
+   "note": "tema aetāt-",
+   "ex": "Aurea aetās fuit.",
+   "ex_it": "Ci fu un'età dell'oro."
+  },
+  {
+   "w": "mulier, mulieris",
+   "it": "donna",
+   "pos": "n.f.",
+   "note": "tema mulier-",
+   "ex": "Mulier fortis est.",
+   "ex_it": "La donna è forte."
+  },
+  {
+   "w": "cōnsul, cōnsulis",
+   "it": "console",
+   "pos": "n.m.",
+   "note": "tema cōnsul-",
+   "ex": "Cōnsul cīvitātem regit.",
+   "ex_it": "Il console governa lo stato."
+  },
+  {
+   "w": "lūx, lūcis",
+   "it": "luce; giorno",
+   "pos": "n.f.",
+   "note": "tema lūc-",
+   "ex": "Prīmā lūce proficīscuntur.",
+   "ex_it": "All'alba (prima luce) partono."
+  },
+  {
+   "w": "vōx, vōcis",
+   "it": "voce, parola",
+   "pos": "n.f.",
+   "note": "tema vōc-",
+   "ex": "Vōx populī audītur.",
+   "ex_it": "La voce del popolo si sente."
+  },
+  {
+   "w": "nox, noctis",
+   "it": "notte",
+   "pos": "n.f.",
+   "note": "temi noct-; i-stem, gen. pl. noctium",
+   "ex": "Nox longa est.",
+   "ex_it": "La notte è lunga."
+  },
+  {
+   "w": "pēs, pedis",
+   "it": "piede",
+   "pos": "n.m.",
+   "note": "tema ped-",
+   "ex": "Pedibus iter faciunt.",
+   "ex_it": "Viaggiano a piedi."
+  },
+  {
+   "w": "caput, capitis",
+   "it": "testa, capo; capitale",
+   "pos": "n.n.",
+   "note": "neutro; tema capit-",
+   "ex": "Caput dolet.",
+   "ex_it": "La testa fa male."
+  },
+  {
+   "w": "mōns, montis",
+   "it": "monte, montagna",
+   "pos": "n.m.",
+   "note": "i-stem; gen. pl. montium",
+   "ex": "Mōns altus est.",
+   "ex_it": "Il monte è alto."
+  },
+  {
+   "w": "urbs, urbis",
+   "it": "città (grande)",
+   "pos": "n.f.",
+   "note": "i-stem; gen. pl. urbium",
+   "ex": "Urbs mūrīs cingitur.",
+   "ex_it": "La città è cinta di mura."
+  },
+  {
+   "w": "pars, partis",
+   "it": "parte",
+   "pos": "n.f.",
+   "note": "i-stem; gen. pl. partium",
+   "ex": "Magna pars abest.",
+   "ex_it": "Gran parte è assente."
+  },
+  {
+   "w": "mors, mortis",
+   "it": "morte",
+   "pos": "n.f.",
+   "note": "i-stem; gen. pl. mortium",
+   "ex": "Mors omnibus commūnis est.",
+   "ex_it": "La morte è comune a tutti."
+  },
+  {
+   "w": "ars, artis",
+   "it": "arte, abilità, tecnica",
+   "pos": "n.f.",
+   "note": "i-stem; gen. pl. artium",
+   "ex": "Ars longa, vīta brevis.",
+   "ex_it": "L'arte è lunga, la vita breve."
+  },
+  {
+   "w": "mēns, mentis",
+   "it": "mente, intelligenza",
+   "pos": "n.f.",
+   "note": "i-stem; gen. pl. mentium",
+   "ex": "Mēns sāna optanda est.",
+   "ex_it": "Bisogna augurarsi una mente sana."
+  },
+  {
+   "w": "gēns, gentis",
+   "it": "stirpe, popolo, nazione",
+   "pos": "n.f.",
+   "note": "i-stem; gen. pl. gentium",
+   "ex": "Gēns Rōmāna fortis est.",
+   "ex_it": "Il popolo romano è forte."
+  },
+  {
+   "w": "nāvis, nāvis",
+   "it": "nave",
+   "pos": "n.f.",
+   "note": "i-stem; acc. nāvem/nāvim, abl. nāve/nāvī",
+   "ex": "Nāvis in portum venit.",
+   "ex_it": "La nave entra nel porto."
+  },
+  {
+   "w": "cīvis, cīvis",
+   "it": "cittadino",
+   "pos": "n.m./f.",
+   "note": "i-stem; gen. pl. cīvium",
+   "ex": "Cīvēs lēgibus pārent.",
+   "ex_it": "I cittadini obbediscono alle leggi."
+  },
+  {
+   "w": "hostis, hostis",
+   "it": "nemico (in guerra)",
+   "pos": "n.m.",
+   "note": "i-stem; gen. pl. hostium; spesso pl.",
+   "ex": "Hostēs urbem oppugnant.",
+   "ex_it": "I nemici assediano la città."
+  },
+  {
+   "w": "ignis, ignis",
+   "it": "fuoco",
+   "pos": "n.m.",
+   "note": "i-stem; abl. igne/ignī",
+   "ex": "Ignis domum dēlet.",
+   "ex_it": "Il fuoco distrugge la casa."
+  },
+  {
+   "w": "nōmen, nōminis",
+   "it": "nome",
+   "pos": "n.n.",
+   "note": "neutro; tema nōmin-",
+   "ex": "Nōmen rēgis nōtum est.",
+   "ex_it": "Il nome del re è noto."
+  },
+  {
+   "w": "corpus, corporis",
+   "it": "corpo",
+   "pos": "n.n.",
+   "note": "neutro; tema corpor-",
+   "ex": "Corpus mortāle est.",
+   "ex_it": "Il corpo è mortale."
+  },
+  {
+   "w": "tempus, temporis",
+   "it": "tempo; momento",
+   "pos": "n.n.",
+   "note": "neutro; tema tempor-",
+   "ex": "Tempus fugit.",
+   "ex_it": "Il tempo fugge."
+  },
+  {
+   "w": "opus, operis",
+   "it": "opera, lavoro",
+   "pos": "n.n.",
+   "note": "neutro; «opus est» = c'è bisogno",
+   "ex": "Opus perfectum est.",
+   "ex_it": "L'opera è compiuta."
+  },
+  {
+   "w": "genus, generis",
+   "it": "genere, stirpe, tipo",
+   "pos": "n.n.",
+   "note": "neutro; tema gener-",
+   "ex": "Genus hūmānum ūnum est.",
+   "ex_it": "Il genere umano è uno."
+  },
+  {
+   "w": "flūmen, flūminis",
+   "it": "fiume, corrente",
+   "pos": "n.n.",
+   "note": "neutro; tema flūmin-",
+   "ex": "Flūmen altum est.",
+   "ex_it": "Il fiume è profondo."
+  },
+  {
+   "w": "mare, maris",
+   "it": "mare",
+   "pos": "n.n.",
+   "note": "i-stem neutro; abl. marī, nom./acc. pl. maria",
+   "ex": "Mare magnum et altum est.",
+   "ex_it": "Il mare è grande e profondo."
+  },
+  {
+   "w": "iter, itineris",
+   "it": "viaggio, cammino, marcia",
+   "pos": "n.n.",
+   "note": "neutro; tema itiner-",
+   "ex": "Iter longum faciunt.",
+   "ex_it": "Compiono un lungo viaggio."
+  },
+  {
+   "w": "mūnus, mūneris",
+   "it": "dono; incarico, dovere",
+   "pos": "n.n.",
+   "note": "neutro; tema mūner-",
+   "ex": "Mūnus rēgis accipit.",
+   "ex_it": "Riceve il dono del re."
+  }
+ ],
+ "grammar": {
+  "title": "La terza declinazione: trovare il tema dal genitivo",
+  "text": "La terza declinazione è la più varia: contiene nomi maschili, femminili e neutri, e il nominativo singolare ha forme molto diverse (rēx, homō, corpus, nāvis). Per questo la parola si impara sempre con DUE forme: il nominativo e il genitivo singolare in -is. È il genitivo a rivelare il tema vero: rēx, rēg-is → tema rēg-; corpus, corpor-is → tema corpor-. Su quel tema costruisci tutti gli altri casi.\n\nLe desinenze, uguali per maschili e femminili: gen. -is, dat. -ī, acc. -em, abl. -e; al plurale nom./acc. -ēs, gen. -um, dat./abl. -ibus. I neutri seguono la regola d'oro di sempre: nom. = acc.; al plurale escono in -a (corpora, nōmina).\n\nUn gruppo, i «temi in -i» (i-stem), ha qualche forma speciale: genitivo plurale in -ium (civium, urbium, montium) e, nei neutri, nom./acc. plurale in -ia e ablativo in -ī (maria, marī). Sono spesso parisillabi (nāvis, civis) o hanno due consonanti prima della desinenza (mōns, urbs, pars). Non spaventarti: per leggere basta riconoscere il caso dalla desinenza.",
+  "table": {
+   "head": [
+    "Caso",
+    "rēx (m.)",
+    "corpus (n.)"
+   ],
+   "rows": [
+    [
+     "Nom. sing.",
+     "rēx",
+     "corpus"
+    ],
+    [
+     "Gen. sing.",
+     "rēgis",
+     "corporis"
+    ],
+    [
+     "Dat. sing.",
+     "rēgī",
+     "corporī"
+    ],
+    [
+     "Acc. sing.",
+     "rēgem",
+     "corpus"
+    ],
+    [
+     "Abl. sing.",
+     "rēge",
+     "corpore"
+    ],
+    [
+     "Nom./Acc. plur.",
+     "rēgēs",
+     "corpora"
+    ],
+    [
+     "Gen. plur.",
+     "rēgum",
+     "corporum"
+    ],
+    [
+     "Dat./Abl. plur.",
+     "rēgibus",
+     "corporibus"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Rēx lēgēs cīvibus dat.",
+    "it": "Il re dà le leggi ai cittadini."
+   },
+   {
+    "t": "Mīlitēs urbem contrā hostēs dēfendunt.",
+    "it": "I soldati difendono la città contro i nemici."
+   },
+   {
+    "t": "Nōmen imperātōris omnibus nōtum est.",
+    "it": "Il nome del generale è noto a tutti."
+   },
+   {
+    "t": "Corpora mīlitum in campō iacent.",
+    "it": "I corpi dei soldati giacciono nel campo."
+   },
+   {
+    "t": "Tempore et labōre omnia superantur.",
+    "it": "Col tempo e la fatica si supera ogni cosa."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: rēx et iūdex",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Cīvis",
+    "t": "Salvē, iūdex! Vēritātem quaerō.",
+    "it": "Salve, giudice! Cerco la verità."
+   },
+   {
+    "s": "B",
+    "name": "Iūdex",
+    "t": "Dīc, cīvis. Lēx omnibus aequa est.",
+    "it": "Parla, cittadino. La legge è uguale per tutti."
+   },
+   {
+    "s": "A",
+    "name": "Cīvis",
+    "t": "Hostēs fīnēs nostrōs occupant. Timor magnus est.",
+    "it": "I nemici occupano il nostro territorio. La paura è grande."
+   },
+   {
+    "s": "B",
+    "name": "Iūdex",
+    "t": "Rēx mīlitēs et nāvēs mittit. Salūs cīvitātis prīma est.",
+    "it": "Il re manda soldati e navi. La salvezza dello stato viene prima."
+   },
+   {
+    "s": "A",
+    "name": "Cīvis",
+    "t": "Virtūs mīlitum nōs servābit?",
+    "it": "Il valore dei soldati ci salverà?"
+   },
+   {
+    "s": "B",
+    "name": "Iūdex",
+    "t": "Virtūs et concordia cīvium. Lībertās pretium habet.",
+    "it": "Il valore e la concordia dei cittadini. La libertà ha un prezzo."
+   },
+   {
+    "s": "A",
+    "name": "Cīvis",
+    "t": "Prō lībertāte etiam mortem nōn timēmus.",
+    "it": "Per la libertà non temiamo neppure la morte."
+   },
+   {
+    "s": "B",
+    "name": "Iūdex",
+    "t": "Haec vōx cīvis Rōmānī est. Valē!",
+    "it": "Questa è la voce di un cittadino romano. Addio!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Ars longa, vīta brevis.",
+   "it": "L'arte è lunga, la vita è breve."
+  },
+  {
+   "t": "Mōs māiōrum.",
+   "it": "Il costume degli antenati."
+  },
+  {
+   "t": "Salūs populī suprēma lēx estō.",
+   "it": "La salvezza del popolo sia la legge suprema."
+  },
+  {
+   "t": "Vōx clāmantis in dēsertō.",
+   "it": "Voce di uno che grida nel deserto."
+  },
+  {
+   "t": "Tempus edāx rērum.",
+   "it": "Il tempo, divoratore delle cose."
+  },
+  {
+   "t": "Mēns agitat mōlem.",
+   "it": "La mente muove la materia."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Dal genitivo trova il tema: rēx/rēgis, corpus/corporis, nōmen/nōminis.",
+   "a": "Temi: rēg-, corpor-, nōmin- (si toglie la desinenza -is del genitivo)."
+  },
+  {
+   "q": "Declina «rēx» al singolare (nom., gen., dat., acc., abl.).",
+   "a": "rēx, rēgis, rēgī, rēgem, rēge."
+  },
+  {
+   "q": "Traduci: «Mīlitēs rēgis urbem dēfendunt.»",
+   "a": "I soldati del re difendono la città."
+  },
+  {
+   "q": "«corpora» è singolare o plurale? Che caso? Perché?",
+   "a": "Plurale, nominativo o accusativo: è un neutro, e i neutri plurali escono in -a."
+  },
+  {
+   "q": "Qual è l'accusativo singolare di homō, nox, tempus?",
+   "a": "hominem, noctem, tempus (il neutro «tempus» resta uguale al nominativo)."
+  },
+  {
+   "q": "Perché «urbs» e «cīvis» hanno il genitivo plurale in -ium?",
+   "a": "Sono temi in -i (i-stem): parisillabi o con doppia consonante; fanno il gen. pl. in -ium."
+  },
+  {
+   "q": "Traduci in latino: «La voce del re» e «le leggi dei cittadini».",
+   "a": "vōx rēgis; lēgēs cīvium."
+  },
+  {
+   "q": "In «Tempore omnia mūtantur», che caso è «tempore» e che valore ha?",
+   "a": "Ablativo singolare: ablativo di tempo («col tempo / nel tempo»)."
+  }
+ ],
+ "tip": "Impara ogni parola della 3ª con il suo genitivo: è lì il tema. Davanti a -em pensa «accusativo singolare», a -ibus «dativo o ablativo plurale», a -um dopo un tema «genitivo plurale». I neutri in -a plurale non sono femminili singolari!"
+}

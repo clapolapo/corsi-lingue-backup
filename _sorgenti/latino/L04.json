@@ -1,0 +1,581 @@
+{
+ "n": 4,
+ "title": "Nominativo e accusativo: soggetto e oggetto",
+ "intro": "La coppia di casi che regge ogni frase: il nominativo (chi compie l'azione) e l'accusativo (chi o cosa la riceve). Poiché l'ordine delle parole è libero, sono le desinenze -us/-a/-um (nom.) e -um/-am (acc.) a dirti chi fa e chi subisce. Questa lezione è ricca di nomi concreti per allenare l'occhio.",
+ "words": [
+  {
+   "w": "cibus, -ī",
+   "it": "cibo",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Servus cibum portat.",
+   "ex_it": "Lo schiavo porta il cibo."
+  },
+  {
+   "w": "hortus, -ī",
+   "it": "giardino, orto",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Hortus rosās habet.",
+   "ex_it": "Il giardino ha delle rose."
+  },
+  {
+   "w": "mūrus, -ī",
+   "it": "muro, muraglia",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Mūrus oppidum cingit.",
+   "ex_it": "Il muro circonda la città."
+  },
+  {
+   "w": "ventus, -ī",
+   "it": "vento",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Ventus nāvem movet.",
+   "ex_it": "Il vento muove la nave."
+  },
+  {
+   "w": "campus, -ī",
+   "it": "campo, pianura",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Equī in campō currunt.",
+   "ex_it": "I cavalli corrono nella pianura."
+  },
+  {
+   "w": "lupus, -ī",
+   "it": "lupo",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Lupus agnum petit.",
+   "ex_it": "Il lupo assale l'agnello."
+  },
+  {
+   "w": "gladius, -ī",
+   "it": "spada",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Mīles gladium tenet.",
+   "ex_it": "Il soldato tiene la spada."
+  },
+  {
+   "w": "oculus, -ī",
+   "it": "occhio",
+   "pos": "n.m.",
+   "note": "spesso al plurale: oculī",
+   "ex": "Oculī multa vident.",
+   "ex_it": "Gli occhi vedono molte cose."
+  },
+  {
+   "w": "somnus, -ī",
+   "it": "sonno",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Somnus puerōs tenet.",
+   "ex_it": "Il sonno prende i ragazzi."
+  },
+  {
+   "w": "morbus, -ī",
+   "it": "malattia",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Morbus corpus dēbilitat.",
+   "ex_it": "La malattia indebolisce il corpo."
+  },
+  {
+   "w": "annus, -ī",
+   "it": "anno",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Annus duodecim mēnsēs habet.",
+   "ex_it": "L'anno ha dodici mesi."
+  },
+  {
+   "w": "rīvus, -ī",
+   "it": "ruscello",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Rīvus per campum fluit.",
+   "ex_it": "Il ruscello scorre per il campo."
+  },
+  {
+   "w": "taurus, -ī",
+   "it": "toro",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Taurus agricolam terret.",
+   "ex_it": "Il toro spaventa il contadino."
+  },
+  {
+   "w": "digitus, -ī",
+   "it": "dito",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Digitī manūs decem sunt.",
+   "ex_it": "Le dita delle mani sono dieci."
+  },
+  {
+   "w": "nummus, -ī",
+   "it": "moneta, soldo",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Nummōs in arcā servat.",
+   "ex_it": "Conserva le monete nella cassa."
+  },
+  {
+   "w": "cēna, -ae",
+   "it": "cena, pranzo",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Cēnam parāmus.",
+   "ex_it": "Prepariamo la cena."
+  },
+  {
+   "w": "mēnsa, -ae",
+   "it": "tavola, mensa",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Cibus in mēnsā est.",
+   "ex_it": "Il cibo è sulla tavola."
+  },
+  {
+   "w": "porta, -ae",
+   "it": "porta (della città)",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Porta clausa est.",
+   "ex_it": "La porta è chiusa."
+  },
+  {
+   "w": "fenestra, -ae",
+   "it": "finestra",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Per fenestram caelum videō.",
+   "ex_it": "Dalla finestra vedo il cielo."
+  },
+  {
+   "w": "schola, -ae",
+   "it": "scuola",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Puerī ad scholam ambulant.",
+   "ex_it": "I ragazzi vanno a scuola a piedi."
+  },
+  {
+   "w": "fābula, -ae",
+   "it": "storia, favola, racconto",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Fābulam dē lupō nārrat.",
+   "ex_it": "Racconta una favola sul lupo."
+  },
+  {
+   "w": "īra, -ae",
+   "it": "ira, collera",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Īra animum movet.",
+   "ex_it": "L'ira turba l'animo."
+  },
+  {
+   "w": "grātia, -ae",
+   "it": "grazia, favore; gratitudine",
+   "pos": "n.f.",
+   "note": "«grātiās agere» = ringraziare",
+   "ex": "Grātiās tibi agō.",
+   "ex_it": "Ti ringrazio."
+  },
+  {
+   "w": "hōra, -ae",
+   "it": "ora",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Prīma hōra est.",
+   "ex_it": "È la prima ora."
+  },
+  {
+   "w": "fortūna, -ae",
+   "it": "sorte, fortuna",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Fortūna caeca est.",
+   "ex_it": "La fortuna è cieca."
+  },
+  {
+   "w": "victōria, -ae",
+   "it": "vittoria",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Victōria nostra est.",
+   "ex_it": "La vittoria è nostra."
+  },
+  {
+   "w": "herba, -ae",
+   "it": "erba, pianta",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Equus herbam ēst.",
+   "ex_it": "Il cavallo mangia l'erba."
+  },
+  {
+   "w": "unda, -ae",
+   "it": "onda",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Undae nāvem pulsant.",
+   "ex_it": "Le onde battono la nave."
+  },
+  {
+   "w": "rīpa, -ae",
+   "it": "riva, sponda",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "In rīpā sedēmus.",
+   "ex_it": "Sediamo sulla riva."
+  },
+  {
+   "w": "aquila, -ae",
+   "it": "aquila",
+   "pos": "n.f.",
+   "note": "insegna della legione romana",
+   "ex": "Aquila alta volat.",
+   "ex_it": "L'aquila vola in alto."
+  },
+  {
+   "w": "bēstia, -ae",
+   "it": "bestia, animale",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Bēstia in silvā latet.",
+   "ex_it": "La bestia si nasconde nel bosco."
+  },
+  {
+   "w": "poena, -ae",
+   "it": "pena, castigo",
+   "pos": "n.f.",
+   "note": "«poenās dare» = essere punito",
+   "ex": "Poena iūsta est.",
+   "ex_it": "La pena è giusta."
+  },
+  {
+   "w": "cūra, -ae",
+   "it": "cura, preoccupazione",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Cūra animum vexat.",
+   "ex_it": "La preoccupazione tormenta l'animo."
+  },
+  {
+   "w": "forum, -ī",
+   "it": "foro, piazza",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "In forō cīvēs conveniunt.",
+   "ex_it": "Nel foro i cittadini si radunano."
+  },
+  {
+   "w": "saxum, -ī",
+   "it": "sasso, roccia",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Saxum magnum in viā est.",
+   "ex_it": "Un grosso sasso è sulla strada."
+  },
+  {
+   "w": "tēlum, -ī",
+   "it": "dardo, arma da lancio",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Tēlum in hostem iacit.",
+   "ex_it": "Scaglia il dardo contro il nemico."
+  },
+  {
+   "w": "prātum, -ī",
+   "it": "prato",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "In prātō flōrēs sunt.",
+   "ex_it": "Nel prato ci sono fiori."
+  },
+  {
+   "w": "studium, -ī",
+   "it": "studio, passione, impegno",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Studium litterārum amat.",
+   "ex_it": "Ama lo studio delle lettere."
+  },
+  {
+   "w": "proelium, -ī",
+   "it": "battaglia, combattimento",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Proelium ācre est.",
+   "ex_it": "La battaglia è aspra."
+  },
+  {
+   "w": "cōnsilium, -ī",
+   "it": "consiglio, piano, decisione",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Cōnsilium capit.",
+   "ex_it": "Prende una decisione."
+  },
+  {
+   "w": "gaudium, -ī",
+   "it": "gioia",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Gaudium magnum est.",
+   "ex_it": "La gioia è grande."
+  },
+  {
+   "w": "initium, -ī",
+   "it": "inizio, principio",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Initium operis difficile est.",
+   "ex_it": "L'inizio dell'opera è difficile."
+  },
+  {
+   "w": "signum, -ī",
+   "it": "segno, insegna, statua",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Signum dat.",
+   "ex_it": "Dà il segnale."
+  },
+  {
+   "w": "ōtium, -ī",
+   "it": "ozio, tempo libero",
+   "pos": "n.n.",
+   "note": "neutro; contrario di neg-ōtium",
+   "ex": "Ōtium litterātum amat.",
+   "ex_it": "Ama l'ozio colto."
+  },
+  {
+   "w": "pōculum, -ī",
+   "it": "coppa, bicchiere",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Pōculum vīnī tenet.",
+   "ex_it": "Tiene una coppa di vino."
+  },
+  {
+   "w": "petō, petere",
+   "it": "cercare, chiedere; assalire",
+   "pos": "v. (3ª)",
+   "note": "regge l'accusativo",
+   "ex": "Auxilium petit.",
+   "ex_it": "Chiede aiuto."
+  },
+  {
+   "w": "agnus, -ī",
+   "it": "agnello",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Agnus parvus est.",
+   "ex_it": "L'agnello è piccolo."
+  },
+  {
+   "w": "vexō, vexāre",
+   "it": "tormentare, molestare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Cūra mē vexat.",
+   "ex_it": "La preoccupazione mi tormenta."
+  },
+  {
+   "w": "vir bonus",
+   "it": "l'uomo onesto",
+   "pos": "loc.",
+   "note": "nominativo, soggetto tipico",
+   "ex": "Vir bonus vērum dīcit.",
+   "ex_it": "L'uomo onesto dice il vero."
+  },
+  {
+   "w": "clāmō, clāmāre",
+   "it": "gridare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Puer in viā clāmat.",
+   "ex_it": "Il bambino grida sulla strada."
+  }
+ ],
+ "grammar": {
+  "title": "Nominativo e accusativo: trovare soggetto e oggetto",
+  "text": "Ogni frase latina ruota attorno a due casi. Il nominativo indica il soggetto: chi compie l'azione, o di chi si dice qualcosa. L'accusativo indica l'oggetto diretto: chi o che cosa riceve l'azione di un verbo transitivo.\n\nPer la 1ª declinazione: nominativo -a (puella), accusativo -am (puellam). Per la 2ª: nom. -us/-er (amīcus, puer), acc. -um (amīcum, puerum); i neutri hanno nom. = acc. in -um (bellum). Al plurale: 1ª nom. -ae / acc. -ās; 2ª masch. nom. -ī / acc. -ōs; neutri nom. = acc. -a.\n\nPoiché la posizione non conta, è la desinenza a stabilire i ruoli. «Puellam lupus petit» e «Lupus puellam petit» dicono entrambi: il lupo (nom.) assale la ragazza (acc.). Quando leggi, cerca la terminazione: -us/-a di solito è chi agisce, -um/-am è chi subisce.",
+  "table": {
+   "head": [
+    "Caso",
+    "1ª (puella)",
+    "2ª m. (amīcus)",
+    "2ª n. (bellum)"
+   ],
+   "rows": [
+    [
+     "Nom. sing.",
+     "puella",
+     "amīcus",
+     "bellum"
+    ],
+    [
+     "Acc. sing.",
+     "puellam",
+     "amīcum",
+     "bellum"
+    ],
+    [
+     "Nom. plur.",
+     "puellae",
+     "amīcī",
+     "bella"
+    ],
+    [
+     "Acc. plur.",
+     "puellās",
+     "amīcōs",
+     "bella"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Lupus agnum petit.",
+    "it": "Il lupo assale l'agnello."
+   },
+   {
+    "t": "Agnum lupus petit.",
+    "it": "Il lupo assale l'agnello. (stesso senso!)"
+   },
+   {
+    "t": "Puellae rosās portant.",
+    "it": "Le ragazze portano le rose."
+   },
+   {
+    "t": "Mīlitēs oppidum occupant.",
+    "it": "I soldati occupano la città."
+   },
+   {
+    "t": "Bella oppida dēlent.",
+    "it": "Le guerre distruggono le città."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: in forō",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Vidēsne illum virum in forō?",
+    "it": "Vedi quell'uomo nel foro?"
+   },
+   {
+    "s": "B",
+    "name": "Iūlia",
+    "t": "Videō. Gladium et signum portat.",
+    "it": "Lo vedo. Porta una spada e un'insegna."
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Mīles est. Victōriam nūntiat.",
+    "it": "È un soldato. Annuncia una vittoria."
+   },
+   {
+    "s": "B",
+    "name": "Iūlia",
+    "t": "Cīvēs mīlitem laudant et grātiās agunt.",
+    "it": "I cittadini lodano il soldato e ringraziano."
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Oppidum hostēs nōn iam occupant.",
+    "it": "I nemici non occupano più la città."
+   },
+   {
+    "s": "B",
+    "name": "Iūlia",
+    "t": "Gaudium magnum est! Cēnam parāmus?",
+    "it": "La gioia è grande! Prepariamo la cena?"
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Ita. Cibum et pōcula ad mēnsam portō.",
+    "it": "Sì. Porto il cibo e le coppe a tavola."
+   },
+   {
+    "s": "B",
+    "name": "Iūlia",
+    "t": "Et ego fābulam victōriae nārrō.",
+    "it": "E io racconto la storia della vittoria."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Alea iacta est.",
+   "it": "Il dado è tratto."
+  },
+  {
+   "t": "Fortūna caeca est.",
+   "it": "La fortuna è cieca."
+  },
+  {
+   "t": "Grātiās agō.",
+   "it": "Rendo grazie (ti ringrazio)."
+  },
+  {
+   "t": "Carpe diem.",
+   "it": "Cogli l'attimo (il giorno)."
+  },
+  {
+   "t": "Lupus in fābulā.",
+   "it": "Il lupo nella favola (si dice di chi arriva mentre se ne parla)."
+  },
+  {
+   "t": "Ōtium cum dignitāte.",
+   "it": "Riposo con dignità."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "In «Puellam lupus petit», chi fa l'azione? Da cosa lo capisci?",
+   "a": "Il lupo: «lupus» è nominativo (-us). «Puellam» è accusativo (-am), cioè l'oggetto. L'ordine non conta."
+  },
+  {
+   "q": "Traduci: «Mīlitēs gladiōs et tēla portant.»",
+   "a": "I soldati portano spade e dardi."
+  },
+  {
+   "q": "Metti all'accusativo singolare: hortus, cēna, bellum.",
+   "a": "hortum, cēnam, bellum (il neutro resta uguale)."
+  },
+  {
+   "q": "Metti all'accusativo plurale: rosa, amīcus, dōnum.",
+   "a": "rosās, amīcōs, dōna."
+  },
+  {
+   "q": "Traduci: «Ventus undās movet et nāvem terret.»",
+   "a": "Il vento muove le onde e spaventa la nave."
+  },
+  {
+   "q": "«oppida» è nominativo o accusativo in «Hostēs oppida dēlent»? Perché?",
+   "a": "Accusativo plurale neutro (oggetto): nei neutri nom. e acc. coincidono; qui è l'oggetto di «dēlent»."
+  },
+  {
+   "q": "Traduci in latino: «Il contadino guarda il campo.»",
+   "a": "Agricola campum spectat."
+  },
+  {
+   "q": "Perché «bellum» può confondere? Come distingui il caso?",
+   "a": "Perché nom. e acc. singolare sono identici (bellum). Lo distingui dal ruolo nella frase: col verbo e il soggetto capisci se è chi agisce o chi subisce."
+  }
+ ],
+ "tip": "Leggendo, prima isola il verbo; poi cerca il nominativo (-us, -a, -ī, -ae) per il soggetto e l'accusativo (-um, -am, -ōs, -ās) per l'oggetto. I neutri (-um/-a uguali) si chiariscono solo dal contesto."
+}

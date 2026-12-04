@@ -1,0 +1,569 @@
+{
+ "n": 7,
+ "title": "L'ablativo e le preposizioni",
+ "intro": "L'ablativo è il caso più versatile: da solo esprime il mezzo («con la spada»), il modo, il tempo e spesso il luogo; con le preposizioni copre quasi tutti i complementi. Imparare le preposizioni più frequenti e il caso che reggono è la chiave per leggere scorrevolmente.",
+ "words": [
+  {
+   "w": "ā / ab",
+   "it": "da; da parte di",
+   "pos": "prep.",
+   "note": "+ ablativo; «ab» davanti a vocale",
+   "ex": "Ab oppidō venit.",
+   "ex_it": "Viene dalla città."
+  },
+  {
+   "w": "ē / ex",
+   "it": "da, fuori da; di",
+   "pos": "prep.",
+   "note": "+ ablativo; «ex» davanti a vocale",
+   "ex": "Ex silvā exit.",
+   "ex_it": "Esce dal bosco."
+  },
+  {
+   "w": "prō",
+   "it": "per, a favore di; davanti a",
+   "pos": "prep.",
+   "note": "+ ablativo",
+   "ex": "Prō patriā pugnant.",
+   "ex_it": "Combattono per la patria."
+  },
+  {
+   "w": "prae",
+   "it": "davanti a; a causa di",
+   "pos": "prep.",
+   "note": "+ ablativo",
+   "ex": "Prae gaudiō flet.",
+   "ex_it": "Piange per la gioia."
+  },
+  {
+   "w": "sub",
+   "it": "sotto",
+   "pos": "prep.",
+   "note": "+ abl. (stato), + acc. (moto)",
+   "ex": "Sub arbore sedet.",
+   "ex_it": "Siede sotto l'albero."
+  },
+  {
+   "w": "super",
+   "it": "sopra, al di sopra di",
+   "pos": "prep.",
+   "note": "+ acc. (per lo più)",
+   "ex": "Super mūrum volat.",
+   "ex_it": "Vola sopra il muro."
+  },
+  {
+   "w": "cōram",
+   "it": "alla presenza di, davanti a",
+   "pos": "prep.",
+   "note": "+ ablativo",
+   "ex": "Cōram populō dīcit.",
+   "ex_it": "Parla davanti al popolo."
+  },
+  {
+   "w": "ante",
+   "it": "prima di; davanti a",
+   "pos": "prep.",
+   "note": "+ accusativo",
+   "ex": "Ante portam stat.",
+   "ex_it": "Sta davanti alla porta."
+  },
+  {
+   "w": "post",
+   "it": "dopo; dietro",
+   "pos": "prep.",
+   "note": "+ accusativo",
+   "ex": "Post bellum pāx est.",
+   "ex_it": "Dopo la guerra c'è la pace."
+  },
+  {
+   "w": "per",
+   "it": "attraverso; per mezzo di",
+   "pos": "prep.",
+   "note": "+ accusativo",
+   "ex": "Per silvam ambulant.",
+   "ex_it": "Camminano attraverso il bosco."
+  },
+  {
+   "w": "propter",
+   "it": "a causa di, per",
+   "pos": "prep.",
+   "note": "+ accusativo",
+   "ex": "Propter perīculum manet.",
+   "ex_it": "Resta a causa del pericolo."
+  },
+  {
+   "w": "ob",
+   "it": "a causa di; davanti a",
+   "pos": "prep.",
+   "note": "+ accusativo",
+   "ex": "Ob virtūtem laudātur.",
+   "ex_it": "È lodato per il (suo) valore."
+  },
+  {
+   "w": "trāns",
+   "it": "al di là di, oltre",
+   "pos": "prep.",
+   "note": "+ accusativo",
+   "ex": "Trāns flūmen castra pōnit.",
+   "ex_it": "Pone l'accampamento oltre il fiume."
+  },
+  {
+   "w": "apud",
+   "it": "presso, vicino a; in casa di",
+   "pos": "prep.",
+   "note": "+ accusativo",
+   "ex": "Apud amīcum cēnat.",
+   "ex_it": "Cena a casa dell'amico."
+  },
+  {
+   "w": "inter",
+   "it": "tra, fra; durante",
+   "pos": "prep.",
+   "note": "+ accusativo",
+   "ex": "Inter amīcōs sedet.",
+   "ex_it": "Siede tra gli amici."
+  },
+  {
+   "w": "circum",
+   "it": "attorno a, intorno a",
+   "pos": "prep.",
+   "note": "+ accusativo",
+   "ex": "Circum oppidum mūrus est.",
+   "ex_it": "Intorno alla città c'è un muro."
+  },
+  {
+   "w": "extrā",
+   "it": "fuori di, al di fuori",
+   "pos": "prep.",
+   "note": "+ accusativo",
+   "ex": "Extrā mūrōs manent.",
+   "ex_it": "Restano fuori dalle mura."
+  },
+  {
+   "w": "intrā",
+   "it": "dentro, entro",
+   "pos": "prep.",
+   "note": "+ accusativo",
+   "ex": "Intrā moenia tūtī sunt.",
+   "ex_it": "Dentro le mura sono al sicuro."
+  },
+  {
+   "w": "suprā",
+   "it": "sopra, al di sopra",
+   "pos": "prep.",
+   "note": "+ accusativo",
+   "ex": "Suprā tēctum nīdus est.",
+   "ex_it": "Sopra il tetto c'è un nido."
+  },
+  {
+   "w": "iuxtā",
+   "it": "accanto a, vicino a",
+   "pos": "prep.",
+   "note": "+ accusativo",
+   "ex": "Iuxtā viam templum est.",
+   "ex_it": "Accanto alla strada c'è un tempio."
+  },
+  {
+   "w": "īnfrā",
+   "it": "sotto, al di sotto",
+   "pos": "prep.",
+   "note": "+ accusativo",
+   "ex": "Īnfrā pontem aqua fluit.",
+   "ex_it": "Sotto il ponte scorre l'acqua."
+  },
+  {
+   "w": "ergā",
+   "it": "verso, nei confronti di",
+   "pos": "prep.",
+   "note": "+ accusativo (sentimenti)",
+   "ex": "Amor ergā patriam.",
+   "ex_it": "L'amore verso la patria."
+  },
+  {
+   "w": "aestās, aestātis",
+   "it": "estate",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Aestāte diēs longī sunt.",
+   "ex_it": "D'estate i giorni sono lunghi."
+  },
+  {
+   "w": "hiems, hiemis",
+   "it": "inverno; tempesta",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Hieme nix cadit.",
+   "ex_it": "D'inverno cade la neve."
+  },
+  {
+   "w": "vēr, vēris",
+   "it": "primavera",
+   "pos": "n.n.",
+   "note": "3ª decl., neutro",
+   "ex": "Vēre flōrēs crēscunt.",
+   "ex_it": "In primavera crescono i fiori."
+  },
+  {
+   "w": "autumnus, -ī",
+   "it": "autunno",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Autumnō ūvās legimus.",
+   "ex_it": "In autunno raccogliamo l'uva."
+  },
+  {
+   "w": "tempestās, tempestātis",
+   "it": "tempesta; stagione",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Tempestās nāvēs mergit.",
+   "ex_it": "La tempesta affonda le navi."
+  },
+  {
+   "w": "merīdiēs",
+   "it": "mezzogiorno; sud",
+   "pos": "n.m.",
+   "note": "5ª decl. (merīdiēī)",
+   "ex": "Merīdiē sōl ārdet.",
+   "ex_it": "A mezzogiorno il sole arde."
+  },
+  {
+   "w": "vesper, vesperī",
+   "it": "sera",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Vespere domum redit.",
+   "ex_it": "Di sera torna a casa."
+  },
+  {
+   "w": "castra, -ōrum",
+   "it": "accampamento",
+   "pos": "n.n. (pl.)",
+   "note": "solo plurale (castrum = fortino)",
+   "ex": "In castrīs mīlitēs sunt.",
+   "ex_it": "Nell'accampamento ci sono i soldati."
+  },
+  {
+   "w": "moenia, -ium",
+   "it": "mura (di città)",
+   "pos": "n.n. (pl.)",
+   "note": "solo plurale, 3ª decl.",
+   "ex": "Moenia alta urbem cingunt.",
+   "ex_it": "Alte mura cingono la città."
+  },
+  {
+   "w": "rūs, rūris",
+   "it": "campagna",
+   "pos": "n.n.",
+   "note": "3ª decl.; locativo rūrī (in campagna)",
+   "ex": "Rūre vīta quiēta est.",
+   "ex_it": "In campagna la vita è tranquilla."
+  },
+  {
+   "w": "humus, -ī",
+   "it": "terra, suolo",
+   "pos": "n.f.",
+   "note": "2ª decl. ma femminile; locativo humī (per terra)",
+   "ex": "Humī iacet.",
+   "ex_it": "Giace per terra."
+  },
+  {
+   "w": "fluvius, -ī",
+   "it": "fiume, corrente",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Fluvius lātus est.",
+   "ex_it": "Il fiume è largo."
+  },
+  {
+   "w": "lacus, -ūs",
+   "it": "lago",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "In lacū piscēs sunt.",
+   "ex_it": "Nel lago ci sono pesci."
+  },
+  {
+   "w": "portus, -ūs",
+   "it": "porto",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Nāvēs in portū manent.",
+   "ex_it": "Le navi restano nel porto."
+  },
+  {
+   "w": "ōra, -ae",
+   "it": "costa, riva del mare",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Ōra maritima pulchra est.",
+   "ex_it": "La costa marina è bella."
+  },
+  {
+   "w": "rēgiō, rēgiōnis",
+   "it": "regione, zona",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Rēgiō fertilis est.",
+   "ex_it": "La regione è fertile."
+  },
+  {
+   "w": "fīnēs, fīnium",
+   "it": "territorio, confini",
+   "pos": "n.m. (pl.)",
+   "note": "plurale di fīnis (confine)",
+   "ex": "In fīnibus hostium sunt.",
+   "ex_it": "Sono nel territorio dei nemici."
+  },
+  {
+   "w": "prōvincia, -ae",
+   "it": "provincia",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Prōvincia Rōmāna est.",
+   "ex_it": "È una provincia romana."
+  },
+  {
+   "w": "ibi",
+   "it": "lì, in quel luogo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Ibi manēmus.",
+   "ex_it": "Restiamo lì."
+  },
+  {
+   "w": "hīc",
+   "it": "qui, in questo luogo",
+   "pos": "avv.",
+   "note": "non confondere con hic = questo",
+   "ex": "Hīc sum.",
+   "ex_it": "Sono qui."
+  },
+  {
+   "w": "illīc",
+   "it": "là, laggiù",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Illīc habitant.",
+   "ex_it": "Abitano là."
+  },
+  {
+   "w": "procul",
+   "it": "lontano",
+   "pos": "avv.",
+   "note": "spesso + ablativo con ā/ab",
+   "ex": "Procul ā patriā sunt.",
+   "ex_it": "Sono lontani dalla patria."
+  },
+  {
+   "w": "prope",
+   "it": "vicino; quasi",
+   "pos": "avv./prep.",
+   "note": "come prep. + accusativo",
+   "ex": "Prope flūmen castra sunt.",
+   "ex_it": "Vicino al fiume c'è l'accampamento."
+  },
+  {
+   "w": "undique",
+   "it": "da ogni parte, dovunque",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Undique hostēs veniunt.",
+   "ex_it": "Da ogni parte vengono i nemici."
+  },
+  {
+   "w": "inde",
+   "it": "di lì; da allora",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Inde ad urbem iter faciunt.",
+   "ex_it": "Di lì si dirigono alla città."
+  },
+  {
+   "w": "hinc",
+   "it": "di qui; da questo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Hinc discēdimus.",
+   "ex_it": "Partiamo di qui."
+  },
+  {
+   "w": "unde",
+   "it": "donde, da dove",
+   "pos": "avv.",
+   "note": "domanda e relativo",
+   "ex": "Unde venīs?",
+   "ex_it": "Da dove vieni?"
+  },
+  {
+   "w": "eō",
+   "it": "lì, in quel luogo (moto)",
+   "pos": "avv.",
+   "note": "moto a luogo",
+   "ex": "Eō festīnant.",
+   "ex_it": "Si affrettano là."
+  }
+ ],
+ "grammar": {
+  "title": "L'ablativo e le preposizioni più frequenti",
+  "text": "L'ablativo è il caso che «raccoglie» molti complementi. Da solo (senza preposizione) esprime soprattutto: il mezzo o strumento (gladiō pugnat = combatte con la spada), il modo (magnā cūrā = con grande cura), il tempo determinato (aestāte = d'estate, hieme = d'inverno), e spesso il luogo con «in».\n\nCon le preposizioni, ricorda questa regola pratica: reggono l'ablativo ā/ab, ē/ex, dē, cum, sine, prō, prae, cōram; «in» e «sub» reggono l'ablativo se indicano stato in luogo, l'accusativo se indicano moto. Reggono l'accusativo ad, ante, post, per, propter, ob, trāns, apud, inter, contrā, circum, extrā, intrā, suprā, īnfrā.\n\nLe desinenze dell'ablativo di 1ª e 2ª: singolare -ā (rosā), -ō (amīcō, bellō); plurale sempre -īs (rosīs, amīcīs, bellīs). Nota che l'ablativo singolare della 1ª (rosā) si distingue dal nominativo (rosa) solo per la vocale lunga: i macron, qui, servono davvero.",
+  "table": {
+   "head": [
+    "",
+    "1ª (rosa)",
+    "2ª m. (amīcus)",
+    "2ª n. (bellum)"
+   ],
+   "rows": [
+    [
+     "Ablativo sing.",
+     "rosā",
+     "amīcō",
+     "bellō"
+    ],
+    [
+     "Ablativo plur.",
+     "rosīs",
+     "amīcīs",
+     "bellīs"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Gladiō hostem vulnerat.",
+    "it": "Ferisce il nemico con la spada. (mezzo)"
+   },
+   {
+    "t": "Magnā cum cūrā labōrat.",
+    "it": "Lavora con grande cura. (modo)"
+   },
+   {
+    "t": "Aestāte in īnsulā habitāmus.",
+    "it": "D'estate abitiamo sull'isola. (tempo)"
+   },
+   {
+    "t": "Ab oppidō ad castra veniunt.",
+    "it": "Dalla città vengono all'accampamento. (luogo)"
+   },
+   {
+    "t": "Prō patriā et lībertāte pugnāmus.",
+    "it": "Combattiamo per la patria e la libertà."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: iter ad portum",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Unde venīs, Iūlia? Ā forō?",
+    "it": "Da dove vieni, Giulia? Dal foro?"
+   },
+   {
+    "s": "B",
+    "name": "Iūlia",
+    "t": "Ab ōrā maritimā. Prope portum eram.",
+    "it": "Dalla costa. Ero vicino al porto."
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Suntne nāvēs in portū?",
+    "it": "Ci sono navi nel porto?"
+   },
+   {
+    "s": "B",
+    "name": "Iūlia",
+    "t": "Ita, sed propter tempestātem manent.",
+    "it": "Sì, ma restano a causa della tempesta."
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Hieme mare perīculōsum est.",
+    "it": "D'inverno il mare è pericoloso."
+   },
+   {
+    "s": "B",
+    "name": "Iūlia",
+    "t": "Vērum est. Nautae intrā moenia manent.",
+    "it": "È vero. I marinai restano dentro le mura."
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Per viam ad lacum ambulāmus?",
+    "it": "Camminiamo lungo la strada fino al lago?"
+   },
+   {
+    "s": "B",
+    "name": "Iūlia",
+    "t": "Libenter! Eō festīnēmus, ante vesperum.",
+    "it": "Volentieri! Affrettiamoci là, prima di sera."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Per aspera ad astra.",
+   "it": "Attraverso le asperità, fino alle stelle."
+  },
+  {
+   "t": "Prō patriā morī.",
+   "it": "Morire per la patria."
+  },
+  {
+   "t": "Sub rosā.",
+   "it": "Sotto la rosa (in gran segreto)."
+  },
+  {
+   "t": "Ex nihilō nihil fit.",
+   "it": "Dal nulla non nasce nulla."
+  },
+  {
+   "t": "Ā marī usque ad mare.",
+   "it": "Da mare a mare."
+  },
+  {
+   "t": "Inter arma silent lēgēs.",
+   "it": "Tra le armi le leggi tacciono."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Che complemento è l'ablativo in «Gladiō pugnat»? Traduci.",
+   "a": "Ablativo di mezzo (strumento): «combatte con la spada»."
+  },
+  {
+   "q": "Quale caso reggono: cum, ad, ex, per, sine, propter?",
+   "a": "cum, ex, sine + ablativo; ad, per, propter + accusativo."
+  },
+  {
+   "q": "«in silvā» o «in silvam»: quale per «entra nel bosco» e quale per «è nel bosco»?",
+   "a": "«in silvam» (moto, accusativo) = entra nel bosco; «in silvā» (stato, ablativo) = è nel bosco."
+  },
+  {
+   "q": "Traduci: «Aestāte rūre, hieme in urbe habitant.»",
+   "a": "D'estate in campagna, d'inverno in città abitano."
+  },
+  {
+   "q": "Come distingui «rosa» (nom.) da «rosā» (abl.)?",
+   "a": "Solo dalla quantità della a finale: breve nel nominativo (rosa), lunga nell'ablativo (rosā). Il macron lo segnala."
+  },
+  {
+   "q": "Metti all'ablativo plurale: amīcus, bellum, puella.",
+   "a": "amīcīs, bellīs, puellīs (tutti in -īs)."
+  },
+  {
+   "q": "Traduci in latino: «Combattono per la patria con grande coraggio.» (coraggio = virtūs)",
+   "a": "Prō patriā magnā virtūte pugnant."
+  },
+  {
+   "q": "Che valore ha l'ablativo «magnā cūrā» in «Magnā cūrā scrībit»?",
+   "a": "Ablativo di modo: «scrive con grande cura»."
+  }
+ ],
+ "tip": "Davanti a un ablativo, prima cerca se c'è una preposizione: se c'è, traduci quella. Se l'ablativo è nudo, scegli tra mezzo («con»), modo («con/in»), tempo («in/di») e luogo («in») secondo il senso."
+}

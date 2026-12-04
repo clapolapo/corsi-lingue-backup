@@ -1,0 +1,586 @@
+{
+ "n": 3,
+ "title": "Il presente indicativo (1ª e 2ª coniugazione)",
+ "intro": "Fin qui i nomi; ora i verbi. Il latino ha quattro coniugazioni, riconoscibili dall'infinito. Qui le prime due: la 1ª in -āre (amāre) e la 2ª in -ēre lunga (monēre). Imparando le sei desinenze personali leggi subito chi compie l'azione.",
+ "words": [
+  {
+   "w": "amō, amāre",
+   "it": "amare",
+   "pos": "v. (1ª)",
+   "note": "modello della 1ª coniugazione",
+   "ex": "Puella rosās amat.",
+   "ex_it": "La ragazza ama le rose."
+  },
+  {
+   "w": "laudō, laudāre",
+   "it": "lodare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Magister puerum laudat.",
+   "ex_it": "Il maestro loda il ragazzo."
+  },
+  {
+   "w": "portō, portāre",
+   "it": "portare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Servus aquam portat.",
+   "ex_it": "Lo schiavo porta l'acqua."
+  },
+  {
+   "w": "vocō, vocāre",
+   "it": "chiamare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Dominus servōs vocat.",
+   "ex_it": "Il padrone chiama gli schiavi."
+  },
+  {
+   "w": "spectō, spectāre",
+   "it": "guardare, osservare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Stellās spectāmus.",
+   "ex_it": "Guardiamo le stelle."
+  },
+  {
+   "w": "labōrō, labōrāre",
+   "it": "lavorare, faticare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "In agrō labōrant.",
+   "ex_it": "Lavorano nel campo."
+  },
+  {
+   "w": "habitō, habitāre",
+   "it": "abitare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "In īnsulā habitāmus.",
+   "ex_it": "Abitiamo sull'isola."
+  },
+  {
+   "w": "parō, parāre",
+   "it": "preparare, procurare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Cēnam parat.",
+   "ex_it": "Prepara la cena."
+  },
+  {
+   "w": "dō, dare",
+   "it": "dare",
+   "pos": "v. (1ª)",
+   "note": "la a resta breve: dō, dās, dat, damus, datis, dant",
+   "ex": "Dōna puellīs dat.",
+   "ex_it": "Dà doni alle ragazze."
+  },
+  {
+   "w": "stō, stāre",
+   "it": "stare, stare in piedi",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Vir in viā stat.",
+   "ex_it": "L'uomo sta in piedi sulla strada."
+  },
+  {
+   "w": "nārrō, nārrāre",
+   "it": "raccontare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Fābulam nārrat.",
+   "ex_it": "Racconta una storia."
+  },
+  {
+   "w": "pugnō, pugnāre",
+   "it": "combattere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Contrā hostēs pugnant.",
+   "ex_it": "Combattono contro i nemici."
+  },
+  {
+   "w": "nāvigō, nāvigāre",
+   "it": "navigare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Ad īnsulam nāvigāmus.",
+   "ex_it": "Navighiamo verso l'isola."
+  },
+  {
+   "w": "cantō, cantāre",
+   "it": "cantare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Puellae bene cantant.",
+   "ex_it": "Le ragazze cantano bene."
+  },
+  {
+   "w": "ambulō, ambulāre",
+   "it": "camminare, passeggiare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "In silvā ambulō.",
+   "ex_it": "Cammino nel bosco."
+  },
+  {
+   "w": "exspectō, exspectāre",
+   "it": "aspettare, attendere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Amīcum exspectō.",
+   "ex_it": "Aspetto l'amico."
+  },
+  {
+   "w": "servō, servāre",
+   "it": "custodire, salvare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Deus patriam servat.",
+   "ex_it": "Dio salva la patria."
+  },
+  {
+   "w": "cūrō, cūrāre",
+   "it": "curare, aver cura di",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Medicus aegrōs cūrat.",
+   "ex_it": "Il medico cura i malati."
+  },
+  {
+   "w": "rogō, rogāre",
+   "it": "chiedere, domandare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Magistrum rogō.",
+   "ex_it": "Lo domando al maestro."
+  },
+  {
+   "w": "superō, superāre",
+   "it": "superare, vincere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Perīculum superāmus.",
+   "ex_it": "Superiamo il pericolo."
+  },
+  {
+   "w": "occupō, occupāre",
+   "it": "occupare, impadronirsi",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Hostēs oppidum occupant.",
+   "ex_it": "I nemici occupano la città."
+  },
+  {
+   "w": "putō, putāre",
+   "it": "pensare, ritenere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Tē bonum putō.",
+   "ex_it": "Ti ritengo buono."
+  },
+  {
+   "w": "dubitō, dubitāre",
+   "it": "dubitare, esitare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Nōn dubitō.",
+   "ex_it": "Non dubito."
+  },
+  {
+   "w": "errō, errāre",
+   "it": "vagare; sbagliare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Saepe errāmus.",
+   "ex_it": "Spesso sbagliamo."
+  },
+  {
+   "w": "mōnstrō, mōnstrāre",
+   "it": "mostrare, indicare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Viam mōnstrat.",
+   "ex_it": "Mostra la strada."
+  },
+  {
+   "w": "temptō, temptāre",
+   "it": "tentare, mettere alla prova",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Omnia temptat.",
+   "ex_it": "Tenta ogni cosa."
+  },
+  {
+   "w": "dēlectō, dēlectāre",
+   "it": "dilettare, far piacere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Fābula puerōs dēlectat.",
+   "ex_it": "La storia diletta i ragazzi."
+  },
+  {
+   "w": "appellō, appellāre",
+   "it": "chiamare, dar nome a",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Puerum Mārcum appellant.",
+   "ex_it": "Chiamano il bambino Marco."
+  },
+  {
+   "w": "habeō, habēre",
+   "it": "avere, tenere",
+   "pos": "v. (2ª)",
+   "note": "modello della 2ª coniugazione",
+   "ex": "Multōs amīcōs habeō.",
+   "ex_it": "Ho molti amici."
+  },
+  {
+   "w": "videō, vidēre",
+   "it": "vedere",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Lūnam videō.",
+   "ex_it": "Vedo la luna."
+  },
+  {
+   "w": "teneō, tenēre",
+   "it": "tenere, trattenere",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Librum tenet.",
+   "ex_it": "Tiene il libro."
+  },
+  {
+   "w": "moneō, monēre",
+   "it": "avvertire, ammonire",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Magister puerōs monet.",
+   "ex_it": "Il maestro ammonisce i ragazzi."
+  },
+  {
+   "w": "doceō, docēre",
+   "it": "insegnare",
+   "pos": "v. (2ª)",
+   "note": "regge due accusativi",
+   "ex": "Magister puerōs grammaticam docet.",
+   "ex_it": "Il maestro insegna la grammatica ai ragazzi."
+  },
+  {
+   "w": "timeō, timēre",
+   "it": "temere, avere paura",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Perīculum timēmus.",
+   "ex_it": "Temiamo il pericolo."
+  },
+  {
+   "w": "maneō, manēre",
+   "it": "restare, rimanere",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Domī maneō.",
+   "ex_it": "Resto a casa."
+  },
+  {
+   "w": "moveō, movēre",
+   "it": "muovere, spostare",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Exercitum movet.",
+   "ex_it": "Muove l'esercito."
+  },
+  {
+   "w": "respondeō, respondēre",
+   "it": "rispondere",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Servus dominō respondet.",
+   "ex_it": "Lo schiavo risponde al padrone."
+  },
+  {
+   "w": "iubeō, iubēre",
+   "it": "ordinare, comandare",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Dominus servum venīre iubet.",
+   "ex_it": "Il padrone ordina allo schiavo di venire."
+  },
+  {
+   "w": "dēbeō, dēbēre",
+   "it": "dovere; essere debitore",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Labōrāre dēbēmus.",
+   "ex_it": "Dobbiamo lavorare."
+  },
+  {
+   "w": "terreō, terrēre",
+   "it": "spaventare, atterrire",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Bellum populum terret.",
+   "ex_it": "La guerra spaventa il popolo."
+  },
+  {
+   "w": "taceō, tacēre",
+   "it": "tacere, stare zitto",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Cūr tacēs?",
+   "ex_it": "Perché taci?"
+  },
+  {
+   "w": "sedeō, sedēre",
+   "it": "sedere, stare seduto",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "In hortō sedet.",
+   "ex_it": "Sta seduto nel giardino."
+  },
+  {
+   "w": "studeō, studēre",
+   "it": "studiare; dedicarsi a",
+   "pos": "v. (2ª)",
+   "note": "+ dativo",
+   "ex": "Litterīs studet.",
+   "ex_it": "Si dedica alle lettere (studia)."
+  },
+  {
+   "w": "valeō, valēre",
+   "it": "star bene; valere",
+   "pos": "v. (2ª)",
+   "note": "«valē» = addio, stammi bene",
+   "ex": "Sī valēs, bene est.",
+   "ex_it": "Se stai bene, va bene."
+  },
+  {
+   "w": "pāreō, pārēre",
+   "it": "obbedire",
+   "pos": "v. (2ª)",
+   "note": "+ dativo",
+   "ex": "Līberī parentibus pārent.",
+   "ex_it": "I figli obbediscono ai genitori."
+  },
+  {
+   "w": "placeō, placēre",
+   "it": "piacere",
+   "pos": "v. (2ª)",
+   "note": "+ dativo",
+   "ex": "Fābula mihi placet.",
+   "ex_it": "La storia mi piace."
+  },
+  {
+   "w": "hodiē",
+   "it": "oggi",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Hodiē nōn labōrāmus.",
+   "ex_it": "Oggi non lavoriamo."
+  },
+  {
+   "w": "iterum",
+   "it": "di nuovo, un'altra volta",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Iterum rogat.",
+   "ex_it": "Chiede di nuovo."
+  },
+  {
+   "w": "statim",
+   "it": "subito, immediatamente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Statim respondet.",
+   "ex_it": "Risponde subito."
+  },
+  {
+   "w": "diū",
+   "it": "a lungo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Diū exspectāmus.",
+   "ex_it": "Aspettiamo a lungo."
+  }
+ ],
+ "grammar": {
+  "title": "Il presente indicativo attivo: 1ª e 2ª coniugazione",
+  "text": "Il verbo latino si cita con la 1ª persona (amō = io amo) e con l'infinito (amāre = amare). È l'infinito a rivelare la coniugazione: -āre = 1ª, -ēre (con e lunga) = 2ª, -ere (con e breve) = 3ª, -īre = 4ª.\n\nIl presente si forma dal tema (amā-, monē-) più le desinenze personali, che sono quasi sempre -ō/-m, -s, -t, -mus, -tis, -nt. Queste sei terminazioni ti dicono CHI compie l'azione, anche senza pronome: amō significa già «io amo», amant già «essi amano».\n\nAlla 1ª persona singolare la -ā- del tema si fonde con la -ō (amō, non «amaō»); altrove la vocale tematica resta ben visibile: amā-s, amā-mus. Nella 2ª coniugazione la -ē- resta sempre: moneō, monēs, monet. Leggere il verbo per primo e riconoscerne la persona è il modo più rapido di capire la frase.",
+  "table": {
+   "head": [
+    "Persona",
+    "amāre (1ª)",
+    "monēre (2ª)"
+   ],
+   "rows": [
+    [
+     "io",
+     "amō",
+     "moneō"
+    ],
+    [
+     "tu",
+     "amās",
+     "monēs"
+    ],
+    [
+     "egli / ella",
+     "amat",
+     "monet"
+    ],
+    [
+     "noi",
+     "amāmus",
+     "monēmus"
+    ],
+    [
+     "voi",
+     "amātis",
+     "monētis"
+    ],
+    [
+     "essi / esse",
+     "amant",
+     "monent"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Puella in hortō cantat.",
+    "it": "La ragazza canta nel giardino."
+   },
+   {
+    "t": "Magister puerōs monet et docet.",
+    "it": "Il maestro ammonisce e istruisce i ragazzi."
+   },
+   {
+    "t": "Cūr tacēs? Respondē!",
+    "it": "Perché taci? Rispondi!"
+   },
+   {
+    "t": "Multōs amīcōs habēmus.",
+    "it": "Abbiamo molti amici."
+   },
+   {
+    "t": "Servī dominō pārent et labōrant.",
+    "it": "Gli schiavi obbediscono al padrone e lavorano."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: Quid hodiē facimus?",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Salvē, Mārce! Quid hodiē facis?",
+    "it": "Ciao, Marco! Cosa fai oggi?"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "In hortō labōrō et rosās cūrō.",
+    "it": "Lavoro nel giardino e curo le rose."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Semperne labōrās? Cūr nōn ambulāmus?",
+    "it": "Lavori sempre? Perché non passeggiamo?"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Quia cēnam parāre dēbeō. Amīcōs exspectō.",
+    "it": "Perché devo preparare la cena. Aspetto gli amici."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Tē adiuvō! Duae manūs cēnam parant.",
+    "it": "Ti aiuto! Due mani preparano la cena."
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Grātiās! Fābulam quoque nārrās?",
+    "it": "Grazie! Racconti anche una storia?"
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Ita. Fābula tē dēlectat et docet.",
+    "it": "Sì. La storia ti diletta e ti istruisce."
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Bene! Nunc labōrāmus, posteā cantāmus.",
+    "it": "Bene! Ora lavoriamo, poi cantiamo."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Dum spīrō, spērō.",
+   "it": "Finché respiro, spero."
+  },
+  {
+   "t": "Errāre hūmānum est.",
+   "it": "Sbagliare è umano."
+  },
+  {
+   "t": "Videō et taceō.",
+   "it": "Vedo e taccio."
+  },
+  {
+   "t": "Nōn scholae sed vītae discimus.",
+   "it": "Non per la scuola ma per la vita impariamo."
+  },
+  {
+   "t": "Quī nōn labōrat, nōn manducet.",
+   "it": "Chi non lavora, non mangi."
+  },
+  {
+   "t": "Sī valēs, bene est; ego valeō.",
+   "it": "Se stai bene, bene; io sto bene (formula d'apertura delle lettere)."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Puella rosās amat et aquam portat.»",
+   "a": "La ragazza ama le rose e porta l'acqua."
+  },
+  {
+   "q": "A quale coniugazione appartengono «amāre», «vidēre», «portāre», «monēre»?",
+   "a": "amāre e portāre = 1ª (-āre); vidēre e monēre = 2ª (-ēre)."
+  },
+  {
+   "q": "Coniuga «vidēre» al presente (io, tu, egli, noi, voi, essi).",
+   "a": "videō, vidēs, videt, vidēmus, vidētis, vident."
+  },
+  {
+   "q": "Traduci: «Cūr tacētis? Respondēte!» (chi parla a chi?)",
+   "a": "Perché tacete? Rispondete! — ci si rivolge a più persone (2ª plurale)."
+  },
+  {
+   "q": "Qual è il soggetto di «Magistrum puerī laudant»? Traduci.",
+   "a": "Il soggetto è «puerī» (nominativo plurale): «I ragazzi lodano il maestro»."
+  },
+  {
+   "q": "Traduci in latino: «Abitiamo sull'isola.»",
+   "a": "In īnsulā habitāmus."
+  },
+  {
+   "q": "«amant» e «amat»: che differenza fa l'ultima lettera?",
+   "a": "amat = egli/ella ama (singolare); amant = essi/esse amano (plurale). La desinenza -nt segna la 3ª plurale."
+  },
+  {
+   "q": "Perché «amō» non si scrive «amaō»?",
+   "a": "Perché alla 1ª persona la vocale tematica -ā- si fonde con la desinenza -ō."
+  }
+ ],
+ "tip": "Quando leggi, aggancia subito il verbo e guardane la fine: -t = una persona, -nt = più persone; -mus = noi, -tis = voi. La persona è già nel verbo, prima ancora del soggetto."
+}

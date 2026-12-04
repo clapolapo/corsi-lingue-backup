@@ -1,0 +1,569 @@
+{
+ "n": 5,
+ "title": "Il genitivo: la specificazione",
+ "intro": "Il caso del «di». Il genitivo lega un nome a un altro: «il libro DEL maestro», «la paura DELLA guerra». Serve per il possesso, la specificazione e la parte di un tutto (genitivo partitivo). Riconoscerlo ti fa leggere al volo i legami tra le parole. Qui incontri anche i maschili della 1ª declinazione (poēta, nauta, agricola).",
+ "words": [
+  {
+   "w": "poēta, -ae",
+   "it": "poeta",
+   "pos": "n.m.",
+   "note": "1ª decl. ma maschile",
+   "ex": "Fāma poētae magna est.",
+   "ex_it": "La fama del poeta è grande."
+  },
+  {
+   "w": "nauta, -ae",
+   "it": "marinaio",
+   "pos": "n.m.",
+   "note": "1ª decl. ma maschile",
+   "ex": "Vīta nautae dūra est.",
+   "ex_it": "La vita del marinaio è dura."
+  },
+  {
+   "w": "agricola, -ae",
+   "it": "contadino, agricoltore",
+   "pos": "n.m.",
+   "note": "1ª decl. ma maschile",
+   "ex": "Ager agricolae lātus est.",
+   "ex_it": "Il campo del contadino è ampio."
+  },
+  {
+   "w": "incola, -ae",
+   "it": "abitante",
+   "pos": "n.m.",
+   "note": "1ª decl. ma maschile",
+   "ex": "Incolae īnsulae nautae sunt.",
+   "ex_it": "Gli abitanti dell'isola sono marinai."
+  },
+  {
+   "w": "pīrāta, -ae",
+   "it": "pirata",
+   "pos": "n.m.",
+   "note": "1ª decl. ma maschile",
+   "ex": "Pīrātae nāvēs petunt.",
+   "ex_it": "I pirati assalgono le navi."
+  },
+  {
+   "w": "dea, -ae",
+   "it": "dea",
+   "pos": "n.f.",
+   "note": "dat./abl. pl. deābus",
+   "ex": "Templum deae antīquum est.",
+   "ex_it": "Il tempio della dea è antico."
+  },
+  {
+   "w": "socius, -ī",
+   "it": "alleato, compagno",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Auxilium sociōrum exspectant.",
+   "ex_it": "Aspettano l'aiuto degli alleati."
+  },
+  {
+   "w": "inimīcus, -ī",
+   "it": "nemico (personale)",
+   "pos": "n.m.",
+   "note": "diverso da hostis (nemico pubblico)",
+   "ex": "Verba inimīcī timeō.",
+   "ex_it": "Temo le parole del nemico."
+  },
+  {
+   "w": "vīcīnus, -ī",
+   "it": "vicino (di casa)",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Hortus vīcīnī magnus est.",
+   "ex_it": "Il giardino del vicino è grande."
+  },
+  {
+   "w": "barbarus, -ī",
+   "it": "barbaro, straniero",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Terra barbarōrum vasta est.",
+   "ex_it": "La terra dei barbari è sterminata."
+  },
+  {
+   "w": "captīvus, -ī",
+   "it": "prigioniero",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Vīta captīvī misera est.",
+   "ex_it": "La vita del prigioniero è misera."
+  },
+  {
+   "w": "nūntius, -ī",
+   "it": "messaggero; notizia",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Nūntius rēgis venit.",
+   "ex_it": "Il messaggero del re arriva."
+  },
+  {
+   "w": "legātus, -ī",
+   "it": "legato, ambasciatore",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Verba lēgātī audiunt.",
+   "ex_it": "Ascoltano le parole del legato."
+  },
+  {
+   "w": "medicus, -ī",
+   "it": "medico",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Medicus morbōs cūrat.",
+   "ex_it": "Il medico cura le malattie."
+  },
+  {
+   "w": "minister, -trī",
+   "it": "servitore, ministro",
+   "pos": "n.m.",
+   "note": "in -er: perde la e",
+   "ex": "Minister rēgī servit.",
+   "ex_it": "Il servitore serve il re."
+  },
+  {
+   "w": "discipulus, -ī",
+   "it": "allievo, discepolo",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Discipulī magistrī verba scrībunt.",
+   "ex_it": "Gli allievi scrivono le parole del maestro."
+  },
+  {
+   "w": "superbia, -ae",
+   "it": "superbia, orgoglio",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Superbia rēgis magna est.",
+   "ex_it": "La superbia del re è grande."
+  },
+  {
+   "w": "invidia, -ae",
+   "it": "invidia, odio",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Invidia glōriae comes est.",
+   "ex_it": "L'invidia è compagna della gloria."
+  },
+  {
+   "w": "audācia, -ae",
+   "it": "audacia, temerarietà",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Audācia mīlitum magna est.",
+   "ex_it": "L'audacia dei soldati è grande."
+  },
+  {
+   "w": "cōpia, -ae",
+   "it": "abbondanza; (pl.) truppe",
+   "pos": "n.f.",
+   "note": "cōpiae = le truppe",
+   "ex": "Cōpia aquae in castrīs est.",
+   "ex_it": "C'è abbondanza d'acqua nell'accampamento."
+  },
+  {
+   "w": "inopia, -ae",
+   "it": "scarsità, mancanza",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Inopia cibī mīlitēs vexat.",
+   "ex_it": "La scarsità di cibo tormenta i soldati."
+  },
+  {
+   "w": "iniūria, -ae",
+   "it": "offesa, torto, ingiustizia",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Iniūriam nōn ferō.",
+   "ex_it": "Non sopporto l'offesa."
+  },
+  {
+   "w": "concordia, -ae",
+   "it": "concordia, accordo",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Concordia cīvium patriam servat.",
+   "ex_it": "La concordia dei cittadini salva la patria."
+  },
+  {
+   "w": "discordia, -ae",
+   "it": "discordia",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Discordia rēgna dēlet.",
+   "ex_it": "La discordia distrugge i regni."
+  },
+  {
+   "w": "potentia, -ae",
+   "it": "potenza, potere",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Potentia Rōmae crēscit.",
+   "ex_it": "La potenza di Roma cresce."
+  },
+  {
+   "w": "iūstitia, -ae",
+   "it": "giustizia",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Iūstitia rēgis clāra est.",
+   "ex_it": "La giustizia del re è famosa."
+  },
+  {
+   "w": "prūdentia, -ae",
+   "it": "prudenza, saggezza",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Prūdentia ducis magna est.",
+   "ex_it": "La prudenza del comandante è grande."
+  },
+  {
+   "w": "dīligentia, -ae",
+   "it": "diligenza, cura",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Dīligentia discipulī placet.",
+   "ex_it": "La diligenza dell'allievo piace."
+  },
+  {
+   "w": "disciplīna, -ae",
+   "it": "disciplina, insegnamento",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Disciplīna mīlitum dūra est.",
+   "ex_it": "La disciplina dei soldati è dura."
+  },
+  {
+   "w": "littera, -ae",
+   "it": "lettera (dell'alfabeto); (pl.) lettera, cultura",
+   "pos": "n.f.",
+   "note": "litterae = missiva o letteratura",
+   "ex": "Litterās amīcī legō.",
+   "ex_it": "Leggo la lettera dell'amico."
+  },
+  {
+   "w": "ōrāculum, -ī",
+   "it": "oracolo, responso",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Verba ōrāculī obscūra sunt.",
+   "ex_it": "Le parole dell'oracolo sono oscure."
+  },
+  {
+   "w": "beneficium, -ī",
+   "it": "beneficio, favore",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Beneficium amīcī memorō.",
+   "ex_it": "Ricordo il favore dell'amico."
+  },
+  {
+   "w": "imperium, -ī",
+   "it": "comando, impero",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Imperium populī Rōmānī lātum est.",
+   "ex_it": "L'impero del popolo romano è vasto."
+  },
+  {
+   "w": "auxilium, -ī",
+   "it": "aiuto; (pl.) truppe ausiliarie",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Auxilium sociōrum petit.",
+   "ex_it": "Chiede l'aiuto degli alleati."
+  },
+  {
+   "w": "praemium, -ī",
+   "it": "premio, ricompensa",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Praemium victōriae magnum est.",
+   "ex_it": "Il premio della vittoria è grande."
+  },
+  {
+   "w": "ingenium, -ī",
+   "it": "ingegno, indole",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Ingenium poētae clārum est.",
+   "ex_it": "L'ingegno del poeta è luminoso."
+  },
+  {
+   "w": "vestīgium, -ī",
+   "it": "traccia, orma",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Vestīgia lupī videt.",
+   "ex_it": "Vede le orme del lupo."
+  },
+  {
+   "w": "silentium, -ī",
+   "it": "silenzio",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Silentium noctis grātum est.",
+   "ex_it": "Il silenzio della notte è gradito."
+  },
+  {
+   "w": "spatium, -ī",
+   "it": "spazio, distanza; intervallo",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Spatium viae longum est.",
+   "ex_it": "La distanza della strada è lunga."
+  },
+  {
+   "w": "pretium, -ī",
+   "it": "prezzo, valore",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Pretium vīnī altum est.",
+   "ex_it": "Il prezzo del vino è alto."
+  },
+  {
+   "w": "vitium, -ī",
+   "it": "vizio, difetto",
+   "pos": "n.n.",
+   "note": "neutro; contrario di virtus",
+   "ex": "Vitium animī turpe est.",
+   "ex_it": "Il vizio dell'animo è vergognoso."
+  },
+  {
+   "w": "plēnus (+ gen.)",
+   "it": "pieno (di)",
+   "pos": "agg.",
+   "note": "regge il genitivo o l'ablativo",
+   "ex": "Templum plēnum hominum est.",
+   "ex_it": "Il tempio è pieno di gente."
+  },
+  {
+   "w": "cupidus (+ gen.)",
+   "it": "desideroso (di), avido",
+   "pos": "agg.",
+   "note": "regge il genitivo",
+   "ex": "Cupidus glōriae est.",
+   "ex_it": "È desideroso di gloria."
+  },
+  {
+   "w": "perītus (+ gen.)",
+   "it": "esperto (di)",
+   "pos": "agg.",
+   "note": "regge il genitivo",
+   "ex": "Perītus bellī est.",
+   "ex_it": "È esperto di guerra."
+  },
+  {
+   "w": "memor (+ gen.)",
+   "it": "memore (di)",
+   "pos": "agg.",
+   "note": "regge il genitivo",
+   "ex": "Memor beneficiī sum.",
+   "ex_it": "Sono memore del favore."
+  },
+  {
+   "w": "pars magna (+ gen.)",
+   "it": "gran parte (di)",
+   "pos": "loc.",
+   "note": "genitivo partitivo: la parte di un tutto",
+   "ex": "Magna pars mīlitum fugit.",
+   "ex_it": "Gran parte dei soldati fugge."
+  },
+  {
+   "w": "frūmentum, -ī",
+   "it": "frumento, grano",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Cōpia frūmentī satis est.",
+   "ex_it": "La scorta di grano basta."
+  },
+  {
+   "w": "lātus, -a, -um",
+   "it": "largo, ampio, esteso",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Imperium lātum est.",
+   "ex_it": "L'impero è esteso."
+  },
+  {
+   "w": "vērus, -a, -um",
+   "it": "vero, autentico",
+   "pos": "agg.",
+   "note": "«vērum dīcere» = dire il vero",
+   "ex": "Verba vēra sunt.",
+   "ex_it": "Le parole sono vere."
+  },
+  {
+   "w": "satis",
+   "it": "abbastanza, a sufficienza",
+   "pos": "avv.",
+   "note": "spesso + genitivo partitivo",
+   "ex": "Satis pecūniae habet.",
+   "ex_it": "Ha abbastanza denaro."
+  }
+ ],
+ "grammar": {
+  "title": "Il genitivo: possesso, specificazione, partitivo",
+  "text": "Il genitivo è il caso del complemento di specificazione: traduce quasi sempre l'italiano «di». Lega un nome a un altro e ne precisa il significato.\n\nTre usi da riconoscere leggendo. 1) Possesso e appartenenza: «liber magistrī» = il libro del maestro. 2) Specificazione: «amor patriae» = l'amore della (per la) patria, «timor bellī» = la paura della guerra. 3) Genitivo partitivo: indica il tutto di cui si prende una parte: «magna pars mīlitum» = gran parte dei soldati, «multum aquae» = molta (quantità) d'acqua.\n\nLe desinenze: 1ª declinazione -ae (sing.) / -ārum (plur.); 2ª declinazione -ī (sing.) / -ōrum (plur.). Attenzione: -ae della 1ª è anche dativo singolare e nominativo plurale; -ī della 2ª è anche nominativo plurale. È il senso della frase a chiarire quale caso sia. Alcuni aggettivi (plēnus, cupidus, perītus, memor) reggono il genitivo.",
+  "table": {
+   "head": [
+    "",
+    "1ª (rosa)",
+    "2ª m. (amīcus)",
+    "2ª n. (bellum)"
+   ],
+   "rows": [
+    [
+     "Genitivo sing.",
+     "rosae",
+     "amīcī",
+     "bellī"
+    ],
+    [
+     "Genitivo plur.",
+     "rosārum",
+     "amīcōrum",
+     "bellōrum"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Liber magistrī bonus est.",
+    "it": "Il libro del maestro è buono."
+   },
+   {
+    "t": "Timor bellī populum movet.",
+    "it": "La paura della guerra agita il popolo."
+   },
+   {
+    "t": "Magna pars mīlitum in castrīs manet.",
+    "it": "Gran parte dei soldati resta nell'accampamento."
+   },
+   {
+    "t": "Verba poētārum legimus.",
+    "it": "Leggiamo le parole dei poeti."
+   },
+   {
+    "t": "Cupidus glōriae, perīculum nōn timet.",
+    "it": "Avido di gloria, non teme il pericolo."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: epistula amīcī",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Litterās amīcī habeō. Audī verba epistulae.",
+    "it": "Ho la lettera dell'amico. Ascolta le parole della lettera."
+   },
+   {
+    "s": "B",
+    "name": "Iūlia",
+    "t": "Dē quā rē scrībit? Dē bellō?",
+    "it": "Di che cosa scrive? Della guerra?"
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Ita. Scrībit dē audāciā mīlitum nostrōrum.",
+    "it": "Sì. Scrive dell'audacia dei nostri soldati."
+   },
+   {
+    "s": "B",
+    "name": "Iūlia",
+    "t": "Et dē inopiā cibī? Timor fāmae magnus est.",
+    "it": "E della scarsità di cibo? La paura della carestia è grande."
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Cōpia frūmentī satis est, scrībit.",
+    "it": "La scorta di frumento basta, scrive."
+   },
+   {
+    "s": "B",
+    "name": "Iūlia",
+    "t": "Bene. Concordia cīvium patriam servat.",
+    "it": "Bene. La concordia dei cittadini salva la patria."
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Vērum dīcis. Memorēs beneficiī sumus.",
+    "it": "Dici il vero. Siamo memori del favore."
+   },
+   {
+    "s": "B",
+    "name": "Iūlia",
+    "t": "Respondēre dēbēmus. Da mihi chartam!",
+    "it": "Dobbiamo rispondere. Dammi un foglio!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Vōx populī, vōx Deī.",
+   "it": "Voce di popolo, voce di Dio."
+  },
+  {
+   "t": "Amor patriae.",
+   "it": "L'amore per la patria."
+  },
+  {
+   "t": "Aquila nōn capit muscās.",
+   "it": "L'aquila non cattura mosche (genitivo del tutto sottinteso; chi è grande non bada a sciocchezze)."
+  },
+  {
+   "t": "Tempus fugit.",
+   "it": "Il tempo fugge."
+  },
+  {
+   "t": "Dux fēmina factī.",
+   "it": "Una donna fu guida dell'impresa."
+  },
+  {
+   "t": "Pater familiās.",
+   "it": "Il capofamiglia (genitivo arcaico)."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Fāma poētae per Italiam volat.»",
+   "a": "La fama del poeta vola per l'Italia."
+  },
+  {
+   "q": "Che complemento è «bellī» in «timor bellī»? Come lo traduci?",
+   "a": "Genitivo di specificazione: «la paura della guerra»."
+  },
+  {
+   "q": "Metti al genitivo singolare e plurale: amīcus, rosa.",
+   "a": "amīcī / amīcōrum; rosae / rosārum."
+  },
+  {
+   "q": "Traduci: «Magna pars oppidī ārdet.» (che tipo di genitivo?)",
+   "a": "Gran parte della città brucia. È un genitivo partitivo (la parte di un tutto)."
+  },
+  {
+   "q": "Perché «poēta», «nauta», «agricola» sono maschili pur essendo in -a?",
+   "a": "Sono nomi di mestiere/ruolo propri di uomini: seguono la 1ª declinazione ma sono maschili. L'aggettivo si accorda al maschile (nauta bonus)."
+  },
+  {
+   "q": "Traduci in latino: «Gli allievi del maestro.»",
+   "a": "Discipulī magistrī."
+  },
+  {
+   "q": "In «verba poētārum», qual è il genitivo e che numero ha?",
+   "a": "«poētārum», genitivo plurale (dei poeti)."
+  },
+  {
+   "q": "«cupidus glōriae»: perché «glōriae» è al genitivo?",
+   "a": "Perché l'aggettivo «cupidus» (desideroso) regge il genitivo: «desideroso di gloria»."
+  }
+ ],
+ "tip": "Quando due nomi si toccano e uno finisce in -ae, -ārum, -ī, -ōrum, prova a metterci «di»: nove volte su dieci è un genitivo di specificazione. Ricorda che -ae e -ī sono ambigui: lascia decidere il senso."
+}

@@ -1,0 +1,579 @@
+{
+ "n": 10,
+ "title": "L'imperfetto: lo sfondo del racconto",
+ "intro": "Il primo tempo del passato. L'imperfetto descrive ciò che durava, si ripeteva o faceva da sfondo: «abitavamo», «mentre leggeva», «era notte». Si riconosce facilmente perché tutte le coniugazioni usano la stessa spia: la sillaba -bā-. Qui anche il vocabolario del tempo e delle età della vita.",
+ "words": [
+  {
+   "w": "ōlim",
+   "it": "un tempo, una volta; un giorno",
+   "pos": "avv.",
+   "note": "apre spesso i racconti",
+   "ex": "Ōlim rēx iūstus erat.",
+   "ex_it": "Un tempo c'era un re giusto."
+  },
+  {
+   "w": "quondam",
+   "it": "una volta, un tempo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Quondam hīc silva erat.",
+   "ex_it": "Una volta qui c'era un bosco."
+  },
+  {
+   "w": "tum",
+   "it": "allora, in quel momento; poi",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Tum omnēs tacēbant.",
+   "ex_it": "Allora tutti tacevano."
+  },
+  {
+   "w": "tunc",
+   "it": "allora, in quel tempo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Tunc in urbe habitābāmus.",
+   "ex_it": "Allora abitavamo in città."
+  },
+  {
+   "w": "deinde",
+   "it": "poi, in seguito",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Deinde ad flūmen vēnērunt.",
+   "ex_it": "Poi giunsero al fiume."
+  },
+  {
+   "w": "posteā",
+   "it": "dopo, in seguito",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Posteā omnia mūtāta sunt.",
+   "ex_it": "In seguito tutto cambiò."
+  },
+  {
+   "w": "prīmum",
+   "it": "dapprima, per la prima volta",
+   "pos": "avv.",
+   "note": "«cum prīmum» = appena",
+   "ex": "Prīmum dubitābat.",
+   "ex_it": "Dapprima esitava."
+  },
+  {
+   "w": "dēnique",
+   "it": "infine, insomma",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Dēnique pāx facta est.",
+   "ex_it": "Infine fu fatta la pace."
+  },
+  {
+   "w": "tandem",
+   "it": "finalmente, alla fine",
+   "pos": "avv.",
+   "note": "nelle domande: «ma insomma»",
+   "ex": "Tandem advēnit.",
+   "ex_it": "Finalmente arrivò."
+  },
+  {
+   "w": "interim",
+   "it": "nel frattempo, intanto",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Interim hostēs appropinquābant.",
+   "ex_it": "Nel frattempo i nemici si avvicinavano."
+  },
+  {
+   "w": "intereā",
+   "it": "frattanto, intanto",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Intereā mīlitēs quiēscēbant.",
+   "ex_it": "Frattanto i soldati riposavano."
+  },
+  {
+   "w": "cotīdiē",
+   "it": "ogni giorno, quotidianamente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Cotīdiē labōrābat.",
+   "ex_it": "Lavorava ogni giorno."
+  },
+  {
+   "w": "nōndum",
+   "it": "non ancora",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Nōndum vēnerat.",
+   "ex_it": "Non era ancora arrivato."
+  },
+  {
+   "w": "adhūc",
+   "it": "ancora, finora",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Adhūc dormiēbat.",
+   "ex_it": "Dormiva ancora."
+  },
+  {
+   "w": "mox",
+   "it": "presto, fra poco; poi",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Mox nox erit.",
+   "ex_it": "Presto sarà notte."
+  },
+  {
+   "w": "subitō",
+   "it": "all'improvviso, d'un tratto",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Subitō clāmor ortus est.",
+   "ex_it": "All'improvviso si levò un grido."
+  },
+  {
+   "w": "repente",
+   "it": "improvvisamente, di colpo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Repente hostēs appāruērunt.",
+   "ex_it": "Improvvisamente comparvero i nemici."
+  },
+  {
+   "w": "numquam",
+   "it": "mai, non mai",
+   "pos": "avv.",
+   "note": "contrario di semper",
+   "ex": "Numquam mentiēbātur.",
+   "ex_it": "Non mentiva mai."
+  },
+  {
+   "w": "rārō",
+   "it": "raramente, di rado",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Rārō errābat.",
+   "ex_it": "Sbagliava di rado."
+  },
+  {
+   "w": "identidem",
+   "it": "ripetutamente, di continuo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Identidem nōmen vocābat.",
+   "ex_it": "Chiamava di continuo il nome."
+  },
+  {
+   "w": "paulātim",
+   "it": "a poco a poco, gradualmente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Paulātim urbs crēscēbat.",
+   "ex_it": "A poco a poco la città cresceva."
+  },
+  {
+   "w": "prīdiē",
+   "it": "il giorno prima",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Prīdiē advēnerat.",
+   "ex_it": "Era arrivato il giorno prima."
+  },
+  {
+   "w": "aliquandō",
+   "it": "qualche volta; una volta o l'altra",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Aliquandō rīdēbat.",
+   "ex_it": "Qualche volta rideva."
+  },
+  {
+   "w": "fleō, flēre",
+   "it": "piangere",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Māter flēbat.",
+   "ex_it": "La madre piangeva."
+  },
+  {
+   "w": "rīdeō, rīdēre",
+   "it": "ridere; deridere",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Puerī rīdēbant.",
+   "ex_it": "I ragazzi ridevano."
+  },
+  {
+   "w": "gaudeō, gaudēre",
+   "it": "gioire, rallegrarsi",
+   "pos": "v. (2ª)",
+   "note": "semideponente (perf. gāvīsus sum)",
+   "ex": "Omnēs gaudēbant.",
+   "ex_it": "Tutti gioivano."
+  },
+  {
+   "w": "iaceō, iacēre",
+   "it": "giacere, essere disteso",
+   "pos": "v. (2ª)",
+   "note": "non confondere con iaciō (gettare)",
+   "ex": "Mīles vulnerātus iacēbat.",
+   "ex_it": "Il soldato ferito giaceva."
+  },
+  {
+   "w": "lūceō, lūcēre",
+   "it": "splendere, brillare, far luce",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Lūna lūcēbat.",
+   "ex_it": "La luna splendeva."
+  },
+  {
+   "w": "ārdeō, ārdēre",
+   "it": "bruciare, ardere; essere acceso",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Urbs ārdēbat.",
+   "ex_it": "La città bruciava."
+  },
+  {
+   "w": "lateō, latēre",
+   "it": "nascondersi, essere nascosto",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Hostis in silvā latēbat.",
+   "ex_it": "Il nemico si nascondeva nel bosco."
+  },
+  {
+   "w": "careō, carēre",
+   "it": "mancare di, essere privo di",
+   "pos": "v. (2ª)",
+   "note": "+ ablativo",
+   "ex": "Cibō carēbant.",
+   "ex_it": "Erano privi di cibo."
+  },
+  {
+   "w": "egeō, egēre",
+   "it": "aver bisogno, essere povero",
+   "pos": "v. (2ª)",
+   "note": "+ abl. o gen.",
+   "ex": "Auxiliō egēbant.",
+   "ex_it": "Avevano bisogno di aiuto."
+  },
+  {
+   "w": "splendeō, splendēre",
+   "it": "risplendere, brillare",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Arma splendēbant.",
+   "ex_it": "Le armi brillavano."
+  },
+  {
+   "w": "cōgitō, cōgitāre",
+   "it": "pensare, riflettere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Dē vītā cōgitābat.",
+   "ex_it": "Pensava alla vita."
+  },
+  {
+   "w": "dēsīderō, dēsīderāre",
+   "it": "desiderare, rimpiangere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Patriam dēsīderābant.",
+   "ex_it": "Rimpiangevano la patria."
+  },
+  {
+   "w": "properō, properāre",
+   "it": "affrettarsi, aver fretta",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Domum properābat.",
+   "ex_it": "Si affrettava verso casa."
+  },
+  {
+   "w": "līberō, līberāre",
+   "it": "liberare",
+   "pos": "v. (1ª)",
+   "note": "+ abl. (da ciò che libera)",
+   "ex": "Cīvēs metū līberābat.",
+   "ex_it": "Liberava i cittadini dalla paura."
+  },
+  {
+   "w": "vāstō, vāstāre",
+   "it": "devastare, saccheggiare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Hostēs agrōs vāstābant.",
+   "ex_it": "I nemici devastavano i campi."
+  },
+  {
+   "w": "oppugnō, oppugnāre",
+   "it": "assalire, assediare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Urbem oppugnābant.",
+   "ex_it": "Assediavano la città."
+  },
+  {
+   "w": "condō, condere",
+   "it": "fondare; nascondere; comporre",
+   "pos": "v. (3ª)",
+   "note": "«urbem condere» = fondare una città",
+   "ex": "Rōmulus urbem condēbat.",
+   "ex_it": "Romolo fondava la città."
+  },
+  {
+   "w": "avus, -ī",
+   "it": "nonno; antenato",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Avus fābulās nārrābat.",
+   "ex_it": "Il nonno raccontava storie."
+  },
+  {
+   "w": "avia, -ae",
+   "it": "nonna",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Avia nepōtēs amābat.",
+   "ex_it": "La nonna amava i nipoti."
+  },
+  {
+   "w": "familia, -ae",
+   "it": "famiglia; servitù di casa",
+   "pos": "n.f.",
+   "note": "in origine la casa con i servi",
+   "ex": "Familia magna erat.",
+   "ex_it": "La famiglia era grande."
+  },
+  {
+   "w": "līberī, -ōrum",
+   "it": "figli",
+   "pos": "n.m. (pl.)",
+   "note": "solo plurale; i figli come «liberi»",
+   "ex": "Līberī parentēs amābant.",
+   "ex_it": "I figli amavano i genitori."
+  },
+  {
+   "w": "pueritia, -ae",
+   "it": "fanciullezza, infanzia",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "In pueritiā lūdēbat.",
+   "ex_it": "Nell'infanzia giocava."
+  },
+  {
+   "w": "iuventūs, iuventūtis",
+   "it": "gioventù, i giovani",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Iuventūs audāx erat.",
+   "ex_it": "La gioventù era audace."
+  },
+  {
+   "w": "senectūs, senectūtis",
+   "it": "vecchiaia",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Senectūs sapientiam dat.",
+   "ex_it": "La vecchiaia dà saggezza."
+  },
+  {
+   "w": "fātum, -ī",
+   "it": "destino, fato",
+   "pos": "n.n.",
+   "note": "neutro; da fārī (dire)",
+   "ex": "Fātum omnēs regit.",
+   "ex_it": "Il destino governa tutti."
+  },
+  {
+   "w": "saeculum, -ī",
+   "it": "secolo; generazione, epoca",
+   "pos": "n.n.",
+   "note": "neutro",
+   "ex": "Nostrō saeculō multa mūtantur.",
+   "ex_it": "Nel nostro secolo molte cose cambiano."
+  },
+  {
+   "w": "aevum, -ī",
+   "it": "tempo, età, eternità",
+   "pos": "n.n.",
+   "note": "neutro; «in aevum» = per sempre",
+   "ex": "Aureum aevum erat.",
+   "ex_it": "Era un'età dell'oro."
+  }
+ ],
+ "grammar": {
+  "title": "L'imperfetto indicativo: l'azione che durava",
+  "text": "L'imperfetto è il tempo dello sfondo nel passato. Lo usi per ciò che durava («abitavamo»), si ripeteva abitualmente («ogni giorno leggeva») o faceva da cornice a un altro evento («mentre dormiva, arrivò il nemico»). In italiano è di solito l'imperfetto.\n\nLa sua spia è inconfondibile: la sillaba -bā-, uguale per tutte e quattro le coniugazioni. Al tema si aggiunge -bā- più le desinenze -m, -s, -t, -mus, -tis, -nt: amā-ba-m, monē-ba-m, dūcē-ba-m, audiē-ba-m. Nella 3ª e 4ª (e nei verbi in -iō) prima di -bā- compare una -ē-/-iē-: regēbam, capiēbam, audiēbam.\n\nIl verbo «sum» è irregolare anche qui: eram, erās, erat, erāmus, erātis, erant. Quando leggi un testo narrativo, i verbi in -bam/-bat ti segnalano la descrizione e lo sfondo; i fatti puntuali verranno invece dal perfetto (lezione 12).",
+  "table": {
+   "head": [
+    "Coniugazione",
+    "Imperfetto (io)"
+   ],
+   "rows": [
+    [
+     "1ª  amāre",
+     "amābam"
+    ],
+    [
+     "2ª  monēre",
+     "monēbam"
+    ],
+    [
+     "3ª  dūcere",
+     "dūcēbam"
+    ],
+    [
+     "3ª -iō  capere",
+     "capiēbam"
+    ],
+    [
+     "4ª  audīre",
+     "audiēbam"
+    ],
+    [
+     "sum  (essere)",
+     "eram"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Ōlim rēx iūstus populum regēbat.",
+    "it": "Un tempo un re giusto governava il popolo."
+   },
+   {
+    "t": "Dum puer eram, patrem semper audiēbam.",
+    "it": "Quando ero bambino, ascoltavo sempre mio padre."
+   },
+   {
+    "t": "Nox erat et lūna clāra lūcēbat.",
+    "it": "Era notte e la luna chiara splendeva."
+   },
+   {
+    "t": "Mīlitēs fortiter pugnābant, sed hostēs vincēbant.",
+    "it": "I soldati combattevano con valore, ma i nemici vincevano."
+   },
+   {
+    "t": "Cotīdiē ad flūmen veniēbāmus.",
+    "it": "Ogni giorno venivamo al fiume."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: avus nārrat",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Ave, ave! Quālis erat vīta tua in pueritiā?",
+    "it": "Nonno, nonno! Com'era la tua vita da bambino?"
+   },
+   {
+    "s": "B",
+    "name": "Avus",
+    "t": "Tunc rūre habitābāmus. Familia magna erat.",
+    "it": "Allora abitavamo in campagna. La famiglia era grande."
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Quid cotīdiē faciēbātis?",
+    "it": "Cosa facevate ogni giorno?"
+   },
+   {
+    "s": "B",
+    "name": "Avus",
+    "t": "In agrīs labōrābāmus; vespere avia fābulās nārrābat.",
+    "it": "Lavoravamo nei campi; di sera la nonna raccontava storie."
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Nōnne lūdēbātis?",
+    "it": "Non giocavate?"
+   },
+   {
+    "s": "B",
+    "name": "Avus",
+    "t": "Rārō. Sed laetī erāmus; nihil nōbīs deerat.",
+    "it": "Di rado. Ma eravamo felici; non ci mancava nulla."
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Dēsīderāsne illa tempora?",
+    "it": "Rimpiangi quei tempi?"
+   },
+   {
+    "s": "B",
+    "name": "Avus",
+    "t": "Aliquandō. Sed senectūs quoque sua bona habet.",
+    "it": "Qualche volta. Ma anche la vecchiaia ha i suoi beni."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Ōlim meminisse iuvābit.",
+   "it": "Un giorno farà piacere ricordare."
+  },
+  {
+   "t": "Sīc erat in fātīs.",
+   "it": "Così era nel destino."
+  },
+  {
+   "t": "Ō tempora, ō mōrēs!",
+   "it": "O tempi, o costumi!"
+  },
+  {
+   "t": "Tempora mūtantur, et nōs mūtāmur in illīs.",
+   "it": "I tempi cambiano, e noi cambiamo in essi."
+  },
+  {
+   "t": "Flūctuat nec mergitur.",
+   "it": "È sballottata (dalle onde) ma non affonda."
+  },
+  {
+   "t": "Dum spīrābam, spērābam.",
+   "it": "Finché respiravo, speravo."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Qual è la «spia» dell'imperfetto, uguale in tutte le coniugazioni?",
+   "a": "La sillaba -bā- (amābam, monēbam, dūcēbam, audiēbam)."
+  },
+  {
+   "q": "Coniuga «habēre» all'imperfetto (io, tu, egli, noi, voi, essi).",
+   "a": "habēbam, habēbās, habēbat, habēbāmus, habēbātis, habēbant."
+  },
+  {
+   "q": "Traduci: «Ōlim in silvā habitābāmus et beātī erāmus.»",
+   "a": "Un tempo abitavamo nel bosco ed eravamo felici."
+  },
+  {
+   "q": "Che differenza di senso tra «scrībit» e «scrībēbat»?",
+   "a": "«scrībit» = scrive (presente); «scrībēbat» = scriveva (azione durativa o abituale nel passato)."
+  },
+  {
+   "q": "Coniuga «esse» all'imperfetto.",
+   "a": "eram, erās, erat, erāmus, erātis, erant."
+  },
+  {
+   "q": "Traduci in latino: «I ragazzi ridevano e cantavano.»",
+   "a": "Puerī rīdēbant et cantābant."
+  },
+  {
+   "q": "In un racconto, a cosa serve l'imperfetto rispetto ai fatti principali?",
+   "a": "A dare lo sfondo, la descrizione e le azioni durature/ripetute; i fatti puntuali vanno al perfetto."
+  },
+  {
+   "q": "Perché la 4ª fa «audiēbam» e non «audībam»?",
+   "a": "Perché nella 3ª e 4ª (e nei verbi in -iō) prima di -bā- si inserisce -ē-/-iē-: audi-ē-bam."
+  }
+ ],
+ "tip": "Leggendo una narrazione, tratta i verbi in -bam/-bat come la «cinepresa che indugia»: descrivono lo scenario. Appena vedi un perfetto, è successo qualcosa. Così distingui lo sfondo dagli eventi."
+}

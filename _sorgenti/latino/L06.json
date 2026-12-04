@@ -1,0 +1,569 @@
+{
+ "n": 6,
+ "title": "Il dativo: termine e possesso",
+ "intro": "Il caso del «a/per». Il dativo indica a chi o per chi avviene qualcosa: il complemento di termine («dà il libro AL ragazzo»). Due usi tipici da leggere: i verbi che reggono il dativo (parēre, servīre, placēre, crēdere…) e il dativo di possesso con «sum» («est mihi liber» = ho un libro).",
+ "words": [
+  {
+   "w": "mihi",
+   "it": "a me, mi",
+   "pos": "pron. (dat.)",
+   "note": "dativo di «ego»",
+   "ex": "Liber mihi placet.",
+   "ex_it": "Il libro mi piace."
+  },
+  {
+   "w": "tibi",
+   "it": "a te, ti",
+   "pos": "pron. (dat.)",
+   "note": "dativo di «tū»",
+   "ex": "Grātiās tibi agō.",
+   "ex_it": "Ti ringrazio."
+  },
+  {
+   "w": "nōbīs",
+   "it": "a noi, ci",
+   "pos": "pron. (dat.)",
+   "note": "dativo di «nōs»",
+   "ex": "Deus nōbīs favet.",
+   "ex_it": "Dio ci è favorevole."
+  },
+  {
+   "w": "vōbīs",
+   "it": "a voi, vi",
+   "pos": "pron. (dat.)",
+   "note": "dativo di «vōs»",
+   "ex": "Haec vōbīs dīcō.",
+   "ex_it": "Dico questo a voi."
+  },
+  {
+   "w": "sibi",
+   "it": "a sé, si",
+   "pos": "pron. (dat.)",
+   "note": "dativo riflessivo",
+   "ex": "Sibi soli vīvit.",
+   "ex_it": "Vive solo per sé."
+  },
+  {
+   "w": "serviō, servīre",
+   "it": "servire, essere schiavo",
+   "pos": "v. (4ª)",
+   "note": "+ dativo",
+   "ex": "Servus dominō servit.",
+   "ex_it": "Lo schiavo serve il padrone."
+  },
+  {
+   "w": "noceō, nocēre",
+   "it": "nuocere, danneggiare",
+   "pos": "v. (2ª)",
+   "note": "+ dativo",
+   "ex": "Vīnum multum corporī nocet.",
+   "ex_it": "Troppo vino nuoce al corpo."
+  },
+  {
+   "w": "faveō, favēre",
+   "it": "favorire, essere benevolo",
+   "pos": "v. (2ª)",
+   "note": "+ dativo",
+   "ex": "Fortūna audācibus favet.",
+   "ex_it": "La fortuna favorisce gli audaci."
+  },
+  {
+   "w": "crēdō, crēdere",
+   "it": "credere, affidare",
+   "pos": "v. (3ª)",
+   "note": "+ dativo (alla persona)",
+   "ex": "Amīcō crēdō.",
+   "ex_it": "Credo all'amico."
+  },
+  {
+   "w": "ignōscō, ignōscere",
+   "it": "perdonare",
+   "pos": "v. (3ª)",
+   "note": "+ dativo",
+   "ex": "Errantibus ignōscimus.",
+   "ex_it": "Perdoniamo chi sbaglia."
+  },
+  {
+   "w": "parcō, parcere",
+   "it": "risparmiare, aver riguardo",
+   "pos": "v. (3ª)",
+   "note": "+ dativo",
+   "ex": "Victīs parcere dēbēmus.",
+   "ex_it": "Dobbiamo risparmiare i vinti."
+  },
+  {
+   "w": "persuādeō, persuādēre",
+   "it": "persuadere, convincere",
+   "pos": "v. (2ª)",
+   "note": "+ dativo",
+   "ex": "Amīcīs persuādet.",
+   "ex_it": "Convince gli amici."
+  },
+  {
+   "w": "imperō, imperāre",
+   "it": "comandare, ordinare",
+   "pos": "v. (1ª)",
+   "note": "+ dativo (alla persona)",
+   "ex": "Dux mīlitibus imperat.",
+   "ex_it": "Il comandante comanda ai soldati."
+  },
+  {
+   "w": "respondeō (+ dat.)",
+   "it": "rispondere (a qcn.)",
+   "pos": "v. (2ª)",
+   "note": "la persona va in dativo",
+   "ex": "Rēgī respondet.",
+   "ex_it": "Risponde al re."
+  },
+  {
+   "w": "dōnum dō (+ dat.)",
+   "it": "dare un dono (a)",
+   "pos": "loc.",
+   "note": "dare regge dat. della persona",
+   "ex": "Puerō dōnum dō.",
+   "ex_it": "Do un dono al ragazzo."
+  },
+  {
+   "w": "nūbō, nūbere",
+   "it": "sposarsi (di donna)",
+   "pos": "v. (3ª)",
+   "note": "+ dativo (dell'uomo)",
+   "ex": "Puella virō nūbit.",
+   "ex_it": "La ragazza sposa l'uomo."
+  },
+  {
+   "w": "studeō (+ dat.)",
+   "it": "dedicarsi a, mirare a",
+   "pos": "v. (2ª)",
+   "note": "la cosa va in dativo",
+   "ex": "Pācī studet.",
+   "ex_it": "Mira alla pace."
+  },
+  {
+   "w": "cārus, -a, -um (+ dat.)",
+   "it": "caro, gradito (a)",
+   "pos": "agg.",
+   "note": "regge il dativo",
+   "ex": "Fīlius patrī cārus est.",
+   "ex_it": "Il figlio è caro al padre."
+  },
+  {
+   "w": "ūtilis (+ dat.)",
+   "it": "utile (a)",
+   "pos": "agg.",
+   "note": "regge il dativo",
+   "ex": "Cōnsilium nōbīs ūtile est.",
+   "ex_it": "Il consiglio è utile a noi."
+  },
+  {
+   "w": "proximus (+ dat.)",
+   "it": "vicinissimo (a)",
+   "pos": "agg.",
+   "note": "regge il dativo",
+   "ex": "Vīcus urbī proximus est.",
+   "ex_it": "Il villaggio è vicinissimo alla città."
+  },
+  {
+   "w": "amīcus (+ dat.)",
+   "it": "amico, benevolo (verso)",
+   "pos": "agg.",
+   "note": "come aggettivo regge il dativo",
+   "ex": "Vir populō amīcus est.",
+   "ex_it": "L'uomo è benevolo verso il popolo."
+  },
+  {
+   "w": "inimīcus (+ dat.)",
+   "it": "nemico, ostile (a)",
+   "pos": "agg.",
+   "note": "regge il dativo",
+   "ex": "Superbia omnibus inimīca est.",
+   "ex_it": "La superbia è ostile a tutti."
+  },
+  {
+   "w": "pār (+ dat.)",
+   "it": "pari, uguale (a)",
+   "pos": "agg.",
+   "note": "regge il dativo",
+   "ex": "Nēmō eī pār est.",
+   "ex_it": "Nessuno è pari a lui."
+  },
+  {
+   "w": "similis (+ dat.)",
+   "it": "simile (a)",
+   "pos": "agg.",
+   "note": "regge il dativo",
+   "ex": "Fīlius patrī similis est.",
+   "ex_it": "Il figlio è simile al padre."
+  },
+  {
+   "w": "grātus (+ dat.)",
+   "it": "gradito, riconoscente (a)",
+   "pos": "agg.",
+   "note": "regge il dativo",
+   "ex": "Dōnum mihi grātum est.",
+   "ex_it": "Il dono mi è gradito."
+  },
+  {
+   "w": "vīcus, -ī",
+   "it": "villaggio, quartiere",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Vīcus parvus est.",
+   "ex_it": "Il villaggio è piccolo."
+  },
+  {
+   "w": "convīva, -ae",
+   "it": "convitato, commensale",
+   "pos": "n.m.",
+   "note": "1ª decl. ma maschile",
+   "ex": "Convīvae in trīclīniō sedent.",
+   "ex_it": "I commensali siedono nella sala da pranzo."
+  },
+  {
+   "w": "dōnō, dōnāre",
+   "it": "donare, regalare",
+   "pos": "v. (1ª)",
+   "note": "doppia costruzione: dōnāre alqd alci / alqm alqā rē",
+   "ex": "Amīcō librum dōnō.",
+   "ex_it": "Regalo un libro all'amico."
+  },
+  {
+   "w": "mōnstrō (+ dat.)",
+   "it": "mostrare (a qcn.)",
+   "pos": "v. (1ª)",
+   "note": "la persona in dativo",
+   "ex": "Viam mihi mōnstrat.",
+   "ex_it": "Mi mostra la strada."
+  },
+  {
+   "w": "nārrō (+ dat.)",
+   "it": "raccontare (a)",
+   "pos": "v. (1ª)",
+   "note": "la persona in dativo",
+   "ex": "Puerīs fābulam nārrat.",
+   "ex_it": "Racconta una favola ai bambini."
+  },
+  {
+   "w": "praebeō, praebēre",
+   "it": "offrire, fornire",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Hospitibus cibum praebet.",
+   "ex_it": "Offre cibo agli ospiti."
+  },
+  {
+   "w": "prōsum, prōdesse",
+   "it": "giovare, essere utile",
+   "pos": "v. irr.",
+   "note": "+ dativo; composto di sum",
+   "ex": "Studium tibi prōdest.",
+   "ex_it": "Lo studio ti giova."
+  },
+  {
+   "w": "obsum, obesse",
+   "it": "nuocere, ostacolare",
+   "pos": "v. irr.",
+   "note": "+ dativo; composto di sum",
+   "ex": "Ignāvia hominī obest.",
+   "ex_it": "La pigrizia nuoce all'uomo."
+  },
+  {
+   "w": "est mihi (+ nom.)",
+   "it": "ho (dativo di possesso)",
+   "pos": "loc.",
+   "note": "ciò che si possiede va al nominativo",
+   "ex": "Est mihi liber novus.",
+   "ex_it": "Ho un libro nuovo."
+  },
+  {
+   "w": "nōmen est (+ dat.)",
+   "it": "si chiama (ho nome)",
+   "pos": "loc.",
+   "note": "il nome e la persona vanno in dativo",
+   "ex": "Puerō nōmen est Mārcus.",
+   "ex_it": "Il bambino si chiama Marco."
+  },
+  {
+   "w": "beneficium dō (+ dat.)",
+   "it": "faccio un favore (a)",
+   "pos": "loc.",
+   "note": "dativo di vantaggio",
+   "ex": "Amīcīs beneficia damus.",
+   "ex_it": "Facciamo favori agli amici."
+  },
+  {
+   "w": "ignāvia, -ae",
+   "it": "pigrizia, viltà",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Ignāvia turpis est.",
+   "ex_it": "La pigrizia è vergognosa."
+  },
+  {
+   "w": "glōria (+ dat.)",
+   "it": "gloria, vanto (per)",
+   "pos": "n.f.",
+   "note": "dativo di fine/vantaggio",
+   "ex": "Hoc tibi glōriae est.",
+   "ex_it": "Questo ti è di gloria."
+  },
+  {
+   "w": "auxiliō esse (+ dat.)",
+   "it": "essere d'aiuto (a)",
+   "pos": "loc.",
+   "note": "doppio dativo (fine + termine)",
+   "ex": "Sociī nōbīs auxiliō sunt.",
+   "ex_it": "Gli alleati ci sono d'aiuto."
+  },
+  {
+   "w": "cūrae esse (+ dat.)",
+   "it": "stare a cuore (a)",
+   "pos": "loc.",
+   "note": "doppio dativo",
+   "ex": "Patria mihi cūrae est.",
+   "ex_it": "La patria mi sta a cuore."
+  },
+  {
+   "w": "licet (+ dat.)",
+   "it": "è lecito, è permesso (a)",
+   "pos": "v. impers.",
+   "note": "+ dativo + infinito",
+   "ex": "Tibi īre licet.",
+   "ex_it": "Ti è permesso andare."
+  },
+  {
+   "w": "placet (+ dat.)",
+   "it": "piace, si decide",
+   "pos": "v. impers.",
+   "note": "+ dativo",
+   "ex": "Mihi manēre placet.",
+   "ex_it": "Mi piace restare (decido di restare)."
+  },
+  {
+   "w": "necesse est (+ dat.)",
+   "it": "è necessario (a)",
+   "pos": "loc.",
+   "note": "+ dativo + infinito",
+   "ex": "Nōbīs labōrāre necesse est.",
+   "ex_it": "Ci è necessario lavorare."
+  },
+  {
+   "w": "opus est (+ abl./dat.)",
+   "it": "c'è bisogno (a qcn., di qc.)",
+   "pos": "loc.",
+   "note": "la persona in dativo, la cosa in ablativo",
+   "ex": "Mihi pecūniā opus est.",
+   "ex_it": "Ho bisogno di denaro."
+  },
+  {
+   "w": "fortis (+ dat. commodi)",
+   "it": "coraggioso",
+   "pos": "agg.",
+   "note": "anticipo (3ª classe); utile fin d'ora",
+   "ex": "Mīles fortis patriae pugnat.",
+   "ex_it": "Il soldato coraggioso combatte per la patria."
+  },
+  {
+   "w": "comes (+ dat.)",
+   "it": "compagno (di)",
+   "pos": "n.m./f.",
+   "note": "3ª decl. (comes, comitis)",
+   "ex": "Fīdus comes mihi est.",
+   "ex_it": "Ho un compagno fedele."
+  },
+  {
+   "w": "fīdus, -a, -um",
+   "it": "fidato, fedele",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Canis fīdus est.",
+   "ex_it": "Il cane è fedele."
+  },
+  {
+   "w": "hospes, hospitis",
+   "it": "ospite; forestiero",
+   "pos": "n.m.",
+   "note": "3ª decl.",
+   "ex": "Hospitī cibum praebēmus.",
+   "ex_it": "Offriamo cibo all'ospite."
+  },
+  {
+   "w": "pāx, pācis",
+   "it": "pace",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Pācī studēmus.",
+   "ex_it": "Miriamo alla pace."
+  },
+  {
+   "w": "emō, emere",
+   "it": "comprare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Librum emit.",
+   "ex_it": "Compra un libro."
+  }
+ ],
+ "grammar": {
+  "title": "Il dativo: complemento di termine e dativo di possesso",
+  "text": "Il dativo risponde alla domanda «a chi? per chi?». È il complemento di termine: la persona (o cosa) a cui è diretta l'azione. «Magister puerō librum dat» = il maestro dà il libro AL ragazzo.\n\nMolti verbi latini reggono il dativo dove l'italiano userebbe un oggetto diretto: pārēre (obbedire a), servīre (servire), nocēre (nuocere a), favēre (favorire), crēdere (credere a), persuādēre, imperāre, parcere, ignōscere. Quando li leggi, aspettati la persona in dativo. Anche molti aggettivi lo reggono: cārus, ūtilis, similis, proximus, amīcus, pār.\n\nUso speciale: il dativo di possesso con «sum». Invece di «habeō librum» si dice spesso «est mihi liber» = «c'è a me un libro» → «io ho un libro». Chi possiede va in dativo, la cosa posseduta al nominativo (è il soggetto di est). Le desinenze: 1ª -ae (sing.)/-īs (plur.); 2ª -ō (sing.)/-īs (plur.).",
+  "table": {
+   "head": [
+    "",
+    "1ª (rosa)",
+    "2ª m. (amīcus)",
+    "2ª n. (bellum)"
+   ],
+   "rows": [
+    [
+     "Dativo sing.",
+     "rosae",
+     "amīcō",
+     "bellō"
+    ],
+    [
+     "Dativo plur.",
+     "rosīs",
+     "amīcīs",
+     "bellīs"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Magister puerō librum dat.",
+    "it": "Il maestro dà il libro al ragazzo."
+   },
+   {
+    "t": "Servus dominō pāret.",
+    "it": "Lo schiavo obbedisce al padrone."
+   },
+   {
+    "t": "Est mihi liber novus.",
+    "it": "Ho un libro nuovo."
+   },
+   {
+    "t": "Fortūna fortibus favet.",
+    "it": "La fortuna favorisce i coraggiosi."
+   },
+   {
+    "t": "Puerō nōmen est Mārcus.",
+    "it": "Il bambino si chiama Marco."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: dōnum amīcō",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Mārce, cūr librum emis?",
+    "it": "Marco, perché compri un libro?"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Amīcō dōnum dare volō. Diēs nātālis eī est.",
+    "it": "Voglio fare un dono all'amico. È il suo compleanno."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Grātus eī liber erit. Litterīs studet.",
+    "it": "Il libro gli sarà gradito. Si dedica alle lettere."
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Ita. Studium eī semper cūrae est.",
+    "it": "Sì. Lo studio gli sta sempre a cuore."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Bene facis. Beneficium amīcō prōdest.",
+    "it": "Fai bene. Un favore giova all'amico."
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Et amīcitiae nostrae. Fīdus comes mihi est.",
+    "it": "E alla nostra amicizia. Ho in lui un compagno fedele."
+   },
+   {
+    "s": "A",
+    "name": "Iūlia",
+    "t": "Licetne mihi quoque nōmen scrībere?",
+    "it": "È permesso anche a me scrivere il nome?"
+   },
+   {
+    "s": "B",
+    "name": "Mārcus",
+    "t": "Certē! Dōnum nōbīs ambōbus glōriae est.",
+    "it": "Certo! Il dono è vanto per entrambi noi."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Audentēs fortūna iuvat.",
+   "it": "La fortuna aiuta gli audaci."
+  },
+  {
+   "t": "Sibi quisque prōdest.",
+   "it": "Ciascuno giova a sé stesso."
+  },
+  {
+   "t": "Nōmen est ōmen.",
+   "it": "Il nome è un presagio."
+  },
+  {
+   "t": "Cui bonō?",
+   "it": "A vantaggio di chi? (a chi giova?)"
+  },
+  {
+   "t": "Melior cānis vīvus leōne mortuō.",
+   "it": "Meglio un cane vivo che un leone morto."
+  },
+  {
+   "t": "Pār prī refertur.",
+   "it": "Si rende pari per pari (si ricambia)."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Traduci: «Servus dominō cibum parat.» (chi riceve l'azione?)",
+   "a": "Lo schiavo prepara il cibo per il padrone. «dominō» è dativo (a/per il padrone)."
+  },
+  {
+   "q": "Perché «rēgī pāret» ha «rēgī» al dativo e non all'accusativo?",
+   "a": "Perché «pārēre» (obbedire) regge il dativo: «obbedisce al re»."
+  },
+  {
+   "q": "Traduci il dativo di possesso: «Est mihi canis fīdus.»",
+   "a": "Ho un cane fedele (lett. «c'è a me un cane fedele»)."
+  },
+  {
+   "q": "Metti al dativo singolare: puella, amīcus, bellum.",
+   "a": "puellae, amīcō, bellō."
+  },
+  {
+   "q": "Traduci in latino: «La fortuna favorisce i coraggiosi.»",
+   "a": "Fortūna fortibus favet."
+  },
+  {
+   "q": "In «Puerō nōmen est Mārcus», che caso è «puerō» e perché?",
+   "a": "Dativo di possesso: indica a chi appartiene il nome (il bambino ha nome Marco)."
+  },
+  {
+   "q": "Quali di questi reggono il dativo: amāre, crēdere, vidēre, nocēre, servīre?",
+   "a": "crēdere, nocēre, servīre reggono il dativo; amāre e vidēre reggono l'accusativo."
+  },
+  {
+   "q": "Traduci: «Hoc cōnsilium nōbīs ūtile est.»",
+   "a": "Questo piano è utile a noi."
+  }
+ ],
+ "tip": "Due spie del dativo: un nome in -ō o -ae accanto a verbi come pārēre, crēdere, nocēre, servīre; oppure un «est + dativo», che quasi sempre significa «avere». Prova a tradurre con «a» o «per»."
+}

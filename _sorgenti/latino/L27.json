@@ -1,0 +1,581 @@
+{
+ "n": 27,
+ "title": "L'infinito e il discorso indiretto",
+ "intro": "Quando in italiano diciamo «dico CHE Marco viene», il latino usa un costrutto diverso: la proposizione infinitiva (o accusativo + infinito). Il soggetto va in ACCUSATIVO e il verbo all'INFINITO: «dīcō Mārcum venīre». Compare dopo i verbi del dire, pensare, sapere, percepire. Il tempo dell'infinito indica se l'azione è contemporanea (presente), anteriore (perfetto) o posteriore (futuro) rispetto al verbo reggente.",
+ "words": [
+  {
+   "w": "putō, putāre",
+   "it": "pensare, ritenere, credere",
+   "pos": "v. (1ª)",
+   "note": "+ prop. infinitiva",
+   "ex": "Tē errāre putō.",
+   "ex_it": "Penso che tu sbagli."
+  },
+  {
+   "w": "exīstimō, exīstimāre",
+   "it": "ritenere, giudicare, valutare",
+   "pos": "v. (1ª)",
+   "note": "+ prop. infinitiva",
+   "ex": "Eum sapientem exīstimō.",
+   "ex_it": "Lo giudico saggio."
+  },
+  {
+   "w": "crēdō, crēdere, crēdidī",
+   "it": "credere; (+ dat.) dar fiducia",
+   "pos": "v. (3ª)",
+   "note": "+ prop. infinitiva",
+   "ex": "Crēdō tē vēnisse.",
+   "ex_it": "Credo che tu sia venuto."
+  },
+  {
+   "w": "spērō, spērāre",
+   "it": "sperare, confidare",
+   "pos": "v. (1ª)",
+   "note": "di solito + inf. futuro",
+   "ex": "Spērō tē ventūrum esse.",
+   "ex_it": "Spero che tu verrai."
+  },
+  {
+   "w": "nūntiō, nūntiāre",
+   "it": "annunciare, riferire",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Nūntiat hostēs adesse.",
+   "ex_it": "Riferisce che i nemici sono vicini."
+  },
+  {
+   "w": "affirmō, affirmāre",
+   "it": "affermare, sostenere con forza",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Affirmat sē innocentem esse.",
+   "ex_it": "Afferma di essere innocente."
+  },
+  {
+   "w": "nārrō, nārrāre",
+   "it": "raccontare, narrare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Nārrat urbem captam esse.",
+   "ex_it": "Racconta che la città è stata presa."
+  },
+  {
+   "w": "respondeō, respondēre, respondī",
+   "it": "rispondere, replicare",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Respondit sē nescīre.",
+   "ex_it": "Rispose di non sapere."
+  },
+  {
+   "w": "sciō, scīre",
+   "it": "sapere, conoscere",
+   "pos": "v. (4ª)",
+   "note": "+ prop. infinitiva",
+   "ex": "Sciō tē vēra dīcere.",
+   "ex_it": "So che dici il vero."
+  },
+  {
+   "w": "nesciō, nescīre",
+   "it": "non sapere, ignorare",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Nescit quid agat.",
+   "ex_it": "Non sa cosa fare."
+  },
+  {
+   "w": "sentiō, sentīre, sēnsī",
+   "it": "sentire, percepire; pensare, essere del parere",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Sēnsit sē dēceptum esse.",
+   "ex_it": "Si accorse di essere stato ingannato."
+  },
+  {
+   "w": "intellegō, intellegere, intellēxī",
+   "it": "comprendere, capire, rendersi conto",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Intellegō rem gravem esse.",
+   "ex_it": "Capisco che la cosa è grave."
+  },
+  {
+   "w": "cōgnōscō, cōgnōscere, cognōvī",
+   "it": "venire a sapere, conoscere, apprendere",
+   "pos": "v. (3ª)",
+   "note": "al perfetto «nōvī» = so",
+   "ex": "Cognōvit hostēs discessisse.",
+   "ex_it": "Venne a sapere che i nemici erano partiti."
+  },
+  {
+   "w": "cēnseō, cēnsēre, cēnsuī",
+   "it": "ritenere, essere del parere; deliberare",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Cēnseō bellum gerendum esse.",
+   "ex_it": "Ritengo che si debba fare guerra."
+  },
+  {
+   "w": "doceō, docēre, docuī, doctus",
+   "it": "insegnare; informare, far sapere",
+   "pos": "v. (2ª)",
+   "note": "doppio acc.",
+   "ex": "Eōs docuit perīculum adesse.",
+   "ex_it": "Insegnò loro che il pericolo era vicino."
+  },
+  {
+   "w": "ostendō, ostendere, ostendī",
+   "it": "mostrare, far vedere; dimostrare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Ostendit id falsum esse.",
+   "ex_it": "Dimostrò che ciò era falso."
+  },
+  {
+   "w": "dēmōnstrō, dēmōnstrāre",
+   "it": "mostrare, indicare, spiegare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Dēmōnstrat viam tūtam esse.",
+   "ex_it": "Spiega che la via è sicura."
+  },
+  {
+   "w": "minor, minārī, minātus sum",
+   "it": "minacciare",
+   "pos": "v. dep. (1ª)",
+   "note": "+ dat. di pers.",
+   "ex": "Minātur sē ventūrum esse.",
+   "ex_it": "Minaccia che verrà."
+  },
+  {
+   "w": "polliceor, pollicērī, pollicitus sum",
+   "it": "promettere",
+   "pos": "v. dep. (2ª)",
+   "note": "+ inf. futuro",
+   "ex": "Pollicitus est sē adiutūrum.",
+   "ex_it": "Promise che avrebbe aiutato."
+  },
+  {
+   "w": "opīnor, opīnārī, opīnātus sum",
+   "it": "pensare, supporre, opinare",
+   "pos": "v. dep. (1ª)",
+   "note": "",
+   "ex": "Opīnor eum iam abiisse.",
+   "ex_it": "Suppongo che se ne sia già andato."
+  },
+  {
+   "w": "simulō, simulāre",
+   "it": "fingere, simulare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Simulat sē aegrum esse.",
+   "ex_it": "Finge di essere malato."
+  },
+  {
+   "w": "dissimulō, dissimulāre",
+   "it": "dissimulare, nascondere (i propri sentimenti)",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Dolōrem dissimulat.",
+   "ex_it": "Nasconde il dolore."
+  },
+  {
+   "w": "iūrō, iūrāre",
+   "it": "giurare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Iūrāvit sē numquam cessūrum.",
+   "ex_it": "Giurò che non avrebbe mai ceduto."
+  },
+  {
+   "w": "testor, testārī, testātus sum",
+   "it": "attestare, testimoniare; chiamare a testimone",
+   "pos": "v. dep. (1ª)",
+   "note": "",
+   "ex": "Deōs testātus est.",
+   "ex_it": "Chiamò a testimoni gli dèi."
+  },
+  {
+   "w": "cōnstat",
+   "it": "è noto, è certo, consta",
+   "pos": "v. impers.",
+   "note": "+ prop. infinitiva",
+   "ex": "Cōnstat Homērum caecum fuisse.",
+   "ex_it": "È noto che Omero fu cieco."
+  },
+  {
+   "w": "appāret",
+   "it": "è evidente, risulta",
+   "pos": "v. impers.",
+   "note": "+ prop. infinitiva",
+   "ex": "Appāret tē errāre.",
+   "ex_it": "È evidente che sbagli."
+  },
+  {
+   "w": "fāma, -ae",
+   "it": "fama, reputazione; voce, diceria",
+   "pos": "n.f.",
+   "note": "«fāma est» = si dice",
+   "ex": "Fāma est eum mortuum esse.",
+   "ex_it": "Si dice che sia morto."
+  },
+  {
+   "w": "rūmor, rūmōris",
+   "it": "diceria, voce, chiacchiera",
+   "pos": "n.m.",
+   "note": "3ª decl.",
+   "ex": "Rūmōrēs per urbem volant.",
+   "ex_it": "Le voci corrono per la città."
+  },
+  {
+   "w": "nūntius, -ī",
+   "it": "messaggero; notizia, annuncio",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Nūntius victōriae vēnit.",
+   "ex_it": "Giunse la notizia della vittoria."
+  },
+  {
+   "w": "testimōnium, -ī",
+   "it": "testimonianza, prova",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Testimōnium dīxit.",
+   "ex_it": "Rese testimonianza."
+  },
+  {
+   "w": "iūdicium, -ī",
+   "it": "giudizio; processo; parere",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Meō iūdiciō errat.",
+   "ex_it": "A mio giudizio sbaglia."
+  },
+  {
+   "w": "arbitrium, -ī",
+   "it": "arbitrio, decisione, volontà",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Tuō arbitriō fīat.",
+   "ex_it": "Sia fatto a tua decisione."
+  },
+  {
+   "w": "vōx, vōcis",
+   "it": "voce, parola, grido",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Vōx populī.",
+   "ex_it": "La voce del popolo."
+  },
+  {
+   "w": "fābula, -ae",
+   "it": "racconto, favola; chiacchiera; opera teatrale",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Fābula nārrātur.",
+   "ex_it": "Si narra una storia."
+  },
+  {
+   "w": "mendācium, -ī",
+   "it": "menzogna, bugia",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Mendācium nōn fert.",
+   "ex_it": "Non tollera la menzogna."
+  },
+  {
+   "w": "vēritās, vēritātis",
+   "it": "verità",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Vēritās numquam perit.",
+   "ex_it": "La verità non muore mai."
+  },
+  {
+   "w": "error, errōris",
+   "it": "errore, inganno; smarrimento",
+   "pos": "n.m.",
+   "note": "3ª decl.",
+   "ex": "In errōre versātur.",
+   "ex_it": "È in errore."
+  },
+  {
+   "w": "cōnsēnsus, -ūs",
+   "it": "accordo, consenso, concordia",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Omnium cōnsēnsū.",
+   "ex_it": "Col consenso di tutti."
+  },
+  {
+   "w": "esse",
+   "it": "essere (infinito presente di sum)",
+   "pos": "inf.",
+   "note": "perf. fuisse, fut. fore / futūrum esse",
+   "ex": "Deōs esse crēdimus.",
+   "ex_it": "Crediamo che gli dèi esistano."
+  },
+  {
+   "w": "posse",
+   "it": "potere (infinito di possum)",
+   "pos": "inf.",
+   "note": "perf. potuisse",
+   "ex": "Negat sē venīre posse.",
+   "ex_it": "Dice di non poter venire."
+  },
+  {
+   "w": "velle",
+   "it": "volere (infinito di volō)",
+   "pos": "inf.",
+   "note": "",
+   "ex": "Scīmus tē abīre velle.",
+   "ex_it": "Sappiamo che vuoi andartene."
+  },
+  {
+   "w": "fore",
+   "it": "che sarà, essere per essere (= futūrum esse)",
+   "pos": "inf. fut.",
+   "note": "inf. futuro di sum",
+   "ex": "Spērat omnia bona fore.",
+   "ex_it": "Spera che tutto andrà bene."
+  },
+  {
+   "w": "sē (acc.)",
+   "it": "sé (soggetto riflessivo dell'infinitiva)",
+   "pos": "pron.",
+   "note": "rimanda al soggetto della reggente",
+   "ex": "Dīcit sē venīre.",
+   "ex_it": "Dice che (lui stesso) viene."
+  },
+  {
+   "w": "nempe",
+   "it": "cioè, senza dubbio, certo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Nempe hoc vērum est.",
+   "ex_it": "Questo, certo, è vero."
+  },
+  {
+   "w": "haud",
+   "it": "non, per niente",
+   "pos": "avv.",
+   "note": "nega aggettivi/avverbi (haud sciō an = forse)",
+   "ex": "Haud facile est.",
+   "ex_it": "Non è affatto facile."
+  },
+  {
+   "w": "immō",
+   "it": "anzi, al contrario; o meglio",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Immō vērō!",
+   "ex_it": "Anzi, al contrario!"
+  },
+  {
+   "w": "profectō",
+   "it": "davvero, certamente, senza dubbio",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Profectō sapiēns est.",
+   "ex_it": "È davvero saggio."
+  },
+  {
+   "w": "sānē",
+   "it": "certo, davvero; sì",
+   "pos": "avv.",
+   "note": "anche concessivo: «pur»",
+   "ex": "Sānē vērum dīcis.",
+   "ex_it": "Dici proprio il vero."
+  },
+  {
+   "w": "nīmīrum",
+   "it": "senza dubbio, evidentemente",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Nīmīrum errāvimus.",
+   "ex_it": "Senza dubbio abbiamo sbagliato."
+  },
+  {
+   "w": "dīcitur / fertur",
+   "it": "si dice, si tramanda (+ inf.)",
+   "pos": "v. pass. impers.",
+   "note": "costruzione personale: «dīcitur vēnisse»",
+   "ex": "Rōmulus deus factus esse dīcitur.",
+   "ex_it": "Si dice che Romolo sia diventato un dio."
+  }
+ ],
+ "grammar": {
+  "title": "Gli infiniti e la proposizione infinitiva (A.c.I.)",
+  "text": "GLI INFINITI. Il latino ha sei infiniti. Attivi: presente amāre, perfetto amāvisse, futuro amātūrum esse. Passivi: presente amārī (regī, capī, audīrī), perfetto amātum esse, futuro amātum īrī (raro). Di sum: esse (presente), fuisse (perfetto), fore o futūrum esse (futuro). L'infinito futuro attivo e il perfetto passivo usano il participio (amātūrus/amātus), che concorda in genere e numero con il soggetto accusativo.\n\nLA PROPOSIZIONE INFINITIVA (accusativo + infinito). Dopo i verba dīcendī (dire), sentiendī (percepire/sapere), putandī (pensare) e voluntātis (volere, sperare), la frase dipendente NON si introduce con «che + indicativo», ma con il soggetto in ACCUSATIVO e il verbo all'INFINITO: «dīcō Mārcum venīre» = dico che Marco viene; «putō tē errāre» = penso che tu sbagli. Anche il soggetto di 1ª/2ª persona va all'accusativo (mē, tē, sē, nōs, vōs).\n\nIL TEMPO DELL'INFINITO è RELATIVO al verbo reggente: presente = azione contemporanea (dīcō tē venīre, dico che vieni); perfetto = anteriore (dīcō tē vēnisse, dico che sei venuto); futuro = posteriore (dīcō tē ventūrum esse, dico che verrai).\n\nDUE NOTE: (1) per «dire che… non», il latino preferisce negō (negat sē hoc fēcisse = dice di non averlo fatto). (2) Il riflessivo sē nell'infinitiva rimanda al soggetto della reggente: «dīcit sē venīre» = dice che (egli stesso) viene.",
+  "table": {
+   "head": [
+    "Tempo",
+    "Attivo",
+    "Passivo"
+   ],
+   "rows": [
+    [
+     "Presente",
+     "amāre",
+     "amārī"
+    ],
+    [
+     "Perfetto",
+     "amāvisse",
+     "amātus esse"
+    ],
+    [
+     "Futuro",
+     "amātūrus esse",
+     "amātum īrī"
+    ],
+    [
+     "sum",
+     "esse · fuisse · fore",
+     "—"
+    ],
+    [
+     "possum / volō",
+     "posse · velle",
+     "—"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Dīcō Mārcum venīre.",
+    "it": "Dico che Marco viene. (contemporaneità)"
+   },
+   {
+    "t": "Crēdō Mārcum vēnisse.",
+    "it": "Credo che Marco sia venuto. (anteriorità)"
+   },
+   {
+    "t": "Spērō Mārcum ventūrum esse.",
+    "it": "Spero che Marco verrà. (posteriorità)"
+   },
+   {
+    "t": "Negat sē hoc fēcisse.",
+    "it": "Dice di non aver fatto questo."
+   },
+   {
+    "t": "Cōnstat Rōmam ā Rōmulō conditam esse.",
+    "it": "È noto che Roma fu fondata da Romolo."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: quid dīcunt?",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Nūntiī dīcunt hostēs iam adesse.",
+    "it": "I messaggeri dicono che i nemici sono già vicini."
+   },
+   {
+    "s": "B",
+    "name": "Lūcius",
+    "t": "Crēdisne eōs vēra dīcere?",
+    "it": "Credi che dicano il vero?"
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Exīstimō eōs nōn mentīrī.",
+    "it": "Ritengo che non mentano."
+   },
+   {
+    "s": "B",
+    "name": "Lūcius",
+    "t": "Fāma est ducem nostrum captum esse.",
+    "it": "Si dice che il nostro comandante sia stato catturato."
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Immō spērō eum mox reditūrum esse.",
+    "it": "Anzi, spero che tornerà presto."
+   },
+   {
+    "s": "B",
+    "name": "Lūcius",
+    "t": "Senātus cēnset novum exercitum parandum esse.",
+    "it": "Il senato ritiene che si debba allestire un nuovo esercito."
+   },
+   {
+    "s": "A",
+    "name": "Mārcus",
+    "t": "Profectō ita est. Scīmus perīculum magnum esse.",
+    "it": "È davvero così. Sappiamo che il pericolo è grande."
+   },
+   {
+    "s": "B",
+    "name": "Lūcius",
+    "t": "Polliceor mē ipsum arma captūrum esse.",
+    "it": "Prometto che io stesso prenderò le armi."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Scīō mē nihil scīre.",
+   "it": "So di non sapere nulla."
+  },
+  {
+   "t": "Crēdō ut intellegam.",
+   "it": "Credo per comprendere."
+  },
+  {
+   "t": "Errāre hūmānum est.",
+   "it": "Sbagliare è umano."
+  },
+  {
+   "t": "Vīvere est cōgitāre.",
+   "it": "Vivere è pensare."
+  },
+  {
+   "t": "Tempus fugit.",
+   "it": "Il tempo fugge."
+  },
+  {
+   "t": "Rem tenē, verba sequentur.",
+   "it": "Afferra il contenuto, le parole seguiranno."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Come rende il latino la frase «dico CHE Marco viene»?",
+   "a": "Con la proposizione infinitiva: soggetto in accusativo + verbo all'infinito — «dīcō Mārcum venīre»."
+  },
+  {
+   "q": "In che caso va il soggetto della proposizione infinitiva, anche se è «io» o «tu»?",
+   "a": "All'accusativo (mē, tē, sē, nōs, vōs): «dīcit sē venīre» = dice che (lui) viene."
+  },
+  {
+   "q": "Che cosa indica il tempo dell'infinito rispetto al verbo reggente?",
+   "a": "La relazione temporale: presente = contemporaneità, perfetto = anteriorità, futuro = posteriorità."
+  },
+  {
+   "q": "Traduci: «Putō tē errāvisse.»",
+   "a": "Penso che tu abbia sbagliato."
+  },
+  {
+   "q": "Come si traduce normalmente «dire che… non»?",
+   "a": "Con il verbo «negō»: «negat sē hoc fēcisse» = dice di non averlo fatto."
+  },
+  {
+   "q": "Qual è l'infinito presente passivo di «regō», «capiō», «audiō»?",
+   "a": "regī, capī, audīrī."
+  },
+  {
+   "q": "A chi si riferisce il «sē» in «dīcit sē victūrum esse»?",
+   "a": "Al soggetto della reggente: dice che (egli stesso) vincerà."
+  },
+  {
+   "q": "Traduci: «Cōnstat Carthāginem ā Rōmānīs dēlētam esse.»",
+   "a": "È noto che Cartagine fu distrutta dai Romani."
+  }
+ ],
+ "tip": "Riflesso di lettura: dopo un verbo del «dire/pensare/sapere», cerca un accusativo che fa da SOGGETTO e un infinito che fa da verbo: traduci con «che + verbo». Il tempo dell'infinito ti dice quando: -re (presente) = «che fa», -isse (perfetto) = «che ha fatto», -ūrum esse (futuro) = «che farà»."
+}

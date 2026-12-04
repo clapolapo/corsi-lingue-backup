@@ -1,0 +1,593 @@
+{
+ "n": 29,
+ "title": "Il congiuntivo presente e i suoi usi",
+ "intro": "Il congiuntivo è il modo della volontà, del desiderio e della possibilità. Il presente si forma con la vocale -e- nella 1ª coniugazione (amem) e -a- nelle altre (moneam, regam, audiam). Nelle frasi indipendenti serve per esortazioni e comandi (amēmus = amiamo!), desideri (utinam veniat! = magari venisse!), dubbi (quid faciam? = che devo fare?). La negazione è nē.",
+ "words": [
+  {
+   "w": "utinam",
+   "it": "oh se!, magari! (desiderio)",
+   "pos": "avv.",
+   "note": "+ cong. (ottativo); neg. utinam nē",
+   "ex": "Utinam adsit!",
+   "ex_it": "Magari fosse qui!"
+  },
+  {
+   "w": "nē",
+   "it": "che non, perché non; non (+ cong.)",
+   "pos": "cong./avv.",
+   "note": "negazione del cong. volitivo e finale",
+   "ex": "Nē hoc faciāmus.",
+   "ex_it": "Non facciamo questo."
+  },
+  {
+   "w": "ut",
+   "it": "che, affinché; come; (+ indic.) quando",
+   "pos": "cong.",
+   "note": "+ cong. = finale/completiva",
+   "ex": "Hortor ut veniās.",
+   "ex_it": "Ti esorto a venire."
+  },
+  {
+   "w": "quīn",
+   "it": "che non, anzi; perché non?",
+   "pos": "cong.",
+   "note": "dopo verbi di dubbio/impedimento negati",
+   "ex": "Nōn dubitō quīn vērum sit.",
+   "ex_it": "Non dubito che sia vero."
+  },
+  {
+   "w": "quōminus",
+   "it": "che non, dal (+ cong.)",
+   "pos": "cong.",
+   "note": "dopo verbi di impedire",
+   "ex": "Nihil obstat quōminus veniās.",
+   "ex_it": "Niente impedisce che tu venga."
+  },
+  {
+   "w": "licet",
+   "it": "è lecito, è permesso; sebbene",
+   "pos": "v. impers.",
+   "note": "+ cong. o dat. e inf.",
+   "ex": "Licet abeās.",
+   "ex_it": "Ti è permesso andartene."
+  },
+  {
+   "w": "oportet",
+   "it": "bisogna, è doveroso, conviene",
+   "pos": "v. impers.",
+   "note": "+ cong. o inf.",
+   "ex": "Oportet nōs discēdere.",
+   "ex_it": "Bisogna che ce ne andiamo."
+  },
+  {
+   "w": "necesse est",
+   "it": "è necessario, è inevitabile",
+   "pos": "loc. impers.",
+   "note": "+ cong. o inf.",
+   "ex": "Necesse est omnēs morī.",
+   "ex_it": "È inevitabile che tutti muoiano."
+  },
+  {
+   "w": "optō, optāre",
+   "it": "desiderare, augurarsi; scegliere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Pācem optāmus.",
+   "ex_it": "Desideriamo la pace."
+  },
+  {
+   "w": "vōveō, vovēre, vōvī, vōtus",
+   "it": "fare voto, promettere agli dèi",
+   "pos": "v. (2ª)",
+   "note": "da qui vōtum (voto)",
+   "ex": "Templum deae vōvit.",
+   "ex_it": "Promise un tempio alla dea."
+  },
+  {
+   "w": "ōrō, ōrāre",
+   "it": "pregare, supplicare; perorare, parlare",
+   "pos": "v. (1ª)",
+   "note": "«ōrāre ut» = pregare di",
+   "ex": "Ōrat ut sibi ignōscātur.",
+   "ex_it": "Prega che gli si perdoni."
+  },
+  {
+   "w": "obsecrō, obsecrāre",
+   "it": "scongiurare, supplicare",
+   "pos": "v. (1ª)",
+   "note": "inciso: obsecrō = ti prego",
+   "ex": "Obsecrō tē, manē.",
+   "ex_it": "Ti supplico, resta."
+  },
+  {
+   "w": "implōrō, implōrāre",
+   "it": "implorare, invocare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Auxilium implōrant.",
+   "ex_it": "Implorano aiuto."
+  },
+  {
+   "w": "flāgitō, flāgitāre",
+   "it": "chiedere con insistenza, reclamare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Stīpendium flāgitant.",
+   "ex_it": "Reclamano la paga."
+  },
+  {
+   "w": "postulō, postulāre",
+   "it": "chiedere, esigere, pretendere",
+   "pos": "v. (1ª)",
+   "note": "«postulāre ut»",
+   "ex": "Postulat ut pāreant.",
+   "ex_it": "Esige che obbediscano."
+  },
+  {
+   "w": "poscō, poscere, poposcī",
+   "it": "reclamare, esigere, chiedere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Pugnam poscunt.",
+   "ex_it": "Reclamano battaglia."
+  },
+  {
+   "w": "exigō, exigere, exēgī, exāctus",
+   "it": "esigere, pretendere; portare a termine; scacciare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Poenās exēgit.",
+   "ex_it": "Esigette il castigo."
+  },
+  {
+   "w": "studeō, studēre, studuī",
+   "it": "dedicarsi a, aspirare a; studiare",
+   "pos": "v. (2ª)",
+   "note": "+ dat.",
+   "ex": "Litterīs studet.",
+   "ex_it": "Si dedica agli studi."
+  },
+  {
+   "w": "contendō, contendere, contendī",
+   "it": "tendere; affrettarsi; sostenere; gareggiare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "In Italiam contendit.",
+   "ex_it": "Si diresse rapidamente in Italia."
+  },
+  {
+   "w": "labōrō, labōrāre",
+   "it": "faticare, lavorare; essere in difficoltà",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Nāvis tempestāte labōrat.",
+   "ex_it": "La nave è in difficoltà per la tempesta."
+  },
+  {
+   "w": "dubitō, dubitāre",
+   "it": "dubitare; esitare",
+   "pos": "v. (1ª)",
+   "note": "«nōn dubitō quīn» + cong.",
+   "ex": "Venīre nōn dubitāvit.",
+   "ex_it": "Non esitò a venire."
+  },
+  {
+   "w": "prōvideō, prōvidēre, prōvīdī",
+   "it": "prevedere; provvedere",
+   "pos": "v. (2ª)",
+   "note": "+ dat. = provvedere a",
+   "ex": "Reī pūblicae prōvidet.",
+   "ex_it": "Provvede allo Stato."
+  },
+  {
+   "w": "cōnsulō, cōnsulere, cōnsuluī",
+   "it": "consultare; (+ dat.) provvedere a",
+   "pos": "v. (3ª)",
+   "note": "cōnsulō senātum / cōnsulō reī pūblicae",
+   "ex": "Senātum cōnsuluit.",
+   "ex_it": "Consultò il senato."
+  },
+  {
+   "w": "dēlīberō, dēlīberāre",
+   "it": "deliberare, riflettere, decidere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Diū dēlīberāvērunt.",
+   "ex_it": "Deliberarono a lungo."
+  },
+  {
+   "w": "meditor, meditārī, meditātus sum",
+   "it": "meditare, riflettere; preparare",
+   "pos": "v. dep. (1ª)",
+   "note": "",
+   "ex": "Fugam meditātur.",
+   "ex_it": "Medita la fuga."
+  },
+  {
+   "w": "spectō, spectāre",
+   "it": "guardare, osservare; mirare a",
+   "pos": "v. (1ª)",
+   "note": "«ad» + acc.",
+   "ex": "Pugnam spectābant.",
+   "ex_it": "Guardavano la battaglia."
+  },
+  {
+   "w": "cōgitō, cōgitāre",
+   "it": "pensare, riflettere; progettare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Dē rē pūblicā cōgitat.",
+   "ex_it": "Riflette sullo Stato."
+  },
+  {
+   "w": "aveō, avēre",
+   "it": "desiderare ardentemente, bramare",
+   "pos": "v. (2ª)",
+   "note": "+ inf.",
+   "ex": "Avet discere.",
+   "ex_it": "Brama imparare."
+  },
+  {
+   "w": "gestiō, gestīre",
+   "it": "bramare, non veder l'ora",
+   "pos": "v. (4ª)",
+   "note": "+ inf.",
+   "ex": "Gestit abīre.",
+   "ex_it": "Non vede l'ora di andarsene."
+  },
+  {
+   "w": "exspectō, exspectāre",
+   "it": "aspettare, attendere; sperare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Nūntium exspectāmus.",
+   "ex_it": "Aspettiamo una notizia."
+  },
+  {
+   "w": "dēsīderō, dēsīderāre",
+   "it": "desiderare, rimpiangere; perdere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Patriam dēsīderat.",
+   "ex_it": "Rimpiange la patria."
+  },
+  {
+   "w": "maereō, maerēre",
+   "it": "affliggersi, essere in lutto",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Mortem fīliī maeret.",
+   "ex_it": "Piange la morte del figlio."
+  },
+  {
+   "w": "prūdentia, -ae",
+   "it": "accortezza, saggezza pratica, previdenza",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Prūdentiā valet.",
+   "ex_it": "Eccelle per accortezza."
+  },
+  {
+   "w": "sapientia, -ae",
+   "it": "sapienza, saggezza",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Sapientia nōn emitur.",
+   "ex_it": "La saggezza non si compra."
+  },
+  {
+   "w": "iūstitia, -ae",
+   "it": "giustizia, equità",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Iūstitia fundāmentum rēgnōrum.",
+   "ex_it": "La giustizia è fondamento dei regni."
+  },
+  {
+   "w": "temperantia, -ae",
+   "it": "temperanza, moderazione, autocontrollo",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Temperantiā ūtitur.",
+   "ex_it": "Pratica la moderazione."
+  },
+  {
+   "w": "fortitūdō, fortitūdinis",
+   "it": "coraggio, fortezza d'animo",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Fortitūdinem praestitit.",
+   "ex_it": "Diede prova di coraggio."
+  },
+  {
+   "w": "cōnstantia, -ae",
+   "it": "costanza, fermezza, coerenza",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Cōnstantiā nōtus erat.",
+   "ex_it": "Era noto per la sua fermezza."
+  },
+  {
+   "w": "dīligentia, -ae",
+   "it": "diligenza, cura, scrupolo",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Summā dīligentiā.",
+   "ex_it": "Con la massima cura."
+  },
+  {
+   "w": "patientia, -ae",
+   "it": "pazienza, sopportazione, resistenza",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Patientiā vincēs.",
+   "ex_it": "Vincerai con la pazienza."
+  },
+  {
+   "w": "modestia, -ae",
+   "it": "misura, moderazione, discrezione",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Modestiā placet.",
+   "ex_it": "Piace per la sua discrezione."
+  },
+  {
+   "w": "dignitās, dignitātis",
+   "it": "dignità, prestigio, autorevolezza",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Dignitātem tuētur.",
+   "ex_it": "Difende la propria dignità."
+  },
+  {
+   "w": "honestās, honestātis",
+   "it": "onestà, decoro, moralità",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Honestās ante ūtilitātem.",
+   "ex_it": "L'onestà prima dell'utile."
+  },
+  {
+   "w": "officium, -ī",
+   "it": "dovere, incarico; servizio, cortesia",
+   "pos": "n.n.",
+   "note": "«officiō fungī» = fare il proprio dovere",
+   "ex": "Officium suum praestitit.",
+   "ex_it": "Compì il proprio dovere."
+  },
+  {
+   "w": "num",
+   "it": "forse (interrog. che attende «no»)",
+   "pos": "avv. interr.",
+   "note": "nelle dirette; nelle indirette = «se»",
+   "ex": "Num tacēbis?",
+   "ex_it": "Non starai mica zitto?"
+  },
+  {
+   "w": "nōnne",
+   "it": "non… forse? (attende «sì»)",
+   "pos": "avv. interr.",
+   "note": "",
+   "ex": "Nōnne vidēs?",
+   "ex_it": "Non vedi (forse)?"
+  },
+  {
+   "w": "an",
+   "it": "o, oppure; forse (interrogativa)",
+   "pos": "cong.",
+   "note": "secondo membro di domanda doppia",
+   "ex": "Manēsne an abīs?",
+   "ex_it": "Resti o vai via?"
+  },
+  {
+   "w": "quāpropter",
+   "it": "per la qual cosa, perciò",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Quāpropter abeāmus.",
+   "ex_it": "Perciò andiamocene."
+  },
+  {
+   "w": "proinde",
+   "it": "perciò, di conseguenza; dunque",
+   "pos": "avv.",
+   "note": "spesso con esortativo",
+   "ex": "Proinde fortēs sīmus!",
+   "ex_it": "Perciò siamo forti!"
+  },
+  {
+   "w": "idcircō",
+   "it": "per questo, perciò",
+   "pos": "avv.",
+   "note": "spesso «idcircō… ut»",
+   "ex": "Idcircō vēnī ut tē vidērem.",
+   "ex_it": "Sono venuto per questo: per vederti."
+  }
+ ],
+ "grammar": {
+  "title": "Il congiuntivo presente e i suoi usi indipendenti",
+  "text": "FORMAZIONE. Il congiuntivo presente attivo si riconosce dalla vocale tematica: nella 1ª coniugazione è -e- (amem, amēs, amet…); nelle altre è -a- (moneam, regam, capiam, audiam). Le desinenze sono quelle attive (-m, -s, -t, -mus, -tis, -nt). Il passivo usa le desinenze passive (amer, amēris, amētur…). Di sum il congiuntivo presente è sim, sīs, sit, sīmus, sītis, sint; di possum possim, possīs…\n\nUSI NELLE PROPOSIZIONI INDIPENDENTI (il congiuntivo come «verbo principale»):\n• ESORTATIVO/IUSSIVO: esprime invito o comando. Alla 1ª plurale = «noi facciamo/facciamo!» (amēmus = amiamo!); alla 3ª persona = «che egli/essi facciano» (veniat! = venga!; veniant! = vengano!). La negazione è nē (nē veniat = non venga).\n• OTTATIVO: esprime un desiderio, spesso con utinam. Col presente si desidera qualcosa di realizzabile: utinam veniat! = magari venga/venisse!\n• DUBITATIVO (o deliberativo): esprime un dubbio su cosa fare: quid faciam? = che cosa devo fare?; quō eāmus? = dove andiamo?\n• POTENZIALE: esprime una possibilità: dīcat aliquis = qualcuno potrebbe dire.\n• CONCESSIVO: ammette un'ipotesi: sit fūr = ammettiamo pure che sia un ladro.\n\nNelle proposizioni SUBORDINATE il congiuntivo compare in moltissimi costrutti (finali, consecutive, cum narrativo, interrogative indirette…): li vedremo nelle prossime lezioni.",
+  "table": {
+   "head": [
+    "Persona",
+    "amō (1ª)",
+    "regō (3ª)",
+    "sum"
+   ],
+   "rows": [
+    [
+     "1 sing.",
+     "amem",
+     "regam",
+     "sim"
+    ],
+    [
+     "2 sing.",
+     "amēs",
+     "regās",
+     "sīs"
+    ],
+    [
+     "3 sing.",
+     "amet",
+     "regat",
+     "sit"
+    ],
+    [
+     "1 plur.",
+     "amēmus",
+     "regāmus",
+     "sīmus"
+    ],
+    [
+     "2 plur.",
+     "amētis",
+     "regātis",
+     "sītis"
+    ],
+    [
+     "3 plur.",
+     "ament",
+     "regant",
+     "sint"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Amēmus patriam.",
+    "it": "Amiamo la patria! (esortativo)"
+   },
+   {
+    "t": "Veniat et videat.",
+    "it": "Venga e veda. (iussivo, 3ª pers.)"
+   },
+   {
+    "t": "Utinam pāx sit!",
+    "it": "Magari ci sia pace! (ottativo)"
+   },
+   {
+    "t": "Quid faciam? Quō eam?",
+    "it": "Che devo fare? Dove devo andare? (dubitativo)"
+   },
+   {
+    "t": "Nē timeāmus mortem.",
+    "it": "Non temiamo la morte. (negazione nē)"
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: quid agāmus?",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Dux",
+    "t": "Hostēs adsunt. Quid agāmus, mīlitēs?",
+    "it": "I nemici sono qui. Che facciamo, soldati?"
+   },
+   {
+    "s": "B",
+    "name": "Mīles",
+    "t": "Pugnēmus! Nē timeāmus mortem.",
+    "it": "Combattiamo! Non temiamo la morte."
+   },
+   {
+    "s": "A",
+    "name": "Dux",
+    "t": "Rēctē dīcis. Sed prūdentiā nōbīs opus est.",
+    "it": "Dici bene. Ma ci serve accortezza."
+   },
+   {
+    "s": "B",
+    "name": "Mīles",
+    "t": "Utinam deī nōbīs faveant!",
+    "it": "Magari gli dèi ci siano favorevoli!"
+   },
+   {
+    "s": "A",
+    "name": "Dux",
+    "t": "Proinde fortēs sīmus et officium praestēmus.",
+    "it": "Perciò siamo forti e compiamo il nostro dovere."
+   },
+   {
+    "s": "B",
+    "name": "Mīles",
+    "t": "Oportet nōs ducem sequī. Tū impera!",
+    "it": "Bisogna che seguiamo il comandante. Comanda tu!"
+   },
+   {
+    "s": "A",
+    "name": "Dux",
+    "t": "Nēmō recēdat; omnēs ōrdinem teneant.",
+    "it": "Nessuno indietreggi; tutti tengano la posizione."
+   },
+   {
+    "s": "B",
+    "name": "Mīles",
+    "t": "Ita fīat. Dī patriam servent!",
+    "it": "Così sia. Gli dèi salvino la patria!"
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Fīat lūx.",
+   "it": "Sia fatta la luce."
+  },
+  {
+   "t": "Fīat voluntās tua.",
+   "it": "Sia fatta la tua volontà."
+  },
+  {
+   "t": "Utinam!",
+   "it": "Magari! / Lo volesse il cielo!"
+  },
+  {
+   "t": "Caveant cōnsulēs.",
+   "it": "Vigilino i consoli."
+  },
+  {
+   "t": "Vīvat, crēscat, flōreat.",
+   "it": "Viva, cresca, fiorisca."
+  },
+  {
+   "t": "Requiēscat in pāce.",
+   "it": "Riposi in pace."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Come si riconosce il congiuntivo presente nelle varie coniugazioni?",
+   "a": "Dalla vocale tematica: -e- nella 1ª (amem), -a- nelle altre (moneam, regam, audiam)."
+  },
+  {
+   "q": "Qual è il congiuntivo presente di «sum»?",
+   "a": "sim, sīs, sit, sīmus, sītis, sint."
+  },
+  {
+   "q": "Che valore ha il congiuntivo esortativo alla 1ª plurale e alla 3ª persona?",
+   "a": "1ª plur. = invito («facciamo!»: amēmus); 3ª pers. = comando indiretto («che faccia/facciano»: veniat, veniant)."
+  },
+  {
+   "q": "Con quale particella si introduce spesso il desiderio, e qual è la negazione del congiuntivo volitivo?",
+   "a": "Il desiderio con «utinam»; la negazione è «nē»."
+  },
+  {
+   "q": "Traduci: «Vīvāmus atque amēmus.»",
+   "a": "Viviamo e amiamo."
+  },
+  {
+   "q": "Che tipo di congiuntivo è «quid faciam?» e come si traduce?",
+   "a": "Dubitativo (deliberativo): «che cosa devo fare?»."
+  },
+  {
+   "q": "Traduci: «Utinam nē id fēcisset!» non ancora; usa il presente: «Utinam veniant!»",
+   "a": "Magari vengano! / Oh, se venissero!"
+  },
+  {
+   "q": "Volgi all'esortativo negativo (1ª plur.) «timēre»: «non temiamo».",
+   "a": "Nē timeāmus."
+  }
+ ],
+ "tip": "Il congiuntivo è il modo del «vorrei / che si faccia / forse». Nelle frasi principali, riconoscilo dalle uscite (amem, regam, sim) e scegli il valore dal contesto: esortazione (facciamo!), desiderio (magari!), dubbio (che fare?). La negazione nē, invece di nōn, è una spia sicura di congiuntivo volitivo."
+}

@@ -1,0 +1,581 @@
+{
+ "n": 28,
+ "title": "L'ablativo assoluto",
+ "intro": "L'ablativo assoluto è una delle strutture più tipiche (e comode) del latino: un nome o pronome in ablativo + un participio in ablativo, staccati («assoluti») dal resto della frase. «Urbe captā» = presa la città / dopo che la città fu presa. Vale come una proposizione secondaria: temporale, causale, concessiva, condizionale o di circostanza. Se il participio manca (perché sum non ha il participio presente), si usano due nomi: «Cicerōne cōnsule» = essendo console Cicerone.",
+ "words": [
+  {
+   "w": "rēgnum, -ī",
+   "it": "regno; potere regale, trono",
+   "pos": "n.n.",
+   "note": "«rēgnante» = regnando",
+   "ex": "Rēgnō potītus est.",
+   "ex_it": "Si impadronì del regno."
+  },
+  {
+   "w": "lēgātus, -ī",
+   "it": "legato, luogotenente; ambasciatore",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Lēgātus ā cōnsule missus est.",
+   "ex_it": "Il legato fu mandato dal console."
+  },
+  {
+   "w": "auctor, auctōris",
+   "it": "autore, promotore; garante, modello",
+   "pos": "n.m.",
+   "note": "«mē auctōre» = su mia proposta",
+   "ex": "Mē auctōre, hoc factum est.",
+   "ex_it": "Su mia proposta, ciò fu fatto."
+  },
+  {
+   "w": "auctōritās, auctōritātis",
+   "it": "autorità, prestigio, influenza",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Magnā auctōritāte valēbat.",
+   "ex_it": "Godeva di grande autorità."
+  },
+  {
+   "w": "imperātor, imperātōris",
+   "it": "comandante, generale; imperatore",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Imperātōre duce, vīcērunt.",
+   "ex_it": "Sotto la guida del generale, vinsero."
+  },
+  {
+   "w": "tribūnus, -ī",
+   "it": "tribuno (della plebe o militare)",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Tribūnus plēbis ēlēctus est.",
+   "ex_it": "Fu eletto tribuno della plebe."
+  },
+  {
+   "w": "praetor, praetōris",
+   "it": "pretore (magistrato)",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Praetōre absente, nihil āctum est.",
+   "ex_it": "In assenza del pretore, non si fece nulla."
+  },
+  {
+   "w": "cōnsul, cōnsulis",
+   "it": "console (sommo magistrato)",
+   "pos": "n.m.",
+   "note": "«Cicerōne cōnsule» = sotto il consolato di Cicerone",
+   "ex": "Duōbus cōnsulibus creātīs.",
+   "ex_it": "Eletti i due consoli."
+  },
+  {
+   "w": "dictātor, dictātōris",
+   "it": "dittatore (magistrato straordinario)",
+   "pos": "n.m.",
+   "note": "",
+   "ex": "Dictātōre dictō, timor minuitur.",
+   "ex_it": "Nominato un dittatore, la paura diminuisce."
+  },
+  {
+   "w": "comitia, -ōrum",
+   "it": "comizi, assemblea elettorale",
+   "pos": "n.n. pl.",
+   "note": "solo plurale",
+   "ex": "Comitiīs habitīs, cōnsul creātus est.",
+   "ex_it": "Tenuti i comizi, fu eletto il console."
+  },
+  {
+   "w": "cōntiō, cōntiōnis",
+   "it": "assemblea, adunanza; discorso pubblico",
+   "pos": "n.f.",
+   "note": "«cōntiōnem habēre» = tenere un comizio",
+   "ex": "In cōntiōne locūtus est.",
+   "ex_it": "Parlò in assemblea."
+  },
+  {
+   "w": "foedus, foederis",
+   "it": "patto, trattato, alleanza",
+   "pos": "n.n.",
+   "note": "3ª decl.",
+   "ex": "Foedere factō, pāx fuit.",
+   "ex_it": "Fatto il patto, ci fu pace."
+  },
+  {
+   "w": "dēcrētum, -ī",
+   "it": "decreto, deliberazione",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Dēcrētō senātūs.",
+   "ex_it": "Per decreto del senato."
+  },
+  {
+   "w": "auspicium, -ī",
+   "it": "auspicio; comando, iniziativa",
+   "pos": "n.n.",
+   "note": "«meīs auspiciīs» = sotto i miei auspici",
+   "ex": "Bonīs auspiciīs profectī sunt.",
+   "ex_it": "Partirono con buoni auspici."
+  },
+  {
+   "w": "tempestās, tempestātis",
+   "it": "tempesta; periodo, stagione",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Tempestāte coortā, mānsērunt.",
+   "ex_it": "Sorta una tempesta, rimasero."
+  },
+  {
+   "w": "hiems, hiemis",
+   "it": "inverno; tempesta",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Hieme adventante, in castra rediērunt.",
+   "ex_it": "All'avvicinarsi dell'inverno, tornarono nell'accampamento."
+  },
+  {
+   "w": "vēr, vēris",
+   "it": "primavera",
+   "pos": "n.n.",
+   "note": "3ª decl.",
+   "ex": "Vēre novō.",
+   "ex_it": "All'inizio della primavera."
+  },
+  {
+   "w": "status, -ūs",
+   "it": "condizione, stato, situazione; posizione",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Status reī pūblicae.",
+   "ex_it": "La condizione dello Stato."
+  },
+  {
+   "w": "interficiō, interficere, interfēcī, interfectus",
+   "it": "uccidere, ammazzare",
+   "pos": "v. (3ª -iō)",
+   "note": "",
+   "ex": "Rēge interfectō, bellum ortum est.",
+   "ex_it": "Ucciso il re, scoppiò la guerra."
+  },
+  {
+   "w": "recuperō, recuperāre",
+   "it": "recuperare, riconquistare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Lībertāte recuperātā.",
+   "ex_it": "Riconquistata la libertà."
+  },
+  {
+   "w": "mūniō, mūnīre",
+   "it": "fortificare, munire; costruire (una via)",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Castrīs mūnītīs, quiēvērunt.",
+   "ex_it": "Fortificato l'accampamento, riposarono."
+  },
+  {
+   "w": "prōfligō, prōfligāre",
+   "it": "sbaragliare, sconfiggere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Hostibus prōflīgātīs.",
+   "ex_it": "Sbaragliati i nemici."
+  },
+  {
+   "w": "pācō, pācāre",
+   "it": "pacificare, sottomettere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Galliā pācātā, rediit.",
+   "ex_it": "Pacificata la Gallia, tornò."
+  },
+  {
+   "w": "obtineō, obtinēre, obtinuī",
+   "it": "tenere, occupare; ottenere, mantenere",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Prīncipātum obtinuit.",
+   "ex_it": "Ottenne il primato."
+  },
+  {
+   "w": "incipiō, incipere, coepī, coeptus",
+   "it": "cominciare, intraprendere",
+   "pos": "v. (3ª -iō)",
+   "note": "perf. spesso «coepī»",
+   "ex": "Opere coeptō.",
+   "ex_it": "Cominciata l'opera."
+  },
+  {
+   "w": "peragō, peragere, perēgī, perāctus",
+   "it": "portare a termine, compiere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Negōtiō perāctō.",
+   "ex_it": "Portato a termine l'affare."
+  },
+  {
+   "w": "renovō, renovāre",
+   "it": "rinnovare, riprendere, ricominciare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Bellō renovātō.",
+   "ex_it": "Ripresa la guerra."
+  },
+  {
+   "w": "concitō, concitāre",
+   "it": "incitare, sollevare, aizzare",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Plēbe concitātā.",
+   "ex_it": "Sollevata la plebe."
+  },
+  {
+   "w": "sēparō, sēparāre",
+   "it": "separare, dividere",
+   "pos": "v. (1ª)",
+   "note": "",
+   "ex": "Cōpiīs sēparātīs.",
+   "ex_it": "Separate le truppe."
+  },
+  {
+   "w": "āmoveō, āmovēre, āmōvī, āmōtus",
+   "it": "allontanare, rimuovere",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Custōdibus āmōtīs.",
+   "ex_it": "Allontanate le guardie."
+  },
+  {
+   "w": "dēspērō, dēspērāre",
+   "it": "disperare, perdere ogni speranza",
+   "pos": "v. (1ª)",
+   "note": "+ abl. o acc.",
+   "ex": "Salūte dēspērātā.",
+   "ex_it": "Persa ogni speranza di salvezza."
+  },
+  {
+   "w": "trānsigō, trānsigere, trānsēgī, trānsāctus",
+   "it": "concludere, sbrigare; passare (il tempo)",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Rē trānsāctā, discessit.",
+   "ex_it": "Conclusa la faccenda, se ne andò."
+  },
+  {
+   "w": "incolumis, incolume",
+   "it": "incolume, illeso, sano e salvo",
+   "pos": "agg.",
+   "note": "",
+   "ex": "Exercitus incolumis rediit.",
+   "ex_it": "L'esercito tornò incolume."
+  },
+  {
+   "w": "sōspes, sōspitis",
+   "it": "salvo, incolume",
+   "pos": "agg.",
+   "note": "3ª decl.",
+   "ex": "Sōspes domum vēnit.",
+   "ex_it": "Giunse a casa sano e salvo."
+  },
+  {
+   "w": "interfectus, -a, -um",
+   "it": "ucciso",
+   "pos": "part.",
+   "note": "da interficiō; usatissimo in abl. assoluto",
+   "ex": "Tyrannō interfectō.",
+   "ex_it": "Ucciso il tiranno."
+  },
+  {
+   "w": "mūnītus, -a, -um",
+   "it": "fortificato, protetto, sicuro",
+   "pos": "part./agg.",
+   "note": "da mūniō",
+   "ex": "Locus nātūrā mūnītus.",
+   "ex_it": "Un luogo fortificato dalla natura."
+  },
+  {
+   "w": "pācātus, -a, -um",
+   "it": "pacificato, tranquillo, sottomesso",
+   "pos": "part./agg.",
+   "note": "da pācō",
+   "ex": "In prōvinciā pācātā.",
+   "ex_it": "In una provincia pacificata."
+  },
+  {
+   "w": "incipiēns, incipientis",
+   "it": "che comincia, iniziale",
+   "pos": "part. pres.",
+   "note": "da incipiō",
+   "ex": "Vēre incipiente.",
+   "ex_it": "All'inizio della primavera."
+  },
+  {
+   "w": "interim",
+   "it": "nel frattempo, intanto",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Interim hostēs appropinquābant.",
+   "ex_it": "Intanto i nemici si avvicinavano."
+  },
+  {
+   "w": "intereā",
+   "it": "frattanto, nel mentre",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Intereā diēs vēnit.",
+   "ex_it": "Frattanto giunse il giorno."
+  },
+  {
+   "w": "dēmum",
+   "it": "soltanto, finalmente, proprio",
+   "pos": "avv.",
+   "note": "«tum dēmum» = solo allora",
+   "ex": "Tum dēmum intellēxit.",
+   "ex_it": "Solo allora capì."
+  },
+  {
+   "w": "subinde",
+   "it": "subito dopo; di continuo",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Subinde rediit.",
+   "ex_it": "Subito dopo tornò."
+  },
+  {
+   "w": "extemplō",
+   "it": "immediatamente, sul momento",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Extemplō respondit.",
+   "ex_it": "Rispose sul momento."
+  },
+  {
+   "w": "ōlim",
+   "it": "un tempo, una volta; un giorno (futuro)",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Ōlim rēgēs erant.",
+   "ex_it": "Un tempo c'erano i re."
+  },
+  {
+   "w": "quondam",
+   "it": "una volta, un tempo; talora",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Urbs quondam potēns.",
+   "ex_it": "Una città un tempo potente."
+  },
+  {
+   "w": "nūper",
+   "it": "di recente, poco fa",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Nūper advēnit.",
+   "ex_it": "È arrivato di recente."
+  },
+  {
+   "w": "prīdem",
+   "it": "da tempo; tempo fa",
+   "pos": "avv.",
+   "note": "«iam prīdem» = già da tempo",
+   "ex": "Iam prīdem abiit.",
+   "ex_it": "Se n'è andato già da tempo."
+  },
+  {
+   "w": "dehinc",
+   "it": "d'ora in poi; poi, in seguito",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Dehinc tacuit.",
+   "ex_it": "Poi tacque."
+  },
+  {
+   "w": "posthāc",
+   "it": "d'ora in poi, in futuro",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Posthāc cautior erō.",
+   "ex_it": "D'ora in poi sarò più prudente."
+  },
+  {
+   "w": "antehāc",
+   "it": "prima d'ora, in passato",
+   "pos": "avv.",
+   "note": "",
+   "ex": "Antehāc numquam timuī.",
+   "ex_it": "Prima d'ora non ho mai avuto paura."
+  }
+ ],
+ "grammar": {
+  "title": "L'ablativo assoluto: forma, tipi, traduzione",
+  "text": "FORMA. L'ablativo assoluto è formato da un nome (o pronome) + un participio, entrambi in ABLATIVO. È detto «assoluto» (dal latino absolūtus, «sciolto») perché il suo soggetto non ha alcun'altra funzione nella frase principale: è una micro-proposizione a sé.\n\nDUE TIPI PARTICIPIALI. (1) Con participio PERFETTO (valore passivo e anteriore): urbe captā = presa la città / dopo che la città fu presa; hīs dictīs = dette queste cose. (2) Con participio PRESENTE (valore attivo e contemporaneo): patre vīvente = vivente il padre / mentre il padre vive; sōle oriente = al sorgere del sole.\n\nIL TIPO NOMINALE. Poiché sum non ha participio presente, quando il «predicato» è un altro nome o un aggettivo si mettono semplicemente due parole in ablativo: Cicerōne cōnsule = essendo console Cicerone (sotto il consolato di Cicerone); mē duce = sotto la mia guida; dīs volentibus = se gli dèi vogliono; vīvō patre = quando il padre era vivo.\n\nTRADUZIONE. L'ablativo assoluto equivale a una proposizione subordinata: temporale (dopo che, quando, mentre), causale (poiché), concessiva (sebbene), condizionale (se), o modale/di circostanza. Spesso in italiano si rende bene con «una volta + participio» (una volta presa la città), con «con + nome», o con una subordinata esplicita. REGOLA: non si usa l'ablativo assoluto se quel nome ha già un ruolo (soggetto, oggetto…) nella frase: in quel caso si usa il participio congiunto.",
+  "table": {
+   "head": [
+    "Tipo",
+    "Esempio",
+    "Traduzione"
+   ],
+   "rows": [
+    [
+     "nome + part. perfetto",
+     "urbe captā",
+     "presa la città / dopo che…"
+    ],
+    [
+     "nome + part. presente",
+     "sōle oriente",
+     "al sorgere del sole / mentre…"
+    ],
+    [
+     "nome + nome (no part.)",
+     "Cicerōne cōnsule",
+     "essendo console Cicerone"
+    ],
+    [
+     "pronome + nome/agg.",
+     "mē duce",
+     "sotto la mia guida"
+    ],
+    [
+     "pronome + participio",
+     "hīs dictīs",
+     "dette queste cose"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Urbe captā, mīlitēs gāvīsī sunt.",
+    "it": "Presa la città, i soldati gioirono."
+   },
+   {
+    "t": "Rēge mortuō, bellum ortum est.",
+    "it": "Morto il re, scoppiò la guerra."
+   },
+   {
+    "t": "Caesare duce, Rōmānī vīcērunt.",
+    "it": "Sotto la guida di Cesare, i Romani vinsero."
+   },
+   {
+    "t": "Hīs rēbus cognitīs, cōnsul profectus est.",
+    "it": "Sapute queste cose, il console partì."
+   },
+   {
+    "t": "Dīs bene iuvantibus, omnia prōsperē cessērunt.",
+    "it": "Con l'aiuto benevolo degli dèi, tutto andò bene."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: annō eō",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Discipulus",
+    "t": "Magister, quid illō annō accidit?",
+    "it": "Maestro, cosa accadde in quell'anno?"
+   },
+   {
+    "s": "B",
+    "name": "Magister",
+    "t": "Tarquiniō rēge expulsō, lībertās nāta est.",
+    "it": "Cacciato il re Tarquinio, nacque la libertà."
+   },
+   {
+    "s": "A",
+    "name": "Discipulus",
+    "t": "Et deinde, rēgibus āmōtīs, quis rēxit?",
+    "it": "E poi, rimossi i re, chi governò?"
+   },
+   {
+    "s": "B",
+    "name": "Magister",
+    "t": "Duōbus cōnsulibus creātīs, rēs pūblica orta est.",
+    "it": "Eletti due consoli, nacque la repubblica."
+   },
+   {
+    "s": "A",
+    "name": "Discipulus",
+    "t": "Bellō autem ortō, quid faciēbant?",
+    "it": "Ma scoppiata la guerra, cosa facevano?"
+   },
+   {
+    "s": "B",
+    "name": "Magister",
+    "t": "Perīculō īnstante, dictātōrem dīcēbant.",
+    "it": "Incombente il pericolo, nominavano un dittatore."
+   },
+   {
+    "s": "A",
+    "name": "Discipulus",
+    "t": "Hostibus victīs, dictātor potestātem dēpōnēbat?",
+    "it": "Vinti i nemici, il dittatore deponeva il potere?"
+   },
+   {
+    "s": "B",
+    "name": "Magister",
+    "t": "Ita: rē bene gestā, ad agrōs suōs redībat.",
+    "it": "Sì: compiuta bene l'impresa, tornava ai suoi campi."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Mūtātīs mūtandīs.",
+   "it": "Cambiate le cose da cambiare."
+  },
+  {
+   "t": "Ceterīs paribus.",
+   "it": "A parità delle altre condizioni."
+  },
+  {
+   "t": "Deō volente.",
+   "it": "Se Dio vuole."
+  },
+  {
+   "t": "Mē duce.",
+   "it": "Sotto la mia guida."
+  },
+  {
+   "t": "Hīs dictīs, abiit.",
+   "it": "Dette queste cose, se ne andò."
+  },
+  {
+   "t": "Nātūrā dūce.",
+   "it": "Con la guida della natura."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Da quali elementi è formato l'ablativo assoluto e perché si dice «assoluto»?",
+   "a": "Da un nome/pronome + un participio, entrambi in ablativo; è «assoluto» (sciolto) perché il suo soggetto non ha altro ruolo nella frase principale."
+  },
+  {
+   "q": "Che differenza di valore c'è tra «urbe captā» e «sōle oriente»?",
+   "a": "«urbe captā» ha participio perfetto (passivo e anteriore: presa la città); «sōle oriente» ha participio presente (attivo e contemporaneo: mentre sorge il sole)."
+  },
+  {
+   "q": "Perché esiste il tipo «Cicerōne cōnsule», senza participio?",
+   "a": "Perché sum non ha participio presente: con un nome o aggettivo come predicato si mettono semplicemente due parole in ablativo (essendo console Cicerone)."
+  },
+  {
+   "q": "Elenca almeno tre valori con cui si può tradurre un ablativo assoluto.",
+   "a": "Temporale (dopo che/quando/mentre), causale (poiché), concessivo (sebbene), condizionale (se), modale."
+  },
+  {
+   "q": "Traduci: «Signō datō, mīlitēs impetum fēcērunt.»",
+   "a": "Dato il segnale, i soldati attaccarono."
+  },
+  {
+   "q": "Traduci: «Mē duce, nihil timēbitis.»",
+   "a": "Sotto la mia guida, non temerete nulla."
+  },
+  {
+   "q": "Quando NON si deve usare l'ablativo assoluto?",
+   "a": "Quando quel nome ha già un ruolo (soggetto, oggetto…) nella frase: allora si usa il participio congiunto."
+  },
+  {
+   "q": "Traduci con una subordinata esplicita: «Urbe captā, cīvēs fūgērunt.»",
+   "a": "Dopo che la città fu presa, i cittadini fuggirono."
+  }
+ ],
+ "tip": "Spia di lettura: due parole in ablativo vicine, di cui spesso una è un participio (-tō/-sō o -nte), isolate da virgole → è un ablativo assoluto. Traducilo come una mini-frase («presa la città», «morto il re», «essendo console…») e poi passa alla principale: scioglie subito periodi che sembrano complicati."
+}

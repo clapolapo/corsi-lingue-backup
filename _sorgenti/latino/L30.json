@@ -1,0 +1,593 @@
+{
+ "n": 30,
+ "title": "Congiuntivo imperfetto e le proposizioni con «cum»",
+ "intro": "Il congiuntivo imperfetto è facilissimo: è l'infinito presente + le desinenze (amāre+m = amārem; esse+m = essem). Il suo impiego-principe è nelle proposizioni con «cum» + congiuntivo (il «cum narrativo» o «storico»), che nella prosa racconta la circostanza di un fatto passato: «cum haec audīvisset, discessit» = avendo udito questo, se ne andò. Lo stesso cum può valere «quando», «poiché», «sebbene».",
+ "words": [
+  {
+   "w": "cum (+ cong.)",
+   "it": "quando; poiché; sebbene (cum narrativo)",
+   "pos": "cong.",
+   "note": "+ cong. imperf./piuccheperf.",
+   "ex": "Cum tacēret, omnēs mīrābantur.",
+   "ex_it": "Poiché taceva, tutti si meravigliavano."
+  },
+  {
+   "w": "cum (+ indic.)",
+   "it": "quando (puramente temporale)",
+   "pos": "cong.",
+   "note": "cum + indicativo = tempo",
+   "ex": "Cum Rōma capta est, flēvērunt.",
+   "ex_it": "Quando Roma fu presa, piansero."
+  },
+  {
+   "w": "quod",
+   "it": "perché, poiché; il fatto che",
+   "pos": "cong.",
+   "note": "+ indic. (causa reale) o cong. (riportata)",
+   "ex": "Gaudeō quod vēnistī.",
+   "ex_it": "Mi rallegro perché sei venuto."
+  },
+  {
+   "w": "quia",
+   "it": "perché, poiché",
+   "pos": "cong.",
+   "note": "causale, + indicativo",
+   "ex": "Tacet quia timet.",
+   "ex_it": "Tace perché ha paura."
+  },
+  {
+   "w": "quoniam",
+   "it": "poiché, dal momento che",
+   "pos": "cong.",
+   "note": "causale",
+   "ex": "Quoniam ades, incipiāmus.",
+   "ex_it": "Dal momento che ci sei, cominciamo."
+  },
+  {
+   "w": "quamquam",
+   "it": "sebbene, benché, per quanto",
+   "pos": "cong.",
+   "note": "concessivo, + indicativo",
+   "ex": "Quamquam aeger erat, vēnit.",
+   "ex_it": "Benché fosse malato, venne."
+  },
+  {
+   "w": "quamvīs",
+   "it": "per quanto, benché, quantunque",
+   "pos": "cong.",
+   "note": "concessivo, + congiuntivo",
+   "ex": "Quamvīs dīves sit, miser est.",
+   "ex_it": "Per quanto sia ricco, è infelice."
+  },
+  {
+   "w": "etsī",
+   "it": "anche se, sebbene",
+   "pos": "cong.",
+   "note": "concessivo",
+   "ex": "Etsī timēbat, mānsit.",
+   "ex_it": "Anche se aveva paura, restò."
+  },
+  {
+   "w": "tametsī",
+   "it": "sebbene, benché",
+   "pos": "cong.",
+   "note": "concessivo",
+   "ex": "Tametsī sērō, tandem vēnit.",
+   "ex_it": "Benché tardi, alla fine venne."
+  },
+  {
+   "w": "cum prīmum",
+   "it": "appena, non appena",
+   "pos": "cong.",
+   "note": "temporale",
+   "ex": "Cum prīmum potuit, profectus est.",
+   "ex_it": "Appena poté, partì."
+  },
+  {
+   "w": "quotiēns",
+   "it": "ogni volta che; quante volte",
+   "pos": "avv./cong.",
+   "note": "",
+   "ex": "Quotiēns venit, gaudeō.",
+   "ex_it": "Ogni volta che viene, mi rallegro."
+  },
+  {
+   "w": "ut prīmum",
+   "it": "appena, non appena",
+   "pos": "cong.",
+   "note": "+ indicativo",
+   "ex": "Ut prīmum advēnit, locūtus est.",
+   "ex_it": "Appena arrivò, parlò."
+  },
+  {
+   "w": "adveniō, advenīre, advēnī",
+   "it": "arrivare, giungere",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Cum advēnisset, salūtātus est.",
+   "ex_it": "Quando fu arrivato, fu salutato."
+  },
+  {
+   "w": "appropinquō, appropinquāre",
+   "it": "avvicinarsi, approssimarsi",
+   "pos": "v. (1ª)",
+   "note": "+ dat. o ad",
+   "ex": "Hostēs urbī appropinquābant.",
+   "ex_it": "I nemici si avvicinavano alla città."
+  },
+  {
+   "w": "occurrō, occurrere, occurrī",
+   "it": "farsi incontro, imbattersi; venire in mente",
+   "pos": "v. (3ª)",
+   "note": "+ dat.",
+   "ex": "Eī in viā occurrit.",
+   "ex_it": "Gli andò incontro per strada."
+  },
+  {
+   "w": "obsideō, obsidēre, obsēdī, obsessus",
+   "it": "assediare; occupare, presidiare",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Urbem obsidēbant.",
+   "ex_it": "Assediavano la città."
+  },
+  {
+   "w": "circumveniō, circumvenīre, circumvēnī",
+   "it": "accerchiare, circondare; raggirare",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Hostēs circumventī sunt.",
+   "ex_it": "I nemici furono accerchiati."
+  },
+  {
+   "w": "irrumpō, irrumpere, irrūpī",
+   "it": "irrompere, fare irruzione",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "In castra irrūpērunt.",
+   "ex_it": "Irruppero nell'accampamento."
+  },
+  {
+   "w": "ērumpō, ērumpere, ērūpī",
+   "it": "irrompere fuori, fare una sortita",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Ex oppidō ērūpērunt.",
+   "ex_it": "Fecero una sortita dalla roccaforte."
+  },
+  {
+   "w": "prōsiliō, prōsilīre, prōsiluī",
+   "it": "balzare fuori, slanciarsi",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Dē nāve prōsiluit.",
+   "ex_it": "Balzò giù dalla nave."
+  },
+  {
+   "w": "cōnsīdō, cōnsīdere, cōnsēdī",
+   "it": "sedersi; accamparsi; posarsi",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "In colle cōnsēdērunt.",
+   "ex_it": "Si accamparono sul colle."
+  },
+  {
+   "w": "remaneō, remanēre, remānsī",
+   "it": "restare, rimanere",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Domī remānsit.",
+   "ex_it": "Rimase a casa."
+  },
+  {
+   "w": "commoror, commorārī, commorātus sum",
+   "it": "soggiornare, trattenersi, indugiare",
+   "pos": "v. dep. (1ª)",
+   "note": "",
+   "ex": "Paucōs diēs commorātus est.",
+   "ex_it": "Si trattenne pochi giorni."
+  },
+  {
+   "w": "cōnsistō, cōnsistere, cōnstitī",
+   "it": "fermarsi, sostare; consistere",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "In ponte cōnstitit.",
+   "ex_it": "Si fermò sul ponte."
+  },
+  {
+   "w": "recēdō, recēdere, recessī",
+   "it": "ritirarsi, indietreggiare, allontanarsi",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Paulum recessit.",
+   "ex_it": "Si ritirò un poco."
+  },
+  {
+   "w": "accēdō, accēdere, accessī",
+   "it": "avvicinarsi; aggiungersi",
+   "pos": "v. (3ª)",
+   "note": "«accēdit quod» = si aggiunge che",
+   "ex": "Ad mūrum accessērunt.",
+   "ex_it": "Si avvicinarono al muro."
+  },
+  {
+   "w": "excēdō, excēdere, excessī",
+   "it": "uscire, allontanarsi; oltrepassare",
+   "pos": "v. (3ª)",
+   "note": "«ē vītā excēdere» = morire",
+   "ex": "Ex urbe excessit.",
+   "ex_it": "Uscì dalla città."
+  },
+  {
+   "w": "prōcēdō, prōcēdere, prōcessī",
+   "it": "avanzare, procedere; riuscire",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Longius prōcessērunt.",
+   "ex_it": "Avanzarono più oltre."
+  },
+  {
+   "w": "subveniō, subvenīre, subvēnī",
+   "it": "venire in aiuto, soccorrere",
+   "pos": "v. (4ª)",
+   "note": "+ dat.",
+   "ex": "Sociīs subvēnit.",
+   "ex_it": "Soccorse gli alleati."
+  },
+  {
+   "w": "succurrō, succurrere, succurrī",
+   "it": "soccorrere, accorrere in aiuto",
+   "pos": "v. (3ª)",
+   "note": "+ dat.",
+   "ex": "Labōrantibus succurrit.",
+   "ex_it": "Soccorse chi era in difficoltà."
+  },
+  {
+   "w": "dēficiō, dēficere, dēfēcī",
+   "it": "venir meno, mancare; ribellarsi",
+   "pos": "v. (3ª -iō)",
+   "note": "«ā» + abl. = defezionare da",
+   "ex": "Vīrēs eum dēfēcērunt.",
+   "ex_it": "Le forze lo abbandonarono."
+  },
+  {
+   "w": "afficiō, afficere, affēcī, affectus",
+   "it": "colpire, trattare (in un certo modo)",
+   "pos": "v. (3ª -iō)",
+   "note": "+ abl.: «poenā afficere» = punire",
+   "ex": "Honōre affectus est.",
+   "ex_it": "Fu onorato."
+  },
+  {
+   "w": "interpōnō, interpōnere, interposuī",
+   "it": "frapporre, interporre; far intervenire",
+   "pos": "v. (3ª)",
+   "note": "«morā interpositā» = frapposto un indugio",
+   "ex": "Nūllam moram interposuit.",
+   "ex_it": "Non frappose alcun indugio."
+  },
+  {
+   "w": "obiciō, obicere, obiēcī, obiectus",
+   "it": "opporre, gettare davanti; rinfacciare",
+   "pos": "v. (3ª -iō)",
+   "note": "+ dat.",
+   "ex": "Sē perīculīs obiēcit.",
+   "ex_it": "Si espose ai pericoli."
+  },
+  {
+   "w": "ēvādō, ēvādere, ēvāsī",
+   "it": "uscire, scampare; diventare",
+   "pos": "v. (3ª)",
+   "note": "",
+   "ex": "Ē perīculō ēvāsit.",
+   "ex_it": "Scampò al pericolo."
+  },
+  {
+   "w": "invādō, invādere, invāsī",
+   "it": "assalire, invadere, piombare su",
+   "pos": "v. (3ª)",
+   "note": "+ in o acc.",
+   "ex": "In hostēs invāsit.",
+   "ex_it": "Piombò sui nemici."
+  },
+  {
+   "w": "dēsiliō, dēsilīre, dēsiluī",
+   "it": "saltar giù, balzare a terra",
+   "pos": "v. (4ª)",
+   "note": "",
+   "ex": "Ex equō dēsiluit.",
+   "ex_it": "Saltò giù da cavallo."
+  },
+  {
+   "w": "vigeō, vigēre, viguī",
+   "it": "essere vigoroso, prosperare, aver vigore",
+   "pos": "v. (2ª)",
+   "note": "",
+   "ex": "Memoria eius viget.",
+   "ex_it": "Il suo ricordo è vivo."
+  },
+  {
+   "w": "īnsidiae, -ārum",
+   "it": "agguato, insidie, tranello",
+   "pos": "n.f. pl.",
+   "note": "solo plurale",
+   "ex": "In īnsidiās incidit.",
+   "ex_it": "Cadde in un agguato."
+  },
+  {
+   "w": "obsidiō, obsidiōnis",
+   "it": "assedio",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "Obsidiōnem solvit.",
+   "ex_it": "Tolse l'assedio."
+  },
+  {
+   "w": "statiō, statiōnis",
+   "it": "posto di guardia; fermata; ancoraggio",
+   "pos": "n.f.",
+   "note": "3ª decl.",
+   "ex": "In statiōne erant.",
+   "ex_it": "Erano di guardia."
+  },
+  {
+   "w": "angustiae, -ārum",
+   "it": "strettoia, gola; difficoltà, ristrettezze",
+   "pos": "n.f. pl.",
+   "note": "solo plurale",
+   "ex": "In angustiīs haerēbant.",
+   "ex_it": "Erano bloccati in una gola."
+  },
+  {
+   "w": "saltus, -ūs",
+   "it": "gola, valico boscoso; balzo",
+   "pos": "n.m.",
+   "note": "4ª decl.",
+   "ex": "Per saltum iter fēcit.",
+   "ex_it": "Passò per il valico."
+  },
+  {
+   "w": "iugum, -ī",
+   "it": "giogo; cima, altura; schiavitù",
+   "pos": "n.n.",
+   "note": "«sub iugum mittere» = far passare sotto il giogo",
+   "ex": "In iugō montis.",
+   "ex_it": "Sulla cima del monte."
+  },
+  {
+   "w": "vādum, -ī",
+   "it": "guado, bassofondo",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Flūmen vādō trānsiērunt.",
+   "ex_it": "Attraversarono il fiume a guado."
+  },
+  {
+   "w": "rīpa, -ae",
+   "it": "riva, sponda (di fiume)",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "In alterā rīpā.",
+   "ex_it": "Sull'altra sponda."
+  },
+  {
+   "w": "ōra, -ae",
+   "it": "costa, litorale; regione; orlo",
+   "pos": "n.f.",
+   "note": "",
+   "ex": "Ōram maritimam tenet.",
+   "ex_it": "Occupa la costa."
+  },
+  {
+   "w": "lītus, lītoris",
+   "it": "lido, spiaggia, riva del mare",
+   "pos": "n.n.",
+   "note": "3ª decl.",
+   "ex": "In lītore cōnsēdērunt.",
+   "ex_it": "Si fermarono sulla spiaggia."
+  },
+  {
+   "w": "castellum, -ī",
+   "it": "fortino, roccaforte",
+   "pos": "n.n.",
+   "note": "dim. di castrum",
+   "ex": "Castellum mūnīvit.",
+   "ex_it": "Fortificò il fortino."
+  },
+  {
+   "w": "praesidium (ripasso)",
+   "it": "presidio, guarnigione; protezione",
+   "pos": "n.n.",
+   "note": "",
+   "ex": "Praesidium impositum est.",
+   "ex_it": "Vi fu posta una guarnigione."
+  }
+ ],
+ "grammar": {
+  "title": "Congiuntivo imperfetto e il «cum» + congiuntivo",
+  "text": "IL CONGIUNTIVO IMPERFETTO. Regola semplicissima: si prende l'INFINITO PRESENTE e si aggiungono le desinenze personali (-m, -s, -t, -mus, -tis, -nt). Così amāre → amārem; monēre → monērem; regere → regerem; capere → caperem; audīre → audīrem. Di sum: esse → essem; di possum: posse → possem. Il passivo usa le desinenze passive (amārer, regerer…).\n\nLE PROPOSIZIONI CON «CUM». La congiunzione cum ha due costruzioni:\n• cum + INDICATIVO = valore puramente TEMPORALE («quando», nel momento in cui): cum Caesar vēnit, omnēs tacuērunt.\n• cum + CONGIUNTIVO = il cosiddetto «cum narrativo» (o storico), tipico del racconto al passato: descrive la CIRCOSTANZA entro cui avviene il fatto principale, e secondo il contesto vale «quando / dopo che» (temporale), «poiché» (causale) o «sebbene» (concessivo). Si usano il congiuntivo imperfetto (azione contemporanea) e il piuccheperfetto (azione anteriore): cum haec audīret = mentre udiva questo; cum haec audīvisset = dopo aver udito questo.\n\nCONSECUTIO TEMPORUM (prima idea). In dipendenza da un tempo PASSATO, il congiuntivo imperfetto esprime la contemporaneità e il piuccheperfetto l'anteriorità. In italiano il cum narrativo si rende bene con il gerundio («udendo / avendo udito»), con «quando / dopo che», o con «poiché / sebbene» a seconda del senso.",
+  "table": {
+   "head": [
+    "Persona",
+    "amō",
+    "regō",
+    "sum"
+   ],
+   "rows": [
+    [
+     "1 sing.",
+     "amārem",
+     "regerem",
+     "essem"
+    ],
+    [
+     "2 sing.",
+     "amārēs",
+     "regerēs",
+     "essēs"
+    ],
+    [
+     "3 sing.",
+     "amāret",
+     "regeret",
+     "esset"
+    ],
+    [
+     "1 plur.",
+     "amārēmus",
+     "regerēmus",
+     "essēmus"
+    ],
+    [
+     "2 plur.",
+     "amārētis",
+     "regerētis",
+     "essētis"
+    ],
+    [
+     "3 plur.",
+     "amārent",
+     "regerent",
+     "essent"
+    ]
+   ]
+  },
+  "examples": [
+   {
+    "t": "Cum haec audīvisset, discessit.",
+    "it": "Dopo aver udito questo, se ne andò. (anteriorità)"
+   },
+   {
+    "t": "Cum Rōmae essem, tē saepe vīdī.",
+    "it": "Mentre ero a Roma, ti vidi spesso. (contemporaneità)"
+   },
+   {
+    "t": "Cum dīves esset, tamen avārus erat.",
+    "it": "Sebbene fosse ricco, era avaro. (concessivo)"
+   },
+   {
+    "t": "Cum nihil respondēret, omnēs tacuērunt.",
+    "it": "Poiché non rispondeva nulla, tutti tacquero. (causale)"
+   },
+   {
+    "t": "Timēbam nē hostēs venīrent.",
+    "it": "Temevo che i nemici venissero."
+   }
+  ]
+ },
+ "dialogue": {
+  "title": "Lettura: cum nox vēnisset",
+  "lines": [
+   {
+    "s": "A",
+    "name": "Lēgātus",
+    "t": "Cum hostēs appropinquārent, quid cōnsul fēcit?",
+    "it": "Mentre i nemici si avvicinavano, cosa fece il console?"
+   },
+   {
+    "s": "B",
+    "name": "Centuriō",
+    "t": "Cum perīculum vīdisset, in colle cōnsēdit.",
+    "it": "Dopo aver visto il pericolo, si accampò sul colle."
+   },
+   {
+    "s": "A",
+    "name": "Lēgātus",
+    "t": "Et noctū? Cum nox vēnisset?",
+    "it": "E di notte? Quando venne la notte?"
+   },
+   {
+    "s": "B",
+    "name": "Centuriō",
+    "t": "Cum omnēs dormīrent, hostēs ērūpērunt.",
+    "it": "Mentre tutti dormivano, i nemici fecero una sortita."
+   },
+   {
+    "s": "A",
+    "name": "Lēgātus",
+    "t": "Quamquam paucī erant, restitērunt?",
+    "it": "Benché fossero pochi, resistettero?"
+   },
+   {
+    "s": "B",
+    "name": "Centuriō",
+    "t": "Ita: quia fortēs erant, nōn cessērunt.",
+    "it": "Sì: poiché erano coraggiosi, non cedettero."
+   },
+   {
+    "s": "A",
+    "name": "Lēgātus",
+    "t": "Cum prīmum lūx fuit, auxilium vēnit?",
+    "it": "Appena si fece giorno, giunse l'aiuto?"
+   },
+   {
+    "s": "B",
+    "name": "Centuriō",
+    "t": "Vēnit, et hostēs, cum victī essent, fūgērunt.",
+    "it": "Giunse, e i nemici, essendo stati sconfitti, fuggirono."
+   }
+  ]
+ },
+ "phrases": [
+  {
+   "t": "Cum tacent, clāmant.",
+   "it": "Quando tacciono, gridano."
+  },
+  {
+   "t": "Dum docēmus, discimus.",
+   "it": "Mentre insegniamo, impariamo."
+  },
+  {
+   "t": "Cum grānō salis.",
+   "it": "Con un granello di sale (con riserva)."
+  },
+  {
+   "t": "Quamvīs sint sub aquā, maledīcere temptant.",
+   "it": "Per quanto siano sott'acqua, tentano d'insultare."
+  },
+  {
+   "t": "Ō fortūnātī, quōrum iam moenia surgunt!",
+   "it": "O fortunati, le cui mura già si innalzano!"
+  },
+  {
+   "t": "Cum Rōmae fueris, Rōmānō vīve mōre.",
+   "it": "Quando sarai a Roma, vivi all'uso romano."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Come si forma il congiuntivo imperfetto?",
+   "a": "Infinito presente + le desinenze personali: amāre+m = amārem; esse+m = essem."
+  },
+  {
+   "q": "Che differenza c'è tra «cum + indicativo» e «cum + congiuntivo»?",
+   "a": "cum + indicativo = puramente temporale («quando»); cum + congiuntivo = «cum narrativo», esprime la circostanza (temporale, causale o concessiva) di un racconto al passato."
+  },
+  {
+   "q": "Quali tempi del congiuntivo usa il cum narrativo, e con quale valore?",
+   "a": "L'imperfetto per la contemporaneità (cum audīret) e il piuccheperfetto per l'anteriorità (cum audīvisset)."
+  },
+  {
+   "q": "Traduci rendendo con il gerundio: «Cum id vīdisset, timuit.»",
+   "a": "Avendo visto ciò, ebbe paura (quando ebbe visto ciò, ebbe paura)."
+  },
+  {
+   "q": "In dipendenza da un tempo passato, come si esprime la contemporaneità e come l'anteriorità?",
+   "a": "Contemporaneità con il congiuntivo imperfetto; anteriorità con il piuccheperfetto (consecutio temporum)."
+  },
+  {
+   "q": "Che valore ha «cum» in «cum dīves esset, miser erat»?",
+   "a": "Concessivo: «sebbene fosse ricco, era infelice»."
+  },
+  {
+   "q": "Forma il congiuntivo imperfetto di «veniō» e «sum», 3ª singolare.",
+   "a": "venīret; esset."
+  },
+  {
+   "q": "Traduci: «Cum legātī vēnissent, cōnsul eōs audīvit.»",
+   "a": "Quando (dopo che) gli ambasciatori furono venuti, il console li ascoltò."
+  }
+ ],
+ "tip": "Due automatismi utili: 1) un congiuntivo che «somiglia» a un infinito con una desinenza (amārem, regerem, essem) è un imperfetto congiuntivo; 2) «cum» seguito da congiuntivo quasi sempre è il cum narrativo: traducilo col gerundio o con «quando/poiché/sebbene» secondo il senso. È la struttura portante del racconto storico latino."
+}
